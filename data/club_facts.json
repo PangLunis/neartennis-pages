@@ -1,6 +1,6 @@
 {
  "version": 2026120217,
- "generated": "2026-12-02T17:38:19",
+ "generated": "2026-12-02T17:47:09",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -2865,6 +2865,38 @@
     "website": "https://www.kingsburyclubmedfield.com/tennisaboutus",
     "bookingURL": null,
     "sourceURL": "https://www.kingsburyclubmedfield.com/racquetsmembershipfaqs",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "kingsbury-club-kingston-kingston",
+   "name": "Kingsbury Club Kingston",
+   "aliases": [
+    "Kingsbury Club & Spa"
+   ],
+   "lat": 42.01306,
+   "lon": -70.733802,
+   "address": "186 Summer St, Kingston, MA 02364",
+   "facts": {
+    "factId": "kingsbury-club-kingston-kingston",
+    "name": "Kingsbury Club Kingston",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Tennis is for members. A non-member can fill in on a member's court up to five times a season, with a $20 guest fee.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "September through May",
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "781-585-3883",
+    "website": "https://kingsburyclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://kingsburyclub.com/tennis-contract-time/",
     "checked": "2026-12-02",
     "dues": null,
     "initiationFee": null,
