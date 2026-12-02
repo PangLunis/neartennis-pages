@@ -1,6 +1,6 @@
 {
- "version": 2026120215,
- "generated": "2026-12-02T15:47:31",
+ "version": 2026120217,
+ "generated": "2026-12-02T17:38:19",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -1997,39 +1997,6 @@
    }
   },
   {
-   "id": "dartmouth-indoor-tennis-north-dartmouth",
-   "name": "Dartmouth Indoor Tennis",
-   "aliases": [
-    "Dartmouth Pickleball Club",
-    "Ateneu Tennis Club"
-   ],
-   "lat": 41.637978,
-   "lon": -71.029665,
-   "address": "757 State Rd, North Dartmouth, MA 02747",
-   "facts": {
-    "factId": "dartmouth-indoor-tennis-north-dartmouth",
-    "name": "Dartmouth Indoor Tennis",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
-    "nonMemberRate": null,
-    "hours": null,
-    "seasonal": null,
-    "indoor": true,
-    "indoorCourts": null,
-    "surfaces": null,
-    "phone": "(508) 997-2252",
-    "website": "http://www.dartmouthindoortennis.net",
-    "bookingURL": null,
-    "sourceURL": "https://www.globaltennisnetwork.com/tennis-courts/courts/tennis-court-page/court/25165-dartmouth-indoor-tennis",
-    "checked": "2026-12-02",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
-   }
-  },
-  {
    "id": "kings-grant-racquet-club-barnstable",
    "name": "Kings Grant Racquet Club",
    "aliases": [],
@@ -2455,10 +2422,10 @@
     "name": "Bay Road Tennis Club",
     "publicPlay": "yes",
     "publicPlayNote": "Non-members can book 48 hours ahead and pay in advance: $36 an hour plus a $13 guest fee.",
-    "accessLabel": null,
+    "accessLabel": "Call first",
     "nonMemberRate": "$36/hr",
     "hours": "Mon-Thu 9 a.m.-9 p.m.; Fri, Sat, Sun 9 a.m.-8 p.m. (academic year)",
-    "seasonal": "September to mid-May; closed Thanksgiving and Christmas",
+    "seasonal": "The club's page still shows last season (Sept 2025 to May 2026), and Hampshire College, where it sits, closes at the end of 2026. Call before you go.",
     "indoor": true,
     "indoorCourts": 4,
     "surfaces": [
@@ -2864,6 +2831,40 @@
     "website": "https://holyokecanoeclub.com/tennis",
     "bookingURL": null,
     "sourceURL": "https://holyokecanoeclub.com/tennis",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "kingsbury-club-medfield-medfield",
+   "name": "Kingsbury Club Medfield",
+   "aliases": [
+    "Kingsbury Club"
+   ],
+   "lat": 42.20041,
+   "lon": -71.328644,
+   "address": "2 Ice House Rd, Medfield, MA 02052",
+   "facts": {
+    "factId": "kingsbury-club-medfield-medfield",
+    "name": "Kingsbury Club Medfield",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Tennis courts are for members. A non-member can play only with a member, at $60 an hour.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": [
+     "Hard"
+    ],
+    "phone": "508.359.7800",
+    "website": "https://www.kingsburyclubmedfield.com/tennisaboutus",
+    "bookingURL": null,
+    "sourceURL": "https://www.kingsburyclubmedfield.com/racquetsmembershipfaqs",
     "checked": "2026-12-02",
     "dues": null,
     "initiationFee": null,
