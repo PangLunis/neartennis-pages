@@ -1,0 +1,2793 @@
+{
+ "version": 2026120209,
+ "generated": "2026-12-02T09:25:33",
+ "records": [
+  {
+   "id": "acton-indoor-tennis-acton",
+   "name": "Acton Indoor Tennis",
+   "aliases": [
+    "Acton Indoor Tennis Association",
+    "Acton Tennis Bubble",
+    "AITA"
+   ],
+   "lat": 42.522286,
+   "lon": -71.4065,
+   "address": "908 Main St, Acton, MA 01720",
+   "facts": {
+    "factId": "acton-indoor-tennis-acton",
+    "name": "Acton Indoor Tennis",
+    "publicPlay": "members_only",
+    "publicPlayNote": "A members' club with a waiting list. Non-members can play only as a member's guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "Indoor season October 1 to April 30",
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "+1 (978) 263-9059",
+    "website": "https://www.actontennisbubble.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.actontennisbubble.com/play-tennis",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "acton-racquet-club-acton",
+   "name": "Acton Racquet Club",
+   "aliases": [
+    "MLTC East (older listings)"
+   ],
+   "lat": 42.5132,
+   "lon": -71.415695,
+   "address": "10 Granite Rd, Acton, MA 01720",
+   "facts": {
+    "factId": "acton-racquet-club-acton",
+    "name": "Acton Racquet Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (978) 961-3939",
+    "website": "https://actonracquetclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.boing-apps.com/venues/6c553f88-d431-45eb-a48b-43d62b04aee6",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "spark-fitness-and-tennis-club-andover-andover",
+   "name": "Spark Fitness and Tennis Club (Andover)",
+   "aliases": [
+    "Spark Fitness & Tennis Club",
+    "Spark Tennis"
+   ],
+   "lat": 42.650129,
+   "lon": -71.183899,
+   "address": "307 Lowell St, Andover, MA 01810",
+   "facts": {
+    "factId": "spark-fitness-and-tennis-club-andover-andover",
+    "name": "Spark Fitness and Tennis Club (Andover)",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Only members can book courts. A non-member can play with a member for a $10 visit fee.",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5:00AM-10:00PM, Fri 5:00AM-8:00PM, Sat-Sun 6:00AM-7:00PM (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (978) 409-2228",
+    "website": "https://www.sparkfitnessandtennis.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.sparkfitnessandtennis.com/adult-tennis/andover",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Month to month",
+      "price": "$59",
+      "period": "month"
+     },
+     {
+      "plan": "12-month commitment",
+      "price": "$49",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$49",
+    "duesNote": "Includes tennis booking; court time is extra.",
+    "duesURL": "https://www.sparkfitnessandtennis.com/memberships/andover"
+   }
+  },
+  {
+   "id": "spark-fitness-tennis-club-north-andover-north-an",
+   "name": "Spark Fitness & Tennis Club (North Andover)",
+   "aliases": [
+    "Willows Racquet and Fitness Centre (former name, same address per directories)"
+   ],
+   "lat": 42.659047,
+   "lon": -71.108919,
+   "address": "815 Turnpike St, North Andover, MA 01845",
+   "facts": {
+    "factId": "spark-fitness-tennis-club-north-andover-north-an",
+    "name": "Spark Fitness & Tennis Club (North Andover)",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Only members can book courts. A non-member can play with a member for a $10 visit fee.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (978) 860-2055",
+    "website": "https://www.sparkfitnessandtennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.sparkfitnessandtennis.com/adult-tennis/northandover",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "wedgewood-swim-tennis-club-bedford",
+   "name": "Wedgewood Swim & Tennis Club",
+   "aliases": [],
+   "lat": 42.494087,
+   "lon": -71.26252,
+   "address": "85 Page Rd, Bedford, MA 01730",
+   "facts": {
+    "factId": "wedgewood-swim-tennis-club-bedford",
+    "name": "Wedgewood Swim & Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Summer outdoor member-owned club.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (781) 275-9119",
+    "website": "http://www.thewedgewoodclub.org",
+    "bookingURL": null,
+    "sourceURL": "http://www.thewedgewoodclub.org",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "beverly-golf-tennis-club-beverly",
+   "name": "Beverly Golf & Tennis Club",
+   "aliases": [],
+   "lat": 42.562248,
+   "lon": -70.897522,
+   "address": "134 McKay St, Beverly, MA 01915",
+   "facts": {
+    "factId": "beverly-golf-tennis-club-beverly",
+    "name": "Beverly Golf & Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (978) 922-9072",
+    "website": "http://beverlygolfandtennis.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.bassrivertennisclub.com/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "burlington-swim-tennis-club-burlington",
+   "name": "Burlington Swim & Tennis Club",
+   "aliases": [],
+   "lat": 42.499627,
+   "lon": -71.187081,
+   "address": "1 Country Club Ln, Burlington, MA 01803",
+   "facts": {
+    "factId": "burlington-swim-tennis-club-burlington",
+    "name": "Burlington Swim & Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (781) 272-9837",
+    "website": "http://bstc.org",
+    "bookingURL": null,
+    "sourceURL": "http://bstc.org",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "chelmsford-swim-tennis-chelmsford",
+   "name": "Chelmsford Swim & Tennis",
+   "aliases": [],
+   "lat": 42.580067,
+   "lon": -71.377942,
+   "address": "133 Robin Hill Rd, Chelmsford, MA 01824",
+   "facts": {
+    "factId": "chelmsford-swim-tennis-chelmsford",
+    "name": "Chelmsford Swim & Tennis",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (978) 256-2222",
+    "website": null,
+    "bookingURL": null,
+    "sourceURL": "https://www.bounce.game/court/chelmsford-swim-and-tennis-club-chelmsford-massachusetts-us",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "newburyport-tennis-club-newburyport",
+   "name": "Newburyport Tennis Club",
+   "aliases": [],
+   "lat": 42.815069,
+   "lon": -70.895968,
+   "address": "178 Low St, Newburyport, MA 01950",
+   "facts": {
+    "factId": "newburyport-tennis-club-newburyport",
+    "name": "Newburyport Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "You need a membership to play. A member's guest can play up to 3 times a year for $10 plus court time.",
+    "nonMemberRate": null,
+    "hours": "Sept-May Mon-Fri 7:00am-9:00pm, Sat-Sun 8:00am-6:00pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "(978) 462-3121",
+    "website": "http://www.newburyporttennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "http://newburyporttennisclub.com/pricing/",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "$495",
+      "period": "year"
+     },
+     {
+      "plan": "Couple",
+      "price": "$950",
+      "period": "year"
+     },
+     {
+      "plan": "Senior (70 and over)",
+      "price": "$435",
+      "period": "year"
+     },
+     {
+      "plan": "Junior (18 and under)",
+      "price": "$175",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is extra: $76 an hour.",
+    "duesURL": "http://newburyporttennisclub.com/pricing/"
+   }
+  },
+  {
+   "id": "west-fit-westford",
+   "name": "West Fit",
+   "aliases": [
+    "WestFit Clubs",
+    "WestFit Club"
+   ],
+   "lat": 42.578055,
+   "lon": -71.396994,
+   "address": "4 Littleton Rd, Westford, MA 01886",
+   "facts": {
+    "factId": "west-fit-westford",
+    "name": "West Fit",
+    "publicPlay": "members_only",
+    "publicPlayNote": "You need an active WestFit membership to book a court.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": [
+     "Plexi Pave"
+    ],
+    "phone": "+1 (978) 692-7597",
+    "website": "http://westfitclubs.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.westfitclubs.com/tennis/adult-tennis/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "westford-swim-tennis-club-westford",
+   "name": "Westford Swim & Tennis Club",
+   "aliases": [],
+   "lat": 42.558683,
+   "lon": -71.433539,
+   "address": "250 Littleton Rd, Westford, MA 01886",
+   "facts": {
+    "factId": "westford-swim-tennis-club-westford",
+    "name": "Westford Swim & Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (978) 692-3491",
+    "website": "https://www.yelp.com/biz/westford-swim-and-tennis-club-westford",
+    "bookingURL": null,
+    "sourceURL": "https://lexington.macaronikid.com/articles/5825e23ddafd905530a2a73e/westford-swim-and-tennis-camp",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "woburn-racquet-club-woburn",
+   "name": "Woburn Racquet Club",
+   "aliases": [],
+   "lat": 42.509505,
+   "lon": -71.166741,
+   "address": "9 Webster Street, Woburn, MA 01801",
+   "facts": {
+    "factId": "woburn-racquet-club-woburn",
+    "name": "Woburn Racquet Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Anyone can book a court by the hour online up to a day ahead, or call for same-day.",
+    "nonMemberRate": "$66–$70/hr",
+    "hours": "Weekdays 6:00am-11:00pm, weekends 7:00am-10:00pm (court booking hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 10,
+    "surfaces": [
+     "Plexi-Pave"
+    ],
+    "phone": "+1 (781) 933-8850",
+    "website": "http://woburnracquetclub.com",
+    "bookingURL": "https://www.catchcorner.com/facility-page/embedded/rental/1157",
+    "sourceURL": "https://www.woburnracquetclub.com/faq.html",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$250",
+      "period": "year"
+     },
+     {
+      "plan": "Junior (18 and under)",
+      "price": "$200",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$500",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Members get lower court rates and can book courts 7 days ahead.",
+    "duesURL": "https://www.woburnracquetclub.com/membership.html"
+   }
+  },
+  {
+   "id": "manchester-athletic-club-manchester-by-the-sea",
+   "name": "Manchester Athletic Club",
+   "aliases": [
+    "MAC",
+    "MAC By The Sea"
+   ],
+   "lat": 42.591289,
+   "lon": -70.761103,
+   "address": "8 Atwater Ave, Manchester-by-the-Sea, MA 01944",
+   "facts": {
+    "factId": "manchester-athletic-club-manchester-by-the-sea",
+    "name": "Manchester Athletic Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 7,
+    "surfaces": null,
+    "phone": "978-526-8900",
+    "website": "https://www.macbythesea.com/",
+    "bookingURL": null,
+    "sourceURL": "https://en.wikipedia.org/wiki/Manchester_Athletic_Club",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "northshore-tennis-club-salem",
+   "name": "Northshore Tennis Club",
+   "aliases": [
+    "North Shore Tennis Club",
+    "NST",
+    "Northshore Tennis"
+   ],
+   "lat": 42.493836,
+   "lon": -70.920424,
+   "address": "98 Swampscott Road, Salem, MA 01970",
+   "facts": {
+    "factId": "northshore-tennis-club-salem",
+    "name": "Northshore Tennis Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Only members can book online. Non-members should call for rates and open times; YMCA and JCC members can play without joining.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": [
+     "Tru-Bounce (indoor)",
+     "Har-Tru (outdoor)"
+    ],
+    "phone": "+1 (978) 745-5997",
+    "website": "http://nstennis.com",
+    "bookingURL": null,
+    "sourceURL": "http://nstennis.com/membershipinfo",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$380",
+      "period": null
+     },
+     {
+      "plan": "Family",
+      "price": "$665",
+      "period": null
+     },
+     {
+      "plan": "Youth",
+      "price": "$105",
+      "period": null
+     },
+     {
+      "plan": "Student",
+      "price": "$210",
+      "period": null
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is extra. The site doesn't say if these prices are per year.",
+    "duesURL": "http://nstennis.com/membershipfees"
+   }
+  },
+  {
+   "id": "trull-brook-tennis-center-tewksbury",
+   "name": "Trull Brook Tennis Center",
+   "aliases": [
+    "Trull Brook Tennis Club"
+   ],
+   "lat": 42.649642,
+   "lon": -71.263742,
+   "address": "170 River Road, Tewksbury, MA 01876",
+   "facts": {
+    "factId": "trull-brook-tennis-center-tewksbury",
+    "name": "Trull Brook Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "No membership needed. Book and pay for courts online by the hour.",
+    "nonMemberRate": "$48–$53/hr",
+    "hours": "Mon-Fri 9AM-11PM, Sat 8AM-11PM, Sun 7:30AM-11PM",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "(978)-851-3133",
+    "website": "https://trullbrook.com/tennis-center-rates/",
+    "bookingURL": "https://trullbrook.com/tennis-center-rates/",
+    "sourceURL": "https://trullbrook.com/tennis-center-rates/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bass-river-tennis-club-beverly",
+   "name": "Bass River Tennis Club",
+   "aliases": [
+    "BRTC"
+   ],
+   "lat": 42.571995,
+   "lon": -70.88447,
+   "address": "31 Tozer Road, Beverly, MA 01915",
+   "facts": {
+    "factId": "bass-river-tennis-club-beverly",
+    "name": "Bass River Tennis Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Courts are for members and their guests. A few beginner programs take non-members when there's room.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (978) 927-0102",
+    "website": "https://www.bassrivertennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.bassrivertennisclub.com/about/faqs",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "northeast-tennis-club-middleton",
+   "name": "Northeast Tennis Club",
+   "aliases": [],
+   "lat": 42.573634,
+   "lon": -71.02119,
+   "address": "123 River St, Middleton, MA 01949",
+   "facts": {
+    "factId": "northeast-tennis-club-middleton",
+    "name": "Northeast Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "A directory lists it as members only, but the club's own site didn't load. Call to check.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": null,
+    "website": "http://www.northeasttennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.bounce.game/court/northeast-tennis-club-middleton-massachusetts-us",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "harvard-murr-center-beren-tennis-center-boston",
+   "name": "Harvard Murr Center / Beren Tennis Center",
+   "aliases": [
+    "Beren Tennis Pavilion",
+    "Harvard Murr Center"
+   ],
+   "lat": 42.369276,
+   "lon": -71.127899,
+   "address": "65 N Harvard St, Boston, MA 02163",
+   "facts": {
+    "factId": "harvard-murr-center-beren-tennis-center-boston",
+    "name": "Harvard Murr Center / Beren Tennis Center",
+    "publicPlay": "members_only",
+    "publicPlayNote": "You need a Harvard Recreation racquet membership to book. People outside Harvard can only join as a paid friend of a member.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (617) 496-2476",
+    "website": "https://recreation.gocrimson.com/sports/2020/6/4/tennis.aspx",
+    "bookingURL": null,
+    "sourceURL": "https://recreation.gocrimson.com/sports/2020/6/4/tennis.aspx",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "sportsmen-s-tennis-enrichment-center-boston",
+   "name": "Sportsmen's Tennis & Enrichment Center",
+   "aliases": [
+    "Sportsmen's Tennis Club"
+   ],
+   "lat": 42.292093,
+   "lon": -71.08792,
+   "address": "950 Blue Hill Ave, Boston, MA 02124",
+   "facts": {
+    "factId": "sportsmen-s-tennis-enrichment-center-boston",
+    "name": "Sportsmen's Tennis & Enrichment Center",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can make a free account on the club's booking site. Prices and guest rules aren't posted, so call to check.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 11,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "617.288.9092",
+    "website": "http://www.sportsmenstennis.org",
+    "bookingURL": "https://mobileapp.courtreserve.com/Online/Portal/Index/11966",
+    "sourceURL": "https://sportsmenstennis.org/courtreserve/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-tennis-and-racquet-club-boston",
+   "name": "The Tennis and Racquet Club",
+   "aliases": [],
+   "lat": 42.348154,
+   "lon": -71.085031,
+   "address": "939 Boylston St, Boston, MA 02115",
+   "facts": {
+    "factId": "the-tennis-and-racquet-club-boston",
+    "name": "The Tennis and Racquet Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "A private Back Bay club for court tennis, racquets and squash. Membership required.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "617-536-4630",
+    "website": "http://www.tandr.org",
+    "bookingURL": null,
+    "sourceURL": "http://www.tandr.org",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "boston-university-track-tennis-center-boston",
+   "name": "Boston University Track & Tennis Center",
+   "aliases": [
+    "Track & Tennis Center"
+   ],
+   "lat": 42.354404,
+   "lon": -71.123555,
+   "address": "100 Ashford St, Boston, MA 02215",
+   "facts": {
+    "factId": "boston-university-track-tennis-center-boston",
+    "name": "Boston University Track & Tennis Center",
+    "publicPlay": "members_only",
+    "publicPlayNote": "For BU Fitness and Recreation members; guests must come with a member. BU says court time is very limited.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "Reservations during fall/spring semesters; summer is walk-in for members only",
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "617-358-3139",
+    "website": "https://www.bu.edu/fitrec/recreation/sports/track-tennis-center/",
+    "bookingURL": null,
+    "sourceURL": "https://www.bu.edu/fitrec/recreation/sports/track-tennis-center/",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Friend of BU",
+      "price": "$88.95",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$20",
+    "duesNote": null,
+    "duesURL": "https://www.bu.edu/fitrec/membership-services/friends-affiliates-guests/"
+   }
+  },
+  {
+   "id": "j-b-carr-indoor-tennis-bubble-mit-cambridge",
+   "name": "J.B. Carr Indoor Tennis Bubble (MIT)",
+   "aliases": [
+    "J.B. Carr Indoor Tennis Facility",
+    "MIT Indoor Tennis"
+   ],
+   "lat": 42.356898,
+   "lon": -71.097821,
+   "address": "410 Memorial Dr, Cambridge, MA 02139",
+   "facts": {
+    "factId": "j-b-carr-indoor-tennis-bubble-mit-cambridge",
+    "name": "J.B. Carr Indoor Tennis Bubble (MIT)",
+    "publicPlay": "yes",
+    "publicPlayNote": "Anyone can book by the hour: make a one-time account, then call to reserve up to 5 days ahead. Card only.",
+    "nonMemberRate": "$41–$59/hr",
+    "hours": "Non-prime 7am-2pm Mon-Fri (8am Sat-Sun); prime 7pm-10pm Mon-Thu and Sun, 7pm-9pm Fri-Sat",
+    "seasonal": "Open Sept 28, 2026 to May 23, 2027",
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "617-253-1451",
+    "website": "https://www.mitrecsports.com/work-out/open-recreation/",
+    "bookingURL": "https://www.mitrecsports.com/work-out/open-recreation/",
+    "sourceURL": "https://www.mitrecsports.com/work-out/open-recreation/",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Friends of MIT, individual",
+      "price": "$95",
+      "period": "month"
+     },
+     {
+      "plan": "Friends of MIT, family",
+      "price": "$172",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "For people sponsored by someone at MIT (faculty, staff, alumni or a student).",
+    "duesURL": "https://www.mitrecsports.com/join/memberships/"
+   }
+  },
+  {
+   "id": "longwood-covered-courts-newton",
+   "name": "Longwood Covered Courts",
+   "aliases": [],
+   "lat": 42.326449,
+   "lon": -71.164342,
+   "address": "28 Middlesex Rd, Newton, MA 02467",
+   "facts": {
+    "factId": "longwood-covered-courts-newton",
+    "name": "Longwood Covered Courts",
+    "publicPlay": "members_only",
+    "publicPlayNote": "A members' club. Non-members can play only as a member's guest.",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 7am-10pm, Fri 7am-8pm, Sat-Sun 8am-8pm",
+    "seasonal": "Open October through April",
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "(617) 566-9066",
+    "website": "http://www.longwoodcoveredcourts.com",
+    "bookingURL": null,
+    "sourceURL": "https://longwoodcoveredcourts.com/?page_id=45",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "quincy-tennis-club-quincy",
+   "name": "Quincy Tennis Club",
+   "aliases": [],
+   "lat": 42.254607,
+   "lon": -71.010791,
+   "address": "19R Glendale Rd, Quincy, MA 02169",
+   "facts": {
+    "factId": "quincy-tennis-club-quincy",
+    "name": "Quincy Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club with five outdoor red clay courts; no indoor courts.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay"
+    ],
+    "phone": "+1 (617) 773-9424",
+    "website": "https://quincytennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://quincytennisclub.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "winchester-indoor-lawn-tennis-center-winchester",
+   "name": "Winchester Indoor Lawn Tennis Center",
+   "aliases": [
+    "Winchester Indoor Lawn Tennis Club"
+   ],
+   "lat": 42.468576,
+   "lon": -71.137452,
+   "address": "41 East St, Winchester, MA 01890",
+   "facts": {
+    "factId": "winchester-indoor-lawn-tennis-center-winchester",
+    "name": "Winchester Indoor Lawn Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Anyone can book a court by the hour online, same day up to a week out; no membership or initiation fee.",
+    "nonMemberRate": "$69–$78/hr",
+    "hours": "Mon-Fri 6am-11pm, Sat-Sun 7am-11pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 14,
+    "surfaces": null,
+    "phone": "(781) 729-4040",
+    "website": "http://winchesterindoortennis.com/",
+    "bookingURL": null,
+    "sourceURL": "http://winchesterindoortennis.com/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "sun-valley-swim-tennis-club-lexington",
+   "name": "Sun Valley Swim & Tennis Club",
+   "aliases": [],
+   "lat": 42.444143,
+   "lon": -71.192152,
+   "address": "14 Fairlawn Ln, Lexington, MA 02420",
+   "facts": {
+    "factId": "sun-valley-swim-tennis-club-lexington",
+    "name": "Sun Valley Swim & Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private seasonal club with three outdoor courts; members and accompanied guests only.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "Tennis April through November",
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "(781) 862-3122",
+    "website": "http://www.sunvalleyswimclub.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.sunvalleyswimclub.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "mel-stillman-community-tennis-center-charlestown",
+   "name": "Mel Stillman Community Tennis Center",
+   "aliases": [
+    "Stillman Tennis Center",
+    "CHAD Tennis Club"
+   ],
+   "lat": 42.38161,
+   "lon": -71.06,
+   "address": "255 Medford St, Charlestown, MA 02129",
+   "facts": {
+    "factId": "mel-stillman-community-tennis-center-charlestown",
+    "name": "Mel Stillman Community Tennis Center",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "+1 (617) 241-2895",
+    "website": "https://stillmantennisrsvp.com",
+    "bookingURL": null,
+    "sourceURL": "https://patch.com/massachusetts/charlestown/charlestown-against-drugs-takes-over-tennis-center",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "hirsh-tennis-center-medford",
+   "name": "Hirsh Tennis Center",
+   "aliases": [],
+   "lat": 42.409595,
+   "lon": -71.113746,
+   "address": "199 Frederick Ave, Medford, MA 02155",
+   "facts": {
+    "factId": "hirsh-tennis-center-medford",
+    "name": "Hirsh Tennis Center",
+    "publicPlay": "unknown",
+    "publicPlayNote": "A directory lists it as members only; we couldn't find the club's own site. Call to check.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": null,
+    "website": "https://www.bounce.game/court/hirsh-tennis-center-medford-massachusetts-us",
+    "bookingURL": null,
+    "sourceURL": "https://www.bounce.game/court/hirsh-tennis-center-medford-massachusetts-us",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "court-16-newton-newton",
+   "name": "Court 16 Newton",
+   "aliases": [],
+   "lat": 42.307921,
+   "lon": -71.214718,
+   "address": "300 Needham St, Newton, MA 02459",
+   "facts": {
+    "factId": "court-16-newton-newton",
+    "name": "Court 16 Newton",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can take classes and private lessons. The site doesn't say whether you can rent a court on your own.",
+    "nonMemberRate": null,
+    "hours": "Mon-Tue 10am-9pm, Wed 12-9pm, Thu-Fri 10am-9pm, Sat-Sun 9am-5pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "(617) 431-6990 Ext. 1",
+    "website": "https://court16.com/newton",
+    "bookingURL": "https://court16.com/adult-tennis-classes",
+    "sourceURL": "https://court16.com/adult-tennis-classes",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "court-16-allston-boston",
+   "name": "Court 16 Allston",
+   "aliases": [],
+   "lat": 42.355682,
+   "lon": -71.140216,
+   "address": "301 Guest St, Boston, MA 02134",
+   "facts": {
+    "factId": "court-16-allston-boston",
+    "name": "Court 16 Allston",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can take classes and private lessons. The site doesn't say whether you can rent a court on your own.",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 11am-7pm, Sat-Sun 9am-5pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "(617) 431-6990 Ext. 2",
+    "website": "https://court16.com/allston",
+    "bookingURL": null,
+    "sourceURL": "https://court16.com/adult-tennis-classes",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "boston-college-margot-connell-recreation-center-",
+   "name": "Boston College Margot Connell Recreation Center",
+   "aliases": [],
+   "lat": 42.335284,
+   "lon": -71.169697,
+   "address": "140 Commonwealth Ave, Chestnut Hill, MA 02467",
+   "facts": {
+    "factId": "boston-college-margot-connell-recreation-center-",
+    "name": "Boston College Margot Connell Recreation Center",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "617-552-0797",
+    "website": "https://bc.edu/bc-web/offices/rec/recreation/Tennis.html",
+    "bookingURL": null,
+    "sourceURL": "https://bc.edu/bc-web/offices/rec/recreation/Tennis.html",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "longfellow-tennis-club-natick-natick",
+   "name": "Longfellow Tennis Club Natick",
+   "aliases": [
+    "Longfellow Tennis Club",
+    "Natick Racquet Club",
+    "Natick Tennis Club"
+   ],
+   "lat": 42.314076,
+   "lon": -71.334684,
+   "address": "16 Michigan Dr, Natick, MA 01760",
+   "facts": {
+    "factId": "longfellow-tennis-club-natick-natick",
+    "name": "Longfellow Tennis Club Natick",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Court time is for members. Non-members can play only as a member's guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 653-4606",
+    "website": "https://longfellowhealthclubs.com/longfellow-tennis-club-natick",
+    "bookingURL": null,
+    "sourceURL": "https://longfellowhealthclubs.com/longfellow-tennis-club-natick",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "longfellow-tennis-and-health-club-wellesley-well",
+   "name": "Longfellow Tennis and Health Club Wellesley",
+   "aliases": [
+    "Longfellow Wellesley Tennis and Health Club"
+   ],
+   "lat": 42.293974,
+   "lon": -71.267812,
+   "address": "140 Great Plain Ave, Wellesley, MA 02482",
+   "facts": {
+    "factId": "longfellow-tennis-and-health-club-wellesley-well",
+    "name": "Longfellow Tennis and Health Club Wellesley",
+    "publicPlay": "limited",
+    "publicPlayNote": "A guest can visit up to 4 times a year, with or without a member. Call the club to ask about court time as a guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (781) 705-2300",
+    "website": "https://longfellowhealthclubs.com/wellesley-tennis-club",
+    "bookingURL": null,
+    "sourceURL": "https://www.longfellowhealthclubs.com/membership-and-guest-policies",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "longfellow-tennis-and-health-club-wayland-waylan",
+   "name": "Longfellow Tennis and Health Club Wayland",
+   "aliases": [
+    "Longfellow Wayland Tennis Club"
+   ],
+   "lat": 42.365615,
+   "lon": -71.388725,
+   "address": "Wayland, MA",
+   "facts": {
+    "factId": "longfellow-tennis-and-health-club-wayland-waylan",
+    "name": "Longfellow Tennis and Health Club Wayland",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Court time is for members. Non-members can play only as a member's guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 358-7355",
+    "website": "https://longfellowhealthclubs.com/longfellow-tennis-club-wayland",
+    "bookingURL": null,
+    "sourceURL": "https://longfellowhealthclubs.com/longfellow-tennis-club-wayland",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "dedham-health-athletic-complex-dedham",
+   "name": "Dedham Health & Athletic Complex",
+   "aliases": [],
+   "lat": 42.256778,
+   "lon": -71.16615,
+   "address": "200 Providence Highway, Dedham, MA 02026",
+   "facts": {
+    "factId": "dedham-health-athletic-complex-dedham",
+    "name": "Dedham Health & Athletic Complex",
+    "publicPlay": "limited",
+    "publicPlayNote": "You need a membership to book a court, but non-members can join clinics, leagues and the monthly Tennis Night Out.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 11,
+    "surfaces": null,
+    "phone": "(781) 326-2900",
+    "website": "https://tennis.dedhamhealth.com",
+    "bookingURL": null,
+    "sourceURL": "https://tennis.dedhamhealth.com/tennis-court-fees/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "weymouth-club-weymouth",
+   "name": "Weymouth Club",
+   "aliases": [
+    "The Weymouth Club"
+   ],
+   "lat": 42.190151,
+   "lon": -70.967073,
+   "address": "75 Finnell Drive, Weymouth, MA",
+   "facts": {
+    "factId": "weymouth-club-weymouth",
+    "name": "Weymouth Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Non-members can book court time by the hour, same day only, paid by card.",
+    "nonMemberRate": "$60/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 12,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "781-337-4600",
+    "website": "https://www.weymouthclub.com/tennis/",
+    "bookingURL": null,
+    "sourceURL": "https://www.weymouthclub.com/tennis/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "mouratoglou-tennis-center-boston-at-the-thoreau-",
+   "name": "Mouratoglou Tennis Center Boston at The Thoreau Club",
+   "aliases": [
+    "Thoreau Club",
+    "Thoreau Club Tennis"
+   ],
+   "lat": 42.436903,
+   "lon": -71.421219,
+   "address": "275 Forest Ridge Road, Concord, MA 01742",
+   "facts": {
+    "factId": "mouratoglou-tennis-center-boston-at-the-thoreau-",
+    "name": "Mouratoglou Tennis Center Boston at The Thoreau Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Court rentals are offered for indoor play. The site doesn't say whether you need a membership, so call first.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 7,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": null,
+    "website": "https://www.mouratoglou.com/en/international/boston/court-rental/",
+    "bookingURL": null,
+    "sourceURL": "https://www.mouratoglou.com/en/international/boston/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "waltham-athletic-club-waltham",
+   "name": "Waltham Athletic Club",
+   "aliases": [],
+   "lat": 42.384873,
+   "lon": -71.236779,
+   "address": "249 Lexington St, Waltham, MA 02452",
+   "facts": {
+    "factId": "waltham-athletic-club-waltham",
+    "name": "Waltham Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can sign up for clinics a day ahead. No non-member court rental is listed.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "781-899-5000",
+    "website": "https://walthamathletic.com/",
+    "bookingURL": null,
+    "sourceURL": "https://walthamathletic.com/adult-tennis/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "westboro-tennis-swim-club-westborough",
+   "name": "Westboro Tennis & Swim Club",
+   "aliases": [
+    "Westboro Club"
+   ],
+   "lat": 42.287178,
+   "lon": -71.616259,
+   "address": "35 Chauncy St, Westborough, MA 01581",
+   "facts": {
+    "factId": "westboro-tennis-swim-club-westborough",
+    "name": "Westboro Tennis & Swim Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can sign up for lessons and programs after filling out a participant form. Otherwise you play as a member's guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "Indoor season Labor Day to Memorial Day",
+    "indoor": true,
+    "indoorCourts": 11,
+    "surfaces": [
+     "DecoTurf",
+     "hard"
+    ],
+    "phone": "(508) 366-1222",
+    "website": "https://www.thewestboroclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.thewestboroclub.com/membership-join/program-sign-up-page",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "scituate-racquet-fitness-club-scituate",
+   "name": "Scituate Racquet & Fitness Club",
+   "aliases": [
+    "Scituate Racquet & Fitness"
+   ],
+   "lat": 42.218761,
+   "lon": -70.795658,
+   "address": "1004 Chief Justice Cushing Hwy, Scituate, MA 02066",
+   "facts": {
+    "factId": "scituate-racquet-fitness-club-scituate",
+    "name": "Scituate Racquet & Fitness Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "781-545-1184",
+    "website": "http://www.srfclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.srfclub.com/membership-pricing",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "wayside-athletic-club-marlborough",
+   "name": "Wayside Athletic Club",
+   "aliases": [],
+   "lat": 42.341746,
+   "lon": -71.510488,
+   "address": "80 Broadmeadow St, Marlborough, MA",
+   "facts": {
+    "factId": "wayside-athletic-club-marlborough",
+    "name": "Wayside Athletic Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Guests must pre-register and play with a member.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 481-1797",
+    "website": "https://www.waysideathleticclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://waysideathleticclub.com/programs/tennis",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "needham-pool-racquet-club-needham",
+   "name": "Needham Pool & Racquet Club",
+   "aliases": [],
+   "lat": 42.281531,
+   "lon": -71.253052,
+   "address": "1150 Central Ave, Needham, MA 02492",
+   "facts": {
+    "factId": "needham-pool-racquet-club-needham",
+    "name": "Needham Pool & Racquet Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "A private swim and tennis club for Needham residents.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (781) 449-1393",
+    "website": "https://sites.google.com/nprconline.com/nprc/home",
+    "bookingURL": null,
+    "sourceURL": "https://sites.google.com/nprconline.com/nprc/home",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "needham-tennis-club-needham",
+   "name": "Needham Tennis Club",
+   "aliases": [],
+   "lat": 42.284761,
+   "lon": -71.233373,
+   "address": "75 Kingsbury St, Needham, MA 02492",
+   "facts": {
+    "factId": "needham-tennis-club-needham",
+    "name": "Needham Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private outdoor clay-style club open May to late fall.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru"
+    ],
+    "phone": "+1 (781) 444-7613",
+    "website": "https://www.needhamtennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.needhamtennisclub.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "wightman-tennis-center-weston",
+   "name": "Wightman Tennis Center",
+   "aliases": [],
+   "lat": 42.335994,
+   "lon": -71.316425,
+   "address": "100 Brown St, Weston, MA 02493",
+   "facts": {
+    "factId": "wightman-tennis-center-weston",
+    "name": "Wightman Tennis Center",
+    "publicPlay": "members_only",
+    "publicPlayNote": "A private club. Joining takes two member sponsors, an application and a wait list.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 7,
+    "surfaces": [
+     "Rebound Ace"
+    ],
+    "phone": "781-237-3324",
+    "website": "http://www.wightmantennis.org/",
+    "bookingURL": null,
+    "sourceURL": "http://www.wightmantennis.org/membership",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Annual dues",
+      "price": "$4,600",
+      "period": "year"
+     }
+    ],
+    "initiationFee": "$15,000",
+    "duesNote": "Also requires an $8,000 membership certificate.",
+    "duesURL": "https://www.wightmantennis.org/membership.html"
+   }
+  },
+  {
+   "id": "heritage-pool-and-racquet-club-concord",
+   "name": "Heritage Pool and Racquet Club",
+   "aliases": [],
+   "lat": 42.463316,
+   "lon": -71.32453,
+   "address": "155 Old Bedford Rd, Concord, MA 01742",
+   "facts": {
+    "factId": "heritage-pool-and-racquet-club-concord",
+    "name": "Heritage Pool and Racquet Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Member-owned summer pool club; winter play is platform tennis outdoors.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (978) 341-8290",
+    "website": "http://www.theheritageclub.org",
+    "bookingURL": null,
+    "sourceURL": "http://www.theheritageclub.org",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "wayland-swim-tennis-club-wayland",
+   "name": "Wayland Swim & Tennis Club",
+   "aliases": [],
+   "lat": 42.388396,
+   "lon": -71.335984,
+   "address": "228 Glezen Ln, Wayland, MA 01778",
+   "facts": {
+    "factId": "wayland-swim-tennis-club-wayland",
+    "name": "Wayland Swim & Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private summer swim and tennis club; closed for the season.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "(508) 358-7291",
+    "website": "http://waylandswimandtennis.com",
+    "bookingURL": null,
+    "sourceURL": "http://waylandswimandtennis.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "sudbury-river-tennis-club-framingham",
+   "name": "Sudbury River Tennis Club",
+   "aliases": [],
+   "lat": 42.307122,
+   "lon": -71.432817,
+   "address": "201 Edgell Road, Framingham, MA 01701",
+   "facts": {
+    "factId": "sudbury-river-tennis-club-framingham",
+    "name": "Sudbury River Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members-only outdoor clay courts.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay"
+    ],
+    "phone": "+1 (508) 875-5094",
+    "website": "https://www.sudburyrivertc.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.sudburyrivertc.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bosse-natick",
+   "name": "Bosse",
+   "aliases": [],
+   "lat": 42.30362,
+   "lon": -71.382486,
+   "address": "310 Speen St, Natick, MA 01760",
+   "facts": {
+    "factId": "bosse-natick",
+    "name": "Bosse",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (617) 609-1800",
+    "website": "https://bosse.net",
+    "bookingURL": null,
+    "sourceURL": "https://bosse.net",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "mid-cape-athletic-club-south-yarmouth",
+   "name": "Mid-Cape Athletic Club",
+   "aliases": [
+    "Mid-Cape Racquet Club",
+    "Mid-Cape Racquet & Health Club"
+   ],
+   "lat": 41.689668,
+   "lon": -70.198286,
+   "address": "193 Whites Path, South Yarmouth, MA 02664",
+   "facts": {
+    "factId": "mid-cape-athletic-club-south-yarmouth",
+    "name": "Mid-Cape Athletic Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Court fees are listed for members and no non-member rate is published. Call to ask.",
+    "nonMemberRate": null,
+    "hours": "Fall/Winter: Mon-Fri 6:00 AM - 9:00 PM (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "508-394-3511",
+    "website": "https://www.midcapeathletic.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.midcapeathletic.com/membership",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Club membership",
+      "price": "$64",
+      "period": "month"
+     },
+     {
+      "plan": "Preferred membership",
+      "price": "$109",
+      "period": "month"
+     },
+     {
+      "plan": "Premier membership",
+      "price": "$169",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court fees are extra on the lower plans (tennis singles $14 an hour on Club, $10 on Preferred).",
+    "duesURL": "https://www.midcapeathletic.com/membership"
+   }
+  },
+  {
+   "id": "lakeville-athletic-club-lakeville",
+   "name": "Lakeville Athletic Club",
+   "aliases": [],
+   "lat": 41.847733,
+   "lon": -70.950651,
+   "address": "325 Bedford St, Lakeville, MA 02347",
+   "facts": {
+    "factId": "lakeville-athletic-club-lakeville",
+    "name": "Lakeville Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can play up to 5 times for a $10 guest fee plus the court fee. Book by phone.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 5,
+    "surfaces": [
+     "hard (indoor)",
+     "Har-Tru clay (4 outdoor, summer)"
+    ],
+    "phone": "508-947-8088",
+    "website": "http://lakevilleathleticclub.com/",
+    "bookingURL": null,
+    "sourceURL": "http://lakevilleathleticclub.com/tennis-court-time.html",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "marion-indoor-tennis-club-marion",
+   "name": "Marion Indoor Tennis Club",
+   "aliases": [
+    "MITC"
+   ],
+   "lat": 41.706733,
+   "lon": -70.773309,
+   "address": "26 Luce Ave, Marion, MA 02738",
+   "facts": {
+    "factId": "marion-indoor-tennis-club-marion",
+    "name": "Marion Indoor Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "You need a membership: $300 for the season or $185 for half. Members' guests pay $20 extra.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "Season October to May",
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "508-748-2889",
+    "website": "https://www.marionindoortennis.com/pages/index.cfm?siteid=21111",
+    "bookingURL": null,
+    "sourceURL": "https://www.marionindoortennis.com/pages/index.cfm?siteid=21111",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Full season (Oct to May)",
+      "price": "$300",
+      "period": null
+     },
+     {
+      "plan": "Half season (5 months)",
+      "price": "$185",
+      "period": null
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is extra: $40 an hour.",
+    "duesURL": "https://www.marionindoortennis.com/pages/index.cfm?siteid=21111"
+   }
+  },
+  {
+   "id": "the-brown-billone-club-north-easton",
+   "name": "The Brown Billone Club",
+   "aliases": [
+    "Brown Billone Club",
+    "Easton Tennis and Swim"
+   ],
+   "lat": 42.03635,
+   "lon": -71.158905,
+   "address": "153 Chestnut St, North Easton, MA 02356",
+   "facts": {
+    "factId": "the-brown-billone-club-north-easton",
+    "name": "The Brown Billone Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can book set times up to 3 days ahead, up to 5 visits, for a $10 guest fee plus the court fee.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 5,
+    "surfaces": [
+     "indoor clay",
+     "hard"
+    ],
+    "phone": "508-297-1599",
+    "website": "http://www.eastontennisandswim.net",
+    "bookingURL": null,
+    "sourceURL": "http://www.eastontennisandswim.net/court-time-and-fees",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$525",
+      "period": "year"
+     },
+     {
+      "plan": "Couple",
+      "price": "$650",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$775",
+      "period": "year"
+     },
+     {
+      "plan": "Senior (65+)",
+      "price": "$425",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.eastontennisandswim.net/pricing"
+   }
+  },
+  {
+   "id": "airport-fitness-west-tisbury",
+   "name": "Airport Fitness",
+   "aliases": [
+    "Workout and Vineyard Tennis Center",
+    "Airport Fitness Martha's Vineyard"
+   ],
+   "lat": 41.386784,
+   "lon": -70.610876,
+   "address": "24 Airport Rd, West Tisbury, MA 02568",
+   "facts": {
+    "factId": "airport-fitness-west-tisbury",
+    "name": "Airport Fitness",
+    "publicPlay": "yes",
+    "publicPlayNote": "No membership needed for its 2 indoor courts. Call or book online.",
+    "nonMemberRate": null,
+    "hours": "Gym hours Mon-Fri 6 AM - 9 PM; Sat/Sun 8 AM - 4 PM",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "(508) 696-8000",
+    "website": "https://www.airportfitnessmv.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.airportfitnessmv.com/tennis/",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Fitness and tennis",
+      "price": "$1179",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.airportfitnessmv.com/membership-options/"
+   }
+  },
+  {
+   "id": "vineyard-family-tennis-oak-bluffs",
+   "name": "Vineyard Family Tennis",
+   "aliases": [
+    "Vineyard Youth Tennis",
+    "Vineyard Youth Tennis Foundation"
+   ],
+   "lat": 41.419719,
+   "lon": -70.602581,
+   "address": "618 Barnes Rd, Oak Bluffs, MA 02557",
+   "facts": {
+    "factId": "vineyard-family-tennis-oak-bluffs",
+    "name": "Vineyard Family Tennis",
+    "publicPlay": "limited",
+    "publicPlayNote": "Adults can book through the public booking page, around the youth programs.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "508-693-7762",
+    "website": "https://www.vineyardfamilytennis.org",
+    "bookingURL": null,
+    "sourceURL": "https://www.vineyardfamilytennis.org/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-adirondack-club-franklin",
+   "name": "The Adirondack Club",
+   "aliases": [],
+   "lat": 42.100975,
+   "lon": -71.370612,
+   "address": "800 Chestnut St, Franklin, MA 02038",
+   "facts": {
+    "factId": "the-adirondack-club-franklin",
+    "name": "The Adirondack Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "You need a membership that includes tennis. Non-members can play only as a member's guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "(508) 541-1400",
+    "website": "https://www.adirondackclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.adirondackclub.com/court-fees1",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "village-sports-club-plymouth",
+   "name": "Village Sports Club",
+   "aliases": [
+    "Village Racquet and Fitness Club"
+   ],
+   "lat": 41.881956,
+   "lon": -70.595193,
+   "address": "30 Golf Drive, Plymouth, MA 02360",
+   "facts": {
+    "factId": "village-sports-club-plymouth",
+    "name": "Village Sports Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Non-members can rent a tennis court by the hour ($55; members pay $45).",
+    "nonMemberRate": "$55/hr",
+    "hours": "Mon-Sat 6am-9pm, Sun 7am-7pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "508.224.0303",
+    "website": "https://villagesportsclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.pinehills.com/blog/a-new-improved-village-sports-club-at-the-pinehills",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "$115",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$155",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$190",
+      "period": "month"
+     },
+     {
+      "plan": "Junior",
+      "price": "$45",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$150",
+    "duesNote": "Court time is extra: $45 an hour for members, $55 for non-members.",
+    "duesURL": "https://villagesportsclub.com/join/"
+   }
+  },
+  {
+   "id": "wimbledon-109-tennis-club-walpole",
+   "name": "Wimbledon 109 Tennis Club",
+   "aliases": [
+    "Wimbledon Tennis & Pickleball Club",
+    "Wimbledon Metrowest"
+   ],
+   "lat": 42.202113,
+   "lon": -71.255447,
+   "address": "20 County St, Walpole, MA 02081",
+   "facts": {
+    "factId": "wimbledon-109-tennis-club-walpole",
+    "name": "Wimbledon 109 Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "A directory lists it as members only, but the club's own site didn't load. Call to check.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "(508) 668-7109",
+    "website": "http://www.wimbledon109.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.bounce.game/court/wimbledon-109-tennis-club-inc-walpole-massachusetts-us",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "dartmouth-indoor-tennis-north-dartmouth",
+   "name": "Dartmouth Indoor Tennis",
+   "aliases": [
+    "Dartmouth Pickleball Club",
+    "Ateneu Tennis Club"
+   ],
+   "lat": 41.637978,
+   "lon": -71.029665,
+   "address": "757 State Rd, North Dartmouth, MA 02747",
+   "facts": {
+    "factId": "dartmouth-indoor-tennis-north-dartmouth",
+    "name": "Dartmouth Indoor Tennis",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "(508) 997-2252",
+    "website": "http://www.dartmouthindoortennis.net",
+    "bookingURL": null,
+    "sourceURL": "https://www.globaltennisnetwork.com/tennis-courts/courts/tennis-court-page/court/25165-dartmouth-indoor-tennis",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "kings-grant-racquet-club-barnstable",
+   "name": "Kings Grant Racquet Club",
+   "aliases": [],
+   "lat": 41.631119,
+   "lon": -70.446387,
+   "address": "12 Old King's Rd, Barnstable, MA 02635",
+   "facts": {
+    "factId": "kings-grant-racquet-club-barnstable",
+    "name": "Kings Grant Racquet Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (508) 274-1456",
+    "website": "http://www.kingsgranttennis.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.kingsgranttennis.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "south-yarmouth-tennis-club-south-yarmouth",
+   "name": "South Yarmouth Tennis Club",
+   "aliases": [],
+   "lat": 41.66079,
+   "lon": -70.1951,
+   "address": "149 Old Main St, South Yarmouth, MA 02664",
+   "facts": {
+    "factId": "south-yarmouth-tennis-club-south-yarmouth",
+    "name": "South Yarmouth Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay"
+    ],
+    "phone": "+1 (508) 398-2209",
+    "website": "http://www.southyarmouthtennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.southyarmouthtennisclub.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "cape-cod-sail-tennis-south-yarmouth",
+   "name": "Cape Cod Sail & Tennis",
+   "aliases": [],
+   "lat": 41.659384,
+   "lon": -70.18975,
+   "address": "24 Frothingham Way, South Yarmouth, MA 02664",
+   "facts": {
+    "factId": "cape-cod-sail-tennis-south-yarmouth",
+    "name": "Cape Cod Sail & Tennis",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": null,
+    "website": "https://www.capecodsailtennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.capecodsailtennis.com/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "olivers-red-clay-tennis-wellfleet",
+   "name": "Olivers' Red Clay Tennis",
+   "aliases": [],
+   "lat": 41.924249,
+   "lon": -70.012418,
+   "address": "2165 US-6, Wellfleet, MA 02667",
+   "facts": {
+    "factId": "olivers-red-clay-tennis-wellfleet",
+    "name": "Olivers' Red Clay Tennis",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "red clay"
+    ],
+    "phone": "+1 (508) 349-3330",
+    "website": "http://oliverstennis.com",
+    "bookingURL": null,
+    "sourceURL": "http://oliverstennis.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "provincetown-tennis-club-provincetown",
+   "name": "Provincetown Tennis Club",
+   "aliases": [],
+   "lat": 42.060776,
+   "lon": -70.170842,
+   "address": "288 Bradford St, Provincetown, MA 02657",
+   "facts": {
+    "factId": "provincetown-tennis-club-provincetown",
+    "name": "Provincetown Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru clay"
+    ],
+    "phone": "+1 (508) 487-9574",
+    "website": "http://www.provincetowntennis.org",
+    "bookingURL": null,
+    "sourceURL": "http://www.provincetowntennis.org",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "sharon-tennis-club-sharon",
+   "name": "Sharon Tennis Club",
+   "aliases": [],
+   "lat": 42.123934,
+   "lon": -71.186476,
+   "address": "12 Upland Rd, Sharon, MA 02067",
+   "facts": {
+    "factId": "sharon-tennis-club-sharon",
+    "name": "Sharon Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "red clay"
+    ],
+    "phone": null,
+    "website": "https://sharontennisclub.org",
+    "bookingURL": null,
+    "sourceURL": "https://sharontennisclub.org",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "charles-river-tennis-club-medway",
+   "name": "Charles River Tennis Club",
+   "aliases": [],
+   "lat": 42.137743,
+   "lon": -71.407409,
+   "address": "11 Massasoit St, Medway, MA 02053",
+   "facts": {
+    "factId": "charles-river-tennis-club-medway",
+    "name": "Charles River Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Outdoor clay club for members; guests welcome for a small fee.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru clay"
+    ],
+    "phone": "+1 (508) 533-7631",
+    "website": "http://www.charlesrivertennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.charlesrivertennisclub.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "oak-crest-cove-court-sandwich",
+   "name": "Oak Crest Cove Court",
+   "aliases": [
+    "Oak Crest Cove Park"
+   ],
+   "lat": 41.698888,
+   "lon": -70.485681,
+   "address": "64 Quaker Meeting House Rd, Sandwich, MA 02563",
+   "facts": {
+    "factId": "oak-crest-cove-court-sandwich",
+    "name": "Oak Crest Cove Court",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "post-tension concrete"
+    ],
+    "phone": null,
+    "website": "https://www.sandwichmass.org/1516/Oak-Crest-Cove-Park",
+    "bookingURL": null,
+    "sourceURL": "https://www.sandwichmass.org/1516/Oak-Crest-Cove-Park",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "pamet-harbor-yacht-tennis-club-truro",
+   "name": "Pamet Harbor Yacht & Tennis Club",
+   "aliases": [],
+   "lat": 41.990596,
+   "lon": -70.071615,
+   "address": "7 Yacht Club Rd, Truro, MA 02666",
+   "facts": {
+    "factId": "pamet-harbor-yacht-tennis-club-truro",
+    "name": "Pamet Harbor Yacht & Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 349-3772",
+    "website": "http://www.pametclub.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.pametclub.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "edgewood-pool-and-tennis-club-raynham",
+   "name": "Edgewood Pool and Tennis Club",
+   "aliases": [],
+   "lat": 41.930888,
+   "lon": -71.045159,
+   "address": "266 Pleasant St, Raynham, MA 02767",
+   "facts": {
+    "factId": "edgewood-pool-and-tennis-club-raynham",
+    "name": "Edgewood Pool and Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "asphalt"
+    ],
+    "phone": "+1 (508) 824-5998",
+    "website": "http://www.edgewoodpoolandtennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://bounce.game/court/edgewood-pool-and-tennis-club-raynham-massachusetts-us",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "sippican-tennis-club-marion",
+   "name": "Sippican Tennis Club",
+   "aliases": [],
+   "lat": 41.698315,
+   "lon": -70.758483,
+   "address": "20 Holmes St, Marion, MA 02738",
+   "facts": {
+    "factId": "sippican-tennis-club-marion",
+    "name": "Sippican Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Non-members can only play as a member's guest.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 748-0007",
+    "website": "https://www.sippicantennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.sippicantennis.com/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "locario-s-tennis-center-west-harwich",
+   "name": "Locario's Tennis Center",
+   "aliases": [],
+   "lat": 41.670073,
+   "lon": -70.096367,
+   "address": "292 Main St, West Harwich, MA 02671",
+   "facts": {
+    "factId": "locario-s-tennis-center-west-harwich",
+    "name": "Locario's Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "A public drop-in tennis club.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 432-3958",
+    "website": "http://www.locariostenniscenter.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.locariostenniscenter.com/about",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "new-seabury-tennis-center-mashpee",
+   "name": "New Seabury Tennis Center",
+   "aliases": [
+    "New Seabury Tennis Club"
+   ],
+   "lat": 41.559752,
+   "lon": -70.480685,
+   "address": "22 Seanest Dr, Mashpee, MA 02649",
+   "facts": {
+    "factId": "new-seabury-tennis-center-mashpee",
+    "name": "New Seabury Tennis Center",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Tennis is for New Seabury members; no public court rental found.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (508) 539-8322",
+    "website": "https://www.newseabury.com/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.newseabury.com/tennis",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-road-tennis-club-amherst",
+   "name": "Bay Road Tennis Club",
+   "aliases": [
+    "Bay Road Tennis Club and MultiSport Center",
+    "Hampshire College tennis"
+   ],
+   "lat": 42.321367,
+   "lon": -72.536148,
+   "address": "893 West St, Amherst, MA 01002",
+   "facts": {
+    "factId": "bay-road-tennis-club-amherst",
+    "name": "Bay Road Tennis Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Non-members can book 48 hours ahead and pay in advance: $36 an hour plus a $13 guest fee.",
+    "nonMemberRate": "$36/hr",
+    "hours": "Mon-Thu 9 a.m.-9 p.m.; Fri, Sat, Sun 9 a.m.-8 p.m. (academic year)",
+    "seasonal": "September to mid-May; closed Thanksgiving and Christmas",
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": [
+     "DecoTurf"
+    ],
+    "phone": "413.559.5785",
+    "website": "https://www.hampshire.edu/bay-road-tennis-club",
+    "bookingURL": null,
+    "sourceURL": "https://www.hampshire.edu/bay-road-tennis-club",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$300",
+      "period": null
+     },
+     {
+      "plan": "Couple",
+      "price": "$460",
+      "period": null
+     },
+     {
+      "plan": "Family",
+      "price": "$525",
+      "period": null
+     },
+     {
+      "plan": "Senior (65+)",
+      "price": "$240",
+      "period": null
+     },
+     {
+      "plan": "Junior",
+      "price": "$160",
+      "period": null
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Members pay no guest fees and can reserve indoor courts two weeks ahead. The site doesn't say if prices are per year or per season.",
+    "duesURL": "https://www.hampshire.edu/bay-road-tennis-club"
+   }
+  },
+  {
+   "id": "davis-street-tennis-park-greenfield",
+   "name": "Davis Street Tennis Park",
+   "aliases": [],
+   "lat": 42.604574,
+   "lon": -72.598976,
+   "address": "393 Davis St, Greenfield, MA 01301",
+   "facts": {
+    "factId": "davis-street-tennis-park-greenfield",
+    "name": "Davis Street Tennis Park",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "asphalt"
+    ],
+    "phone": "+1 (413) 772-1553",
+    "website": "https://www.greenfieldrecreation.com/parks.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.greenfieldrecreation.com/parks.html",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "holden-towers-tennis-club-holden",
+   "name": "Holden Towers Tennis Club",
+   "aliases": [
+    "Holden Towers Worcester Tennis Club",
+    "HTWTC"
+   ],
+   "lat": 42.333312,
+   "lon": -71.816962,
+   "address": "38 Brattle St, Holden, MA 01520",
+   "facts": {
+    "factId": "holden-towers-tennis-club-holden",
+    "name": "Holden Towers Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "May through October",
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru clay"
+    ],
+    "phone": "(508) 829-6378",
+    "website": "http://www.httennis.net",
+    "bookingURL": null,
+    "sourceURL": "http://www.httennis.net",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "new-england-tennis-center-lancaster",
+   "name": "New England Tennis Center",
+   "aliases": [
+    "NETC",
+    "Orchard Hills Athletic Club tennis"
+   ],
+   "lat": 42.522938,
+   "lon": -71.706555,
+   "address": "100 Duval Rd, Lancaster, MA 01523",
+   "facts": {
+    "factId": "new-england-tennis-center-lancaster",
+    "name": "New England Tennis Center",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members only. Visitors can play as a registered guest for $15 a day.",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": "Bubble up about September to May",
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": [
+     "Plexipave"
+    ],
+    "phone": "+1 (978) 728-4479",
+    "website": "https://netenniscenter.com",
+    "bookingURL": null,
+    "sourceURL": "https://netenniscenter.com/membership/",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "lee-community-tennis-association-lee",
+   "name": "Lee Community Tennis Association",
+   "aliases": [
+    "Lee CTA"
+   ],
+   "lat": 42.303957,
+   "lon": -73.239977,
+   "address": "200 Greylock St, Lee, MA 01238",
+   "facts": {
+    "factId": "lee-community-tennis-association-lee",
+    "name": "Lee Community Tennis Association",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "red clay"
+    ],
+    "phone": "+1 (413) 243-3240",
+    "website": "http://www.leecta.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.leecta.com",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "ludlow-tennis-club-ludlow",
+   "name": "Ludlow Tennis Club",
+   "aliases": [],
+   "lat": 42.173802,
+   "lon": -72.447057,
+   "address": "40 Carmelinas Cir, Ludlow, MA 01056",
+   "facts": {
+    "factId": "ludlow-tennis-club-ludlow",
+    "name": "Ludlow Tennis Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Open to the public. Non-members pay the $36 court rate plus a $15 guest fee.",
+    "nonMemberRate": "$36/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 8,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "(413) 589-0666",
+    "website": "http://www.ludlowtennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.ludlowtennisclub.com/about",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$240",
+      "period": null
+     },
+     {
+      "plan": "Couple",
+      "price": "$385",
+      "period": null
+     },
+     {
+      "plan": "Family",
+      "price": "$420",
+      "period": null
+     },
+     {
+      "plan": "Junior",
+      "price": "$50",
+      "period": null
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "The site doesn't say if these prices are per year or per season.",
+    "duesURL": "https://ludlowtennisclub.com/memberships"
+   }
+  },
+  {
+   "id": "paul-e-raverta-tennis-complex-pittsfield",
+   "name": "Paul E. Raverta Tennis Complex",
+   "aliases": [
+    "BCC Paterson tennis courts"
+   ],
+   "lat": 42.456067,
+   "lon": -73.317683,
+   "address": "1305 West St, Pittsfield, MA 01201",
+   "facts": {
+    "factId": "paul-e-raverta-tennis-complex-pittsfield",
+    "name": "Paul E. Raverta Tennis Complex",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (413) 499-4660",
+    "website": "https://www.berkshirecc.edu/paterson",
+    "bookingURL": null,
+    "sourceURL": "https://www.berkshirecc.edu/paterson",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bousquet-sport-pittsfield",
+   "name": "Bousquet Sport",
+   "aliases": [
+    "Berkshire West Athletic Club"
+   ],
+   "lat": 42.421603,
+   "lon": -73.277028,
+   "address": "100 Dan Fox Dr, Pittsfield, MA 01201",
+   "facts": {
+    "factId": "bousquet-sport-pittsfield",
+    "name": "Bousquet Sport",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can buy a $25 day pass; court fees are extra.",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5:00am-9:00pm; Sat-Sun 7:00am-7:00pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 5,
+    "surfaces": [
+     "DecoTurf hard"
+    ],
+    "phone": "(413) 499-4600",
+    "website": "https://www.bousquetsport.com",
+    "bookingURL": null,
+    "sourceURL": "https://bousquetsport.com/memberships/",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Tennis or pickleball (12 months)",
+      "price": "$59",
+      "period": "month"
+     },
+     {
+      "plan": "Full access (12 months)",
+      "price": "$99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://bousquetsport.com/memberships/"
+   }
+  },
+  {
+   "id": "hatfield-rally-house-north-hatfield",
+   "name": "Hatfield Rally House",
+   "aliases": [],
+   "lat": 42.40231,
+   "lon": -72.625497,
+   "address": "255 West St, North Hatfield, MA 01066",
+   "facts": {
+    "factId": "hatfield-rally-house-north-hatfield",
+    "name": "Hatfield Rally House",
+    "publicPlay": "limited",
+    "publicPlayNote": "Lessons and programs are open to non-members. Members get to book courts earlier.",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 6am-9:30pm; Sat/Sun 7am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "(413) 216-0004",
+    "website": "https://hatfieldrallyhouse.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.hatfieldrallyhouse.com/juniors-tennis-massachusetts",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-shrewsbury-club-shrewsbury",
+   "name": "The Shrewsbury Club",
+   "aliases": [],
+   "lat": 42.281205,
+   "lon": -71.683431,
+   "address": "3 Tennis Dr, Shrewsbury, MA 01545",
+   "facts": {
+    "factId": "the-shrewsbury-club-shrewsbury",
+    "name": "The Shrewsbury Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Non-members can book online a day ahead: $42 peak or $29 off-peak per hour, plus a $20 guest fee per player.",
+    "nonMemberRate": "$29–$42/hr",
+    "hours": "Mon-Thu 5:30am-10pm; Fri 5:30am-9pm; Sat-Sun 7am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "(508) 845-1000",
+    "website": "https://shrewsburyclub.com",
+    "bookingURL": "https://shrewsburyclub.com/tennis-court-bookings/",
+    "sourceURL": "https://shrewsburyclub.com/tennis-court-bookings/",
+    "checked": "2026-12-02",
+    "dues": [
+     {
+      "plan": "Individual (12 months)",
+      "price": "$86",
+      "period": "month"
+     },
+     {
+      "plan": "Family (12 months)",
+      "price": "$159",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$99",
+    "duesNote": "Tennis and pickleball court time costs extra.",
+    "duesURL": "https://shrewsburyclub.com/membership/"
+   }
+  },
+  {
+   "id": "holyoke-canoe-club-holyoke",
+   "name": "Holyoke Canoe Club",
+   "aliases": [],
+   "lat": 42.264047,
+   "lon": -72.605386,
+   "address": "Holyoke, MA",
+   "facts": {
+    "factId": "holyoke-canoe-club-holyoke",
+    "name": "Holyoke Canoe Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (413) 532-2830",
+    "website": "https://holyokecanoeclub.com/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://holyokecanoeclub.com/tennis",
+    "checked": "2026-12-02",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  }
+ ]
+}
