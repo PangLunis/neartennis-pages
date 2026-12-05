@@ -2,44 +2,124 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NearTennis — Find public tennis courts near you</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;color:#0f172a;background:#fff;line-height:1.7}
-nav{background:#14321f;padding:0 24px;height:58px;display:flex;align-items:center}
-nav a{color:#fff;text-decoration:none;font-size:19px;font-weight:800;letter-spacing:-.4px}
-nav a span{color:#a3e635}
-main{max-width:720px;margin:0 auto;padding:48px 24px 72px}
-h1{font-size:30px;font-weight:800;margin-bottom:6px;letter-spacing:-.02em}
-.updated{font-size:13px;color:#64748b;margin-bottom:28px}
-.short{background:#f1f5f0;border-radius:12px;padding:16px 18px;margin-bottom:8px}
-h2{font-size:18px;font-weight:700;margin:32px 0 10px}
-h3{font-size:15px;font-weight:700;margin:20px 0 6px}
-p{font-size:15px;color:#334155;margin-bottom:12px}
-ul{padding-left:22px;margin-bottom:12px}
-li{font-size:15px;color:#334155;margin-bottom:6px}
-a{color:#15803d}
-footer{background:#0f172a;color:#94a3b8;padding:22px;text-align:center;font-size:13px}
-footer a{color:#a3e635}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NearTennis: find a tennis court near you, indoors or out</title>
+<meta name="description" content="A free iPhone app that maps tennis courts and indoor tennis clubs near you, and shows which clubs non-members can book, the hourly rate and the drive time.">
+<link rel="canonical" href="https://neartennis.com/">
+<meta name="apple-itunes-app" content="app-id=6767210713">
+<meta name="theme-color" content="#0B1B2B">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://neartennis.com/">
+<meta property="og:title" content="NearTennis: find a tennis court near you">
+<meta property="og:description" content="Indoor tennis clubs on a map, with which ones non-members can book and the hourly rate. Free iPhone app.">
+<meta property="og:image" content="https://neartennis.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://neartennis.com/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="assets/home.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"NearTennis","operatingSystem":"iOS","applicationCategory":"SportsApplication","url":"https://neartennis.com/","downloadUrl":"https://apps.apple.com/app/id6767210713","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<noscript><style>.chips,.status,.cta,.sheet-cta,.liveline{display:none!important}</style></noscript>
 </head>
 <body>
-<nav><a href="./">Near<span>Tennis</span></a></nav>
-<main>
-<h1>NearTennis</h1>
-<p class="updated">Find public tennis courts near you</p>
-<p>NearTennis is a map-first iPhone app for finding tennis courts you can actually play on. No accounts and no ads.</p>
-<p><a href="https://apps.apple.com/app/id6767210713">Get NearTennis on the App Store</a></p>
 
-<h2>Legal &amp; support</h2>
-<ul>
-<li><a href="privacy.html">Privacy Policy</a>: what the app sends and what it doesn't</li>
-<li><a href="terms.html">Terms of Service</a></li>
-<li><a href="support.html">Support</a>: report a problem or a missing court</li>
-</ul>
-<p class="updated">© 2026 Ryan Eckert · NearTennis is an independent app, not affiliated with Apple.</p>
-</main>
-<footer>NearTennis · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></footer>
+<div id="map" role="region" aria-label="Map of tennis clubs"></div>
+
+<div class="topbar">
+  <a class="brand" href="/" aria-label="NearTennis home">
+    <span class="wm">NearTenn<span class="ii">ı<span class="ball"></span></span>s</span>
+  </a>
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="q" type="search" autocomplete="off" placeholder="Search clubs or towns" aria-label="Search clubs or towns" aria-controls="results">
+    <div class="results" id="results" role="listbox"></div>
+  </div>
+</div>
+
+<div class="chips" id="chips" role="group" aria-label="Show on the map">
+  <button class="chip on" data-f="indoor" aria-pressed="true" type="button">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11l9-7 9 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v9h14v-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Indoor
+  </button>
+  <button class="chip c-net" data-f="net" aria-pressed="false" type="button">Open to non-members</button>
+  <button class="chip c-all" data-f="all" aria-pressed="false" type="button">All clubs</button>
+</div>
+
+<div class="status" id="status" aria-live="polite"><span class="pb"></span><span id="statustxt">Loading clubs…</span></div>
+
+<button class="cta" id="cta" type="button">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3.3" fill="currentColor"/><circle cx="12" cy="12" r="7.3" stroke="currentColor" stroke-width="2"/><path d="M12 1.6v3M12 19.4v3M22.4 12h-3M4.6 12h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  Indoor courts near me
+</button>
+
+<aside class="card" id="card">
+  <div class="sheet-top">
+    <button class="sheet-cta" id="sheetcta" type="button">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3.3" fill="currentColor"/><circle cx="12" cy="12" r="7.3" stroke="currentColor" stroke-width="2"/><path d="M12 1.6v3M12 19.4v3M22.4 12h-3M4.6 12h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Indoor courts near me
+    </button>
+  </div>
+
+  <div class="chead">
+    <img class="cicon" src="assets/app-icon-100.png" alt="NearTennis app icon" width="50" height="50">
+    <div>
+      <div class="ceyebrow">NEARTENNIS
+        <span class="season" id="season" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M4 7l16 10M20 7L4 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Indoor season</span>
+      </div>
+      <h1 class="ctitle">Find a court this week, indoors or out</h1>
+    </div>
+  </div>
+
+  <div class="liveline" id="liveline" hidden>
+    <span class="dot"></span>
+    <span><b id="n-net">0</b> indoor clubs open to non-members</span>
+    <span class="sep">·</span>
+    <span id="n-states-wrap"><b id="n-states">0</b> <span id="n-states-label">states</span></span>
+    <span class="sep">·</span>
+    <span>free</span>
+  </div>
+
+  <div class="getrow">
+    <div class="qr" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges" aria-hidden="true"><path stroke="#0f1f33" d="M0 0.5h7m5 0h1m2 0h6m1 0h7m-29 1h1m5 0h1m4 0h6m1 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h2m3 0h2m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h2m2 0h5m2 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h1m1 0h1m1 0h7m-21 1h1m2 0h1m1 0h2m1 0h1m1 0h4m5 0h1m1 0h1m1 0h1m-21 1h2m4 0h1m1 0h1m1 0h2m2 0h2m1 0h4m1 0h1m2 0h1m-29 1h2m2 0h3m3 0h1m3 0h1m3 0h2m1 0h3m1 0h3m-28 1h2m8 0h2m1 0h1m6 0h3m3 0h2m-28 1h1m2 0h2m1 0h1m2 0h1m1 0h2m1 0h1m2 0h1m2 0h4m1 0h1m1 0h2m-28 1h1m1 0h2m2 0h3m1 0h1m4 0h6m-18 1h3m1 0h1m1 0h2m5 0h2m3 0h7m-28 1h2m1 0h1m4 0h1m2 0h2m2 0h2m2 0h1m2 0h1m1 0h1m1 0h1m-27 1h6m2 0h2m2 0h2m1 0h3m1 0h2m1 0h1m3 0h1m-27 1h3m1 0h1m4 0h2m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m2 0h1m-29 1h1m2 0h2m1 0h1m1 0h4m1 0h1m2 0h2m4 0h1m1 0h1m2 0h2m-26 1h2m7 0h2m3 0h2m1 0h4m3 0h2m-29 1h1m2 0h1m1 0h3m1 0h3m2 0h1m5 0h5m1 0h1m-19 1h4m1 0h1m5 0h2m3 0h1m1 0h3m-29 1h7m3 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h2m2 0h2m2 0h1m1 0h1m1 0h1m3 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m3 0h1m2 0h1m2 0h5m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h2m1 0h2m4 0h1m1 0h4m-28 1h1m1 0h3m1 0h1m6 0h2m1 0h2m1 0h3m2 0h3m1 0h1m-29 1h1m5 0h1m3 0h1m1 0h1m1 0h1m1 0h2m1 0h3m5 0h1m-28 1h7m1 0h2m1 0h2m1 0h1m1 0h3m1 0h1m3 0h2m1 0h1"/></svg></div>
+    <div class="getcol">
+      <a class="hero-badge" href="https://apps.apple.com/app/id6767210713" rel="noopener" aria-label="Download NearTennis on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.13-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.28-1.27 3.13-2.53.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.75-4.13M14.53 4.56c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-2.99 1.54-.66.76-1.23 1.98-1.08 3.15 1.14.09 2.3-.58 3.01-1.44"/></svg>
+        <span><span class="bdg-sm">Download on the</span><span class="bdg-lg">App Store</span></span>
+      </a>
+      <span class="qr-cap">Scan to get the app</span>
+    </div>
+  </div>
+
+  <details class="how">
+    <summary>How it works
+      <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </summary>
+    <ol>
+      <li>Get the free iPhone app. There's no account to make.</li>
+      <li>Allow location to see courts and clubs near you, or search a town.</li>
+      <li>Tap an indoor club to see if non-members can play, the hourly rate and the drive time.</li>
+    </ol>
+  </details>
+
+  <div class="checked">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12.5l2.2 2.2L15.5 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span>Every club fact is backed by a quote from the club's website or another public page<span id="updated-wrap" hidden>. Updated <span id="updated"></span></span>.</span>
+  </div>
+
+  <div class="foot">
+    100% free <span class="sep">·</span> No login <span class="sep">·</span> No ads
+    <span class="sep">·</span> <a href="privacy.html">Privacy</a>
+    <span class="sep">·</span> <a href="terms.html">Terms</a>
+    <span class="sep">·</span> <a href="support.html">Support</a>
+    <br>© 2026 Ryan Eckert <span class="sep">·</span> NearTennis is an independent app, not affiliated with Apple.
+    <br>Map <a href="https://openfreemap.org" rel="noopener">OpenFreeMap</a> <span class="sep">·</span> <a href="https://www.openmaptiles.org/" rel="noopener">© OpenMapTiles</a> <span class="sep">·</span> Data <a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap contributors</a>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/vendor/maplibre-gl.js" defer></script>
+<script src="assets/home.js" defer></script>
 </body>
 </html>
