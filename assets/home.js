@@ -12,7 +12,7 @@
   var mo = new Date().getMonth();
   if(mo >= 10 || mo <= 2){ $("season").hidden = false; }
   if(isPhone){ $("q").placeholder = "Search clubs, towns"; }
-  if(isPhone && /[?&]phone=compact\b/.test(location.search)){ document.body.classList.add("compact"); }   // preview of the "more map" phone layout
+  // Phones use the "more map" layout: <body class="compact">, styled only inside the max-width:600px media query.
 
   // ---- Opener: every indoor club lights up as a yellow dot over the dimmed map, the live count counts up,
   // then the map brightens. Once per browser session (sessionStorage, never sent anywhere), tap to skip,
