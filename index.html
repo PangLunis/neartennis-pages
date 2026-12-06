@@ -20,11 +20,20 @@
 <link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
 <link rel="stylesheet" href="assets/home.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"NearTennis","operatingSystem":"iOS","applicationCategory":"SportsApplication","url":"https://neartennis.com/","downloadUrl":"https://apps.apple.com/app/id6767210713","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<noscript><style>.chips,.status,.cta,.sheet-cta,.liveline{display:none!important}</style></noscript>
+<noscript><style>.chips,.status,.cta,.sheet-cta,.liveline,.intro{display:none!important}</style></noscript>
 </head>
 <body>
 
 <div id="map" role="region" aria-label="Map of tennis clubs"></div>
+
+<div id="intro" class="intro" aria-hidden="true">
+  <canvas id="introDots"></canvas>
+  <div class="intro-text">
+    <div class="intro-n" id="introN">0</div>
+    <div class="intro-l">indoor tennis clubs</div>
+    <div class="intro-s">Each dot is an indoor club we checked. Tap to skip</div>
+  </div>
+</div>
 
 <div class="topbar">
   <a class="brand" href="/" aria-label="NearTennis home">

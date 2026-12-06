@@ -14,6 +14,73 @@
   if(isPhone){ $("q").placeholder = "Search clubs, towns"; }
   if(isPhone && /[?&]phone=compact\b/.test(location.search)){ document.body.classList.add("compact"); }   // preview of the "more map" phone layout
 
+  // ---- Opener: every indoor club lights up as a yellow dot over the dimmed map, the live count counts up,
+  // then the map brightens. Once per browser session (sessionStorage, never sent anywhere), tap to skip,
+  // hard cap 4.5 s, skipped for reduced motion. CSS also hides it after 6 s if this script fails.
+  var intro = $("intro"), introDone = false, introStarted = false, seen = false;
+  try{ seen = sessionStorage.getItem("nt.intro") === "1"; }catch(e){}
+  var CLUB_OPACITY = [["cl-shadow","circle-opacity"],["cl","circle-opacity"],["cl","circle-stroke-opacity"],["cl-dot","circle-opacity"],
+    ["cl-dot","circle-stroke-opacity"],["cl-count","text-opacity"],["out","circle-opacity"],["out","circle-stroke-opacity"],["pin","icon-opacity"]];
+  function clubOpacity(v){
+    if(!map) return;
+    CLUB_OPACITY.forEach(function(x){ if(map.getLayer(x[0])) map.setPaintProperty(x[0], x[1], v); });
+  }
+  function endIntro(){
+    if(introDone) return; introDone = true;
+    document.body.classList.add("ready");
+    clubOpacity(1);
+    if(!intro) return;
+    intro.classList.add("out");
+    setTimeout(function(){ if(intro && intro.parentNode) intro.parentNode.removeChild(intro); }, 650);
+  }
+  if(!intro || reduceMotion || seen || /[?&]intro=0\b/.test(location.search)){
+    if(intro && intro.parentNode) intro.parentNode.removeChild(intro);
+    intro = null; endIntro();
+  } else {
+    intro.addEventListener("click", endIntro);
+    document.addEventListener("keydown", function(e){ if(e.key === "Escape") endIntro(); });
+    setTimeout(function(){ if(!introStarted) endIntro(); }, 4500);
+  }
+  function playIntro(){
+    if(introStarted) return;
+    if(introDone || !intro || !map) { endIntro(); return; }
+    introStarted = true;
+    try{ sessionStorage.setItem("nt.intro", "1"); }catch(e){}
+    var cv = $("introDots"), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = window.innerWidth, H = window.innerHeight;
+    cv.width = W*dpr; cv.height = H*dpr;
+    var g = cv.getContext("2d"); g.scale(dpr, dpr);
+    var box = map.getContainer().getBoundingClientRect(), pts = [];
+    records.forEach(function(r){
+      if(!isIndoor(r)) return;
+      var p = map.project([r.lon, r.lat]), x = box.left + p.x, y = box.top + p.y;
+      if(x > -10 && x < W + 10 && y > -10 && y < H + 10) pts.push({x:x, y:y, d:Math.random()*0.8});
+    });
+    var total = records.filter(isIndoor).length, nEl = $("introN");
+    intro.classList.add("dim");
+    var t0 = null, FADE_IN = 950, HOLD = 650, POP = 240;
+    function frame(ts){
+      if(introDone) return;
+      if(t0 === null) t0 = ts;
+      var t = ts - t0;
+      g.clearRect(0, 0, W, H);
+      for(var i = 0; i < pts.length; i++){
+        var a = Math.max(0, Math.min(1, (t - pts[i].d*FADE_IN) / POP));
+        if(a <= 0) continue;
+        var pop = 1 + 0.6*Math.max(0, 1 - a);           // each dot lands a little big, then settles
+        g.globalAlpha = 0.28*a; g.fillStyle = "#d9ef3a";
+        g.beginPath(); g.arc(pts[i].x, pts[i].y, 6.5*pop, 0, Math.PI*2); g.fill();
+        g.globalAlpha = a;
+        g.beginPath(); g.arc(pts[i].x, pts[i].y, 2.7*pop, 0, Math.PI*2); g.fill();
+      }
+      g.globalAlpha = 1;
+      var k = Math.min(1, t / (FADE_IN + POP)); k = 1 - Math.pow(1 - k, 3);
+      nEl.textContent = Math.round(total*k).toLocaleString("en-US");
+      if(t < FADE_IN + POP + HOLD) requestAnimationFrame(frame); else endIntro();
+    }
+    requestAnimationFrame(frame);
+  }
+
   // ---- Access model (colour + glyph, never colour alone) ----
   var ACCESS = {
     yes:          {key:"yes",     color:"#15a34a", acls:"a-yes",     label:"Open to non-members"},
@@ -209,10 +276,13 @@
       map.on("mouseenter", id, function(){ map.getCanvas().style.cursor = "pointer"; });
       map.on("mouseleave", id, function(){ map.getCanvas().style.cursor = ""; });
     });
+    if(!introDone) clubOpacity(0);
     fitAll();
     render();
+    map.once("idle", playIntro);
+    setTimeout(playIntro, 1800);   // do not wait forever on slow tiles
     if(isPhone){ var at = document.querySelector(".maplibregl-ctrl-attrib.maplibregl-compact-show"); if(at) at.classList.remove("maplibregl-compact-show"); }
-  }).catch(function(){ if(records.length) render(); });
+  }).catch(function(){ if(records.length) render(); endIntro(); });
 
   // ---- Search: clubs by name or alias, then towns ----
   var hits = [], sel = -1;

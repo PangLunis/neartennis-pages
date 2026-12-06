@@ -60,8 +60,9 @@ body{
   width:.40em; height:.40em; border-radius:50%;
   background:radial-gradient(circle at 34% 30%, #eef79a 0%, var(--ball) 46%, var(--ball-shade) 100%);
   box-shadow:0 0 0 .02em rgba(0,0,0,.08); transform-origin:center bottom;
-  animation:ballbounce .9s cubic-bezier(.3,1.4,.5,1) .25s 1 both;
+  animation:ballbounce .9s cubic-bezier(.3,1.4,.5,1) .25s 1 both; animation-play-state:paused;
 }
+body.ready .wm .ball{ animation-play-state:running; }
 @keyframes ballbounce{
   0%{ transform:translateX(-50%) translateY(-7px) scale(.9); }
   55%{ transform:translateX(-50%) translateY(2px) scale(1.04,.96); }
@@ -251,3 +252,36 @@ body{
   body.compact .chead .cicon{ display:none; }
   body.compact .liveline{ order:3; } body.compact .how{ order:4; } body.compact .checked{ order:5; } body.compact .foot{ order:6; }
 }
+
+/* ---------- Opener: every indoor club lights up as a dot, then the map brightens (Ryan 2026-12-05, "Dots as the opener") ---------- */
+.intro{
+  position:fixed; inset:0; z-index:900; cursor:pointer; background:rgb(11,27,43);
+  transition:background-color .6s ease, opacity .55s ease;
+  animation:introSafety 0s linear 6s forwards;   /* never blocks the page, even if the script fails */
+}
+.intro.dim{ background:rgba(11,27,43,.80); }
+.intro.out{ opacity:0; pointer-events:none; }
+.intro canvas{ position:absolute; inset:0; width:100%; height:100%; }
+.intro-text{
+  position:absolute; left:40px; top:calc(var(--top) + 96px); color:#fff; pointer-events:none;
+  opacity:0; transform:translateY(10px); transition:opacity .45s ease .1s, transform .45s ease .1s;
+}
+.intro.dim .intro-text{ opacity:1; transform:none; }
+.intro-n{
+  font-family:ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif; font-weight:900;
+  font-size:88px; line-height:1; letter-spacing:-.02em; color:var(--ball); font-variant-numeric:tabular-nums;
+}
+.intro-l{ font-size:34px; font-weight:800; letter-spacing:-.015em; margin-top:2px; }
+.intro-s{ font-size:14px; font-weight:600; color:rgba(255,255,255,.68); margin-top:10px; }
+@keyframes introSafety{ to{ opacity:0; visibility:hidden; pointer-events:none; } }
+@media (max-width:600px){
+  .intro-text{ left:22px; right:22px; top:auto; bottom:calc(env(safe-area-inset-bottom, 0px) + 44px); }
+  .intro-n{ font-size:66px; }
+  .intro-l{ font-size:27px; }
+}
+@media (prefers-reduced-motion: reduce){ .intro{ display:none; } }
+/* while the opener plays, only the dimmed map, the dots and the count show; the rest fades in after */
+.topbar,.chips,.status,.cta,.card{ transition:opacity .5s ease; }
+body:not(.ready) .topbar, body:not(.ready) .chips, body:not(.ready) .status, body:not(.ready) .cta, body:not(.ready) .card{ opacity:0; }
+body:not(.ready) .maplibregl-ctrl{ opacity:0; }
+.maplibregl-ctrl{ transition:opacity .5s ease; }
