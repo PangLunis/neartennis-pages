@@ -12,6 +12,7 @@
   var mo = new Date().getMonth();
   if(mo >= 10 || mo <= 2){ $("season").hidden = false; }
   if(isPhone){ $("q").placeholder = "Search clubs, towns"; }
+  if(isPhone && /[?&]phone=compact\b/.test(location.search)){ document.body.classList.add("compact"); }   // preview of the "more map" phone layout
 
   // ---- Access model (colour + glyph, never colour alone) ----
   var ACCESS = {
@@ -56,6 +57,7 @@
       $("n-states").textContent = n;
       $("n-states-label").textContent = (n === 1 ? "state" : "states") + (hasDC ? " + DC" : "");
       $("liveline").hidden = false;
+      $("mini-sub").textContent = open.toLocaleString("en-US") + " open to non-members";
     }
     var d = new Date(String(data.generated || "").replace(" ", "T"));
     if(!isNaN(d)){
