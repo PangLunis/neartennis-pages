@@ -94,7 +94,11 @@
   function stateOf(a){ var m = String(a||"").match(/,\s*([A-Z]{2})(?:\s+\d{5}(?:-\d{4})?)?\s*$/); return m ? m[1] : null; }
   function townOf(a){ var p = String(a||"").split(","); return (p.length >= 3 ? p[p.length-2] : p[0] || "").trim(); }
   function placeOf(r){ var t = townOf(r.address), s = stateOf(r.address); return t + (s && t !== s ? ", " + s : ""); }
-  function fmtRate(s){ return String(s).replace(/\s*[‒–—\-]\s*/g, " to "); }
+  // "$40-$60", "6-9am", "Mon-Fri", "Sept-May" read as ranges ("to"). Hyphenated words
+  // (non-member, drop-in, 90-minute) keep their hyphen.
+  var WHEN = "(?:mon|tue|wed|thu|fri|sat|sun|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?";
+  var RANGE = new RegExp("(\\d\\s?[ap]?m?|\\d\\s?[ap]\\.m\\.|\\b(?:am|pm|noon|midnight|open|day)|\\b" + WHEN + ")\\s*[\u2012-\u2014\\-]\\s*(?=\\$?\\.?\\d|(?:" + WHEN + "|noon|midnight|close|memorial|labor)\\b)", "gi");
+  function fmtRate(s){ return String(s).replace(RANGE, "$1 to ").replace(/\s+\|\s+/g, ": "); }
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
   function miles(a, b, c, d){
     var R = 3958.8, t = Math.PI/180, x = (c-a)*t, y = (d-b)*t;
@@ -199,10 +203,12 @@
   function popupHtml(r){
     var f = r.facts || {}, a = acc(r);
     var h = '<div class="pop-name">' + esc(r.name) + '</div><div class="pop-town">' + esc(placeOf(r)) + '</div>';
-    h += '<div class="pop-meta">' + esc(isIndoor(r) ? "Indoor" + (f.indoorCourts ? " · " + f.indoorCourts + " courts" : "") : "Outdoor courts") + '</div>';
-    if(isIndoor(r)){
-      h += '<div class="pop-access ' + a.acls + '"><span class="ad"></span>' + esc(a.label) + '</div>';
-      if(f.nonMemberRate && f.publicPlay !== "members_only") h += '<div class="pop-rate">Non-member rate <b>' + esc(fmtRate(f.nonMemberRate)) + '</b></div>';
+    h += '<div class="pop-meta">' + esc(isIndoor(r) ? "Indoor" + (f.indoorCourts ? " · " + f.indoorCourts + " courts" : "")
+          : f.indoor === false ? "Outdoor courts" : "Indoor courts not confirmed yet") + '</div>';
+    h += '<div class="pop-access ' + a.acls + '"><span class="ad"></span>' + esc(a.label) + '</div>';
+    if(f.nonMemberRate && f.publicPlay !== "members_only"){
+      h += /^free\.?$/i.test(f.nonMemberRate.trim()) ? '<div class="pop-rate"><b>Free</b> to play</div>'
+         : '<div class="pop-rate' + (f.nonMemberRate.length > 70 ? " long" : "") + '">' + (isIndoor(r) ? "Non-member rate" : "Price") + ' <b>' + esc(fmtRate(f.nonMemberRate)) + '</b></div>';
     }
     h += '<a class="pop-get" href="' + APPURL + '" rel="noopener"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get directions in the app</a>';
     return h;
