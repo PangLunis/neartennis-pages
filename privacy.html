@@ -31,7 +31,7 @@ footer a{color:#a3e635}
 <p class="updated">Last updated: December 5, 2026</p>
 
 <div class="short">
-<p><strong>Short version.</strong> NearTennis has no accounts and never asks for your name or email. Your favorites, check-ins and notes stay on your phone. To find courts and show which ones are public, the app sends a few things over the internet: the area of the map you're looking at, the ID numbers of the courts on screen, and a once-a-day count that the app was opened. None of it is linked to you, and we never sell anything.</p>
+<p><strong>Short version.</strong> NearTennis has no accounts and never asks for your name or email. Your favorites, check-ins and notes stay on your phone. To find courts and show which ones are public, the app sends a few things over the internet: the area of the map you're looking at, the ID numbers of the courts on screen, and a once-a-day count that the app was opened. That's the iPhone app; the Android app sends less, and has its own section below. None of it is linked to you, and we never sell anything.</p>
 </div>
 
 <h2>What stays on your phone</h2>
@@ -44,10 +44,10 @@ footer a{color:#a3e635}
 
 <h2>Your location</h2>
 <p>If you allow location access, NearTennis uses it to center the map on you and to show how far away each court is. We never store your location on our servers.</p>
-<p>When you open the map or move it more than about 2 km (1.2 miles), the app looks up tennis courts in that area. That lookup sends the center point of the map and a search distance (up to about 25 km, or 15 miles) to the court search described below. If the map is centered on you, that point is close to where you are. It's sent without your name, an account or any device ID.</p>
+<p>On the iPhone, when you open the map or move it more than about 2 km (1.2 miles), the app looks up tennis courts in that area. That lookup sends the center point of the map and a search distance (up to about 25 km, or 15 miles) to the court search described below. If the map is centered on you, that point is close to where you are. It's sent without your name, an account or any device ID.</p>
 <p>You can turn location access off at any time in the iPhone Settings app. NearTennis still works; you just search or move the map yourself.</p>
 
-<h2>What the app sends, and to whom</h2>
+<h2>What the iPhone app sends, and to whom</h2>
 
 <h3>1. Court search (OpenStreetMap)</h3>
 <p>Court names and locations come from <a href="https://www.openstreetmap.org/">OpenStreetMap</a>, a free public map built by volunteers. To find courts near the map, the app asks a public server that searches OpenStreetMap data (overpass-api.de) for tennis courts around the map's center, as described above. It's run by OpenStreetMap volunteers, not by us.</p>
@@ -69,6 +69,15 @@ footer a{color:#a3e635}
 
 <h3>7. Crash reports (Apple)</h3>
 <p>If you've turned on "Share with App Developers" in your iPhone's settings, Apple may share anonymous crash reports and performance data with us. Apple controls this, and you can turn it off in Settings.</p>
+
+<h2>What the Android app sends, and to whom</h2>
+<p>The Android app sends less. The list of courts and clubs comes inside the app, so it doesn't ask a server for courts near you, and it has no daily open count and no public-or-private check.</p>
+<ul>
+<li><strong>Map pictures (OpenFreeMap).</strong> The map comes from <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>, a free map service. Your phone asks their server for whatever area of the map you're looking at, so they can see that area and your IP address. If the map is centered on you, that area is close to where you are. They say they don't use cookies and don't normally keep IP addresses</li>
+<li><strong>Links you tap.</strong> Booking, website and directions links open in your browser or maps app, and their privacy policies apply</li>
+<li><strong>Crash reports and backup (Google).</strong> If you've turned on usage and diagnostics sharing in Android's settings, Google may share crash reports with us that don't identify you. If your phone backs up to your Google account, the app's settings can be part of that backup. We can't see it</li>
+</ul>
+<p>If you allow location access, the Android app uses it on your phone to center the map and work out distances. It never sends us your location. You can turn it off at any time in your phone's Settings.</p>
 
 <h2>Where our servers run</h2>
 <p>Our court server and usage server run on Cloudflare, in the United States and worldwide. Like any web host, Cloudflare may keep standard technical logs of requests, which can include IP addresses, for a few days to keep the service running and secure. We don't copy IP addresses into anything we keep.</p>
