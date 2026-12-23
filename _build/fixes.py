@@ -83,9 +83,4 @@ N('delaware-tennis-center-at-bellevue','Non-members can rent a court for $30 an 
 N('louisville-tennis-center','City clay courts open to the public by phone reservation.')
 add('binghamton-tennis-center','hours','Monday 8am-10pm. Ask about other days')
 add('amy-yee-tennis-center-seattle','hours','Mon-Thu 7:30am-10pm, Fri and Sat until 9:30pm, Sun 8am-8pm')
-# links that did not load on Dec 23, 2026 (tried over two networks)
-for c in ('ou-tennis-club-norman','wimbledon-109-tennis-club-walpole','northeast-tennis-club-middleton','village-sports-club-plymouth'): add(c,'website',None)
-add('tennis-club-of-hastings','website','https://www.tennisclubofhastings.com')
-add('george-s-eccles-tennis-center','bookingURL',None)
-add('ralph-wulz-riverside','bookingURL',None)   # opens a pickleball search, and did not load
 Path('_build/copy_fixes.json').write_text(json.dumps(F,ensure_ascii=False,indent=1)+'\n'); print(len(F),'clubs fixed')
