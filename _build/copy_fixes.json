@@ -1,0 +1,269 @@
+{
+ "denver-racquets-club-lakewood": {
+  "nonMemberRate": "$12 guest day fee ($6 juniors), plus court time at $24-$28 an hour"
+ },
+ "parker-racquet-club-parker": {
+  "publicPlayNote": "Drills and clinics are open to non-members, about $34 for a 90-minute drill. The site doesn't say whether non-members can rent a court.",
+  "nonMemberRate": "From $34 for a 90-minute drill"
+ },
+ "glastonbury-tennis-club-glastonbury": {
+  "publicPlayNote": "Guests pay $10 ($6 junior) on top of the hourly court rate of $42-$62 a court. The site doesn't say how many visits you get, or whether a member has to come along."
+ },
+ "kings-highway-tennis-club-darien": {
+  "nonMemberRate": "$90 an hour (posted for fall 2025)"
+ },
+ "new-canaan-racquet-club-new-canaan": {
+  "publicPlayNote": "Open to the public year-round. You can rent a court or book one for the season. Ask the club for prices."
+ },
+ "east-potomac-tennis-center-washington": {
+  "publicPlayNote": "The National Park Service says the center rents indoor and outdoor courts. Check with the center for prices and hours."
+ },
+ "delcastle-tennis-center-wilmington": {
+  "nonMemberRate": "$40 or $45 an hour weekdays 7-9am, $50 or $60 at other times, plus a $15 guest fee per visit. The club posts two prices without saying who pays which"
+ },
+ "deer-creek-racquet-club-highland-park": {
+  "publicPlayNote": "Non-members can reserve a court 24 hours ahead if they prepay, according to the park district."
+ },
+ "dodds-tennis-center-champaign-park-district-cham": {
+  "publicPlayNote": "A public park district center with online court reservations, drop-in workouts and leagues. We couldn't find the hourly court price."
+ },
+ "h-f-racquet-fitness-club-homewood": {
+  "publicPlayNote": "Non-members can take lessons ($78-$88 private). We couldn't confirm whether they can rent a court, so call."
+ },
+ "schaumburg-tennis-plus-schaumburg": {
+  "nonMemberRate": "$16-$28 an hour (Sept-May), plus a daily use fee"
+ },
+ "tennis-and-fitness-centre-oak-park-oak-park": {
+  "publicPlayNote": "Classes are open to everyone. Courts are reserved by phone, and the site doesn't say whether non-members can rent one."
+ },
+ "schwartz-tennis-center-purdue-west-lafayette": {
+  "publicPlayNote": "Purdue says the six indoor courts are open to the public. We couldn't find a price or how non-members book, so call first.",
+  "hours": "Mon-Fri 8am-9pm, Sat 9am-5pm, Sun 9am-9pm (May hours)"
+ },
+ "overland-park-racquet-club-overland-park": {
+  "publicPlayNote": "The first adult class is free, and USTA, WTT and UTR leagues are open to guests. The site doesn't post a non-member price for courts or classes."
+ },
+ "peakform-sports-and-wellness-center-manhattan": {
+  "publicPlayNote": "Non-members can join cardio tennis and the Friday ladies drill for $27 (members $20)."
+ },
+ "columbia-athletic-club-columbia": {
+  "publicPlayNote": "Non-members pay the hourly court fee plus a guest fee for the indoor courts."
+ },
+ "cosca-tennis-bubble-clinton": {
+  "publicPlayNote": "County-run bubble open to the public, with junior and senior discounts. The county's page has no prices or online booking, so call 301-868-6462."
+ },
+ "twin-lakes-racquet-club-windsor-mill": {
+  "publicPlayNote": "Non-members can book an indoor court by the hour. The club had posted higher prices from January 2027, so check when you book.",
+  "nonMemberRate": "$44 an hour non-prime, $55 prime (tax included), plus a $12 guest fee"
+ },
+ "watkins-tennis-bubble-upper-marlboro": {
+  "publicPlayNote": "County-run bubble. Courts are rented by phone (301-218-6870). The county's page has no prices or online booking."
+ },
+ "rogers-tennis-club-rogers": {
+  "nonMemberRate": "$6 guest fee per person, per visit. We couldn't find the non-member court price"
+ },
+ "the-tennis-coop-madbury": {
+  "publicPlayNote": "A member-owned co-op. Guests pay a fee by QR code. Ask the club for the amount and the rules."
+ },
+ "edgewater-tennis-center-edgewater": {
+  "nonMemberRate": "Roughly $60-$88 an hour for non-members, depending on the time (Sept 3, 2026 to May 21, 2027)"
+ },
+ "eve-kraft-community-tennis-center-princeton": {
+  "publicPlayNote": "Indoor classes are open for registration. We couldn't find indoor court rental, and the $10 day guest pass goes with the outdoor CommunityPlay Pass."
+ },
+ "green-valley-tennis-club-haddonfield": {
+  "seasonal": "Heated bubble October 6 to April 22. The club's page may be out of date, so check first"
+ },
+ "monroe-33-tennis-basketball-sports-center-monroe": {
+  "nonMemberRate": "$65 an hour, Labor Day to June 1 (2024-25 price, so check)"
+ },
+ "orange-lawn-tennis-club-south-orange": {
+  "hide": true
+ },
+ "riverwinds-golf-tennis-club-west-deptford": {
+  "nonMemberRate": "Prices vary. CourtReserve shows the live price"
+ },
+ "warren-health-racquet-club-warren": {
+  "nonMemberRate": "$74 an hour weekday daytime, $54 early weekdays. The club doesn't say whether that's the member price"
+ },
+ "bethpage-park-tennis-center-oyster-bay": {
+  "seasonal": "Tiger Tennis lists an indoor season of November to April. The parks page says the indoor courts are open year-round"
+ },
+ "carefree-racquet-club-north-merrick": {
+  "publicPlayNote": "Sells weekly court time for the season (Sept-May), plus leagues, clinics and lessons, through an online account. The site doesn't say whether you can rent by the hour."
+ },
+ "chestnut-ridge-racquet-club-mount-kisco": {
+  "publicPlayNote": "Courts rent by the hour, with no membership mentioned, and season time is sold too. In summer, check that the indoor courts are available."
+ },
+ "grand-slam-tennis-club-bedford": {
+  "publicPlayNote": "Court time is sold by the season, for a set hour each week. The court page doesn't mention a membership.",
+  "nonMemberRate": "$2,635 a season for a weekly hour (Mon-Fri 9am-3:30pm). The hourly fee is $100"
+ },
+ "richmond-tennis-association-ed-perpetua-tennis-a": {
+  "publicPlayNote": "An academy with indoor classes and lessons at the S.I. Community Tennis Center. It doesn't rent courts. Call 917-295-8122 for a spot."
+ },
+ "eastern-hills-indoor-tennis-club-cincinnati": {
+  "publicPlayNote": "Non-members can join mixed or men's doubles match play for $25 and adult classes for $29 an hour. Members' guests pay $10 plus court fees (2024-25 prices)."
+ },
+ "kettering-tennis-center-kettering": {
+  "publicPlayNote": "Adult beginner and advanced-beginner classes don't need a membership. The site doesn't say whether non-members can rent a court."
+ },
+ "newgen-racquet-club-lewis-center": {
+  "publicPlayNote": "Anyone can make a free guest account and book courts in the club's app. We couldn't find the non-member price for tennis."
+ },
+ "wright-patterson-tennis-club-dayton": {
+  "publicPlayNote": "Open to anyone with access to Wright-Patterson Air Force Base. Pay by the hour or join.",
+  "nonMemberRate": "$24 an hour weekdays, $28 evenings and weekends (2021 prices, so check)"
+ },
+ "umpqua-valley-tennis-center-roseburg": {
+  "publicPlayNote": "Non-members are welcome in adult classes and programs. Reserving an indoor court is listed as a member benefit."
+ },
+ "mo-r-tennis-fitness-and-sports-east-stroudsburg": {
+  "duesNote": "The tennis-only membership is $99 plus member court fees (2024 price)."
+ },
+ "mt-lebanon-racket-center-mt-lebanon": {
+  "publicPlayNote": "Town-run bubble. Book by the hour on CourtReserve at $32-$38 a court. Residents get priority for clinics."
+ },
+ "carolina-indoor-tennis-center-columbia": {
+  "publicPlayNote": "A University of South Carolina team facility. Other people can use it only in limited ways (donor members and a USTA partnership), and it isn't a place to rent a court."
+ },
+ "knoxville-racquet-club-knoxville": {
+  "seasonal": "26-week indoor season, late October to late April (2024-25 dates)"
+ },
+ "bready-park-indoor-tennis-center-town-of-herndon": {
+  "hours": "About 7am-10pm daily. It varies by day, so check the site"
+ },
+ "ridgewood-sports-salem": {
+  "nonMemberRate": "$38 an hour per court, plus a $35 yearly membership fee (2024 prices)"
+ },
+ "rowe-tennis-center-rappahannock-ymca-fredericksb": {
+  "publicPlayNote": "Non-members can join drop-in drills for $12, and cardio tennis. Court rental is case by case, so call and ask about non-member terms."
+ },
+ "basha-tennis-mountlake-terrace": {
+  "publicPlayNote": "Academy classes and private lessons are open to the public (group $11 to $35, private $65 to $95 an hour). We couldn't confirm whether non-members can book a court."
+ },
+ "bellingham-training-tennis-club-bellingham": {
+  "publicPlayNote": "You need a tennis membership to reserve courts. The visitor bureau says clinics and lessons are open to non-members, so ask the club."
+ },
+ "boeing-employees-tennis-club-kent": {
+  "nonMemberRate": "$18 guest fee per guest, per day, plus court fees (listed on the club's site)"
+ },
+ "club-green-meadows-vancouver": {
+  "hours": "Court times start at 7:30am, in 90-minute blocks"
+ },
+ "galbraith-tennis-center-tacoma": {
+  "nonMemberRate": "$24 a court non-peak, $29 peak (Sept-Dec 2026), plus a $10 non-member guest fee",
+  "hours": "Mon-Fri 8am-10pm, weekends from 9am. The center posts two weekend closing times, 3pm and 7:30pm"
+ },
+ "mint-valley-tennis-center-longview": {
+  "nonMemberRate": "$10 court booking fee for non-members, plus the court. We couldn't find the court price"
+ },
+ "vancouver-tennis-center-vancouver": {
+  "nonMemberRate": "$22 a court non-peak, $29 peak, plus a $10 non-member guest fee (2026)"
+ },
+ "wac-lake-country-hartland": {
+  "publicPlayNote": "Non-members can come in on a paid day membership. The site doesn't say whether that lets you book a tennis court."
+ },
+ "charleston-tennis-club-charleston": {
+  "publicPlayNote": "Looks members only: you apply to join, and the site mentions no guest option."
+ },
+ "park-city-marc-pc-tennis-covered-tennis-bubble-p": {
+  "nonMemberRate": "Indoor $80 an hour for visitors, $40 for residents (outdoor $32 and $16)"
+ },
+ "new-rochelle-racquet-club-new-rochelle": {
+  "nonMemberRate": "$60 an hour, $40 for seniors"
+ },
+ "rye-racquet-club-harrison": {
+  "nonMemberRate": "Indoor $70 weekdays, $80 weekends and weeknights after 7pm"
+ },
+ "break-point-tennis-pickleball-kingston-kingston": {
+  "nonMemberRate": "$80 an hour guest rate (May-Sept 2026). The winter price isn't posted"
+ },
+ "westchester-avenue-tennis-club-rye-brook": {
+  "nonMemberRate": "$88-$100 for open court time, Sept 8, 2026 to May 31, 2027"
+ },
+ "greenburgh-indoor-tennis-white-plains": {
+  "nonMemberRate": "$75 an hour, with a 30-week commitment"
+ },
+ "bayard-h-friedman-tennis-center-bartzen-varsity-": {
+  "nonMemberRate": "$40 per indoor court for 1.5 hours, plus a $30 booking fee per court"
+ },
+ "liberty-hills-tennis-liberty-park-tennis-center-": {
+  "nonMemberRate": "$30/hr"
+ },
+ "liberty-hills-tennis-wasatch-hills-tennis-center": {
+  "nonMemberRate": "$30/hr"
+ },
+ "centennial-sportsplex-tennis-center-ruthelia-buc": {
+  "nonMemberRate": "$25/hr"
+ },
+ "hadley-park-tennis-center-nashville": {
+  "nonMemberRate": "$15/hr"
+ },
+ "three-sixteen-tennis-franklin": {
+  "nonMemberRate": "$40/hr"
+ },
+ "an-achievable-dream-tennis-center-newport-news": {
+  "nonMemberRate": "$12/hr"
+ },
+ "george-fox-tennis-center-newberg": {
+  "nonMemberRate": "$20/hr"
+ },
+ "ohio-university-golf-tennis-center-athens": {
+  "nonMemberRate": "$30/hr"
+ },
+ "pine-island-racquet-fitness-center-corolla": {
+  "nonMemberRate": "$42/hr"
+ },
+ "solaris-racquet-club-stamford": {
+  "nonMemberRate": "$80/hr"
+ },
+ "greenwich-racquet-club-cos-cob": {
+  "nonMemberRate": "$92/hr"
+ },
+ "midcoast-rec-mid-coast-recreation-center-rockpor": {
+  "nonMemberRate": "$46/hr"
+ },
+ "msu-tennis-center-lansing": {
+  "nonMemberRate": "$39/hr"
+ },
+ "one-sky-health-the-summit-tennis-center-logan-he": {
+  "nonMemberRate": "$44/hr"
+ },
+ "washington-tennis-education-foundation-washingto": {
+  "nonMemberRate": "$32/hr"
+ },
+ "jayhawk-tennis-center-lawrence": {
+  "nonMemberRate": "$40/hr"
+ },
+ "northwood-racquet-club-easton": {
+  "nonMemberRate": "$64/hr"
+ },
+ "southern-indiana-tennis-center-clarksville": {
+  "nonMemberRate": "$40/hr"
+ },
+ "first-serve-tennis-center-south-sioux-city": {
+  "nonMemberRate": "$25/hr"
+ },
+ "yello-club-manakin-sabot": {
+  "nonMemberRate": "$60/hr"
+ },
+ "armonk-tennis-club-armonk": {
+  "nonMemberRate": "$70-$80/hr"
+ },
+ "smithfield-tennis-pickleball-center-cedar-rapids": {
+  "nonMemberRate": "$27.50/hr"
+ },
+ "delaware-tennis-center-at-bellevue-state-park-wi": {
+  "publicPlayNote": "Non-members can rent a court for $30 an hour and join Tuesday and Thursday drop-in doubles up to 3 times. Closed for the season when we checked."
+ },
+ "louisville-tennis-center-louisville": {
+  "publicPlayNote": "City clay courts open to the public by phone reservation."
+ },
+ "binghamton-tennis-center-binghamton": {
+  "hours": "Monday 8am-10pm. Ask about other days"
+ },
+ "amy-yee-tennis-center-seattle": {
+  "hours": "Mon-Thu 7:30am-10pm, Fri and Sat until 9:30pm, Sun 8am-8pm"
+ }
+}
