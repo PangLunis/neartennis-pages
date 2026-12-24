@@ -47,7 +47,8 @@
   "publicPlayNote": "Non-members can join cardio tennis and the Friday ladies drill for $27 (members $20)."
  },
  "columbia-athletic-club-columbia": {
-  "publicPlayNote": "Non-members pay the hourly court fee plus a guest fee for the indoor courts."
+  "publicPlayNote": "Non-members pay the hourly court fee plus a guest fee for the indoor courts.",
+  "nonMemberRate": "$47 an hour ($37 weekdays 12-3pm), plus a $30 guest fee"
  },
  "cosca-tennis-bubble-clinton": {
   "publicPlayNote": "County-run bubble open to the public, with junior and senior discounts. The county's page has no prices or online booking, so call 301-868-6462."

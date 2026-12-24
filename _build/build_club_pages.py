@@ -51,6 +51,13 @@ def money_words(s):
     s = re.sub(r"(\$\d[\d,]*)\.00\b", r"\1", s)
     s = re.sub(r"\$(\d{4,6})(?!\d|,\d)", lambda m: f"${int(m.group(1)):,}", s)
     return re.sub(r"\s+", " ", re.sub(r"\bper hour\b", "an hour", s))
+def price_words(s):
+    """The club file keeps prices short for the app ("$36–$68/hr + $5 fee"); a page has room for words."""
+    s = re.sub(r"\s*/\s*(\d+) (min|hr)\b", lambda m: f" for {m.group(1)} {'minutes' if m.group(2) == 'min' else 'hours'}", s)
+    s = re.sub(r" \+ (\$[\d.]+) fee$", lambda m: f" plus {'an' if re.match(r'[$](8|11|18)(?![0-9])', m.group(1)) else 'a'} {m.group(1)} fee", s)
+    s = re.sub(r" \+ (\$[\d.]+)/yr$", r" plus \1 a year", s)
+    s = re.sub(r" \+ court$", " plus the court", re.sub(r" \+ fee$", " plus a fee", re.sub(r" \+ day pass$", " plus a day pass", s)))
+    return re.sub(r"(an hour|minutes|hours) (?:a person|each)$", r"\1 per person", money_words(s))
 SIMPLE = re.compile(r"^\$(\d+(?:\.\d\d)?)(?:\s*[–-]\s*\$?(\d+(?:\.\d\d)?))?\s*(?:/hr|/hour|per hour)$")
 
 def phone(p):
@@ -147,7 +154,7 @@ def club_row(r):
     price_side = price_line = ""
     rate = f.get("nonMemberRate")
     if rate and k != "members_only":
-        t = money_words(rate)
+        t = price_words(rate)
         m = SIMPLE.match(rate)
         if m:
             price_side = f'<p class="price">{esc("$" + m.group(1) + (" to $" + m.group(2) if m.group(2) else ""))}<span>an hour</span></p>'

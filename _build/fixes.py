@@ -76,6 +76,7 @@ P('break-point-tennis','$80 an hour guest rate (May-Sept 2026). The winter price
 P('westchester-avenue','$88-$100 for open court time, Sept 8, 2026 to May 31, 2027')
 P('greenburgh-indoor','$75 an hour, with a 30-week commitment')
 P('bayard-h-friedman','$40 per indoor court for 1.5 hours, plus a $30 booking fee per court')
+P('columbia-athletic-club-columbia','$47 an hour ($37 weekdays 12-3pm), plus a $30 guest fee')
 # one plain hourly price, so it can show as the big number
 for p,v in {'liberty-hills-tennis-liberty':30,'liberty-hills-tennis-wasatch':30,'centennial-sportsplex':25,'hadley-park-tennis':15,'three-sixteen':40,'an-achievable-dream':12,'george-fox':20,'ohio-university-golf':30,'pine-island-racquet':42,'solaris-racquet':80,'greenwich-racquet':92,'midcoast-rec':46,'msu-tennis':39,'one-sky-health':44,'washington-tennis-education':32,'jayhawk-tennis':40,'northwood-racquet':64,'southern-indiana-tennis':40,'first-serve-tennis-center-south':25,'yello-club':60}.items(): P(p,f'${v}/hr')
 P('armonk-tennis','$70-$80/hr'); P('smithfield-tennis','$27.50/hr')
