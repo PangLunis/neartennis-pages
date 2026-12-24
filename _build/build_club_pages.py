@@ -40,7 +40,11 @@ WHEN = r"(?:mon(?!th)|tue|wed|thu|fri|sat|sun|jan|feb|mar|apr|may|jun|jul|aug|se
 RANGE = re.compile(r"(\d\s?[ap]?m?|\d\s?[ap]\.m\.|\b(?:am|pm|noon|midnight|open|day)|\b" + WHEN + r")\s*[\u2012-\u2014\-]\s*(?=\$?\.?\d|(?:" + WHEN + r"|noon|midnight|close|memorial|labor)\b)", re.I)
 TIME = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s?(?:([ap])\.m\.|([ap])m\b)", re.I)
 def times(s): return TIME.sub(lambda m: m.group(1) + (":" + m.group(2) if m.group(2) not in (None, "00") else "") + (m.group(3) or m.group(4)).lower() + "m", s)
-def ranges(s): return re.sub(r"\s+\|\s+", ": ", RANGE.sub(r"\1 to ", times(s))).replace("\n", "; ")
+# a phone number or a year pair ("2024-25") is not a range, so its dashes stay
+KEEP = re.compile(r"((?:\(\d{3}\)\s*|\b\d{3}[-.\s])\d{3}[-\u2010-\u2014]\d{4}(?!\d)|\b20\d\d[-\u2010-\u2014]\d\d(?!\d))")
+def ranges(s):
+    s = "".join(p if i % 2 else RANGE.sub(r"\1 to ", p) for i, p in enumerate(KEEP.split(times(s))))
+    return re.sub(r"\s+\|\s+", ": ", s).replace("\n", "; ")
 def money_words(s):
     s = ranges(s)
     s = re.sub(r"\s*/\s*(?:hr|hour)\b\.?", " an hour", s, flags=re.I)
