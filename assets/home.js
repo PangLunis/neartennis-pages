@@ -91,6 +91,8 @@
   function acc(r){ return ACCESS[(r.facts && r.facts.publicPlay) || "unknown"] || ACCESS.unknown; }
   function isIndoor(r){ return !!(r.facts && r.facts.indoor === true); }
   function isOpen(r){ var p = r.facts && r.facts.publicPlay; return isIndoor(r) && (p === "yes" || p === "limited"); }
+  // "limited" takes guests or class players only, so it never counts as open to non-members
+  function isYes(r){ return isIndoor(r) && r.facts.publicPlay === "yes"; }
   function stateOf(a){ var m = String(a||"").match(/,\s*([A-Z]{2})(?:\s+\d{5}(?:-\d{4})?)?\s*$/); return m ? m[1] : null; }
   function townOf(a){ var p = String(a||"").split(","); return (p.length >= 3 ? p[p.length-2] : p[0] || "").trim(); }
   function placeOf(r){ var t = townOf(r.address), s = stateOf(r.address); return t + (s && t !== s ? ", " + s : ""); }
@@ -119,7 +121,7 @@
     return res.json();
   }).then(function(data){
     records = ((data && data.records) || []).filter(function(r){ return typeof r.lat === "number" && typeof r.lon === "number"; });
-    var open = records.filter(isOpen).length, states = {};
+    var open = records.filter(isYes).length, states = {};
     records.forEach(function(r){ var s = stateOf(r.address); if(s) states[s] = 1; });
     var hasDC = !!states.DC; delete states.DC;
     var n = Object.keys(states).length;
@@ -196,7 +198,7 @@
     var fc = features(), n = fc.features.length;
     if(map && map.getSource("clubs")) map.getSource("clubs").setData(fc);
     setStatus(filter === "indoor" ? n.toLocaleString("en-US") + " indoor clubs on the map"
-            : filter === "net" ? n.toLocaleString("en-US") + " indoor clubs open to non-members"
+            : filter === "net" ? records.filter(isYes).length.toLocaleString("en-US") + " open to non-members, " + (n - records.filter(isYes).length).toLocaleString("en-US") + " more for guests and classes"
             : n.toLocaleString("en-US") + " clubs and courts");
   }
 
@@ -359,7 +361,7 @@
       meMarker.setLngLat([lon, lat]).addTo(map);
       var indoor = records.filter(isIndoor).map(function(r){ return {r:r, d:miles(lat, lon, r.lat, r.lon)}; }).sort(function(a, b){ return a.d - b.d; });
       var near = indoor.filter(function(x){ return x.d <= 30; });
-      var open = near.filter(function(x){ return isOpen(x.r); }).length;
+      var open = near.filter(function(x){ return isYes(x.r); }).length;
       if(near.length){
         map.flyTo({center:[lon, lat], zoom:near[near.length-1].d > 15 ? 9 : 10, duration:reduceMotion ? 0 : 1400, essential:true});
         toast(near.length + (near.length === 1 ? " indoor club" : " indoor clubs") + " within 30 miles" + (open ? ", " + open + " open to non-members" : "") + ".");

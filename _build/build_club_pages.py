@@ -13,7 +13,7 @@ from shapely.ops import transform
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://neartennis.com"
 APP = "https://apps.apple.com/app/id6767210713"
-MIN_CLUBS = 3          # a state needs this many indoor clubs to get its own page
+MIN_CLUBS = 1          # a state needs this many indoor clubs to get its own page
 esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 NAMES = dict(zip("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(),
@@ -59,6 +59,17 @@ def price_words(s):
     s = re.sub(r" \+ court$", " plus the court", re.sub(r" \+ fee$", " plus a fee", re.sub(r" \+ day pass$", " plus a day pass", s)))
     return re.sub(r"(an hour|minutes|hours) (?:a person|each)$", r"\1 per person", money_words(s))
 SIMPLE = re.compile(r"^\$(\d+(?:\.\d\d)?)(?:\s*[–-]\s*\$?(\d+(?:\.\d\d)?))?\s*(?:/hr|/hour|per hour)$")
+
+# The big price beside a club's name: what a court costs, with any fee on top said right under it
+HEAD = re.compile(r"^(\$\d+(?:\.\d\d)?)(?:\s*[–-]\s*(\$?\d+(?:\.\d\d)?))?((?:/hr|/\d+ min|/\d+ hr| a court)?(?: a person| each)?)( \+ (?:\$[\d.]+(?: fee|/yr)|fee|day pass))?$")
+def headline(rate):
+    m = HEAD.match(rate or "")
+    if not m or not m.group(3): return ""
+    lo, hi, unit, extra = m.groups()
+    amount = lo + (" to $" + hi.lstrip("$") if hi else "")
+    per = price_words("$1" + unit)[2:].strip()
+    plus = price_words("$1/hr" + extra)[len("$1 an hour"):].strip() if extra else ""
+    return f'<p class="price">{esc(amount)}<span>{esc(per)}</span>' + (f'<span class="plus">{esc(plus)}</span>' if plus else "") + "</p>"
 
 def phone(p):
     if not p: return None
@@ -155,10 +166,9 @@ def club_row(r):
     rate = f.get("nonMemberRate")
     if rate and k != "members_only":
         t = price_words(rate)
-        m = SIMPLE.match(rate)
-        if m:
-            price_side = f'<p class="price">{esc("$" + m.group(1) + (" to $" + m.group(2) if m.group(2) else ""))}<span>an hour</span></p>'
-        else: price_line = f'<div><dt>Price</dt><dd>{esc(t)}</dd></div>'
+        # a longer sentence written for the page still shows in full; the headline comes from the club file
+        price_side = headline(rate) or headline(r["facts"].get("nonMemberRate"))
+        if not headline(rate): price_line = f'<div><dt>Price</dt><dd>{esc(t)}</dd></div>'
     note = f.get("publicPlayNote") or ("" if k != "unknown" else "Their public pages don't say whether non-members can play.")
     extra = price_line; more = ""; what = []
     if bits: extra += f'<div><dt>Courts</dt><dd>{esc(", ".join(bits))}</dd></div>'
@@ -234,6 +244,13 @@ def neighbors(st):
     g = geo[GEO_NAME.get(st, NAMES[st])].buffer(0.05)
     return [s for s in PAGES if s != st and g.intersects(geo[GEO_NAME.get(s, NAMES[s])])]
 
+def town_index(clubs):
+    """Long lists run A to Z inside each group, so a town can be in three places. This is the one list of all of them."""
+    if len(clubs) < 12: return ""
+    rows = "".join(f'<li><a href="#{esc(r["id"])}">{mark(facts(r)["publicPlay"])}<span><b>{esc(town_of(r["address"]))}</b> {esc(r["name"])}</span></a></li>'
+                   for r in sorted(clubs, key=lambda r: (town_of(r["address"]).lower(), r["name"].lower())))
+    return f'<details class="towns"><summary>Find your town</summary><ul>{rows}</ul></details>\n'
+
 def state_page(st):
     name = NAMES[st]; clubs = indoor[st]; by = collections.defaultdict(list)
     for r in clubs: by[facts(r)["publicPlay"]].append(r)
@@ -247,14 +264,19 @@ def state_page(st):
     if ny: s1 += f' At {ny if ny > 1 else "one"} of them, anyone can book a court without joining.' if ny < n else " Anyone can book a court at every one of them."
     if nl == 1: s1 += " One more takes non-members as guests or in classes." if ny else " One of them takes non-members as guests or in classes."
     elif nl: s1 += f' Another {nl} take non-members as guests or in classes.' if ny else f' {WORDS.get(nl, nl)} of them take non-members as guests or in classes.'
+    if n == 1: s1 = f"We know of one indoor tennis club in {name}." + {"yes": " Anyone can book a court there without joining.", "limited": " It takes non-members as guests or in classes.", "members_only": " It's for members only."}.get(facts(clubs[0])["publicPlay"], " We couldn't confirm whether non-members can play there.")
+    elif n == 2 and nl == 2: s1 = f"We checked 2 indoor tennis clubs in {name}. Both take non-members as guests or in classes."
+    elif n == 2 and ny == 2: s1 = f"We checked 2 indoor tennis clubs in {name}. Anyone can book a court at both."
+    no = len(outdoor_open[st])
+    if n < 3 and no: s1 += f" {plural(no, 'outdoor club takes', 'outdoor clubs take')} non-members too, listed below."
     s2 = ""
     if len(prices) >= 4:
         lo, hi = min(p[0] for p in prices), max(p[1] for p in prices)
         s2 = f'Where a club posts one plain hourly court price, it runs from ${lo:g} to ${hi:g}. Some add a guest fee.'
     dates = sorted(facts(r)["checked"] for r in clubs)
     span = nice_date(dates[0]) + (" to " + nice_date(dates[-1]) if dates[0] != dates[-1] else "") + f", {dates[-1][:4]}"
-    title = f"Indoor tennis in {name}: {n} clubs and who can book"
-    desc = f"{n} indoor tennis clubs in {name}" + (f", {ny} where anyone can book a court without joining" if ny else "") + ". Prices, hours, phone numbers and guest rules, with the date we checked."
+    title = f"Indoor tennis in {name}: {plural(n, "club")} and who can book"
+    desc = f"{plural(n, 'indoor tennis club')} in {name}" + (f", {ny} where anyone can book a court without joining" if ny else "") + ". Prices, hours, phone numbers and guest rules, with the date we checked."
     items = []
     for i, r in enumerate(sorted(clubs, key=lambda r: [g[0] for g in GROUPS].index(facts(r)["publicPlay"]))):
         f = facts(r); a = parts(r["address"]); z = re.search(r"\d{5}", a[-1])
@@ -263,6 +285,7 @@ def state_page(st):
         ph = phone(f.get("phone"))
         if ph and ph[1]: t["telephone"] = ph[1].split(";")[0]
         if f.get("website"): t["url"] = f["website"]
+        if f["publicPlay"] != "members_only" and HEAD.match(r["facts"].get("nonMemberRate") or ""): t["priceRange"] = price_words(r["facts"]["nonMemberRate"])
         items.append({"@type": "ListItem", "position": i + 1, "item": t})
     ld = {"@context": "https://schema.org", "@graph": [crumbs(("NearTennis", "/"), ("Indoor tennis by state", "/indoor-tennis/"), (name, path_of(st))), {"@type": "ItemList", "name": f"Indoor tennis clubs in {name}", "numberOfItems": n, "itemListElement": items}]}
     out = head(title, desc, path_of(st), ld)
@@ -272,7 +295,7 @@ def state_page(st):
 <nav class="jump" aria-label="On this page">{jump}</nav><p class="when">Checked {esc(span)}. Each list runs A to Z by town.</p></div>
 {state_map(st, clubs)}</div></div></header>
 <main class="wrap">
-'''
+{town_index(clubs)}'''
     first = True
     for k, a, h, blurb in GROUPS:
         if not by[k]: continue
@@ -281,7 +304,7 @@ def state_page(st):
             out += f'<aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which of these is closest to you</b>The free NearTennis app sorts indoor clubs by drive time. No account needed.</p>{BADGE}</aside>\n'
             first = False
     od = sorted(outdoor_open[st], key=lambda r: town_of(r["address"]).lower())
-    if od: out += f'<section id="outdoor"><h2><span>Outdoor clubs that take <span class="nb">non-members</span></span></h2><p class="blurb">For when it warms up.</p><ul class="outdoor">{"".join(outdoor_row(r) for r in od)}</ul></section>\n'
+    if od: out += f'<section id="outdoor"><h2><span>Outdoor clubs that take <span class="nb">non-members</span></span></h2><p class="blurb">{"For when it warms up." if n > 2 else "You can play at these without joining."}</p><ul class="outdoor">{"".join(outdoor_row(r) for r in od)}</ul></section>\n'
     nb = neighbors(st)
     if nb: out += '<section class="near"><h2>Nearby states</h2><p>' + "".join(f'<a href="{path_of(s)}">{esc(NAMES[s])} <span>{len(indoor[s])}</span></a>' for s in nb) + "</p></section>\n"
     return out + "</main>\n" + FOOT
@@ -299,6 +322,22 @@ def hub():
 <aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which club is closest to you</b>The free NearTennis app sorts indoor clubs by drive time. No account needed.</p>{BADGE}</aside></main>
 ''' + FOOT
 
+def not_found():
+    return head("Page not found | NearTennis", "This page isn't here. Look up a club on the map or pick a state.", "/404.html", {"@context": "https://schema.org", "@type": "WebPage", "name": "Page not found"}).replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"') + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{WORDMARK}</a><a class="up" href="/indoor-tennis/">All states</a></nav>
+<h1>That page isn't here</h1><p class="lead">Look up a club on <a href="/" style="color:inherit">the map</a>, or <a href="/indoor-tennis/" style="color:inherit">pick a state</a> to see every indoor club in it.</p></div></header>
+<main class="wrap"></main>
+''' + FOOT
+
+def home_numbers():
+    """The homepage counts in the browser. The same numbers go in the page itself for anything that reads it without running scripts."""
+    recs = data["records"]; states = {state_of(r["address"]) for r in recs} - {None}
+    ty = sum(1 for r in recs if r["facts"]["indoor"] is True and r["facts"]["publicPlay"] == "yes")
+    p = ROOT / "index.html"; s = p.read_text()
+    for i, v in (("n-net", f"{ty:,}"), ("n-states", str(len(states - {"DC"})))):
+        s, k = re.subn(rf'(<b id="{i}">)[^<]*(</b>)', rf"\g<1>{v}\g<2>", s); assert k == 1, i
+    s, k = re.subn(r'(<span id="n-states-label">)[^<]*(</span>)', r"\g<1>states" + (" + DC" if "DC" in states else "") + r"\g<2>", s); assert k == 1
+    p.write_text(s)
+
 def main():
     out = ROOT / "indoor-tennis"
     old = {p.parent.name for p in out.glob("*/index.html")} if out.exists() else set()
@@ -310,6 +349,8 @@ def main():
     urls = ["/", "/indoor-tennis/"] + [path_of(s) for s in PAGES] + ["/support.html"]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{day}</lastmod>" if "indoor-tennis" in u or u == "/" else "") + "</url>\n" for u in urls) + "</urlset>\n")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    home_numbers()
+    (ROOT / "404.html").write_text(not_found())
     small = {NAMES[s]: len(v) for s, v in indoor.items() if s not in PAGES}
     print(f"{len(PAGES)} state pages, {sum(len(indoor[s]) for s in PAGES)} indoor clubs. Too few for a page: {small}")
 main()

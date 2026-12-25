@@ -53,7 +53,7 @@ h2 .mk{ width:19px; height:19px; } .nb{ white-space:nowrap; }
 .top{ grid-column:1; display:flex; flex-direction:column; gap:10px; }
 h3{ font-size:19px; font-weight:700; line-height:1.25; letter-spacing:-.01em; }
 .where{ margin-top:3px; font-weight:600; font-size:15px; } .where .st{ display:block; font-weight:400; color:var(--ink-2); }
-.price{ font-weight:700; font-size:22px; letter-spacing:-.01em; color:var(--yes); font-variant-numeric:tabular-nums; } .price span{ font-size:15px; font-weight:600; margin-left:5px; letter-spacing:0; }
+.price{ font-weight:700; font-size:22px; letter-spacing:-.01em; color:var(--yes); font-variant-numeric:tabular-nums; } .price span{ font-size:15px; font-weight:600; margin-left:5px; letter-spacing:0; } .price .plus{ display:block; margin:0; color:var(--ink-2); }
 .club dl{ margin-top:10px; font-size:15px; display:grid; gap:4px; }
 .club dl div{ display:grid; grid-template-columns:64px 1fr; gap:10px; } dt{ color:var(--ink-2); } dd{ text-wrap:pretty; }
 .links{ display:flex; flex-wrap:wrap; align-items:center; column-gap:16px; margin-top:6px; font-size:15px; font-weight:600; }
@@ -64,6 +64,11 @@ h3{ font-size:19px; font-weight:700; line-height:1.25; letter-spacing:-.01em; }
 .club details{ margin-top:4px; font-size:15px; } .club summary{ display:flex; align-items:center; gap:7px; min-height:44px; color:var(--ink-2); cursor:pointer; list-style:none; width:fit-content; } .club summary::-webkit-details-marker{ display:none; }
 .club summary::before{ content:""; width:7px; height:7px; border:solid var(--ink-2); border-width:0 2px 2px 0; transform:rotate(-45deg); transition:transform .15s; margin:0 3px 0 1px; } .club details[open] summary::before{ transform:rotate(45deg) translate(-2px,-2px); } .club summary:hover{ color:var(--ink); }
 .club summary:focus-visible{ outline:3px solid #22c55e; outline-offset:2px; border-radius:4px; } .club details dl{ margin:0 0 8px; } .club details + .links{ margin-top:0; }
+
+/* Every club by town, one list */
+.towns{ margin-top:28px; border:1px solid var(--line); border-radius:14px; } .towns summary{ display:flex; align-items:center; gap:9px; min-height:52px; padding:0 18px; font-weight:700; font-size:17px; cursor:pointer; list-style:none; } .towns summary::-webkit-details-marker{ display:none; }
+.towns summary::before{ content:""; width:8px; height:8px; border:solid var(--ink); border-width:0 2px 2px 0; transform:rotate(-45deg); } .towns[open] summary::before{ transform:rotate(45deg) translate(-2px,-2px); } .towns summary:focus-visible{ outline:3px solid #22c55e; outline-offset:2px; border-radius:14px; }
+.towns ul{ columns:3; column-gap:30px; padding:4px 18px 16px; list-style:none; } .towns li{ break-inside:avoid; } .towns a{ display:flex; align-items:flex-start; gap:9px; padding:9px 0; min-height:44px; font-size:15px; line-height:1.35; text-decoration:none; color:var(--ink-2); } .towns b{ color:var(--ink); display:block; } .towns .mk{ flex:0 0 auto; margin-top:2px; } .towns a:hover b{ text-decoration:underline; }
 
 /* App */
 .app{ display:flex; align-items:center; gap:18px; margin-top:40px; padding:20px 24px; background:#eaf1d0; border-radius:16px; }
@@ -84,7 +89,7 @@ footer{ margin-top:64px; border-top:1px solid var(--line); padding:26px 0 40px; 
   .top{ flex-direction:row; justify-content:space-between; gap:14px; } .price{ text-align:right; white-space:nowrap; font-size:19px; } .price span{ display:block; margin:0; font-size:14px; line-height:1.2; }
   .note{ margin-top:9px; } .links .src{ margin-left:0; }
   .app{ flex-wrap:wrap; gap:14px; padding:18px; } .app p{ flex:1 1 200px; } .badge{ margin-left:0; }
-  .outdoor{ columns:1; } .states{ columns:1; margin-top:20px; } h2{ font-size:23px; } main section{ padding-top:42px; }
+  .outdoor,.towns ul{ columns:1; } .states{ columns:1; margin-top:20px; } h2{ font-size:23px; } main section{ padding-top:42px; }
 }
 @media (min-width:821px) and (max-width:1000px){ .states{ columns:2; } }
 @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } .club summary::before{ transition:none; } }
