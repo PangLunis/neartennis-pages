@@ -9,7 +9,6 @@ def add(p,k,v):
     assert len(m)==1,(p,m)
     r=next(x for x in R if x['id']==m[0]); assert k=='hide' or r['facts'].get(k),(p,k,'field is empty in the club file')
     F.setdefault(m[0],{})[k]=v
-P('denver-racquets-club','$12 guest day fee ($6 juniors), plus court time at $24-$28 an hour')
 N('parker-racquet-club','Drills and clinics are open to non-members, about $34 for a 90-minute drill. The site doesn\'t say whether non-members can rent a court.')
 P('parker-racquet-club','From $34 for a 90-minute drill')
 N('glastonbury-tennis','Guests pay $10 ($6 junior) on top of the hourly court rate of $42-$62 a court. The site doesn\'t say how many visits you get, or whether a member has to come along.')
