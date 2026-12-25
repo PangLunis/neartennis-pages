@@ -91,6 +91,8 @@ body.ready .wm .ball{ animation-play-state:running; }
 .res.none{ cursor:default; color:var(--ink-2); font-size:13.5px; }
 .res.none:hover{ background:#fff; }
 .res.none a{ color:var(--navy); }
+/* On a phone the search box is narrow, so its list uses the whole width or the club names are cut off */
+@media (max-width:640px){ .results{ left:auto; width:calc(100vw - 24px); } }
 
 /* ---------- Filter chips ---------- */
 .chips{

@@ -272,7 +272,7 @@ def state_page(st):
     s2 = ""
     if len(prices) >= 4:
         lo, hi = min(p[0] for p in prices), max(p[1] for p in prices)
-        s2 = f'Where a club posts one plain hourly court price, it runs from ${lo:g} to ${hi:g}. Some add a guest fee.'
+        s2 = f'Where the court price is all a non-member pays, it runs from ${lo:g} to ${hi:g} an hour. Clubs that add a guest fee show it with their price below.'
     dates = sorted(facts(r)["checked"] for r in clubs)
     span = nice_date(dates[0]) + (" to " + nice_date(dates[-1]) if dates[0] != dates[-1] else "") + f", {dates[-1][:4]}"
     title = f"Indoor tennis in {name}: {plural(n, "club")} and who can book"
