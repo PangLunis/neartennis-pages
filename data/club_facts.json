@@ -1,5 +1,5 @@
 {
- "version": 2026122503,
+ "version": 2026122504,
  "generated": "2026-12-25T02:50:00",
  "records": [
   {
@@ -12876,8 +12876,8 @@
     "phone": "+1 (207) 213-6286",
     "website": "http://www.kvtatennis.org",
     "bookingURL": null,
-    "sourceURL": "https://www.kvtatennis.org/online-reservations",
-    "checked": "2026-12-05",
+    "sourceURL": "https://www.kvtatennis.org/rates",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -29237,8 +29237,8 @@
     "phone": "+1 (215) 898-4741",
     "website": "https://pennracquetsports.com",
     "bookingURL": null,
-    "sourceURL": "https://pennracquetsports.com/sports/2019/9/9/tennis%20membership.aspx",
-    "checked": "2026-12-16",
+    "sourceURL": "https://pennracquetsports.com/sports/2019/9/9/tennis%20court%20res.aspx",
+    "checked": "2026-12-25",
     "dues": [
      {
       "plan": "Public",

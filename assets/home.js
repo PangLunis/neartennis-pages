@@ -11,7 +11,7 @@
   // Indoor season label, November through March
   var mo = new Date().getMonth();
   if(mo >= 10 || mo <= 2){ $("season").hidden = false; }
-  if(isPhone){ $("q").placeholder = "Search clubs, towns"; }
+  if(isPhone){ $("q").placeholder = "Town, ZIP or club"; }
   // Phones use the "more map" layout: <body class="compact">, styled only inside the max-width:600px media query.
 
   // ---- Opener: every indoor club lights up as a yellow dot over the dimmed map, the live count counts up,
@@ -115,14 +115,24 @@
   }
 
   // ---- Data ----
+  // Left off the state pages too (copy_fixes.json, "hide"): nothing public confirms its indoor courts.
+  var HIDE = {"orange-lawn-tennis-club-south-orange":1};
+  var STATES = {AL:"Alabama", AK:"Alaska", AZ:"Arizona", AR:"Arkansas", CA:"California", CO:"Colorado", CT:"Connecticut", DE:"Delaware", DC:"Washington DC", FL:"Florida", GA:"Georgia", HI:"Hawaii", ID:"Idaho", IL:"Illinois", IN:"Indiana", IA:"Iowa", KS:"Kansas", KY:"Kentucky", LA:"Louisiana", ME:"Maine", MD:"Maryland", MA:"Massachusetts", MI:"Michigan", MN:"Minnesota", MS:"Mississippi", MO:"Missouri", MT:"Montana", NE:"Nebraska", NV:"Nevada", NH:"New Hampshire", NJ:"New Jersey", NM:"New Mexico", NY:"New York", NC:"North Carolina", ND:"North Dakota", OH:"Ohio", OK:"Oklahoma", OR:"Oregon", PA:"Pennsylvania", RI:"Rhode Island", SC:"South Carolina", SD:"South Dakota", TN:"Tennessee", TX:"Texas", UT:"Utah", VT:"Vermont", VA:"Virginia", WA:"Washington", WV:"West Virginia", WI:"Wisconsin", WY:"Wyoming"};
+  function statePage(s){ return "/indoor-tennis/" + STATES[s].toLowerCase().replace(/[^a-z0-9]+/g, "-") + "/"; }
+  function phoneOf(p){
+    var m = String(p || "").trim().match(/^\D*1?\D*(\d{3})\D*(\d{3})\D*(\d{4})$/);
+    return m ? {t:"(" + m[1] + ") " + m[2] + "-" + m[3], u:"tel:+1" + m[1] + m[2] + m[3]} : null;
+  }
+  function webOf(u){ return /^https?:\/\//i.test(u || "") ? u : null; }
   var records = [], filter = "indoor";
   var dataReady = fetch("data/club_facts.json", {cache:"no-cache"}).then(function(res){
     if(!res.ok) throw new Error("http " + res.status);
     return res.json();
   }).then(function(data){
-    records = ((data && data.records) || []).filter(function(r){ return typeof r.lat === "number" && typeof r.lon === "number"; });
+    records = ((data && data.records) || []).filter(function(r){ return typeof r.lat === "number" && typeof r.lon === "number" && !HIDE[r.id]; });
     var open = records.filter(isYes).length, states = {};
-    records.forEach(function(r){ var s = stateOf(r.address); if(s) states[s] = 1; });
+    // the states those clubs are in, not every state on the map
+    records.filter(isYes).forEach(function(r){ var s = stateOf(r.address); if(s) states[s] = 1; });
     var hasDC = !!states.DC; delete states.DC;
     var n = Object.keys(states).length;
     if(open > 0 && n > 0){
@@ -212,6 +222,11 @@
       h += /^free\.?$/i.test(f.nonMemberRate.trim()) ? '<div class="pop-rate"><b>Free</b> to play</div>'
          : '<div class="pop-rate' + (f.nonMemberRate.length > 70 ? " long" : "") + '">' + (isIndoor(r) ? "Non-member rate" : "Price") + ' <b>' + esc(fmtRate(f.nonMemberRate)) + '</b></div>';
     }
+    var ph = phoneOf(f.phone), web = webOf(f.website), s = stateOf(r.address), links = "";
+    if(ph) links += '<a href="' + ph.u + '">' + esc(ph.t) + '</a>';
+    if(web) links += '<a href="' + esc(web) + '" rel="noopener">Website</a>';
+    if(isIndoor(r) && STATES[s]) links += '<a href="' + statePage(s) + '#' + esc(r.id) + '">Hours and guest rules</a>';
+    if(links) h += '<div class="pop-links">' + links + '</div>';
     h += '<a class="pop-get" href="' + APPURL + '" rel="noopener"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get directions in the app</a>';
     return h;
   }
@@ -292,21 +307,48 @@
     if(isPhone){ var at = document.querySelector(".maplibregl-ctrl-attrib.maplibregl-compact-show"); if(at) at.classList.remove("maplibregl-compact-show"); }
   }).catch(function(){ if(records.length) render(); endIntro(); });
 
-  // ---- Search: clubs by name or alias, then towns ----
-  var hits = [], sel = -1;
+  // ---- Search: a state, a ZIP code, clubs by name or alias, then towns ----
+  // A hit is a club, or {state} for a state's page, or {more} for "keep typing".
+  var hits = [], sel = -1, SHOWN = 6;
+  // "St. Louis", "St Louis" and "Saint Louis" are one town. Only before a space, so "st" still finds Stamford.
+  function plain(t){
+    return t.toLowerCase().replace(/['\u2019.]/g, "").replace(/\bst(?=\s)/g, "saint").replace(/\bft(?=\s)/g, "fort").replace(/\bmt(?=\s)/g, "mount").replace(/[\s\-]+/g, " ");
+  }
+  function indoorIn(s){ return records.filter(function(r){ return isIndoor(r) && stateOf(r.address) === s; }).length; }
+  function stateHits(t){
+    var c = t.toUpperCase().trim(), name = t.trim().replace(/[\s,]+/g, " ");
+    return Object.keys(STATES).filter(function(s){
+      return s === c || (name.length > 3 && STATES[s].toLowerCase().indexOf(name) === 0);
+    }).filter(indoorIn).slice(0, 2).map(function(s){ return {state:s}; });
+  }
   function searchHits(term){
-    term = term.trim().toLowerCase(); if(term.length < 2) return [];
-    var a = [], b = [];
-    for(var i = 0; i < records.length; i++){
-      var r = records[i], name = (r.name + " " + (r.aliases || []).join(" ")).toLowerCase();
-      if(name.indexOf(term) !== -1) a.push(r);
-      else if(placeOf(r).toLowerCase().indexOf(term) !== -1) b.push(r);
-    }
+    var t = plain(term).replace(/^\s+/, ""); if(t.trim().length < 2) return [];
+    var a = [], b = [], zip = /^\d{3,5}\s*$/.test(t) ? t.trim() : null;
     var sortIndoorFirst = function(x, y){ return (isIndoor(y) - isIndoor(x)); };
-    return a.sort(sortIndoorFirst).concat(b.sort(sortIndoorFirst)).slice(0, 6);
+    records.forEach(function(r){
+      if(zip){
+        var z = (String(r.address || "").match(/\b(\d{5})(?:-\d{4})?\s*$/) || [])[1];
+        if(z && z.indexOf(zip) === 0) a.push(r);
+        else if(z && z.slice(0, 3) === zip.slice(0, 3)) b.push(r);
+        return;
+      }
+      if(plain(r.name + " " + (r.aliases || []).join(" ")).indexOf(t.trim()) !== -1) a.push(r);
+      else if(plain(placeOf(r)).indexOf(t.trim()) !== -1) b.push(r);
+    });
+    var st = zip ? [] : stateHits(t), clubs = a.sort(sortIndoorFirst).concat(b.sort(sortIndoorFirst));
+    // "OH": that state's clubs first, then names with those letters in them
+    if(st.length && st[0].state === t.trim().toUpperCase()){
+      var there = function(r){ return stateOf(r.address) === st[0].state; };
+      clubs = clubs.filter(there).concat(clubs.filter(function(r){ return !there(r); }));
+    }
+    var out = st.concat(clubs.slice(0, SHOWN - st.length)), left = clubs.length - (SHOWN - st.length);
+    if(left > 0) out.push({more:left});
+    return out;
   }
   function dotColor(r){ return isIndoor(r) ? acc(r).color : "rgba(100,116,139,.55)"; }
   function jumpTo(r){
+    if(r.more) return;
+    if(r.state){ window.location.href = statePage(r.state); return; }
     $("results").classList.remove("on"); $("q").value = r.name; $("q").blur();
     if(!map) return;
     map.flyTo({center:[r.lon, r.lat], zoom:13, offset:[0, isPhone ? 90 : 60], duration:reduceMotion ? 0 : 1200, essential:true});
@@ -316,10 +358,12 @@
     var box = $("results");
     if($("q").value.trim().length < 2){ box.classList.remove("on"); box.innerHTML = ""; return; }
     if(!hits.length){
-      box.innerHTML = '<div class="res none">' + (records.length ? "No clubs match yet. Try a town name." : "Clubs are still loading.") + '</div>';
+      box.innerHTML = '<div class="res none">' + (records.length ? 'No clubs match. Try a town, a ZIP code, or <a href="/indoor-tennis/">pick a state</a>.' : "Clubs are still loading.") + '</div>';
       box.classList.add("on"); return;
     }
     box.innerHTML = hits.map(function(r, i){
+      if(r.more) return '<div class="res none">' + r.more + ' more. Keep typing to narrow it down.</div>';
+      if(r.state) return '<div class="res' + (i === sel ? ' sel' : '') + '" role="option" data-i="' + i + '"><span class="rn">Indoor tennis in ' + esc(STATES[r.state]) + '</span><span class="rt">' + indoorIn(r.state) + (indoorIn(r.state) === 1 ? ' club' : ' clubs') + '</span></div>';
       return '<div class="res' + (i === sel ? ' sel' : '') + '" role="option" data-i="' + i + '"><span class="rdot" style="background:' + dotColor(r) + '"></span>'
         + '<span class="rn">' + esc(r.name) + '</span><span class="rt">' + esc(placeOf(r)) + '</span></div>';
     }).join("");
@@ -331,7 +375,7 @@
   var qEl = $("q");
   qEl.addEventListener("input", function(){ hits = searchHits(qEl.value); sel = -1; renderResults(); });
   qEl.addEventListener("keydown", function(e){
-    if(e.key === "ArrowDown" && hits.length){ sel = Math.min(sel + 1, hits.length - 1); renderResults(); e.preventDefault(); }
+    if(e.key === "ArrowDown" && hits.length){ sel = Math.min(sel + 1, hits.length - 1 - (hits[hits.length - 1].more ? 1 : 0)); renderResults(); e.preventDefault(); }
     else if(e.key === "ArrowUp" && hits.length){ sel = Math.max(sel - 1, 0); renderResults(); e.preventDefault(); }
     else if(e.key === "Enter" && hits.length){ jumpTo(hits[sel >= 0 ? sel : 0]); }
     else if(e.key === "Escape"){ $("results").classList.remove("on"); }

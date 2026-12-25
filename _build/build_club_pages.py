@@ -268,7 +268,7 @@ def state_page(st):
     elif n == 2 and nl == 2: s1 = f"We checked 2 indoor tennis clubs in {name}. Both take non-members as guests or in classes."
     elif n == 2 and ny == 2: s1 = f"We checked 2 indoor tennis clubs in {name}. Anyone can book a court at both."
     no = len(outdoor_open[st])
-    if n < 3 and no: s1 += f" {plural(no, 'outdoor club takes', 'outdoor clubs take')} non-members too, listed below."
+    if n < 3 and no: s1 += f" {plural(no, 'outdoor club takes', 'outdoor clubs take')} non-members{' too' if ny or nl else ''}, listed below."
     s2 = ""
     if len(prices) >= 4:
         lo, hi = min(p[0] for p in prices), max(p[1] for p in prices)
@@ -309,13 +309,17 @@ def state_page(st):
     if nb: out += '<section class="near"><h2>Nearby states</h2><p>' + "".join(f'<a href="{path_of(s)}">{esc(NAMES[s])} <span>{len(indoor[s])}</span></a>' for s in nb) + "</p></section>\n"
     return out + "</main>\n" + FOOT
 
+def rents(s):
+    k = sum(1 for r in indoor[s] if facts(r)["publicPlay"] == "yes")
+    return f"{k or 'none'} rent{'s' if k == 1 else ''} to anyone"
+
 def hub():
     total = sum(len(indoor[s]) for s in PAGES); ty = sum(1 for s in PAGES for r in indoor[s] if facts(r)["publicPlay"] == "yes")
     title = "Indoor tennis clubs by state: where non-members can play"
     desc = f"{total} indoor tennis clubs in {len(PAGES)} states and DC, with which ones let anyone book a court, prices, hours and phone numbers." if "DC" in PAGES else f"{total} indoor tennis clubs in {len(PAGES)} states, with which ones let anyone book a court, prices, hours and phone numbers."
     if "DC" in PAGES: desc = desc.replace(f"in {len(PAGES)} states", f"in {len(PAGES)-1} states")
     ld = {"@context": "https://schema.org", "@graph": [crumbs(("NearTennis", "/"), ("Indoor tennis by state", "/indoor-tennis/"))]}
-    rows = "".join(f'<li><a href="{path_of(s)}"><b>{esc(NAMES[s])}</b><span>{plural(len(indoor[s]), "club")}</span><span>{sum(1 for r in indoor[s] if facts(r)["publicPlay"] == "yes") or "none"} rent to anyone</span></a></li>' for s in PAGES)
+    rows = "".join(f'<li><a href="{path_of(s)}"><b>{esc(NAMES[s])}</b><span>{plural(len(indoor[s]), "club")}</span><span>{rents(s)}</span></a></li>' for s in PAGES)
     return head(title, desc, "/indoor-tennis/", ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{WORDMARK}</a><a class="up" href="/">Club map</a></nav>
 <h1>Indoor tennis by state</h1><p class="lead">{total} indoor clubs, and at {ty} of them anyone can book a court without joining. Pick a state for prices, hours and guest rules.</p></div></header>
 <main class="wrap"><ul class="states">{rows}</ul>
@@ -330,8 +334,8 @@ def not_found():
 
 def home_numbers():
     """The homepage counts in the browser. The same numbers go in the page itself for anything that reads it without running scripts."""
-    recs = data["records"]; states = {state_of(r["address"]) for r in recs} - {None}
-    ty = sum(1 for r in recs if r["facts"]["indoor"] is True and r["facts"]["publicPlay"] == "yes")
+    yes = [r for r in data["records"] if r["facts"]["indoor"] is True and r["facts"]["publicPlay"] == "yes" and not facts(r).get("hide")]
+    states = {state_of(r["address"]) for r in yes} - {None}; ty = len(yes)
     p = ROOT / "index.html"; s = p.read_text()
     for i, v in (("n-net", f"{ty:,}"), ("n-states", str(len(states - {"DC"})))):
         s, k = re.subn(rf'(<b id="{i}">)[^<]*(</b>)', rf"\g<1>{v}\g<2>", s); assert k == 1, i
