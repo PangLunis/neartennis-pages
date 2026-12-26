@@ -72,13 +72,13 @@ def court_row(r):
     for k in ("winter", "note"):
         if r.get(k): bits.append(r[k].rstrip("."))
     links = f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={r["lat"]},{r["lon"]}" rel="noopener" aria-label="Directions to {esc(r["name"])}">Directions</a>'
-    if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="City page for {esc(r["name"])}">Park page</a>'
+    if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="{"Park Service" if "nps.gov" in r["url"] else "City"} page for {esc(r["name"])}">Park page</a>'
     if r.get("phone"): links += f'<a href="tel:{B.phone(r["phone"])[1]}" aria-label="Call {esc(r["name"])}">{esc(r["phone"])}</a>'
     return (f'<li id="{rid(r)}"><h3>{mark(kind_of(r)) if kind_of(r) != "day" else ""}{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(r["address"])}</p>' if r.get("address") else "")
             + f'<p class="what">{esc(". ".join(b for b in bits if b))}</p><p class="links">{links}</p></li>')
 
 def city_page(c, land):
-    city, st = c["city"], c["state"]; path = f"/tennis-courts/{slug(NAMES[st])}/{slug(city)}/"
+    city, st = c["city"], c["state"]; path = c.get("path") or f"/tennis-courts/{slug(NAMES[st])}/{slug(city)}/"
     lit = [r for r in c["parks"] if r["lit"]]; day = [r for r in c["parks"] if not r["lit"]]; sch = c.get("schools", [])
     parks = len({park(r) for r in c["parks"]}); courts = sum(r["courts"] for r in c["parks"]); nl = len({park(r) for r in lit}); checked = B.nice_date(c["checked"], True)
     say = {k: v.format(courts=courts, parks=parks, date=checked) for k, v in c.get("words", {}).items()}
@@ -126,9 +126,10 @@ def city_page(c, land):
             f = B.facts(r); link = f.get("website") or f.get("sourceURL"); price = f.get("nonMemberRate")
             rows += f'<li><b><a href="{esc(link)}" rel="noopener">{esc(r["name"])}</a></b> <span>{esc(town(r))}</span><p>{esc(B.money_words(f.get("publicPlayNote") or ""))}</p></li>'
         who = say.get("indoor") or f"Clubs in and around {city} where non-members can play, a few only as the guest of a member."
-        out += f'<section id="indoor"><h2>{mark("indoor")}{esc(say.get("indoor_head", "Indoor clubs nearby"))}</h2><p class="blurb">{esc(who)} Prices and hours are on the <a href="/indoor-tennis/{slug(NAMES[st])}/">{esc(NAMES[st])} indoor page</a>.</p><ul class="outdoor">{rows}</ul></section>\n'
+        near = " More are just over the line in " + " and ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in c["indoor_links"]) + "." if c.get("indoor_links") else ""
+        out += f'<section id="indoor"><h2>{mark("indoor")}{esc(say.get("indoor_head", "Indoor clubs nearby"))}</h2><p class="blurb">{esc(who)} Prices and hours are on the <a href="/indoor-tennis/{slug(NAMES[st])}/">{esc(NAMES[st])} indoor page</a>.{near}</p><ul class="outdoor">{rows}</ul></section>\n'
     src = ", ".join(f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' for n, u in c["sources"])
-    foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], f'<p>Court facts come from the city: {src}. {esc(c["source_note"]) + " " if c.get("source_note") else ""}Checked {checked}. The city can close or change a court at any time, so look at its page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", f"affiliated with {esc(c.get("gov", "the City of " + city))} or these clubs")
+    foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], f'<p>Court facts come from {esc(c.get("source_from", "the city"))}: {src}. {esc(c["source_note"]) + " " if c.get("source_note") else ""}Checked {checked}. The city can close or change a court at any time, so look at its page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", f"affiliated with {esc(c.get("gov", "the City of " + city))} or these clubs")
     return path, out + "</main>\n" + foot
 
 def main():
