@@ -1,6 +1,6 @@
 {
- "version": 2026122607,
- "generated": "2026-12-26T12:40:08",
+ "version": 2026122608,
+ "generated": "2026-12-26T14:40:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -57137,7 +57137,7 @@
     "publicPlayNote": "Golden Gate Park courts, open to everyone. $16 an hour a court on weekdays before 3pm, $20 after that and on weekends ($10 and $12 for residents). Reserve up to 7 days ahead.",
     "accessLabel": null,
     "nonMemberRate": "$16–$20/hr",
-    "hours": "8am-10pm",
+    "hours": "7am-10pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -61141,9 +61141,9 @@
    "facts": {
     "factId": "manhattan-country-club-manhattan-beach",
     "name": "Manhattan Country Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
@@ -61240,9 +61240,9 @@
    "facts": {
     "factId": "crow-canyon-country-club-danville",
     "name": "Crow Canyon Country Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
@@ -62843,9 +62843,9 @@
    "facts": {
     "factId": "bay-club-rolling-hills-novato",
     "name": "Bay Club Rolling Hills",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
@@ -63714,6 +63714,1278 @@
     "website": "https://washingtongolfcc.org/",
     "bookingURL": null,
     "sourceURL": "https://washingtongolfcc.org/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-south-san-francisco-daly-city",
+   "name": "Bay Club South San Francisco",
+   "aliases": [],
+   "lat": 37.70818,
+   "lon": -122.42296,
+   "address": "501 Carter Street, Daly City, CA 94014",
+   "facts": {
+    "factId": "bay-club-south-san-francisco-daly-city",
+    "name": "Bay Club South San Francisco",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 7am-10pm, Sat-Sun 7am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (415) 777-9000",
+    "website": "https://www.bayclubs.com/clubs/southsanfrancisco",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-broadway-burlingame",
+   "name": "Bay Club Broadway",
+   "aliases": [
+    "Bay Club Broadway Tennis"
+   ],
+   "lat": 37.592758,
+   "lon": -122.366635,
+   "address": "60 Edwards Court, Burlingame, CA 94010",
+   "facts": {
+    "factId": "bay-club-broadway-burlingame",
+    "name": "Bay Club Broadway",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 7am-10pm, Sat-Sun 7am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (650) 517-5999",
+    "website": "https://www.bayclubs.com/clubs/broadwaytennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-bellevue-bellevue",
+   "name": "Bay Club Bellevue",
+   "aliases": [
+    "PRO Club Bellevue"
+   ],
+   "lat": 47.65126,
+   "lon": -122.14644,
+   "address": "4455 148th Avenue NE, Bellevue, WA 98007",
+   "facts": {
+    "factId": "bay-club-bellevue-bellevue",
+    "name": "Bay Club Bellevue",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-11pm, Sat-Sun 7am-10pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (425) 885-5566",
+    "website": "https://www.bayclubs.com/clubs/proclub-bellevue",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-harbor-square-edmonds",
+   "name": "Bay Club Harbor Square",
+   "aliases": [
+    "Harbor Square Athletic Club"
+   ],
+   "lat": 47.80753,
+   "lon": -122.3844,
+   "address": "160 W Dayton Street, Edmonds, WA 98020",
+   "facts": {
+    "factId": "bay-club-harbor-square-edmonds",
+    "name": "Bay Club Harbor Square",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10pm, Sat-Sun 7am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (425) 778-3546",
+    "website": "https://www.bayclubs.com/clubs/harborsquare",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-carmel-valley-san-diego",
+   "name": "Bay Club Carmel Valley",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 32.94386,
+   "lon": -117.220997,
+   "address": "12000 Carmel Country Road, San Diego, CA 92130",
+   "facts": {
+    "factId": "bay-club-carmel-valley-san-diego",
+    "name": "Bay Club Carmel Valley",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (858) 509-9933",
+    "website": "https://www.bayclubs.com/clubs/carmelvalley",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-courtside-los-gatos",
+   "name": "Bay Club Courtside",
+   "aliases": [],
+   "lat": 37.255731,
+   "lon": -121.968018,
+   "address": "14675 S Winchester Boulevard, Los Gatos, CA 95032",
+   "facts": {
+    "factId": "bay-club-courtside-los-gatos",
+    "name": "Bay Club Courtside",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (408) 395-7111",
+    "website": "https://www.bayclubs.com/clubs/courtside",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "fairbanks-ranch-country-club-rancho-santa-fe",
+   "name": "Fairbanks Ranch Country Club",
+   "aliases": [],
+   "lat": 32.97574,
+   "lon": -117.214196,
+   "address": "15150 San Dieguito Road, Rancho Santa Fe, CA 92067",
+   "facts": {
+    "factId": "fairbanks-ranch-country-club-rancho-santa-fe",
+    "name": "Fairbanks Ranch Country Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (858) 259-8811",
+    "website": "https://www.bayclubs.com/clubs/fairbanksranch",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "griffin-club-los-angeles",
+   "name": "Griffin Club",
+   "aliases": [],
+   "lat": 34.033567,
+   "lon": -118.40972,
+   "address": "3084 Motor Avenue, Los Angeles, CA 90064",
+   "facts": {
+    "factId": "griffin-club-los-angeles",
+    "name": "Griffin Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (310) 836-4400",
+    "website": "https://www.bayclubs.com/clubs/griffinclub",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-redwood-shores-redwood-city",
+   "name": "Bay Club Redwood Shores",
+   "aliases": [],
+   "lat": 37.518991,
+   "lon": -122.250948,
+   "address": "200 Redwood Shores Parkway, Redwood City, CA 94065",
+   "facts": {
+    "factId": "bay-club-redwood-shores-redwood-city",
+    "name": "Bay Club Redwood Shores",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (650) 593-4900",
+    "website": "https://www.bayclubs.com/clubs/redwoodshores",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-santa-clara-santa-clara",
+   "name": "Bay Club Santa Clara",
+   "aliases": [],
+   "lat": 37.375425,
+   "lon": -121.985807,
+   "address": "3250 Central Expressway, Santa Clara, CA 95051",
+   "facts": {
+    "factId": "bay-club-santa-clara-santa-clara",
+    "name": "Bay Club Santa Clara",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (408) 738-2582",
+    "website": "https://www.bayclubs.com/clubs/santaclara",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-at-the-gateway-san-francisco",
+   "name": "Bay Club at the Gateway",
+   "aliases": [
+    "Bay Club Gateway"
+   ],
+   "lat": 37.797159,
+   "lon": -122.396722,
+   "address": "370 Drumm Street, San Francisco, CA 94111",
+   "facts": {
+    "factId": "bay-club-at-the-gateway-san-francisco",
+    "name": "Bay Club at the Gateway",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Others can come as a member's guest for a $50 fee, up to 2 visits a month.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (415) 616-8800",
+    "website": "https://www.bayclubs.com/clubs/thegateway",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/frequently-asked-questions",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bennington-tennis-center-bennington",
+   "name": "Bennington Tennis Center",
+   "aliases": [],
+   "lat": 42.896487,
+   "lon": -73.202987,
+   "address": "200 Lovers Lane, Bennington, VT 05201",
+   "facts": {
+    "factId": "bennington-tennis-center-bennington",
+    "name": "Bennington Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Open to the public. Anyone can rent a court by the hour or join a clinic. $67.50 an hour at busy times, $57.50 off-peak.",
+    "accessLabel": null,
+    "nonMemberRate": "$57.50–$67.50/hr",
+    "hours": "Mon 8-7, Tue 8-5:30, Wed-Fri 8-7, Sat 8:30-5, Sun 8:30-3",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "+1 (802) 447-7557",
+    "website": "https://benningtontennisclub.org/",
+    "bookingURL": null,
+    "sourceURL": "https://benningtontennisclub.org/services/",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$450",
+      "period": "year"
+     },
+     {
+      "plan": "Couple",
+      "price": "$550",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$650",
+      "period": "year"
+     },
+     {
+      "plan": "Junior (18 and under)",
+      "price": "$150",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://benningtontennisclub.org/services/"
+   }
+  },
+  {
+   "id": "the-club-at-great-neck-estates-great-neck",
+   "name": "The Club at Great Neck Estates",
+   "aliases": [],
+   "lat": 40.785148,
+   "lon": -73.749588,
+   "address": "12 Shore Drive, Great Neck, NY 11021",
+   "facts": {
+    "factId": "the-club-at-great-neck-estates-great-neck",
+    "name": "The Club at Great Neck Estates",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Village courts. Indoor time is $44 to $72 an hour. Outdoors you need a resident ID. The site doesn't say if others can book indoors. Call to ask.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Indoors 6am-midnight, outdoors 7am-8:30pm",
+    "seasonal": "Indoors September 21, 2026 to April 4, 2027",
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (516) 233-2790",
+    "website": "https://www.theclubgne.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.theclubgne.com/indoor-court-pricing/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "matchpoint-tennis-goshen",
+   "name": "MatchPoint Tennis",
+   "aliases": [],
+   "lat": 41.376819,
+   "lon": -74.294798,
+   "address": "Goshen, NY",
+   "facts": {
+    "factId": "matchpoint-tennis-goshen",
+    "name": "MatchPoint Tennis",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Four indoor and three outdoor courts. Members get court time and pay less for lessons. The site doesn't say if others can rent a court. Call to ask.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 7:30am-9:30pm, Sat-Sun 7:30am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (845) 294-0017",
+    "website": "https://www.matchpointsports.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.matchpointsports.com/adult-tennis",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Adult, paid yearly",
+      "price": "$1,015",
+      "period": "year"
+     },
+     {
+      "plan": "Adult, paid monthly (12 months)",
+      "price": "$94",
+      "period": "month"
+     },
+     {
+      "plan": "Family (two adults and juniors)",
+      "price": "$188",
+      "period": "month"
+     },
+     {
+      "plan": "Junior (12 months)",
+      "price": "$70",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.matchpointsports.com/membership"
+   }
+  },
+  {
+   "id": "farmington-valley-racquet-club-simsbury",
+   "name": "Farmington Valley Racquet Club",
+   "aliases": [],
+   "lat": 41.840058,
+   "lon": -72.816218,
+   "address": "241 Hopmeadow Street, Simsbury, CT 06070",
+   "facts": {
+    "factId": "farmington-valley-racquet-club-simsbury",
+    "name": "Farmington Valley Racquet Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Clinics and drop-in doubles ($35) are open to sign up, beginners too. The site doesn't mention court rental. Call to ask.",
+    "accessLabel": "Lessons and programs",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (860) 658-5800",
+    "website": "https://fvrctennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://fvrctennis.com/winter-2027-adult-clinics",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "village-glen-tennis-pickleball-williamsville",
+   "name": "Village Glen Tennis & Pickleball",
+   "aliases": [],
+   "lat": 42.967734,
+   "lon": -78.745631,
+   "address": "162 Mill Street, Williamsville, NY 14221",
+   "facts": {
+    "factId": "village-glen-tennis-pickleball-williamsville",
+    "name": "Village Glen Tennis & Pickleball",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members call to sign up for court time. A member's guest pays $10 plus the court fee, up to four visits a season.",
+    "accessLabel": "Call for court times",
+    "nonMemberRate": null,
+    "hours": "Indoor season: Mon-Thu 7am-10pm, Fri 7am-9pm, Sat 7am-7pm, Sun 7am-8pm; summer: call",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (716) 633-1635",
+    "website": "https://wnytennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://wnytennis.com/club-rules-policies/",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Tennis, individual (21 and older)",
+      "price": "$459",
+      "period": null
+     },
+     {
+      "plan": "Tennis, family",
+      "price": "$559",
+      "period": null
+     },
+     {
+      "plan": "Tennis, student or junior up to 21",
+      "price": "$195",
+      "period": null
+     },
+     {
+      "plan": "Tennis and pickleball, individual",
+      "price": "$600",
+      "period": null
+     },
+     {
+      "plan": "Tennis and pickleball, family",
+      "price": "$785",
+      "period": null
+     },
+     {
+      "plan": "Tennis and pickleball, student or junior up to 21",
+      "price": "$310",
+      "period": null
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://wnytennis.com/vg-membership/"
+   }
+  },
+  {
+   "id": "evergreen-racquet-club-bloomington",
+   "name": "Evergreen Racquet Club",
+   "aliases": [],
+   "lat": 40.478133,
+   "lon": -88.934053,
+   "address": "3203 E. Washington St., Bloomington, IL 61704",
+   "facts": {
+    "factId": "evergreen-racquet-club-bloomington",
+    "name": "Evergreen Racquet Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Private club. Guests can come up to 3 times a year for $5 a visit plus the court fee, then they need to join. Lessons are open to non-members.",
+    "accessLabel": "Guest fee, 3 visits",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 8am-10pm, Fri 8am-8pm, Sat 8am-4pm, Sun 8am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (309) 662-4361",
+    "website": "https://www.erctennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.erctennis.com/membership",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "carmel-racquet-club-carmel",
+   "name": "Carmel Racquet Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 39.960063,
+   "lon": -86.123208,
+   "address": "225 E. Carmel Drive, Carmel, IN 46032",
+   "facts": {
+    "factId": "carmel-racquet-club-carmel",
+    "name": "Carmel Racquet Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Private club for members and their guests. A guest pays $8 a visit plus a share of the court.",
+    "accessLabel": "Guest fee with a member",
+    "nonMemberRate": null,
+    "hours": "Indoor season: Sun-Thu 6am-10pm, Fri-Sat 6am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (317) 844-1177",
+    "website": "http://carmelracquetclub.com/",
+    "bookingURL": null,
+    "sourceURL": "http://carmelracquetclub.com/index.php/memberships/",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$295",
+      "period": "year"
+     },
+     {
+      "plan": "Junior",
+      "price": "$150",
+      "period": "year"
+     },
+     {
+      "plan": "Couple",
+      "price": "$445",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$495",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "http://carmelracquetclub.com/index.php/memberships/"
+   }
+  },
+  {
+   "id": "birmingham-racquet-club-birmingham",
+   "name": "Birmingham Racquet Club",
+   "aliases": [],
+   "lat": 42.53863,
+   "lon": -83.19334,
+   "address": "2100 E. Lincoln, Birmingham, MI 48009",
+   "facts": {
+    "factId": "birmingham-racquet-club-birmingham",
+    "name": "Birmingham Racquet Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Non-members can play up to 3 times a season for $5 a visit. Court time is $30 to $40 an hour. Call to book.",
+    "accessLabel": "Guest fee, 3 visits per season",
+    "nonMemberRate": null,
+    "hours": "Mon and Wed 7am-11pm; Tue, Thu, Fri, Sun 7am-9:30pm; Sat 7am-6pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (248) 644-5683",
+    "website": "https://www.birminghamracquetclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.birminghamracquetclub.com/club-policies/",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$245",
+      "period": "season to Aug 31, 2027"
+     },
+     {
+      "plan": "Family",
+      "price": "$335",
+      "period": "season to Aug 31, 2027"
+     },
+     {
+      "plan": "Junior",
+      "price": "$125",
+      "period": "season to Aug 31, 2027"
+     },
+     {
+      "plan": "Daytime",
+      "price": "$140",
+      "period": "season to Aug 31, 2027"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.birminghamracquetclub.com/wp-content/uploads/2013/11/BRC-Brochure-2026-2027_20260715.pdf"
+   }
+  },
+  {
+   "id": "arrowhead-tennis-club-medford",
+   "name": "Arrowhead Tennis Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 39.866342,
+   "lon": -74.810823,
+   "address": "6 Nelson Drive, Medford, NJ 08055",
+   "facts": {
+    "factId": "arrowhead-tennis-club-medford",
+    "name": "Arrowhead Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Clinics and junior programs, plus high school match play open to the public. The site doesn't mention court rental. Call to ask.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (609) 654-7848",
+    "website": "http://www.arrowheadtennis.com",
+    "bookingURL": null,
+    "sourceURL": "http://www.arrowheadtennis.com/Home/JuniorPrograms_Index",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "greate-bay-racquet-fitness-somers-point",
+   "name": "Greate Bay Racquet & Fitness",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 39.313469,
+   "lon": -74.619156,
+   "address": "90 Mays Landing Road, Somers Point, NJ 08244",
+   "facts": {
+    "factId": "greate-bay-racquet-fitness-somers-point",
+    "name": "Greate Bay Racquet & Fitness",
+    "publicPlay": "yes",
+    "publicPlayNote": "The tennis courts are open to non-members, by the hour. $45 an hour on weekdays 5am to 9am, $65 at other times.",
+    "accessLabel": null,
+    "nonMemberRate": "$45–$65/hr",
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-9pm, Sat 6am-7pm, Sun 6am-6pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (609) 926-9550",
+    "website": "https://greatebayracquetandfitness.com/",
+    "bookingURL": null,
+    "sourceURL": "https://greatebayracquetandfitness.com/about-us/club-policies/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "mentor-community-recreation-center-mentor",
+   "name": "Mentor Community Recreation Center",
+   "aliases": [
+    "Heisley Racquet & Fitness Club",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 41.708137,
+   "lon": -81.307482,
+   "address": "6000 Heisley Road, Mentor, OH 44060",
+   "facts": {
+    "factId": "mentor-community-recreation-center-mentor",
+    "name": "Mentor Community Recreation Center",
+    "publicPlay": "limited",
+    "publicPlayNote": "City recreation center with three tennis courts. Day passes are $10 for anyone. Call to ask if a day pass covers tennis.",
+    "accessLabel": "Call for court times",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5:30am-10pm, Sat 7am-9pm, Sun 8am-6pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (440) 205-3608",
+    "website": "https://mentorrec.com/",
+    "bookingURL": null,
+    "sourceURL": "https://mentorrec.com/amenities/amenities/",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Adult, resident",
+      "price": "$350",
+      "period": "year"
+     },
+     {
+      "plan": "Adult, non-resident",
+      "price": "$440",
+      "period": "year"
+     },
+     {
+      "plan": "Youth or senior, resident",
+      "price": "$250",
+      "period": "year"
+     },
+     {
+      "plan": "Youth or senior, non-resident",
+      "price": "$315",
+      "period": "year"
+     },
+     {
+      "plan": "Family of 4, resident",
+      "price": "$550",
+      "period": "year"
+     },
+     {
+      "plan": "Family of 4, non-resident",
+      "price": "$690",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://mentorrec.com/membership/"
+   }
+  },
+  {
+   "id": "new-albany-tennis-center-new-albany",
+   "name": "New Albany Tennis Center",
+   "aliases": [],
+   "lat": 40.067165,
+   "lon": -82.842884,
+   "address": "5600 Thompson Rd, New Albany, OH 43230",
+   "facts": {
+    "factId": "new-albany-tennis-center-new-albany",
+    "name": "New Albany Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Anyone can rent an indoor court up to 7 days ahead. $48 an hour for non-members, $44 on weekdays 9am to 4pm.",
+    "accessLabel": null,
+    "nonMemberRate": "$44–$48/hr",
+    "hours": "Mon-Fri 9am-9pm, Sat-Sun 8:30am-8pm",
+    "seasonal": "Indoors October 1 to April 30",
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (614) 855-6230",
+    "website": "https://www.newalbanytenniscenter.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.newalbanytenniscenter.com/court-rentals",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Individual (22 and up)",
+      "price": "$44",
+      "period": "month"
+     },
+     {
+      "plan": "Junior",
+      "price": "$36",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$60",
+      "period": "month"
+     },
+     {
+      "plan": "Senior 55+",
+      "price": "Free",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "wisehaven-tennis-center-york",
+   "name": "Wisehaven Tennis Center",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 39.961871,
+   "lon": -76.650658,
+   "address": "2989 E Prospect Rd, York, PA 17402",
+   "facts": {
+    "factId": "wisehaven-tennis-center-york",
+    "name": "Wisehaven Tennis Center",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Under renovation. Only clinics and prepaid court times run now. The club hopes to open 7 of its 8 courts around January 5. Call before you go.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (717) 757-6373",
+    "website": "https://www.wisehaven.tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.wisehaven.tennis",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "gorilla-house-gym-altoona",
+   "name": "Gorilla House Gym",
+   "aliases": [
+    "Blair Racquet & Fitness Center",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.483358,
+   "lon": -78.396657,
+   "address": "3200 Fairway Drive, Altoona, PA 16602",
+   "facts": {
+    "factId": "gorilla-house-gym-altoona",
+    "name": "Gorilla House Gym",
+    "publicPlay": "yes",
+    "publicPlayNote": "Anyone can rent a court. Non-members pay $5 more a person. The courts are shared with pickleball.",
+    "accessLabel": null,
+    "nonMemberRate": "$28–$34/hr",
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-8pm, Sat-Sun 7am-7pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "+1 (814) 944-9412",
+    "website": "https://gorillahousegym.com/altoona/",
+    "bookingURL": null,
+    "sourceURL": "https://gorillahousegym.com/tennis-and-pickleball/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "lighthouse-oceanfront-resort-pickleball-tennis-c",
+   "name": "Lighthouse Oceanfront Resort Pickleball & Tennis Center",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 46.392245,
+   "lon": -124.057193,
+   "address": "12417 Pacific Way, Long Beach, WA 98631",
+   "facts": {
+    "factId": "lighthouse-oceanfront-resort-pickleball-tennis-c",
+    "name": "Lighthouse Oceanfront Resort Pickleball & Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Open to resort guests and visitors to the peninsula. Book 24 hours ahead at the front desk. The courts are shared with pickleball.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "+1 (360) 642-3622",
+    "website": "https://www.lighthouseresort.net/",
+    "bookingURL": null,
+    "sourceURL": "https://www.lighthouseresort.net/pickleball-resort/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "keystone-tennis-center-keystone",
+   "name": "Keystone Tennis Center",
+   "aliases": [],
+   "lat": 39.607519,
+   "lon": -105.973011,
+   "address": "22007 Tennis Club Road, Keystone, CO 80435",
+   "facts": {
+    "factId": "keystone-tennis-center-keystone",
+    "name": "Keystone Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Two indoor courts to rent by the hour. Book by phone, and call before a winter visit to check the hours.",
+    "accessLabel": null,
+    "nonMemberRate": "$60/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "+1 (970) 496-4220",
+    "website": "https://www.keystoneresort.com/explore-the-resort/activities-and-events/summer-activities/tennis.aspx",
+    "bookingURL": null,
+    "sourceURL": "https://www.keystoneresort.com/explore-the-resort/activities-and-events/summer-activities/tennis.aspx",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bloomington-tennis-turf-bloomington",
+   "name": "Bloomington Tennis & Turf",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.467685,
+   "lon": -88.907929,
+   "address": "4101 Wicker Rd, Bloomington, IL 61704",
+   "facts": {
+    "factId": "bloomington-tennis-turf-bloomington",
+    "name": "Bloomington Tennis & Turf",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Members can reserve courts. The site doesn't say if others can book. Ask before you go.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Daily 8am-10pm; Memorial Day to Labor Day Mon-Fri 8am-9pm, Sat-Sun 8am-6pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": null,
+    "website": "https://blonotennisturf.com/",
+    "bookingURL": null,
+    "sourceURL": "https://blonotennisturf.com/cancellation-policy/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "gates-tennis-center-houghton",
+   "name": "Gates Tennis Center",
+   "aliases": [],
+   "lat": 47.11045,
+   "lon": -88.546361,
+   "address": "1400 Townsend Drive, Houghton, MI 49931",
+   "facts": {
+    "factId": "gates-tennis-center-houghton",
+    "name": "Gates Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Michigan Tech's tennis center, open to members and non-members. Call to reserve a court.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (906) 487-2774",
+    "website": "https://events.mtu.edu/gates_tennis_center",
+    "bookingURL": null,
+    "sourceURL": "https://www.mtu.edu/faculty-handbook/faculty/chapter9/s9-7/973/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "third-coast-tennis-ann-arbor",
+   "name": "Third Coast Tennis",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 42.279497,
+   "lon": -83.80349,
+   "address": "300 Jackson Plaza, Suite 308, Ann Arbor, MI 48103",
+   "facts": {
+    "factId": "third-coast-tennis-ann-arbor",
+    "name": "Third Coast Tennis",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Court time is $22 to $40 an hour. The site doesn't say if you have to join first. Call to ask.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (313) 395-6050",
+    "website": "https://thirdcoasttennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://thirdcoasttennis.com/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "glen-creek-tennis-club-south-park",
+   "name": "Glen Creek Tennis Club",
+   "aliases": [],
+   "lat": 40.303274,
+   "lon": -80.01086,
+   "address": "1919 Stoltz Rd, South Park, PA 15129",
+   "facts": {
+    "factId": "glen-creek-tennis-club-south-park",
+    "name": "Glen Creek Tennis Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Members and non-members can book. Non-members pay a $10 guest fee on top of the court price.",
+    "accessLabel": null,
+    "nonMemberRate": "$32–$36/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (412) 833-3080",
+    "website": "https://www.glencreektennisclub.com",
+    "bookingURL": null,
+    "sourceURL": "https://www.glencreektennisclub.com/pages/index.cfm?siteid=23446",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Family",
+      "price": "$450",
+      "period": "year"
+     },
+     {
+      "plan": "Adult Individual",
+      "price": "$250",
+      "period": "year"
+     },
+     {
+      "plan": "Senior (60+)",
+      "price": "$200",
+      "period": "year"
+     },
+     {
+      "plan": "Junior (under 19)",
+      "price": "$200",
+      "period": "year"
+     },
+     {
+      "plan": "Student (full time)",
+      "price": "$200",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.glencreektennisclub.com/pages/index.cfm?siteid=22325"
+   }
+  },
+  {
+   "id": "northampton-tennis-fitness-club-richboro",
+   "name": "Northampton Tennis & Fitness Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.22483,
+   "lon": -74.992,
+   "address": "405 Newtown Richboro Rd, Richboro, PA 18954",
+   "facts": {
+    "factId": "northampton-tennis-fitness-club-richboro",
+    "name": "Northampton Tennis & Fitness Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Make a free account on the club's booking site to reserve a court, or call the club.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (215) 357-6300",
+    "website": "https://playtennis.usta.com/ntfctennis",
+    "bookingURL": null,
+    "sourceURL": "https://playtennis.usta.com/ntfctennis",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "northeast-racquet-club-fitness-center-philadelph",
+   "name": "Northeast Racquet Club & Fitness Center",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.0873,
+   "lon": -75.0426,
+   "address": "9389 Krewstown Road, Philadelphia, PA 19115",
+   "facts": {
+    "factId": "northeast-racquet-club-fitness-center-philadelph",
+    "name": "Northeast Racquet Club & Fitness Center",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Call the front desk to ask about court time. The site doesn't say if non-members can play.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-9pm, Sat-Sun 7am-4pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (215) 671-9220",
+    "website": "https://northeastracquet.com/",
+    "bookingURL": null,
+    "sourceURL": "https://northeastracquet.com/tennis/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "doug-will-tennis-center-bridgewater",
+   "name": "Doug Will Tennis Center",
+   "aliases": [],
+   "lat": 38.386942,
+   "lon": -78.974089,
+   "address": "301 N Grove Street, Bridgewater, VA 22812",
+   "facts": {
+    "factId": "doug-will-tennis-center-bridgewater",
+    "name": "Doug Will Tennis Center",
+    "publicPlay": "limited",
+    "publicPlayNote": "Free for Bridgewater residents with a B-Rec card. Others can play as a member's guest for $5, and the member has to be there.",
+    "accessLabel": "Town residents and guests",
+    "nonMemberRate": null,
+    "hours": "Mon-Sat 6am-9pm, Sun 12-9pm; closed for cleaning Mon-Fri 12:30-1:30pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (540) 908-2285",
+    "website": "https://www.bridgewater.town/parks/wellness_quarter/doug_will_tennis_center.php",
+    "bookingURL": null,
+    "sourceURL": "https://www.bridgewater.town/parks/wellness_quarter/doug_will_tennis_center.php",
     "checked": "2026-12-26",
     "dues": null,
     "initiationFee": null,
