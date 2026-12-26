@@ -1,6 +1,6 @@
 {
- "version": 2026122506,
- "generated": "2026-12-25T19:20:00",
+ "version": 2026122507,
+ "generated": "2026-12-25T19:50:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -3816,10 +3816,12 @@
   {
    "id": "woodmen-valley-tennis-colorado-springs",
    "name": "Woodmen Valley Tennis",
-   "aliases": [],
-   "lat": 38.939579,
-   "lon": -104.8362,
-   "address": "505 W Woodmen Rd, Colorado Springs, CO 80919",
+   "aliases": [
+    "Woodmen Valley Park"
+   ],
+   "lat": 38.94652,
+   "lon": -104.86738,
+   "address": "W Woodmen Rd, Colorado Springs, CO 80919",
    "facts": {
     "factId": "woodmen-valley-tennis-colorado-springs",
     "name": "Woodmen Valley Tennis",
@@ -3832,11 +3834,11 @@
     "indoor": false,
     "indoorCourts": null,
     "surfaces": null,
-    "phone": "+1 (719) 536-0797",
-    "website": "http://woodmentennis.com",
+    "phone": "(719) 385-6023",
+    "website": "https://coloradosprings.gov/parks/page/tennis-and-pickleball",
     "bookingURL": null,
     "sourceURL": "https://coloradosprings.gov/parks/page/tennis-and-pickleball",
-    "checked": "2026-12-05",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -7437,8 +7439,8 @@
    "id": "sun-valley-resort-tennis-sun-valley-village-sun-",
    "name": "Sun Valley Resort Tennis (Sun Valley Village)",
    "aliases": [],
-   "lat": 43.506745,
-   "lon": -114.30091,
+   "lat": 43.6964,
+   "lon": -114.3502,
    "address": "Moritz Rd, Sun Valley, ID",
    "facts": {
     "factId": "sun-valley-resort-tennis-sun-valley-village-sun-",
@@ -7453,10 +7455,10 @@
     "indoorCourts": null,
     "surfaces": null,
     "phone": "(208) 622-2156",
-    "website": "https://sunvalley.com/things-to-do/tennis",
+    "website": "https://www.sunvalley.com/things-to-do/tennis-pickleball-center",
     "bookingURL": null,
-    "sourceURL": "https://sunvalley.com/things-to-do/tennis",
-    "checked": "2026-12-16",
+    "sourceURL": "https://www.sunvalley.com/things-to-do/tennis-pickleball-center",
+    "checked": "2026-12-25",
     "dues": [
      {
       "plan": "Tennis/Pickleball Membership Single",
@@ -7476,7 +7478,7 @@
     ],
     "initiationFee": null,
     "duesNote": "Member guest fee is $17.50.",
-    "duesURL": "https://sunvalley.com/things-to-do/tennis"
+    "duesURL": "https://www.sunvalley.com/things-to-do/tennis-pickleball-center"
    }
   },
   {
@@ -10115,16 +10117,16 @@
    }
   },
   {
-   "id": "iu-tennis-center-bloomington",
+   "id": "iu-tennis-center-fee-lane-bloomington",
    "name": "IU Tennis Center",
    "aliases": [
     "Indiana University Tennis Center"
    ],
-   "lat": 39.169797,
-   "lon": -86.522918,
+   "lat": 39.18289,
+   "lon": -86.5219,
    "address": "1833 N Fee Ln, Bloomington, IN 47408",
    "facts": {
-    "factId": "iu-tennis-center-bloomington",
+    "factId": "iu-tennis-center-fee-lane-bloomington",
     "name": "IU Tennis Center",
     "publicPlay": "yes",
     "publicPlayNote": "Anyone can join the no-annual-fee Basic membership and rent a court at $44/hour; a public membership is also offered.",
@@ -10141,7 +10143,7 @@
     "website": "https://tenniscenter.indiana.edu/home.php",
     "bookingURL": null,
     "sourceURL": "https://recsports.indiana.edu/facilities/tennis-center/membership.html",
-    "checked": "2026-12-05",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -17462,16 +17464,16 @@
    }
   },
   {
-   "id": "riverwinds-golf-tennis-club-west-deptford",
+   "id": "riverwinds-golf-tennis-club-eagle-point-road",
    "name": "Riverwinds Golf & Tennis Club",
    "aliases": [
     "RiverWinds Golf & Tennis Club"
    ],
-   "lat": 39.861532,
-   "lon": -75.199802,
+   "lat": 39.8564,
+   "lon": -75.20745,
    "address": "270 Eagle Point Rd, West Deptford, NJ 08086",
    "facts": {
-    "factId": "riverwinds-golf-tennis-club-west-deptford",
+    "factId": "riverwinds-golf-tennis-club-eagle-point-road",
     "name": "Riverwinds Golf & Tennis Club",
     "publicPlay": "yes",
     "publicPlayNote": "Indoor courts are booked online or by app in CourtReserve with a player profile, no membership needed; price shown at booking.",
@@ -17488,7 +17490,7 @@
     "website": "http://www.riverwindsgolfandtennis.com",
     "bookingURL": "https://app.courtreserve.com/Online/Portal/Index/7781",
     "sourceURL": "https://riverwindsgolfandtennis.com/court-time-rates/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-25",
     "dues": [
      {
       "plan": "Early Bird Pass",
@@ -18785,9 +18787,9 @@
    "id": "nutley-tennis-club-west-orange",
    "name": "Nutley Tennis Club",
    "aliases": [],
-   "lat": 40.817899,
-   "lon": -74.263861,
-   "address": "11 Bakley Terr, West Orange, NJ 07052",
+   "lat": 40.821555,
+   "lon": -74.152222,
+   "address": "25 Maple Pl, Nutley, NJ 07110",
    "facts": {
     "factId": "nutley-tennis-club-west-orange",
     "name": "Nutley Tennis Club",
@@ -18804,7 +18806,7 @@
     "website": "https://www.nutleytennis.com/",
     "bookingURL": null,
     "sourceURL": "https://www.nutleytennis.com/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -19473,30 +19475,58 @@
    "id": "lake-mohawk-tennis-club-sparta",
    "name": "Lake Mohawk Tennis Club",
    "aliases": [],
-   "lat": 41.101416,
-   "lon": -74.53605,
-   "address": "15 West Shore Trail, Sparta, NJ 07460",
+   "lat": 41.03357,
+   "lon": -74.64157,
+   "address": "15 West Shore Trail, Sparta, NJ 07871",
    "facts": {
     "factId": "lake-mohawk-tennis-club-sparta",
     "name": "Lake Mohawk Tennis Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
+    "publicPlay": "members_only",
+    "publicPlayNote": "Courts are booked by members only. New members are welcome; people who live outside the lake club may be put on a waitlist.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": null,
-    "seasonal": null,
+    "seasonal": "From spring for as long as the weather allows; nets stay up all year",
     "indoor": false,
     "indoorCourts": null,
-    "surfaces": null,
+    "surfaces": [
+     "hard"
+    ],
     "phone": null,
     "website": "https://lakemohawktennis.com/",
     "bookingURL": null,
-    "sourceURL": "https://lakemohawktennis.com/",
-    "checked": "2026-12-05",
-    "dues": null,
+    "sourceURL": "https://lakemohawktennis.com/book-a-court",
+    "checked": "2026-12-25",
+    "dues": [
+     {
+      "plan": "Individual, lives outside the lake club",
+      "price": "$523",
+      "period": "year"
+     },
+     {
+      "plan": "Family, lives outside the lake club",
+      "price": "$748",
+      "period": "year"
+     },
+     {
+      "plan": "Individual, lake club resident",
+      "price": "$393",
+      "period": "year"
+     },
+     {
+      "plan": "Family, lake club resident",
+      "price": "$650",
+      "period": "year"
+     },
+     {
+      "plan": "Junior (ages 12-20)",
+      "price": "$125",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "Taxes included, for May 1, 2026 to April 30, 2027. Three lighted tennis courts and four pickleball courts.",
+    "duesURL": "https://lakemohawktennis.com/annual-dues"
    }
   },
   {
@@ -22478,8 +22508,8 @@
    "aliases": [
     "Garden City Community Indoor Tennis Center (Community Park)"
    ],
-   "lat": 40.712655,
-   "lon": -73.655058,
+   "lat": 40.71291,
+   "lon": -73.65419,
    "address": "52 Cherry Valley Ave, West Hempstead, NY 11552",
    "facts": {
     "factId": "garden-city-tennis-west-hempstead",
@@ -22499,7 +22529,7 @@
     "website": "https://gardencityrecreation.org/tennis",
     "bookingURL": null,
     "sourceURL": "https://gardencityrecreation.org/tennis",
-    "checked": "2026-12-05",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -24232,8 +24262,8 @@
    "id": "staten-island-community-tennis-new-york",
    "name": "Staten Island Community Tennis",
    "aliases": [],
-   "lat": 40.603806,
-   "lon": -74.152094,
+   "lat": 40.60392,
+   "lon": -74.1501,
    "address": "2800 Victory Blvd, New York, NY 10314",
    "facts": {
     "factId": "staten-island-community-tennis-new-york",
@@ -24251,7 +24281,7 @@
     "website": "https://www.statenislandtennis.com",
     "bookingURL": null,
     "sourceURL": "https://www.statenislandtennis.com",
-    "checked": "2026-12-10",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -30067,14 +30097,14 @@
    }
   },
   {
-   "id": "beaver-county-tennis-facility-brady-s-run-park-b",
+   "id": "beaver-county-tennis-facility-brady-s-run-road",
    "name": "Beaver County Tennis Facility (Brady's Run Park)",
    "aliases": [],
-   "lat": 40.730218,
-   "lon": -80.342073,
+   "lat": 40.73149,
+   "lon": -80.33701,
    "address": "121 Bradys Run Rd, Beaver Falls, PA 15010",
    "facts": {
-    "factId": "beaver-county-tennis-facility-brady-s-run-park-b",
+    "factId": "beaver-county-tennis-facility-brady-s-run-road",
     "name": "Beaver County Tennis Facility (Brady's Run Park)",
     "publicPlay": "yes",
     "publicPlayNote": "County facility open to the public, no membership; courts are reserved by the hour all year.",
@@ -30091,7 +30121,7 @@
     "website": "https://www.beavercountypa.gov/Departments/Recreation-and-Tourism/Tennis-Facility",
     "bookingURL": null,
     "sourceURL": "https://www.beavercountypa.gov/Departments/Recreation-and-Tourism/Tennis-Facility",
-    "checked": "2026-12-16",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -38719,8 +38749,8 @@
    "aliases": [
     "Clanzel T Brown Tennis Facility"
    ],
-   "lat": 30.388855,
-   "lon": -81.71782,
+   "lat": 30.36858,
+   "lon": -81.68158,
    "address": "4575 Moncrief Rd, Jacksonville, FL 32209",
    "facts": {
     "factId": "clanzel-t-brown-tennis-complex-jacksonville",
@@ -38740,7 +38770,7 @@
     "website": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/clanzel-t-brown-tennis-complex",
     "bookingURL": null,
     "sourceURL": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/clanzel-t-brown-tennis-complex",
-    "checked": "2026-12-16",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
