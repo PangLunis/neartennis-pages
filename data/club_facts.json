@@ -1,6 +1,6 @@
 {
- "version": 2026122505,
- "generated": "2026-12-25T03:20:00",
+ "version": 2026122506,
+ "generated": "2026-12-25T19:20:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -23415,8 +23415,8 @@
    "id": "west-nyack-swim-tennis-club-west-nyack",
    "name": "West Nyack Swim & Tennis Club",
    "aliases": [],
-   "lat": 41.108961,
-   "lon": -73.978881,
+   "lat": 41.111407,
+   "lon": -73.97483,
    "address": "282 Germonds Road, West Nyack, NY 10994",
    "facts": {
     "factId": "west-nyack-swim-tennis-club-west-nyack",
@@ -23434,7 +23434,7 @@
     "website": "http://www.westnyackswimclub.com/",
     "bookingURL": null,
     "sourceURL": "https://www.westnyackswimclub.com/membership/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -24728,10 +24728,12 @@
   {
    "id": "hq-tennis-brooklyn",
    "name": "HQ Tennis",
-   "aliases": [],
-   "lat": 40.680292,
-   "lon": -73.928016,
-   "address": "341 Malcolm X Blvd, Brooklyn, NY 11233",
+   "aliases": [
+    "Linden Park Courts"
+   ],
+   "lat": 40.658504,
+   "lon": -73.886638,
+   "address": "Stanley Ave & Vermont St, Brooklyn, NY 11207",
    "facts": {
     "factId": "hq-tennis-brooklyn",
     "name": "HQ Tennis",
@@ -24748,7 +24750,7 @@
     "website": "https://hqtennis.com",
     "bookingURL": null,
     "sourceURL": "https://hqtennis.com",
-    "checked": "2026-12-16",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -42597,11 +42599,12 @@
    "id": "greystone-tennis-raleigh",
    "name": "Greystone Tennis",
    "aliases": [
+    "Greystone Swim & Racquet Club",
     "Greystone Village tennis"
    ],
-   "lat": 35.74614,
-   "lon": -78.628171,
-   "address": "2615 Fitzgerald Dr, Raleigh, NC 27610",
+   "lat": 35.884843,
+   "lon": -78.666495,
+   "address": "1115 Sawmill Rd, Raleigh, NC 27615",
    "facts": {
     "factId": "greystone-tennis-raleigh",
     "name": "Greystone Tennis",
@@ -42614,11 +42617,11 @@
     "indoor": false,
     "indoorCourts": null,
     "surfaces": null,
-    "phone": null,
+    "phone": "+1 (919) 848-8554",
     "website": "https://www.greystonetennis.com/",
     "bookingURL": null,
-    "sourceURL": "https://www.greystonetennis.com/",
-    "checked": "2026-12-16",
+    "sourceURL": "https://www.greystonetennis.com/about-us/",
+    "checked": "2026-12-25",
     "dues": [
      {
       "plan": "Tennis-only membership (from)",
@@ -54318,7 +54321,7 @@
     "factId": "dielen-tennis-complex-birmingham",
     "name": "Dielen Tennis Complex",
     "publicPlay": "members_only",
-    "publicPlayNote": "Birmingham-Southern College courts; open to faculty, staff and students when the team is not using them, not to the general public.",
+    "publicPlayNote": "Not open to the public: Birmingham-Southern College closed in 2024 and the U.S. Coast Guard now owns the campus.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": null,
@@ -54328,11 +54331,11 @@
     "surfaces": [
      "hard"
     ],
-    "phone": "+1 (205) 226-7732",
-    "website": "https://bscsports.net/facilities/ann-dielen-tennis-complex/6",
+    "phone": null,
+    "website": null,
     "bookingURL": null,
-    "sourceURL": "https://bscsports.net/facilities/ann-dielen-tennis-complex/6",
-    "checked": "2026-12-13",
+    "sourceURL": "https://bhamnow.com/2026/05/01/birmingham-southern-completes-126-5m-sale-to-u-s-coast-guard/",
+    "checked": "2026-12-25",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
