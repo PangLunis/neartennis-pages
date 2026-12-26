@@ -1,6 +1,6 @@
 {
- "version": 2026122603,
- "generated": "2026-12-26T06:45:00",
+ "version": 2026122604,
+ "generated": "2026-12-26T08:20:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -41182,33 +41182,31 @@
   },
   {
    "id": "asheville-racquet-club-asheville",
-   "name": "Asheville Racquet Club",
+   "name": "Asheville Racquet Club Downtown",
    "aliases": [
-    "ARC South"
+    "Tennis Court",
+    "Tennis Courts"
    ],
    "lat": 35.592795,
    "lon": -82.578138,
    "address": "27 Resort Dr, Asheville, NC 28806",
    "facts": {
     "factId": "asheville-racquet-club-asheville",
-    "name": "Asheville Racquet Club",
-    "publicPlay": "limited",
-    "publicPlayNote": "Tennis court access needs a platinum membership; a non-member may visit only three times a calendar year with guest fees.",
-    "accessLabel": null,
+    "name": "Asheville Racquet Club Downtown",
+    "publicPlay": "members_only",
+    "publicPlayNote": "This location has closed for good. The club's other location, ARC South at 200 Racquet Club Rd, is open.",
+    "accessLabel": "Closed for good",
     "nonMemberRate": null,
-    "hours": "Mon - Fri: 5:30am - 10pm Sat: 7am - 8pm Sun: 7am - 8pm",
+    "hours": null,
     "seasonal": null,
-    "indoor": true,
-    "indoorCourts": 6,
-    "surfaces": [
-     "clay (outdoor)",
-     "hard (outdoor)"
-    ],
-    "phone": "+1 828-274-3361",
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": null,
     "website": "http://ashevilleracquetclub.com/",
     "bookingURL": null,
-    "sourceURL": "https://ashevilleracquetclub.com/tennis/",
-    "checked": "2026-12-13",
+    "sourceURL": "https://ashevilleracquetclub.com/",
+    "checked": "2026-12-26",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -41637,9 +41635,9 @@
    "facts": {
     "factId": "arc-south-asheville-racquet-club-asheville",
     "name": "ARC South (Asheville Racquet Club)",
-    "publicPlay": "members_only",
-    "publicPlayNote": "A platinum membership is required to use the courts; non-members may visit only three times a calendar year as a guest.",
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Tennis comes with a platinum membership. A non-member can visit three times a year for a guest fee, and lessons are open to everyone.",
+    "accessLabel": "3 guest visits a year",
     "nonMemberRate": null,
     "hours": "Mon-Fri 5:30am-10pm, Sat-Sun 7am-8pm (club hours)",
     "seasonal": null,
@@ -41653,7 +41651,7 @@
     "website": "http://ashevilleracquetclub.com",
     "bookingURL": null,
     "sourceURL": "https://ashevilleracquetclub.com/tennis/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-26",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -61904,6 +61902,1323 @@
     "website": "https://acac.com/location/midlothian/",
     "bookingURL": null,
     "sourceURL": "https://acac.com/location/midlothian/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "shoreline-tennis-facility-gulf-breeze",
+   "name": "Shoreline Tennis Facility",
+   "aliases": [
+    "Shoreline Park",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 30.355051,
+   "lon": -87.178483,
+   "address": "800 Shoreline Drive, Gulf Breeze, FL 32561",
+   "facts": {
+    "factId": "shoreline-tennis-facility-gulf-breeze",
+    "name": "Shoreline Tennis Facility",
+    "publicPlay": "yes",
+    "publicPlayNote": "City courts, open to everyone. Walk on for free, first come, first served. To reserve, call the community center: $5 an hour per court, $2 for city residents.",
+    "accessLabel": null,
+    "nonMemberRate": "Free",
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (850) 934-5140",
+    "website": "https://www.gulfbreezeparksandrecreation.com/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.gulfbreezeparksandrecreation.com/_files/ugd/9ec9ac_71ecc17385c54a86938e5b106747ada3.pdf",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "south-barrington-club-south-barrington",
+   "name": "South Barrington Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 42.072584,
+   "lon": -88.145148,
+   "address": "3 Tennis Club Lane, South Barrington, IL 60010",
+   "facts": {
+    "factId": "south-barrington-club-south-barrington",
+    "name": "South Barrington Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Park district club, open to everyone. Without a member the daily guest fee is $30, or $25 for residents. Indoor courts are $28 an hour from 7am to 9pm and must be reserved.",
+    "accessLabel": null,
+    "nonMemberRate": "$30 + court time",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (847) 381-7515",
+    "website": "https://www.sbpd.net/",
+    "bookingURL": null,
+    "sourceURL": "https://www.sbpd.net/status-and-rates",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bakersfield-racquet-club-bakersfield",
+   "name": "Bakersfield Racquet Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 35.374313,
+   "lon": -119.031131,
+   "address": "1660 Pine Street, Bakersfield, CA 93301",
+   "facts": {
+    "factId": "bakersfield-racquet-club-bakersfield",
+    "name": "Bakersfield Racquet Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Private club owned by its members. Guests of members can join some drills and clinics.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (661) 325-8652",
+    "website": "https://www.brctennisclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.brctennisclub.com/amenities/history-of-brc",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "san-dieguito-tennis-club-encinitas",
+   "name": "San Dieguito Tennis Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.029302,
+   "lon": -117.257931,
+   "address": "1414 Tennis Club Drive, Encinitas, CA 92024",
+   "facts": {
+    "factId": "san-dieguito-tennis-club-encinitas",
+    "name": "San Dieguito Tennis Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Club for members and their guests.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (760) 942-9725",
+    "website": "https://www.sandieguitotennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.sandieguitotennis.com/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "madison-beach-club-madison",
+   "name": "Madison Beach Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 41.272127,
+   "lon": -72.599977,
+   "address": "128 Island Ave, Madison, CT 06443",
+   "facts": {
+    "factId": "madison-beach-club-madison",
+    "name": "Madison Beach Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Tennis is only for club members and their guests. The season runs from late June to Labor Day.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (203) 245-2714",
+    "website": "https://madisonbeachclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://madisonbeachclub.com/faqs/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-centennial-tennis-centennial",
+   "name": "Life Time Centennial Tennis",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 39.579037,
+   "lon": -104.930505,
+   "address": "5100 E Dry Creek Rd, Centennial, CO 80122",
+   "facts": {
+    "factId": "life-time-centennial-tennis-centennial",
+    "name": "Life Time Centennial Tennis",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (720) 489-1400",
+    "website": "https://www.lifetime.life/locations/co/centennial-tennis.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/co/centennial-tennis/sports/tennis.html",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $279",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-vestavia-hills-vestavia-hills",
+   "name": "Life Time Vestavia Hills",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.429509,
+   "lon": -86.734376,
+   "address": "3051 Healthy Way, Vestavia, AL 35243",
+   "facts": {
+    "factId": "life-time-vestavia-hills-vestavia-hills",
+    "name": "Life Time Vestavia Hills",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (205) 547-3130",
+    "website": "https://www.lifetime.life/locations/al/vestavia-hills.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/al/vestavia-hills/sports/tennis.html",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $179",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-charlotte-charlotte",
+   "name": "Life Time Charlotte",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 35.05523,
+   "lon": -80.776047,
+   "address": "11220 Golf Links Dr, Charlotte, NC 28277",
+   "facts": {
+    "factId": "life-time-charlotte-charlotte",
+    "name": "Life Time Charlotte",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (704) 901-7115",
+    "website": "https://www.lifetime.life/locations/nc/charlotte.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/nc/charlotte/sports/tennis.html",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "summit-family-ymca-newnan",
+   "name": "Summit Family YMCA",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.400424,
+   "lon": -84.720255,
+   "address": "1765 East Hwy 34, Newnan, GA 30265",
+   "facts": {
+    "factId": "summit-family-ymca-newnan",
+    "name": "Summit Family YMCA",
+    "publicPlay": "limited",
+    "publicPlayNote": "YMCA branch. Members play, and anyone can buy a one-day pass. Call first to check that the pass covers the tennis courts.",
+    "accessLabel": "Day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (770) 254-9622",
+    "website": "https://www.ymcaatlanta.org/locations/summit-family-ymca",
+    "bookingURL": null,
+    "sourceURL": "https://www.ymcaatlanta.org/membership/day-pass",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "franco-s-mandeville-mandeville",
+   "name": "Franco's Mandeville",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 30.404845,
+   "lon": -90.126768,
+   "address": "100 Bon Temps Roule, Mandeville, LA 70471",
+   "facts": {
+    "factId": "franco-s-mandeville-mandeville",
+    "name": "Franco's Mandeville",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. A guest without a member pays $40 a visit, or $25 for a child. Local residents can come three times. Call first to ask about court time.",
+    "accessLabel": "Guest fee",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (985) 241-7403",
+    "website": "https://francosmandeville.com/francos-hwy-22-mandeville/",
+    "bookingURL": null,
+    "sourceURL": "https://francosmandeville.com/club-policies/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-club-at-the-township-ridgeland",
+   "name": "The Club at the Township",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 32.443166,
+   "lon": -90.154354,
+   "address": "340 Township Ave., Ridgeland, MS 39157",
+   "facts": {
+    "factId": "the-club-at-the-township-ridgeland",
+    "name": "The Club at the Township",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. A member's guest pays $20 a visit.",
+    "accessLabel": "Guest fee with a member",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (601) 856-0668",
+    "website": "https://www.theclubms.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.theclubms.com/about-us/faq/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "east-hampton-tennis-club-east-hampton",
+   "name": "East Hampton Tennis Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.952735,
+   "lon": -72.219009,
+   "address": "178 Montauk Highway, East Hampton, NY 11937",
+   "facts": {
+    "factId": "east-hampton-tennis-club-east-hampton",
+    "name": "East Hampton Tennis Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Private club. Lessons and clinics are open to people who aren't members.",
+    "accessLabel": "Lessons and programs",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru"
+    ],
+    "phone": "+1 (631) 324-9022",
+    "website": "https://www.ehtc.org/",
+    "bookingURL": null,
+    "sourceURL": "https://www.ehtc.org/home",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-head-yacht-club-bay-head",
+   "name": "Bay Head Yacht Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.067067,
+   "lon": -74.047923,
+   "address": "111 Metcalfe Street, Bay Head, NJ 08742",
+   "facts": {
+    "factId": "bay-head-yacht-club-bay-head",
+    "name": "Bay Head Yacht Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Private yacht club. Visitors must come with a member.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (732) 899-2000",
+    "website": "https://www.bayheadyachtclub.org/",
+    "bookingURL": null,
+    "sourceURL": "https://bayheadyacht.clubhouseonline-e3.com/Home/Contact-Us.aspx",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "summit-tennis-club-summit",
+   "name": "Summit Tennis Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.710639,
+   "lon": -74.377588,
+   "address": "45 Sunset Dr, Summit, NJ 07901",
+   "facts": {
+    "factId": "summit-tennis-club-summit",
+    "name": "Summit Tennis Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Private club. A member can bring a guest for $10. The same guest can play twice a month.",
+    "accessLabel": "Guest fee with a member",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (908) 273-7535",
+    "website": null,
+    "bookingURL": null,
+    "sourceURL": "https://sportlabs0us.blob.core.windows.net/2304d93b-6099-42c5-a972-da6a9628a984/Documents/Summit-Tennis-Club-Membership-Terms.pdf",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "azalea-swim-tennis-club-dothan",
+   "name": "Azalea Swim & Tennis Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 31.242023,
+   "lon": -85.419282,
+   "address": "1210 North Pontiac Avenue, Dothan, AL 36303",
+   "facts": {
+    "factId": "azalea-swim-tennis-club-dothan",
+    "name": "Azalea Swim & Tennis Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for its members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay"
+    ],
+    "phone": "+1 (334) 793-6410",
+    "website": "https://azaleaclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://azaleaclub.com/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "hoover-country-club-hoover",
+   "name": "Hoover Country Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.400191,
+   "lon": -86.820637,
+   "address": "3140 Club Drive, Hoover, AL 35226",
+   "facts": {
+    "factId": "hoover-country-club-hoover",
+    "name": "Hoover Country Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club owned by its members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (205) 822-0647",
+    "website": "https://www.hoovercc.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.hoovercc.com/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "la-valle-coastal-club-rancho-santa-fe",
+   "name": "La Valle Coastal Club",
+   "aliases": [
+    "Morgan Run",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 32.992198,
+   "lon": -117.208675,
+   "address": "5690 Cancha de Golf, Rancho Santa Fe, CA 92091",
+   "facts": {
+    "factId": "la-valle-coastal-club-rancho-santa-fe",
+    "name": "La Valle Coastal Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for its members. Guests staying at the club's hotel can use it too.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (858) 759-2157",
+    "website": "https://lavallecoastalclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://lavallecoastalclub.com/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "blackhawk-country-club-tennis-villas-danville",
+   "name": "Blackhawk Country Club Tennis Villas",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 37.82705,
+   "lon": -121.930605,
+   "address": "Tennis Club Drive, Danville, CA 94506",
+   "facts": {
+    "factId": "blackhawk-country-club-tennis-villas-danville",
+    "name": "Blackhawk Country Club Tennis Villas",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for its members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (925) 736-6500",
+    "website": "https://www.blackhawkcc.org/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.blackhawkcc.org/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "savannah-yacht-club-savannah",
+   "name": "Savannah Yacht Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 32.018785,
+   "lon": -81.016144,
+   "address": "730 Bradley Point Rd, Savannah, GA 31410",
+   "facts": {
+    "factId": "savannah-yacht-club-savannah",
+    "name": "Savannah Yacht Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private yacht club for its members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (912) 644-4100",
+    "website": "https://www.savannahyachtclub.org/",
+    "bookingURL": null,
+    "sourceURL": "https://www.savannahyachtclub.org/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bloomfield-open-hunt-bloomfield-hills",
+   "name": "Bloomfield Open Hunt",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 42.588508,
+   "lon": -83.237617,
+   "address": "405 E. Long Lake Road, Bloomfield Hills, MI 48304",
+   "facts": {
+    "factId": "bloomfield-open-hunt-bloomfield-hills",
+    "name": "Bloomfield Open Hunt",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club. Only members can use the courts or join the tennis programs.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (248) 644-9411",
+    "website": "https://www.bohclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.bohclub.com/About_Us_(1)/Racquets_(1)",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "englewood-field-club-englewood",
+   "name": "Englewood Field Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.902757,
+   "lon": -73.96702,
+   "address": "341 Engle Street, Englewood, NJ 07631",
+   "facts": {
+    "factId": "englewood-field-club-englewood",
+    "name": "Englewood Field Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for its members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (201) 568-0094",
+    "website": "https://englewoodfieldclub.org/",
+    "bookingURL": null,
+    "sourceURL": "https://englewoodfieldclub.org/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "laguna-woods-village-tennis-courts-laguna-woods",
+   "name": "Laguna Woods Village Tennis Courts",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.612431,
+   "lon": -117.731988,
+   "address": "24111 Moulton Parkway, Laguna Woods, CA 92637",
+   "facts": {
+    "factId": "laguna-woods-village-tennis-courts-laguna-woods",
+    "name": "Laguna Woods Village Tennis Courts",
+    "publicPlay": "members_only",
+    "publicPlayNote": "For residents of Laguna Woods Village, a retirement community.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (949) 597-4600",
+    "website": "https://lagunawoodsvillage.com/amenities/clubs/tennis-club/",
+    "bookingURL": null,
+    "sourceURL": "https://lagunawoodsvillage.com/amenities/clubs/tennis-club/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-westerfield-club-tuscaloosa",
+   "name": "The Westerfield Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.29396,
+   "lon": -87.500315,
+   "address": "3100 Yacht Club Way NE, Tuscaloosa, AL 35406",
+   "facts": {
+    "factId": "the-westerfield-club-tuscaloosa",
+    "name": "The Westerfield Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (205) 343-4558",
+    "website": "https://www.westerfieldclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.westerfieldclub.com/racquet",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "ironwood-country-club-palm-desert",
+   "name": "Ironwood Country Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.691325,
+   "lon": -116.382835,
+   "address": "73735 Irontree Drive, Palm Desert, CA 92260",
+   "facts": {
+    "factId": "ironwood-country-club-palm-desert",
+    "name": "Ironwood Country Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (760) 766-1000",
+    "website": "https://www.ironwoodcountryclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.ironwoodcountryclub.com/membership",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "swell-goleta-goleta",
+   "name": "Swell Goleta",
+   "aliases": [
+    "Cathedral Oaks Athletic Club",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 34.452075,
+   "lon": -119.824571,
+   "address": "5800 Cathedral Oaks Road, Goleta, CA 93117",
+   "facts": {
+    "factId": "swell-goleta-goleta",
+    "name": "Swell Goleta",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (805) 697-7060",
+    "website": "https://coac.swellclubs.com/",
+    "bookingURL": null,
+    "sourceURL": "https://coac.swellclubs.com/tennis/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "tampa-yacht-country-club-tampa",
+   "name": "Tampa Yacht & Country Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 27.887625,
+   "lon": -82.482971,
+   "address": "5320 Interbay Blvd, Tampa, FL 33611",
+   "facts": {
+    "factId": "tampa-yacht-country-club-tampa",
+    "name": "Tampa Yacht & Country Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 6am-9pm, Sat 7am-6pm, Sun 7am-5pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (813) 831-1621",
+    "website": "https://www.tampayacht.com/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.tampayacht.com/tennis",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "modesto-sport-modesto",
+   "name": "Modesto Sport",
+   "aliases": [
+    "Modesto Fitness & Racquet Club",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 37.670597,
+   "lon": -120.989142,
+   "address": "200 Norwegian Avenue, Modesto, CA 95350",
+   "facts": {
+    "factId": "modesto-sport-modesto",
+    "name": "Modesto Sport",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (209) 571-2582",
+    "website": "https://www.brendaathletics.com/modesto-contact",
+    "bookingURL": null,
+    "sourceURL": "https://www.brendaathletics.com/tennis",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bay-club-rolling-hills-novato",
+   "name": "Bay Club Rolling Hills",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.124752,
+   "lon": -122.603286,
+   "address": "351 San Andreas Drive, Novato, CA 94945",
+   "facts": {
+    "factId": "bay-club-rolling-hills-novato",
+    "name": "Bay Club Rolling Hills",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (415) 897-2185",
+    "website": "https://www.bayclubs.com/clubs/rollinghills",
+    "bookingURL": null,
+    "sourceURL": "https://www.bayclubs.com/clubs/rollinghills",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-vallejo-lincoln-vallejo",
+   "name": "In-Shape Vallejo Lincoln",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.082028,
+   "lon": -122.23243,
+   "address": "124 Lincoln Road East, Vallejo, CA 94591",
+   "facts": {
+    "factId": "in-shape-vallejo-lincoln-vallejo",
+    "name": "In-Shape Vallejo Lincoln",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (707) 244-8060",
+    "website": "https://www.inshape.com/gyms/vallejo-lincoln-road-california-94591",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/gyms/vallejo-lincoln-road-california-94591",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $62.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-el-dorado-shingle-springs",
+   "name": "In-Shape El Dorado",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.666034,
+   "lon": -120.935831,
+   "address": "4242 Sports Club Drive, Shingle Springs, CA 95682",
+   "facts": {
+    "factId": "in-shape-el-dorado-shingle-springs",
+    "name": "In-Shape El Dorado",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (530) 460-6437",
+    "website": "https://www.inshape.com/gyms/el-dorado-california-95682",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/gyms/el-dorado-california-95682",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $74.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "rollingwood-ymca-fair-oaks",
+   "name": "Rollingwood YMCA",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.660447,
+   "lon": -121.206221,
+   "address": "9373 Winding Oak Drive, Fair Oaks, CA 95628",
+   "facts": {
+    "factId": "rollingwood-ymca-fair-oaks",
+    "name": "Rollingwood YMCA",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (916) 988-1727",
+    "website": "https://www.ymcasuperiorcal.org/rollingwood-ymca",
+    "bookingURL": null,
+    "sourceURL": "https://www.ymcasuperiorcal.org/membership",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "midtown-athletic-club-bannockburn-bannockburn",
+   "name": "Midtown Athletic Club Bannockburn",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 42.193524,
+   "lon": -87.857372,
+   "address": "2211 Waukegan Road, Bannockburn, IL 60015",
+   "facts": {
+    "factId": "midtown-athletic-club-bannockburn-bannockburn",
+    "name": "Midtown Athletic Club Bannockburn",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 8,
+    "surfaces": null,
+    "phone": "+1 (847) 945-1818",
+    "website": "https://www.midtown.com/locations/bannockburn",
+    "bookingURL": null,
+    "sourceURL": "https://www.midtown.com/locations/bannockburn/racquets/adult-tennis",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "seaside-racquet-club-kohala-coast",
+   "name": "Seaside Racquet Club",
+   "aliases": [
+    "Mauna Kea Beach Hotel",
+    "Seaside Tennis Club",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 20.008072,
+   "lon": -155.825954,
+   "address": "Mauna Kea Beach Hotel, Kohala Coast, HI",
+   "facts": {
+    "factId": "seaside-racquet-club-kohala-coast",
+    "name": "Seaside Racquet Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Resort courts for guests of the Mauna Kea Resort community. Call to ask whether others can play.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Daily 8am to sunset",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (808) 882-5420",
+    "website": "https://www.maunakearesort.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.maunakearesort.com/mauna-kea-beach-hotel/golf-and-tennis/tennis-and-pickleball",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "turtle-bay-resort-kahuku",
+   "name": "Turtle Bay Resort",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 21.702568,
+   "lon": -157.997751,
+   "address": "57-091 Kamehameha Hwy, Kahuku, HI 96731",
+   "facts": {
+    "factId": "turtle-bay-resort-kahuku",
+    "name": "Turtle Bay Resort",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Resort that rents its tennis courts. Call to ask whether you can play without staying there.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (808) 293-6000",
+    "website": "https://www.turtlebayexperiences.com/things-to-do/pickleball-tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.turtlebayexperiences.com/things-to-do/pickleball-tennis",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "white-columns-country-club-milton",
+   "name": "White Columns Country Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 34.152907,
+   "lon": -84.329014,
+   "address": "300 Clubhouse Dr, Milton, GA 30004",
+   "facts": {
+    "factId": "white-columns-country-club-milton",
+    "name": "White Columns Country Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (770) 343-9025",
+    "website": "https://arcisgolf.com/clubs/white-columns-country-club/home",
+    "bookingURL": null,
+    "sourceURL": "https://arcisgolf.com/clubs/white-columns-country-club/home",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "american-yacht-club-rye",
+   "name": "American Yacht Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.94104,
+   "lon": -73.696057,
+   "address": "499 Stuyvesant Avenue, Rye, NY 10580",
+   "facts": {
+    "factId": "american-yacht-club-rye",
+    "name": "American Yacht Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (914) 967-4800",
+    "website": "https://americanyc.org/",
+    "bookingURL": null,
+    "sourceURL": "https://americanyc.org/",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "crest-hollow-country-club-woodbury",
+   "name": "Crest Hollow Country Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.819221,
+   "lon": -73.465992,
+   "address": "8325 Jericho Turnpike, Woodbury, NY 11797",
+   "facts": {
+    "factId": "crest-hollow-country-club-woodbury",
+    "name": "Crest Hollow Country Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Tennis comes with a membership. A summer membership runs from April 20 to November 1.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Daily 8am-8pm, year-round",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru"
+    ],
+    "phone": "+1 (516) 212-9535",
+    "website": "https://www.cresthollow.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.cresthollow.com/country-club-tennis",
+    "checked": "2026-12-26",
+    "dues": [
+     {
+      "plan": "Summer tennis, single",
+      "price": "$1,780",
+      "period": "season"
+     },
+     {
+      "plan": "Resort, single",
+      "price": "$2,850",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.cresthollow.com/country-club-membership"
+   }
+  },
+  {
+   "id": "inwood-country-club-inwood",
+   "name": "Inwood Country Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 40.622701,
+   "lon": -73.756591,
+   "address": "50 Peppe Drive, Inwood, NY 11096",
+   "facts": {
+    "factId": "inwood-country-club-inwood",
+    "name": "Inwood Country Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": null,
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru"
+    ],
+    "phone": "+1 (516) 239-2800",
+    "website": "https://www.inwoodcc.org/",
+    "bookingURL": null,
+    "sourceURL": "https://www.inwoodcc.org/facilities",
     "checked": "2026-12-26",
     "dues": null,
     "initiationFee": null,
