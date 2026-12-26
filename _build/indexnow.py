@@ -2,7 +2,8 @@
 """Tell Bing (and the search engines that share its list) which pages are new or changed.
 
 The key is public by design: a text file at the root of the site that proves the list comes from us.
-Run it after a publish. Without --send it only shows what it would send.
+Run it after a publish. Without --send it only shows what it would send;
+--all sends every page instead of the newest ones.
 """
 import json
 import pathlib
@@ -13,7 +14,11 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HOST = "neartennis.com"
 key = next(p.stem for p in ROOT.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", p.stem))
-urls = re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text())
+sitemap = (ROOT / "sitemap.xml").read_text()
+urls = re.findall(r"<loc>(.*?)</loc>", sitemap)
+if "--all" not in sys.argv:  # only the pages that carry the newest date: the ones the last build changed
+    dated = re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", sitemap)
+    urls = [u for u, d in dated if d == max(d for _, d in dated)]
 assert urls and all(u.startswith(f"https://{HOST}/") for u in urls)
 body = {"host": HOST, "key": key, "keyLocation": f"https://{HOST}/{key}.txt", "urlList": urls}
 
