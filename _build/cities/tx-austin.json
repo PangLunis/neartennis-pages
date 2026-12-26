@@ -1,0 +1,465 @@
+{
+ "city": "Austin",
+ "state": "TX",
+ "checked": "2026-12-26",
+ "parks_word": "city parks and tennis centers",
+ "book": {
+  "url": "https://rippnertennis.com/court-reservations/",
+  "text": "Reserve at Pharr or South Austin",
+  "more": [
+   [
+    "Austin Tennis & Pickleball Center",
+    "https://www.playatctennis.com/pages/scheduler/index.cfm"
+   ],
+   [
+    "Caswell",
+    "https://www.caswelltennisatx.com/"
+   ],
+   [
+    "Grey Rock",
+    "https://www.greyrockgolfandtennis.com/tennis/tennis-details"
+   ]
+  ]
+ },
+ "price": "$5 a person",
+ "indoor_miles": 18,
+ "words": {
+  "sub": "Neighborhood courts are first come, first served. Five tennis centers take reservations and charge by the person.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts with no lights listed",
+  "indoor_head": "Indoor club nearby",
+  "indoor": "The closest indoor courts we know of that non-members can book are in Buda, about 15 miles south of downtown."
+ },
+ "rules": [
+  [
+   "Neighborhood parks",
+   "Walk on. If people are waiting, play for an hour, then give up the court. These courts can't be reserved."
+  ],
+  [
+   "Tennis centers",
+   "Reserve with the center. At Pharr and South Austin, adults pay $5, seniors $4 and juniors $3 a person for up to an hour, and more for longer. At Austin Tennis & Pickleball Center it's also $5, $4 and $3, or $6 if you live outside the city. Grey Rock is $8, $6 and $5. Caswell doesn't post its price, so call."
+  ],
+  [
+   "How far ahead",
+   "Two days at Austin Tennis & Pickleball Center, Caswell and Grey Rock."
+  ],
+  [
+   "Austin High",
+   "Eight lighted courts the city shares with the school. They're free when the school isn't using them: weekdays 5:30 to 10 p.m. in the school year, and 7 a.m. to 10 p.m. every day in summer."
+  ],
+  [
+   "Closed now",
+   "The two courts at Shipe Park have been closed for repairs since December 3, 2026. The city hasn't given a reopening date."
+  ]
+ ],
+ "sources": [
+  [
+   "Austin Parks and Recreation, tennis",
+   "https://www.austintexas.gov/parks/tennis"
+  ],
+  [
+   "courts lined for pickleball",
+   "https://www.austintexas.gov/parks/pickleball"
+  ],
+  [
+   "park closures",
+   "https://www.austintexas.gov/parkclosures"
+  ],
+  [
+   "city map data",
+   "https://www.arcgis.com/home/item.html?id=27aa5e7c4be74a439078b3fef086296c"
+  ],
+  [
+   "Pharr",
+   "https://rippnertennis.com/pharr-tennis-center/"
+  ],
+  [
+   "South Austin",
+   "https://rippnertennis.com/south-austin/"
+  ],
+  [
+   "Austin Tennis & Pickleball Center",
+   "https://www.playatctennis.com/pages/index.cfm?siteid=25021"
+  ],
+  [
+   "Caswell",
+   "https://www.caswelltennisatx.com/copy-of-policies"
+  ],
+  [
+   "Grey Rock",
+   "https://www.greyrockgolfandtennis.com/tennis/rates"
+  ]
+ ],
+ "source_from": "the city and its tennis centers",
+ "labels": [
+  [
+   "Downtown",
+   30.2672,
+   -97.7431
+  ],
+  [
+   "Hyde Park",
+   30.305,
+   -97.729
+  ],
+  [
+   "Mueller",
+   30.2985,
+   -97.705
+  ],
+  [
+   "Zilker",
+   30.256,
+   -97.776
+  ],
+  [
+   "Oak Hill",
+   30.235,
+   -97.865
+  ],
+  [
+   "North Austin",
+   30.38,
+   -97.71
+  ],
+  [
+   "Anderson Mill",
+   30.456,
+   -97.807
+  ],
+  [
+   "South Austin",
+   30.205,
+   -97.79
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Austin High Tennis Center",
+   "lat": 30.2746,
+   "lon": -97.76889,
+   "address": "1717 W Cesar Chavez St",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Free when the school isn't using it, see above"
+  },
+  {
+   "name": "Austin Tennis & Pickleball Center",
+   "lat": 30.31298,
+   "lon": -97.63842,
+   "address": "7800 Johnny Morris Rd, Walnut Creek Sports Park",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Adults $5, or $6 from outside Austin",
+   "book": "https://www.playatctennis.com/pages/scheduler/index.cfm",
+   "phone": "512-928-8119"
+  },
+  {
+   "name": "Bailey Park",
+   "lat": 30.30221,
+   "lon": -97.74751,
+   "address": "1101 W 33rd St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Beverly S. Sheffield Northwest District Park",
+   "lat": 30.35021,
+   "lon": -97.74132,
+   "address": "7000 Ardath St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 4,
+   "pickleball": 2
+  },
+  {
+   "name": "Brentwood Park",
+   "lat": 30.34111,
+   "lon": -97.73185,
+   "address": "6807 Yates Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 1
+  },
+  {
+   "name": "Caswell Tennis Center",
+   "lat": 30.2879,
+   "lon": -97.7522,
+   "address": "2312 Shoal Creek Blvd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Call for the price",
+   "book": "https://www.caswelltennisatx.com/",
+   "phone": "512-478-6268"
+  },
+  {
+   "name": "Dick Nichols District Park",
+   "lat": 30.21213,
+   "lon": -97.86307,
+   "address": "8011 Beckett Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Don Baylor Park",
+   "lat": 30.28676,
+   "lon": -97.76477,
+   "address": "2008 Enfield Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 1
+  },
+  {
+   "name": "Dottie Jordan Park",
+   "lat": 30.31471,
+   "lon": -97.67497,
+   "address": "2801 Loyola Ln",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Eastwoods Park",
+   "lat": 30.29025,
+   "lon": -97.7317,
+   "address": "3001 Harris Park Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Forest North Park",
+   "lat": 30.46831,
+   "lon": -97.78389,
+   "address": "13320 Lyndhurst St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 3
+  },
+  {
+   "name": "Givens District Park",
+   "lat": 30.27397,
+   "lon": -97.69076,
+   "address": "3810 Oak Springs Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1
+  },
+  {
+   "name": "Grey Rock Tennis Club",
+   "lat": 30.1804,
+   "lon": -97.91162,
+   "address": "7401 State Highway 45",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Adults $8",
+   "book": "https://www.greyrockgolfandtennis.com/tennis/tennis-details",
+   "phone": "512-301-8685"
+  },
+  {
+   "name": "Joslin Park",
+   "lat": 30.22863,
+   "lon": -97.79264,
+   "address": "2106 Cimarron Trl",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Little Stacy Park",
+   "lat": 30.24779,
+   "lon": -97.74313,
+   "address": "1401 Sunset Ln",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Little Zilker Park",
+   "lat": 30.25154,
+   "lon": -97.77499,
+   "address": "2016 Bluebonnet Ln",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Metz Park",
+   "lat": 30.25176,
+   "lon": -97.71891,
+   "address": "2401 Canterbury St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1
+  },
+  {
+   "name": "Mountain View Park",
+   "lat": 30.42977,
+   "lon": -97.79022,
+   "address": "8900 Westerkirk Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "North Lake Creek Park",
+   "lat": 30.48666,
+   "lon": -97.79956,
+   "address": "9201 North Lake Creek Pkwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Oak View Park",
+   "lat": 30.41837,
+   "lon": -97.76994,
+   "address": "10902 Oak View Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Patterson Park",
+   "lat": 30.29728,
+   "lon": -97.7105,
+   "address": "4200 Brookview Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 1
+  },
+  {
+   "name": "Pharr Tennis Center",
+   "lat": 30.29709,
+   "lon": -97.70933,
+   "address": "4201 Brookview Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Adults $5",
+   "book": "https://rippnertennis.com/court-reservations/",
+   "phone": "512-477-7773"
+  },
+  {
+   "name": "Ramsey Park",
+   "lat": 30.31242,
+   "lon": -97.74429,
+   "address": "4201 Rosedale Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Riata Park",
+   "lat": 30.4285,
+   "lon": -97.74057,
+   "address": "12401 Riata Trace Pkwy",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Rosewood Park",
+   "lat": 30.27089,
+   "lon": -97.71399,
+   "address": "2300 Rosewood Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "note": "Two pickleball courts next to it"
+  },
+  {
+   "name": "Shipe Park",
+   "lat": 30.30763,
+   "lon": -97.72683,
+   "address": "4400 Avenue G",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Closed for repairs since December 3, 2026"
+  },
+  {
+   "name": "South Austin Park",
+   "lat": 30.24251,
+   "lon": -97.76812,
+   "address": "1100 Cumberland Rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1
+  },
+  {
+   "name": "South Austin Tennis Center",
+   "lat": 30.24129,
+   "lon": -97.76738,
+   "address": "1000 Cumberland Rd",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Adults $5",
+   "book": "https://rippnertennis.com/court-reservations/",
+   "phone": "512-442-1466"
+  },
+  {
+   "name": "Springwoods Park",
+   "lat": 30.45048,
+   "lon": -97.78066,
+   "address": "9207 Anderson Mill Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 1
+  }
+ ],
+ "left_off": {
+  "Kealing School Park": "three courts at a middle school; the city marks them as restricted and gives no public hours",
+  "Perry Neighborhood Park": "two courts; the city marks them as restricted and doesn't say when the public can play",
+  "Pan American Neighborhood Park": "only pickleball lines on the Nov 2025 photo",
+  "Gus Garcia District Park": "a basketball court on the photo, no tennis court",
+  "Balcones District Park, Hancock Recreation Center, Mary Moore Searight Metro Park": "one multi-purpose court each on the city's pickleball page; no tennis court found on the photo"
+ },
+ "sources_differ": [
+  "The city's map data has one court fewer at Sheffield (two fewer), Brentwood, Don Baylor, Patterson, Shipe and Springwoods, where a court is lined for pickleball too, and at Dottie Jordan and Joslin; the photos show the counts used here"
+ ]
+}
