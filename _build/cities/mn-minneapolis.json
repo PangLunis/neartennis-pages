@@ -1,0 +1,597 @@
+{
+ "city": "Minneapolis",
+ "state": "MN",
+ "gov": "the Minneapolis Park and Recreation Board or the City of Minneapolis",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "indoor_miles": 13,
+ "groups": [
+  "North",
+  "Northeast and southeast",
+  "Downtown and southwest",
+  "South"
+ ],
+ "locality": {
+  "North": "Minneapolis",
+  "Northeast and southeast": "Minneapolis",
+  "Downtown and southwest": "Minneapolis",
+  "South": "Minneapolis"
+ },
+ "words": {
+  "title": "Public tennis courts in Minneapolis: map, clay courts, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} parks in Minneapolis, MN: where they are, which are clay, how to reserve one and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "To hold a court for one game, call the park's recreation center. Two of the courts are clay.",
+  "indoor": "Outdoor courts can be under snow for months, so here are the closest indoor courts we know of that non-members can play on.",
+  "indoor_head": "Indoor courts nearby"
+ },
+ "book": {
+  "url": "https://www.minneapolisparks.org/rentals-permits/athletic_field_rentals/",
+  "text": "Reserve a court for several dates",
+  "phone": "612-230-6400",
+  "more": [
+   [
+    "2027 court fees (PDF)",
+    "https://www.minneapolisparks.org/wp-content/uploads/2021/07/2027-Athletic-Facility-Permit-Application-Fillable-11.2026.pdf"
+   ],
+   [
+    "Pickleball courts",
+    "https://www.minneapolisparks.org/activities-events/pickleball/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "One game",
+   "The park board says to call the recreation center directly to reserve a court for a single practice or game."
+  ],
+  [
+   "Several dates",
+   "For two or more dates, apply for an athletic permit. In 2027 a permit costs $35 an hour for Minneapolis adults and $40 for adults from elsewhere."
+  ],
+  [
+   "Walking on",
+   "The park board's tennis pages don't spell out rules for playing without a reservation. A group with a permit has the court to itself, so look for a sign or call first."
+  ],
+  [
+   "Lights",
+   "The park board doesn't say which courts have lights, so this page doesn't either. Most of its parks are open 6 am to midnight."
+  ],
+  [
+   "Clay courts",
+   "Waveland Triangle in Linden Hills has 2 clay courts. The park board called them the only free public clay courts in the Twin Cities when they opened in 2021."
+  ],
+  [
+   "Lake Nokomis",
+   "The 3 courts across from the Nokomis community center are being rebuilt and should reopen in spring 2027, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "The park board's park pages",
+   "https://www.minneapolisparks.org/parks-destinations/parks-lakes/"
+  ],
+  [
+   "its court rental page",
+   "https://www.minneapolisparks.org/rentals-permits/athletic_field_rentals/"
+  ],
+  [
+   "its 2027 fees",
+   "https://www.minneapolisparks.org/wp-content/uploads/2021/07/2027-Athletic-Facility-Permit-Application-Fillable-11.2026.pdf"
+  ],
+  [
+   "its park amenities table",
+   "https://www.arcgis.com/home/item.html?id=85017ccc529e420bb28900228f939009"
+  ]
+ ],
+ "source_from": "the park board",
+ "runs": "The park board",
+ "source_note": "We counted the courts on aerial photos from April 2026. The count matches the park board's own table.",
+ "labels": [
+  [
+   "Downtown",
+   44.9778,
+   -93.265
+  ],
+  [
+   "Uptown",
+   44.949,
+   -93.299
+  ],
+  [
+   "North Loop",
+   44.989,
+   -93.278
+  ],
+  [
+   "Dinkytown",
+   44.9812,
+   -93.237
+  ],
+  [
+   "Longfellow",
+   44.948,
+   -93.228
+  ],
+  [
+   "Linden Hills",
+   44.929,
+   -93.315
+  ],
+  [
+   "Nokomis",
+   44.908,
+   -93.243
+  ],
+  [
+   "Camden",
+   45.04,
+   -93.305
+  ],
+  [
+   "Northeast",
+   45.013,
+   -93.248
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Bassett's Creek Park",
+   "area": "North",
+   "lat": 44.97747,
+   "lon": -93.31216,
+   "address": "110 Penn Ave N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Bohanon Park",
+   "area": "North",
+   "lat": 45.04545,
+   "lon": -93.29378,
+   "address": "4917 Bryant Ave N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Folwell Park",
+   "area": "North",
+   "lat": 45.02178,
+   "lon": -93.30125,
+   "address": "1615 N Dowling Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "North Commons Park",
+   "area": "North",
+   "lat": 44.99576,
+   "lon": -93.30205,
+   "address": "1801 James Ave N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Victory Park",
+   "area": "North",
+   "lat": 45.03575,
+   "lon": -93.31511,
+   "address": "4414 Upton Ave N",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Webber Park",
+   "area": "North",
+   "lat": 45.03521,
+   "lon": -93.29374,
+   "address": "4300 Webber Pkwy",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cavell Park",
+   "area": "Northeast and southeast",
+   "lat": 45.03084,
+   "lon": -93.24191,
+   "address": "3435 Fillmore St NE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Columbia Park",
+   "area": "Northeast and southeast",
+   "lat": 45.02983,
+   "lon": -93.25463,
+   "address": "800 Columbia Pkwy",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts looked worn on the April 2026 photo"
+  },
+  {
+   "name": "Holmes Park",
+   "area": "Northeast and southeast",
+   "lat": 44.98784,
+   "lon": -93.25184,
+   "address": "414 3rd Ave SE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park board calls it a practice court"
+  },
+  {
+   "name": "Logan Park",
+   "area": "Northeast and southeast",
+   "lat": 44.99918,
+   "lon": -93.25322,
+   "address": "690 13th Ave NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Northeast Athletic Field Park",
+   "area": "Northeast and southeast",
+   "lat": 45.00451,
+   "lon": -93.24176,
+   "address": "1530 Johnson St NE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "St. Anthony Park",
+   "area": "Northeast and southeast",
+   "lat": 44.99385,
+   "lon": -93.25453,
+   "address": "425 Jefferson St NE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Tower Hill Park",
+   "area": "Northeast and southeast",
+   "lat": 44.96835,
+   "lon": -93.21327,
+   "address": "55 Malcolm Ave SE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Van Cleve Park",
+   "area": "Northeast and southeast",
+   "lat": 44.98737,
+   "lon": -93.23115,
+   "address": "901 15th Ave SE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Waite Park",
+   "area": "Northeast and southeast",
+   "lat": 45.02913,
+   "lon": -93.23529,
+   "address": "1810 34th Ave NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Windom Northeast Park",
+   "area": "Northeast and southeast",
+   "lat": 45.01165,
+   "lon": -93.23657,
+   "address": "2251 NE Hayes St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Armatage Park",
+   "area": "Downtown and southwest",
+   "lat": 44.9011,
+   "lon": -93.30943,
+   "address": "2500 W 57th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts looked worn on the April 2026 photo"
+  },
+  {
+   "name": "Beard's Plaisance",
+   "area": "Downtown and southwest",
+   "lat": 44.92101,
+   "lon": -93.31347,
+   "address": "4525 Upton Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Kenny Park",
+   "area": "Downtown and southwest",
+   "lat": 44.8994,
+   "lon": -93.29681,
+   "address": "1328 W 58th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Kenwood Park",
+   "area": "Downtown and southwest",
+   "lat": 44.96452,
+   "lon": -93.30433,
+   "address": "2101 W Franklin Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park board's biggest group of courts"
+  },
+  {
+   "name": "Linden Hills Park",
+   "area": "Downtown and southwest",
+   "lat": 44.9262,
+   "lon": -93.32097,
+   "address": "3100 W 43rd St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Loring Park",
+   "area": "Downtown and southwest",
+   "lat": 44.97086,
+   "lon": -93.28477,
+   "address": "1382 Willow St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Renovated in 2021 and 2022. Pickleball has its own courts next to them"
+  },
+  {
+   "name": "Lyndale Farmstead Park",
+   "area": "Downtown and southwest",
+   "lat": 44.93378,
+   "lon": -93.29125,
+   "address": "3900 Bryant Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Lynnhurst Park",
+   "area": "Downtown and southwest",
+   "lat": 44.91346,
+   "lon": -93.29875,
+   "address": "1345 W Minnehaha Pkwy",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Martin Luther King Jr. Park",
+   "area": "Downtown and southwest",
+   "lat": 44.92942,
+   "lon": -93.27642,
+   "address": "4055 Nicollet Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to InnerCity Tennis, which has indoor courts"
+  },
+  {
+   "name": "Minnehaha Creek Park, W 52nd St",
+   "area": "Downtown and southwest",
+   "lat": 44.90828,
+   "lon": -93.3058,
+   "address": "W 52nd St and W Minnehaha Pkwy",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Painter Park",
+   "area": "Downtown and southwest",
+   "lat": 44.94199,
+   "lon": -93.28783,
+   "address": "620 W 34th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2024. Also lined for pickleball"
+  },
+  {
+   "name": "Pershing Field Park",
+   "area": "Downtown and southwest",
+   "lat": 44.91493,
+   "lon": -93.3249,
+   "address": "3523 W 48th St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Waveland Triangle",
+   "area": "Downtown and southwest",
+   "lat": 44.92413,
+   "lon": -93.32585,
+   "address": "Drew Ave S, Linden Hills",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clay courts, open since 2021"
+  },
+  {
+   "name": "Brackett Field Park",
+   "area": "South",
+   "lat": 44.95237,
+   "lon": -93.21966,
+   "address": "2728 S 39th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Hiawatha School Park",
+   "area": "South",
+   "lat": 44.92672,
+   "lon": -93.21054,
+   "address": "4305 E 42nd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Lake Hiawatha Park",
+   "area": "South",
+   "lat": 44.92479,
+   "lon": -93.23412,
+   "address": "2701 E 44th St",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Longfellow Park",
+   "area": "South",
+   "lat": 44.94116,
+   "lon": -93.21827,
+   "address": "3435 36th Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Matthews Park",
+   "area": "South",
+   "lat": 44.95872,
+   "lon": -93.2327,
+   "address": "2318 29th Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "McRae Park",
+   "area": "South",
+   "lat": 44.91933,
+   "lon": -93.26199,
+   "address": "906 E 47th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "Cracked and patched on the April 2026 photo"
+  },
+  {
+   "name": "Minnehaha Creek Park, Bloomington Ave S",
+   "area": "South",
+   "lat": 44.91288,
+   "lon": -93.25157,
+   "address": "Bloomington Ave S and E 50th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Pearl Park",
+   "area": "South",
+   "lat": 44.90509,
+   "lon": -93.26973,
+   "address": "414 E Diamond Lake Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Powderhorn Park",
+   "area": "South",
+   "lat": 44.94101,
+   "lon": -93.25935,
+   "address": "3400 15th Ave S",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "This park closes at 10 pm"
+  },
+  {
+   "name": "Todd Park",
+   "area": "South",
+   "lat": 44.89923,
+   "lon": -93.26313,
+   "address": "5600 Chicago Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts looked worn on the April 2026 photo"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Lake Nokomis Park": "3 courts being rebuilt, fall 2026 to spring 2027; the 32nd Ave S clay courts aren't built yet",
+  "Neiman Sports Complex": "1 court at Fort Snelling, outside the city limits",
+  "Loring Green, Cedar Woods, Beach Club, The Towers, Loring ramp": "private",
+  "University of Minnesota, Minnehaha Academy": "school courts, no public hours found"
+ }
+}
