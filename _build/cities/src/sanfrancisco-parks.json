@@ -1,0 +1,398 @@
+[
+{
+"name": "Alamo Square",
+"lat": 37.77627727,
+"lon": -122.4341824,
+"courts": 1
+},
+{
+"name": "Alice Chalmers Playground",
+"lat": 37.70987302,
+"lon": -122.44695194,
+"courts": 1
+},
+{
+"name": "Alice Marble Tennis Courts",
+"lat": 37.80151323,
+"lon": -122.42006673,
+"courts": 5
+},
+{
+"name": "Alta Plaza Park",
+"lat": 37.79126878333333,
+"lon": -122.43714134666668,
+"courts": 3
+},
+{
+"name": "Angelo J. Rossi Playground",
+"lat": 37.77914867333333,
+"lon": -122.45782456666666,
+"courts": 3
+},
+{
+"name": "Aptos Playground",
+"lat": 37.72892329,
+"lon": -122.46582526,
+"courts": 1
+},
+{
+"name": "Argonne Playground",
+"lat": 37.77939557,
+"lon": -122.47739677,
+"courts": 1
+},
+{
+"name": "Balboa Park",
+"lat": 37.72547644,
+"lon": -122.4433706175,
+"courts": 4
+},
+{
+"name": "Buena Vista Park",
+"lat": 37.769494865,
+"lon": -122.439374155,
+"courts": 2
+},
+{
+"name": "Cabrillo Playground",
+"lat": 37.77280475,
+"lon": -122.49903478,
+"courts": 1
+},
+{
+"name": "Cayuga Playground",
+"lat": 37.71420815,
+"lon": -122.4502887,
+"courts": 1
+},
+{
+"name": "Crocker Amazon Playground",
+"lat": 37.713786273333334,
+"lon": -122.43268110333334,
+"courts": 3
+},
+{
+"name": "Douglass Playground",
+"lat": 37.74829581,
+"lon": -122.43869089,
+"courts": 1
+},
+{
+"name": "DuPont Tennis Courts",
+"lat": 37.782693255,
+"lon": -122.4908329725,
+"courts": 4
+},
+{
+"name": "Eureka Valley Rec Center",
+"lat": 37.75947648,
+"lon": -122.43620934,
+"courts": 1
+},
+{
+"name": "Excelsior Playground",
+"lat": 37.72011005,
+"lon": -122.43325857,
+"courts": 1
+},
+{
+"name": "Fulton Playground",
+"lat": 37.77334168,
+"lon": -122.48723303,
+"courts": 1
+},
+{
+"name": "George Christopher Playground",
+"lat": 37.74427866,
+"lon": -122.44046907,
+"courts": 1
+},
+{
+"name": "Glen Canyon Park",
+"lat": 37.736647355,
+"lon": -122.4401947,
+"courts": 2
+},
+{
+"name": "Golden Gate Heights Park",
+"lat": 37.750458345,
+"lon": -122.468893345,
+"courts": 2
+},
+{
+"name": "Golden Gate Park - Section 7",
+"lat": 37.770138951875,
+"lon": -122.45892576375,
+"courts": 16
+},
+{
+"name": "Grattan Playground",
+"lat": 37.76243335,
+"lon": -122.45194093,
+"courts": 1
+},
+{
+"name": "Hamilton Rec Center",
+"lat": 37.784481595,
+"lon": -122.43597711,
+"courts": 2
+},
+{
+"name": "Hayes Valley Playground",
+"lat": 37.77607428,
+"lon": -122.42729844,
+"courts": 1
+},
+{
+"name": "Helen Wills Playground",
+"lat": 37.79574977,
+"lon": -122.42103835,
+"courts": 1
+},
+{
+"name": "Holly Park",
+"lat": 37.73685899,
+"lon": -122.4204822,
+"courts": 1
+},
+{
+"name": "J.P. Murphy Playground",
+"lat": 37.75194053333333,
+"lon": -122.46503449666666,
+"courts": 3
+},
+{
+"name": "Jackson Playground",
+"lat": 37.76383357,
+"lon": -122.40019111,
+"courts": 1
+},
+{
+"name": "James Rolph Jr. Playground",
+"lat": 37.750191720000004,
+"lon": -122.40622311499999,
+"courts": 2
+},
+{
+"name": "Joe DiMaggio Playground",
+"lat": 37.802255306666666,
+"lon": -122.41225269,
+"courts": 3
+},
+{
+"name": "John McLaren Park",
+"lat": 37.71906113,
+"lon": -122.41297305333335,
+"courts": 6
+},
+{
+"name": "Jose Coronado Playground",
+"lat": 37.75749931,
+"lon": -122.41546614,
+"courts": 1
+},
+{
+"name": "Junipero Serra Playground",
+"lat": 37.72506121,
+"lon": -122.47361869,
+"courts": 1
+},
+{
+"name": "Lafayette Park",
+"lat": 37.791377765,
+"lon": -122.427005765,
+"courts": 2
+},
+{
+"name": "Laurel Hill Playground",
+"lat": 37.78388569,
+"lon": -122.45151119,
+"courts": 1
+},
+{
+"name": "Louis Sutter Playground",
+"lat": 37.72234426,
+"lon": -122.41354065,
+"courts": 1
+},
+{
+"name": "Margaret S.Hayward Playground",
+"lat": 37.780924920000004,
+"lon": -122.42683059500001,
+"courts": 2
+},
+{
+"name": "McCoppin Square",
+"lat": 37.74328146,
+"lon": -122.48060883,
+"courts": 1
+},
+{
+"name": "Merced Heights Playground",
+"lat": 37.71737245,
+"lon": -122.47026428,
+"courts": 1
+},
+{
+"name": "Minnie and Lovie Rec Center",
+"lat": 37.7162961,
+"lon": -122.456477705,
+"courts": 2
+},
+{
+"name": "Miraloma Playground",
+"lat": 37.73900031,
+"lon": -122.44895662,
+"courts": 1
+},
+{
+"name": "Mission Creek Park",
+"lat": 37.7711287,
+"lon": -122.39903063,
+"courts": 1
+},
+{
+"name": "Mission Dolores Park",
+"lat": 37.761057396666665,
+"lon": -122.426900745,
+"courts": 6
+},
+{
+"name": "Mission Playground",
+"lat": 37.759001155,
+"lon": -122.422541225,
+"courts": 2
+},
+{
+"name": "Moscone Rec Center",
+"lat": 37.8018175125,
+"lon": -122.4329815125,
+"courts": 4
+},
+{
+"name": "Mountain Lake Park",
+"lat": 37.786991465,
+"lon": -122.4707934375,
+"courts": 4
+},
+{
+"name": "Noe Valley Courts",
+"lat": 37.75127053,
+"lon": -122.43908906,
+"courts": 1
+},
+{
+"name": "Palega Playground",
+"lat": 37.728815575,
+"lon": -122.410336125,
+"courts": 2
+},
+{
+"name": "Parkside Square",
+"lat": 37.738348265,
+"lon": -122.4834239775,
+"courts": 4
+},
+{
+"name": "Peixotto Playground",
+"lat": 37.765904320000004,
+"lon": -122.43814044499999,
+"courts": 2
+},
+{
+"name": "Potrero Hill Rec Center",
+"lat": 37.756926995,
+"lon": -122.39689694,
+"courts": 2
+},
+{
+"name": "Presidio Wall Playground",
+"lat": 37.79110162,
+"lon": -122.45446710499999,
+"courts": 4
+},
+{
+"name": "Richmond Playground",
+"lat": 37.78508619,
+"lon": -122.47842979,
+"courts": 1
+},
+{
+"name": "Rochambeau Playground",
+"lat": 37.78479255,
+"lon": -122.48488095,
+"courts": 1
+},
+{
+"name": "Sigmund Stern Recreation Grove",
+"lat": 37.7349854,
+"lon": -122.478277695,
+"courts": 2
+},
+{
+"name": "Silver Terrace Playground",
+"lat": 37.73262292,
+"lon": -122.40271414,
+"courts": 1
+},
+{
+"name": "South Sunset Playground",
+"lat": 37.73782557,
+"lon": -122.49883634,
+"courts": 1
+},
+{
+"name": "St. Mary's Rec Center",
+"lat": 37.733383415000006,
+"lon": -122.420792335,
+"courts": 2
+},
+{
+"name": "States Street Playground",
+"lat": 37.76438073,
+"lon": -122.437157195,
+"courts": 2
+},
+{
+"name": "Sunnyside Playground",
+"lat": 37.73370777,
+"lon": -122.44754763,
+"courts": 1
+},
+{
+"name": "Sunset Rec Center",
+"lat": 37.75669512,
+"lon": -122.48709778,
+"courts": 2
+},
+{
+"name": "Upper Noe Rec Center",
+"lat": 37.74256302,
+"lon": -122.42799501,
+"courts": 1
+},
+{
+"name": "West Portal Playground",
+"lat": 37.74150384,
+"lon": -122.46530992,
+"courts": 1
+},
+{
+"name": "West Sunset Playground",
+"lat": 37.750240739999995,
+"lon": -122.498211825,
+"courts": 2
+},
+{
+"name": "Willie Woo Woo Wong Playground",
+"lat": 37.7936071,
+"lon": -122.40691357,
+"courts": 1
+},
+{
+"name": "Youngblood-Coleman Playground",
+"lat": 37.738363395,
+"lon": -122.38344997499999,
+"courts": 2
+}
+]

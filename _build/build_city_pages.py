@@ -73,6 +73,7 @@ def court_row(r):
         if r.get(k): bits.append(r[k].rstrip("."))
     links = f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={r["lat"]},{r["lon"]}" rel="noopener" aria-label="Directions to {esc(r["name"])}">Directions</a>'
     if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="{"Park Service" if "nps.gov" in r["url"] else "City"} page for {esc(r["name"])}">Park page</a>'
+    if r.get("book"): links += f'<a href="{esc(r["book"])}" rel="noopener" aria-label="Reserve at {esc(r["name"])}">Reserve</a>'
     if r.get("phone"): links += f'<a href="tel:{B.phone(r["phone"])[1]}" aria-label="Call {esc(r["name"])}">{esc(r["phone"])}</a>'
     return (f'<li id="{rid(r)}"><h3>{mark(kind_of(r)) if kind_of(r) != "day" else ""}{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(r["address"])}</p>' if r.get("address") else "")
             + f'<p class="what">{esc(". ".join(b for b in bits if b))}</p><p class="links">{links}</p></li>')
@@ -93,7 +94,7 @@ def city_page(c, land):
     items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "SportsActivityLocation", "name": f'{r["name"]} tennis courts', "address": {k: v for k, v in {"@type": "PostalAddress", "streetAddress": r.get("address") or None, "addressLocality": c.get("locality", {}).get(r.get("area"), r.get("area") or city), "addressRegion": st, "addressCountry": "US"}.items() if v},
               "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]}}} for i, r in enumerate(lit + day)]     # lit is empty on pages with boroughs
     ld = {"@context": "https://schema.org", "@graph": [B.crumbs(("NearTennis", "/"), (f"Tennis courts in {city}", path)), {"@type": "ItemList", "name": f"Public tennis courts in {city}", "numberOfItems": len(items), "itemListElement": items}]}
-    groups = [("lit", "lights", "Courts with lights", lit), ("day", "no-lights", "Courts without lights", day), ("school", "schools", "High school courts you can reserve", sch)]
+    groups = [("lit", "lights", say.get("lit_head", "Courts with lights"), lit), ("day", "no-lights", say.get("day_head", "Courts without lights"), day), ("school", "schools", "High school courts you can reserve", sch)]
     nlit = sum(r["lit"] for r in lit); count = {"lit": nlit, "day": courts - nlit, "school": sum(r["courts"] for r in sch)}     # a park with lights on some courts is in the first list
     key = ""; kinds = {"lit": lit, "day": day, "school": sch}
     if c.get("groups"):

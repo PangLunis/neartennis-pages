@@ -1,0 +1,869 @@
+{
+ "city": "San Francisco",
+ "state": "CA",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "book": {
+  "url": "https://www.rec.us/sfrecpark"
+ },
+ "price": "$5 an hour",
+ "indoor_miles": 14,
+ "words": {
+  "sub": "53 are walk-on. The other 86 take reservations, most for $5 an hour.",
+  "lit_head": "Courts at parks with lights",
+  "day_head": "Courts at parks without lights"
+ },
+ "rules": [
+  [
+   "Walk on",
+   "First come, first served. If people are waiting, play one set, or rally for 30 minutes, then give up the court. A reserved court is open to anyone when nobody has shown up after 15 minutes."
+  ],
+  [
+   "Reserve",
+   "$5 an hour for each court. Most courts open at 8 a.m., seven days ahead. The ones marked below open at noon, two days ahead. You can book one court a day and three a week."
+  ],
+  [
+   "On the day",
+   "Bring your confirmation and an ID with the same name. Be there within 15 minutes or you lose the court. No refunds, but you get a $3 an hour credit if you cancel early enough, and full credit when it rains across the city."
+  ],
+  [
+   "Goldman Tennis Center",
+   "16 lighted courts in Golden Gate Park, open 7 a.m. to 10 p.m. every day. Residents pay $10 or $12 an hour and everyone else $16 or $20. Book on its own site or call (415) 581-2540."
+  ],
+  [
+   "Lights",
+   "The city lists lights for a park, not for each court, so one of the courts there may be dark."
+  ]
+ ],
+ "sources": [
+  [
+   "San Francisco Recreation and Parks, tennis court directory",
+   "https://recpark.sf.gov/1446/Tennis-Court-Directory"
+  ],
+  [
+   "how to book",
+   "https://recpark.sf.gov/1188/How-to-Book-a-Tennis-or-Pickleball-Court"
+  ],
+  [
+   "walk-up rules",
+   "https://recpark.sf.gov/1887/Walk-Up-Tennis-Court-Rules"
+  ],
+  [
+   "booking terms",
+   "https://recpark.sf.gov/1853/Tennis-and-Pickleball-Terms-and-Conditio"
+  ],
+  [
+   "Goldman Tennis Center",
+   "https://www.lifetimeactivities.com/san-francisco/"
+  ],
+  [
+   "DataSF map data",
+   "https://data.sfgov.org/d/38b7-6db3"
+  ]
+ ],
+ "gov": "the City and County of San Francisco",
+ "labels": [
+  [
+   "Downtown",
+   37.79,
+   -122.401
+  ],
+  [
+   "Marina",
+   37.8045,
+   -122.437
+  ],
+  [
+   "Richmond",
+   37.7795,
+   -122.483
+  ],
+  [
+   "Sunset",
+   37.753,
+   -122.496
+  ],
+  [
+   "Mission",
+   37.759,
+   -122.415
+  ],
+  [
+   "Excelsior",
+   37.723,
+   -122.429
+  ],
+  [
+   "Bayview",
+   37.73,
+   -122.389
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Alamo Square",
+   "lat": 37.77628,
+   "lon": -122.43418,
+   "address": "1081 Fulton St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Alamo-Square-323"
+  },
+  {
+   "name": "Alice Chalmers Playground",
+   "lat": 37.70987,
+   "lon": -122.44695,
+   "address": "670 Brunswick St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Alice-Chalmers-Playground-228"
+  },
+  {
+   "name": "Alice Marble Tennis Courts",
+   "lat": 37.80151,
+   "lon": -122.42007,
+   "address": "1200 Greenwich St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "backboard": true,
+   "book": "https://www.rec.us/alicemarble",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Alice-Marble-Courts-324"
+  },
+  {
+   "name": "Alta Plaza Park",
+   "lat": 37.79127,
+   "lon": -122.43714,
+   "address": "2501 Jackson St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 2,
+   "book": "https://rec.us/altaplaza",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Alta-Plaza-Park-147"
+  },
+  {
+   "name": "Aptos Playground",
+   "lat": 37.72892,
+   "lon": -122.46583,
+   "address": "139 Aptos Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Aptos-Playground-230"
+  },
+  {
+   "name": "Argonne Playground",
+   "lat": 37.7794,
+   "lon": -122.4774,
+   "address": "455 18th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Argonne-Playground-231"
+  },
+  {
+   "name": "Balboa Park",
+   "lat": 37.72548,
+   "lon": -122.44337,
+   "address": "51 Havelock St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/balboa",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Balboa-Park-148"
+  },
+  {
+   "name": "Buena Vista Park",
+   "lat": 37.76949,
+   "lon": -122.43937,
+   "address": "1293 Haight St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "book": "https://www.rec.us/buenavista",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Buena-Vista-Park-155"
+  },
+  {
+   "name": "Cabrillo Playground",
+   "lat": 37.7728,
+   "lon": -122.49903,
+   "address": "851 38th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Cabrillo-Playground-233"
+  },
+  {
+   "name": "Cayuga Playground",
+   "lat": 37.71421,
+   "lon": -122.45029,
+   "address": "301 Naglee Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Cayuga-Playground-234"
+  },
+  {
+   "name": "Crocker Amazon Playground",
+   "lat": 37.71379,
+   "lon": -122.43268,
+   "address": "799 Moscow St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 3,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/crockeramazon",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Crocker-Amazon-Playground-236"
+  },
+  {
+   "name": "Dolores Park",
+   "lat": 37.76106,
+   "lon": -122.4269,
+   "address": "646 Dolores St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 3,
+   "walkon": 3,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/dolores",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Mission-Dolores-Park-188"
+  },
+  {
+   "name": "Douglass Playground",
+   "lat": 37.7483,
+   "lon": -122.43869,
+   "address": "1098 Douglass St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Douglass-Playground-237"
+  },
+  {
+   "name": "DuPont Tennis Courts",
+   "lat": 37.78269,
+   "lon": -122.49083,
+   "address": "336 31st Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/dupont",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Dupont-Tennis-Courts-331"
+  },
+  {
+   "name": "Eureka Valley Rec Center",
+   "lat": 37.75948,
+   "lon": -122.43621,
+   "address": "100 Collingwood St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Eureka-Valley-Rec-Center-86"
+  },
+  {
+   "name": "Excelsior Playground",
+   "lat": 37.72011,
+   "lon": -122.43326,
+   "address": "579 Madrid St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Excelsior-Playground-238"
+  },
+  {
+   "name": "Fulton Playground",
+   "lat": 37.77334,
+   "lon": -122.48723,
+   "address": "855 27th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 0,
+   "note": "Opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/fulton",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Fulton-Playground-239"
+  },
+  {
+   "name": "George Christopher Playground",
+   "lat": 37.74428,
+   "lon": -122.44047,
+   "address": "5210 Diamond Heights Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/George-Christopher-Playground-240"
+  },
+  {
+   "name": "Glen Canyon Park",
+   "lat": 37.73665,
+   "lon": -122.44019,
+   "address": "70 Elk St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "book": "https://www.rec.us/glencanyon",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Glen-Park-Rec-Center-89"
+  },
+  {
+   "name": "Golden Gate Heights Park",
+   "lat": 37.75046,
+   "lon": -122.46889,
+   "address": "2041 12th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Golden-Gate-Heights-Park-170"
+  },
+  {
+   "name": "Goldman Tennis Center",
+   "lat": 37.77014,
+   "lon": -122.45893,
+   "address": "Golden Gate Park, Nancy Pelosi Dr and Bowling Green Dr",
+   "courts": 16,
+   "lit": 16,
+   "reserve": 16,
+   "walkon": 0,
+   "note": "Its own prices and booking, see above",
+   "book": "https://www.lifetimeactivities.com/san-francisco/",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Lisa-and-Douglas-Goldman-Tennis-Center-420"
+  },
+  {
+   "name": "Grattan Playground",
+   "lat": 37.76243,
+   "lon": -122.45194,
+   "address": "1180 Stanyan St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Grattan-Playground-242"
+  },
+  {
+   "name": "Hamilton Rec Center",
+   "lat": 37.78448,
+   "lon": -122.43598,
+   "address": "1900 Geary Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 2,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/hamilton",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Hamilton-Rec-Center-93"
+  },
+  {
+   "name": "Hayes Valley Playground",
+   "lat": 37.77607,
+   "lon": -122.4273,
+   "address": "689 Hayes St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Hayes-Valley-Playground-243"
+  },
+  {
+   "name": "Helen Wills Playground",
+   "lat": 37.79575,
+   "lon": -122.42104,
+   "address": "1401 Broadway",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 0,
+   "book": "https://www.rec.us/helenwills",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Helen-Wills-Playground-244"
+  },
+  {
+   "name": "Holly Park",
+   "lat": 37.73686,
+   "lon": -122.42048,
+   "address": "Holly Park Circle",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Holly-Park-173"
+  },
+  {
+   "name": "J.P. Murphy Playground",
+   "lat": 37.75194,
+   "lon": -122.46503,
+   "address": "1960 9th Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/jpmurphy",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/JP-Murphy-Playground-246"
+  },
+  {
+   "name": "Jackson Playground",
+   "lat": 37.76383,
+   "lon": -122.40019,
+   "address": "1645 17th St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 1,
+   "walkon": 0,
+   "note": "Opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/jackson",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Jackson-Playground-Garden-304"
+  },
+  {
+   "name": "James Rolph Jr. Playground",
+   "lat": 37.75019,
+   "lon": -122.40622,
+   "address": "1451 Hampshire St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/James-Rolph-Jr-Playground-248"
+  },
+  {
+   "name": "Joe DiMaggio Playground",
+   "lat": 37.80226,
+   "lon": -122.41225,
+   "address": "651 Lombard St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 1,
+   "walkon": 2,
+   "book": "https://www.rec.us/joedimaggio",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Joe-DiMaggio-Playground-249"
+  },
+  {
+   "name": "John McLaren Park",
+   "lat": 37.71906,
+   "lon": -122.41297,
+   "address": "Mansell St and John F Shelley Dr",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 6,
+   "walkon": 0,
+   "note": "Two open at noon, 2 days ahead",
+   "book": "https://www.rec.us/mclaren",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/McLaren-Park-344"
+  },
+  {
+   "name": "Jose Coronado Playground",
+   "lat": 37.7575,
+   "lon": -122.41547,
+   "address": "2498 Folsom St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Jose-Coronado-Playground-250"
+  },
+  {
+   "name": "Junipero Serra Playground",
+   "lat": 37.72506,
+   "lon": -122.47362,
+   "address": "300 Stonecrest Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Junipero-Serra-Playground-252"
+  },
+  {
+   "name": "Lafayette Park",
+   "lat": 37.79138,
+   "lon": -122.42701,
+   "address": "2101 Washington St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/lafayette",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Lafayette-Park-182"
+  },
+  {
+   "name": "Laurel Hill Playground",
+   "lat": 37.78389,
+   "lon": -122.45151,
+   "address": "251 Euclid Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Laurel-Hill-Playground-253"
+  },
+  {
+   "name": "Margaret S. Hayward Playground",
+   "lat": 37.78092,
+   "lon": -122.42683,
+   "address": "1016 Laguna St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Margaret-S-Hayward-Playground-255"
+  },
+  {
+   "name": "McCoppin Square",
+   "lat": 37.74328,
+   "lon": -122.48061,
+   "address": "2354 24th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/McCoppin-Square-351"
+  },
+  {
+   "name": "Merced Heights Playground",
+   "lat": 37.71737,
+   "lon": -122.47026,
+   "address": "801 Shields St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Merced-Heights-Playground-256"
+  },
+  {
+   "name": "Minnie and Lovie Ward Rec Center",
+   "lat": 37.7163,
+   "lon": -122.45648,
+   "address": "650 Capitol Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/minnielovieward",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Minnie-Love-Ward-Rec-Center-97"
+  },
+  {
+   "name": "Miraloma Playground",
+   "lat": 37.739,
+   "lon": -122.44896,
+   "address": "25 Omar Way",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 0,
+   "note": "Opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/miraloma",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Miraloma-Playground-259"
+  },
+  {
+   "name": "Mission Creek Park",
+   "lat": 37.77113,
+   "lon": -122.39903,
+   "address": "451 Berry St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Mission-Creek-Park-North-and-South-449"
+  },
+  {
+   "name": "Mission Playground",
+   "lat": 37.759,
+   "lon": -122.42254,
+   "address": "3555 19th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Mission-Playground-260"
+  },
+  {
+   "name": "Moscone Rec Center",
+   "lat": 37.80182,
+   "lon": -122.43298,
+   "address": "1800 Chestnut St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/moscone",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Moscone-Rec-Center-101"
+  },
+  {
+   "name": "Mountain Lake Park",
+   "lat": 37.78699,
+   "lon": -122.47079,
+   "address": "1 11th Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/mountainlake",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Mountain-Lake-Park-189"
+  },
+  {
+   "name": "Noe Valley Courts",
+   "lat": 37.75127,
+   "lon": -122.43909,
+   "address": "780 Douglass St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Noe-Valley-Courts-357"
+  },
+  {
+   "name": "Palega Rec Center",
+   "lat": 37.72882,
+   "lon": -122.41034,
+   "address": "500 Felton St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Palega-Rec-Center-103"
+  },
+  {
+   "name": "Parkside Square",
+   "lat": 37.73835,
+   "lon": -122.48342,
+   "address": "2680 28th Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/parkside",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Parkside-Square-196"
+  },
+  {
+   "name": "Peixotto Playground",
+   "lat": 37.7659,
+   "lon": -122.43814,
+   "address": "2475 15th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Peixotto-Playground-261"
+  },
+  {
+   "name": "Potrero Hill Rec Center",
+   "lat": 37.75693,
+   "lon": -122.3969,
+   "address": "801 Arkansas St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 2,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/potrerohill",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Potrero-Hill-Rec-Center-275"
+  },
+  {
+   "name": "Presidio Wall Playground",
+   "lat": 37.7911,
+   "lon": -122.45447,
+   "address": "3550 Pacific Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "One opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/presidiowall",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Presidio-Wall-Playground-251"
+  },
+  {
+   "name": "Richmond Playground",
+   "lat": 37.78509,
+   "lon": -122.47843,
+   "address": "149 18th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 0,
+   "note": "Opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/richmond",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Richmond-Playground-264"
+  },
+  {
+   "name": "Rochambeau Playground",
+   "lat": 37.78479,
+   "lon": -122.48488,
+   "address": "250 25th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Rochambeau-Playground-265"
+  },
+  {
+   "name": "Rossi Playground",
+   "lat": 37.77915,
+   "lon": -122.45782,
+   "address": "600 Arguello Blvd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 0,
+   "book": "https://www.rec.us/rossi",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Angelo-J-Rossi-Playground-229"
+  },
+  {
+   "name": "Silver Terrace Playground",
+   "lat": 37.73262,
+   "lon": -122.40271,
+   "address": "1700 Silver Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Silver-Terrace-Playground-267"
+  },
+  {
+   "name": "South Sunset Playground",
+   "lat": 37.73783,
+   "lon": -122.49884,
+   "address": "2601 40th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/South-Sunset-Playground-274"
+  },
+  {
+   "name": "St. Mary's Rec Center",
+   "lat": 37.73338,
+   "lon": -122.42079,
+   "address": "95 Justin Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 0,
+   "book": "https://www.rec.us/stmarys",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/St-Marys-Rec-Center-109"
+  },
+  {
+   "name": "States Street Playground",
+   "lat": 37.76438,
+   "lon": -122.43716,
+   "address": "122 States St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/States-Street-Playground-268"
+  },
+  {
+   "name": "Stern Grove",
+   "lat": 37.73499,
+   "lon": -122.47828,
+   "address": "2899 19th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 0,
+   "book": "https://www.rec.us/sterngrove",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Sigmund-Stern-Grove-375"
+  },
+  {
+   "name": "Sunnyside Playground",
+   "lat": 37.73371,
+   "lon": -122.44755,
+   "address": "233 Melrose Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Sunnyside-Playground-269"
+  },
+  {
+   "name": "Sunset Rec Center",
+   "lat": 37.7567,
+   "lon": -122.4871,
+   "address": "2201 Lawton St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 0,
+   "book": "https://www.rec.us/sunset",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Sunset-Rec-Center-110"
+  },
+  {
+   "name": "Upper Noe Rec Center",
+   "lat": 37.74256,
+   "lon": -122.428,
+   "address": "295 Day St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 1,
+   "walkon": 0,
+   "note": "Opens at noon, 2 days ahead",
+   "book": "https://www.rec.us/uppernoe",
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Upper-Noe-Rec-Center-112"
+  },
+  {
+   "name": "West Portal Playground",
+   "lat": 37.7415,
+   "lon": -122.46531,
+   "address": "131 Lenox Way",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/West-Portal-Playground-389"
+  },
+  {
+   "name": "West Sunset Playground",
+   "lat": 37.75024,
+   "lon": -122.49821,
+   "address": "3223 Ortega St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/West-Sunset-Playground-391"
+  },
+  {
+   "name": "Youngblood-Coleman Playground",
+   "lat": 37.73836,
+   "lon": -122.38345,
+   "address": "1398 Hudson Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://recpark.sf.gov/Facilities/Facility/Details/Youngblood-Coleman-Playground-273"
+  }
+ ],
+ "left_off": {
+  "Louis Sutter Playground": "six pickleball courts and a basketball court on the 2026 photo, no tennis court; not in the city's tennis directory",
+  "Willie \"Woo Woo\" Wong Playground": "the court is too short for tennis (about 18 by 10 m)",
+  "Ella Hill Hutch Community Center": "three tennis courts seen from the air, but the city's tennis directory doesn't list them"
+ },
+ "sources_differ": [
+  "Alice Marble Tennis Courts: the directory says 4 courts, the map data 5; the 2026 photo shows 4",
+  "Merced Heights Playground: the directory says 2 courts, the map data 1; the 2026 photo shows 2"
+ ]
+}

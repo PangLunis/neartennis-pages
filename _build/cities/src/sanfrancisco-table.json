@@ -1,0 +1,642 @@
+[
+{
+"name": "Alamo Square",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Alamo-Square-323"
+},
+{
+"name": "Alice Chalmers",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Alice-Chalmers-Playground-228"
+},
+{
+"name": "Alice Marble",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": false,
+"restroom": false,
+"book": "https://www.rec.us/alicemarble",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Alice-Marble-Courts-324"
+},
+{
+"name": "Alta Plaza",
+"courts": 3,
+"reservable": 1,
+"walkup": 2,
+"lights": false,
+"restroom": true,
+"book": "https://rec.us/altaplaza",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Alta-Plaza-Park-147"
+},
+{
+"name": "Aptos",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": false,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Aptos-Playground-230"
+},
+{
+"name": "Argonne",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Argonne-Playground-231"
+},
+{
+"name": "Balboa",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/balboa",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Balboa-Park-148"
+},
+{
+"name": "Buena Vista",
+"courts": 2,
+"reservable": 1,
+"walkup": 1,
+"lights": false,
+"restroom": false,
+"book": "https://www.rec.us/buenavista",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Buena-Vista-Park-155"
+},
+{
+"name": "Cabrillo",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Cabrillo-Playground-233"
+},
+{
+"name": "Cayuga",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Cayuga-Playground-234"
+},
+{
+"name": "Coronado",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Jose-Coronado-Playground-250"
+},
+{
+"name": "Crocker Amazon",
+"courts": 3,
+"reservable": 3,
+"walkup": 0,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/crockeramazon",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Crocker-Amazon-Playground-236"
+},
+{
+"name": "Dolores",
+"courts": 6,
+"reservable": 3,
+"walkup": 3,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/dolores",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Mission-Dolores-Park-188"
+},
+{
+"name": "Douglass",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Douglass-Playground-237"
+},
+{
+"name": "DuPont",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": false,
+"restroom": false,
+"book": "https://www.rec.us/dupont",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Dupont-Tennis-Courts-331"
+},
+{
+"name": "Eureka Valley",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Eureka-Valley-Rec-Center-86"
+},
+{
+"name": "Excelsior",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Excelsior-Playground-238"
+},
+{
+"name": "Fulton",
+"courts": 1,
+"reservable": 1,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/fulton",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Fulton-Playground-239"
+},
+{
+"name": "George Christopher",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/George-Christopher-Playground-240"
+},
+{
+"name": "Glen Canyon",
+"courts": 2,
+"reservable": 1,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/glencanyon",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Glen-Park-Rec-Center-89"
+},
+{
+"name": "Golden Gate Heights",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": false,
+"restroom": false,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Golden-Gate-Heights-Park-170"
+},
+{
+"name": "Goldman Tennis Center",
+"courts": 16,
+"reservable": 16,
+"walkup": 0,
+"lights": true,
+"restroom": true,
+"book": "https://www.lifetimeactivities.com/san-francisco/",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Lisa-and-Douglas-Goldman-Tennis-Center-420"
+},
+{
+"name": "Grattan",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Grattan-Playground-242"
+},
+{
+"name": "Hamilton",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/hamilton",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Hamilton-Rec-Center-93"
+},
+{
+"name": "Hayes Valley",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Hayes-Valley-Playground-243"
+},
+{
+"name": "Helen Wills",
+"courts": 1,
+"reservable": 1,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/helenwills",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Helen-Wills-Playground-244"
+},
+{
+"name": "Holly Park",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Holly-Park-173"
+},
+{
+"name": "J. P. Murphy",
+"courts": 3,
+"reservable": 3,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/jpmurphy",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/JP-Murphy-Playground-246"
+},
+{
+"name": "Jackson",
+"courts": 1,
+"reservable": 1,
+"walkup": 0,
+"lights": true,
+"restroom": false,
+"book": "https://www.rec.us/jackson",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Jackson-Playground-Garden-304"
+},
+{
+"name": "James Rolph Jr.",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/James-Rolph-Jr-Playground-248"
+},
+{
+"name": "Joe DiMaggio",
+"courts": 3,
+"reservable": 1,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/joedimaggio",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Joe-DiMaggio-Playground-249"
+},
+{
+"name": "Junipero Serra",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": false,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Junipero-Serra-Playground-252"
+},
+{
+"name": "Lafayette",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/lafayette",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Lafayette-Park-182"
+},
+{
+"name": "Laurel Hill",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Laurel-Hill-Playground-253"
+},
+{
+"name": "Margaret S. Hayward",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Margaret-S-Hayward-Playground-255"
+},
+{
+"name": "McCoppin Square",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/McCoppin-Square-351"
+},
+{
+"name": "McLaren",
+"courts": 6,
+"reservable": 6,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/mclaren",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/McLaren-Park-344"
+},
+{
+"name": "Merced Heights",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Merced-Heights-Playground-256"
+},
+{
+"name": "Minnie & Lovie Ward",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/minnielovieward",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Minnie-Love-Ward-Rec-Center-97"
+},
+{
+"name": "Miraloma",
+"courts": 1,
+"reservable": 1,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/miraloma",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Miraloma-Playground-259"
+},
+{
+"name": "Mission",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Mission-Playground-260"
+},
+{
+"name": "Mission Creek Park",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Mission-Creek-Park-North-and-South-449"
+},
+{
+"name": "Moscone",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/moscone",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Moscone-Rec-Center-101"
+},
+{
+"name": "Mountain Lake",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/mountainlake",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Mountain-Lake-Park-189"
+},
+{
+"name": "Noe Valley",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": false,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Noe-Valley-Courts-357"
+},
+{
+"name": "Palega",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Palega-Rec-Center-103"
+},
+{
+"name": "Parkside Square",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/parkside",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Parkside-Square-196"
+},
+{
+"name": "Peixotto (15th St)",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": false,
+"restroom": false,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Peixotto-Playground-261"
+},
+{
+"name": "Potrero Hill",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/potrerohill",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Potrero-Hill-Rec-Center-275"
+},
+{
+"name": "Presidio Wall",
+"courts": 4,
+"reservable": 4,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/presidiowall",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Presidio-Wall-Playground-251"
+},
+{
+"name": "Richmond",
+"courts": 1,
+"reservable": 1,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/richmond",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Richmond-Playground-264"
+},
+{
+"name": "Rochambeau",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Rochambeau-Playground-265"
+},
+{
+"name": "Rossi",
+"courts": 3,
+"reservable": 3,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/rossi",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Angelo-J-Rossi-Playground-229"
+},
+{
+"name": "Silver Terrace",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Silver-Terrace-Playground-267"
+},
+{
+"name": "South Sunset",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/South-Sunset-Playground-274"
+},
+{
+"name": "St. Mary's",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/stmarys",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/St-Marys-Rec-Center-109"
+},
+{
+"name": "States Street (Flint St)",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": false,
+"restroom": false,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/States-Street-Playground-268"
+},
+{
+"name": "Stern Grove",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/sterngrove",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Sigmund-Stern-Grove-375"
+},
+{
+"name": "Sunnyside",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Sunnyside-Playground-269"
+},
+{
+"name": "Sunset",
+"courts": 2,
+"reservable": 2,
+"walkup": 0,
+"lights": false,
+"restroom": true,
+"book": "https://www.rec.us/sunset",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Sunset-Rec-Center-110"
+},
+{
+"name": "Upper Noe",
+"courts": 1,
+"reservable": 1,
+"walkup": 0,
+"lights": true,
+"restroom": true,
+"book": "https://www.rec.us/uppernoe",
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Upper-Noe-Rec-Center-112"
+},
+{
+"name": "West Portal",
+"courts": 1,
+"reservable": 0,
+"walkup": 1,
+"lights": false,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/West-Portal-Playground-389"
+},
+{
+"name": "West Sunset",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/West-Sunset-Playground-391"
+},
+{
+"name": "Youngblood Coleman",
+"courts": 2,
+"reservable": 0,
+"walkup": 2,
+"lights": true,
+"restroom": true,
+"book": null,
+"page": "https://recpark.sf.gov/Facilities/Facility/Details/Youngblood-Coleman-Playground-273"
+}
+]
