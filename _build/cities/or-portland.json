@@ -1,0 +1,508 @@
+{
+ "city": "Portland",
+ "state": "OR",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "book": {
+  "url": "https://www.portland.gov/parks/sports/tennis",
+  "text": "Portland Parks tennis page",
+  "phone": "503-823-2525",
+  "more": [
+   [
+    "Court permits",
+    "https://www.portland.gov/parks/athletic-field-rental"
+   ]
+  ]
+ },
+ "words": {
+  "title": "Public tennis courts in Portland, Oregon: map, lights, rules",
+  "desc": "{courts} outdoor tennis courts at {parks} city parks in Portland, OR: where they are, which have lights, how long you can play and what it costs to hold a court. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks. 21 of those parks have lights.",
+  "sub": "Open every day, just walk on. If others are waiting, play for one hour. To hold a court for a set time you need a city permit.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts with no lights listed"
+ },
+ "rules": [
+  [
+   "Court rules",
+   "One hour when others are waiting. Wear non-marking shoes and bring no more than six balls onto a court. The city doesn't allow pickleball on its tennis courts."
+  ],
+  [
+   "Holding a court",
+   "Call 503-823-2525, extension 3, for a simple permit. It covers two hours during the week and two hours on one weekend day, up to two weeks ahead. Adults pay $48.50 per park plus $11.25 an hour. Youth pay $12.25 plus $4.50 an hour. The city's fee guide adds 30% for people who live outside Portland. The 2027 prices are the same."
+  ],
+  [
+   "Lights",
+   "Irving Park's lights go off at 10 p.m. from June to September and at 9:30 p.m. the rest of the year. Peninsula Park's go off at 10 p.m. We found no posted times for the other parks."
+  ],
+  [
+   "Portland Tennis Center",
+   "Closed for repairs since September 1, 2026. The city expected the work to take 16 to 20 weeks. It has eight indoor courts and four outdoor ones, which we'll add here when it reopens."
+  ],
+  [
+   "Left off this list",
+   "Northgate Park is on the city's list with two courts. In the air photo from March 2026 we saw no nets there and hardly any lines."
+  ]
+ ],
+ "sources": [
+  [
+   "the city's tennis page",
+   "https://www.portland.gov/parks/sports/tennis"
+  ],
+  [
+   "2026 permit guidelines",
+   "https://www.portland.gov/parks/documents/2026-athletic-permitting-guidelines-1/download"
+  ],
+  [
+   "2027 permit guidelines",
+   "https://www.portland.gov/parks/documents/2027-athletic-permitting-guidelines-2/download"
+  ],
+  [
+   "Portland Tennis Center",
+   "https://www.portland.gov/parks/portland-tennis-center"
+  ],
+  [
+   "Washington Park tennis courts",
+   "https://www.explorewashingtonpark.org/tennis-courts"
+  ]
+ ],
+ "source_from": "the city and Washington Park",
+ "source_note": "We checked every court on air photos from March 2026.",
+ "labels": [
+  [
+   "Downtown",
+   45.517,
+   -122.679
+  ],
+  [
+   "St. Johns",
+   45.596,
+   -122.756
+  ],
+  [
+   "North Portland",
+   45.588,
+   -122.68
+  ],
+  [
+   "Northeast",
+   45.552,
+   -122.605
+  ],
+  [
+   "East Portland",
+   45.532,
+   -122.53
+  ],
+  [
+   "Southeast",
+   45.506,
+   -122.63
+  ],
+  [
+   "Southwest",
+   45.457,
+   -122.71
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Alex Rovello Memorial Courts, Berkeley Park",
+   "lat": 45.4727,
+   "lon": -122.62304,
+   "address": "SE César E. Chávez Blvd and Bybee Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/alex-rovello-memorial-courts"
+  },
+  {
+   "name": "Arbor Lodge Park",
+   "lat": 45.57321,
+   "lon": -122.69368,
+   "address": "N Bryant St and Delaware Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/arbor-lodge-park"
+  },
+  {
+   "name": "Argay Park",
+   "lat": 45.55212,
+   "lon": -122.51911,
+   "address": "NE 141st Ave and Failing St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/argay-park"
+  },
+  {
+   "name": "Brentwood Park",
+   "lat": 45.47246,
+   "lon": -122.60172,
+   "address": "SE 60th Ave and Duke St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's tennis page lists lights here, but its park page doesn't",
+   "url": "https://www.portland.gov/parks/brentwood-park"
+  },
+  {
+   "name": "Brooklyn School Park",
+   "lat": 45.49513,
+   "lon": -122.64974,
+   "address": "SE 15th Ave and Bush St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/brooklyn-school-park"
+  },
+  {
+   "name": "Burlingame Park",
+   "lat": 45.46789,
+   "lon": -122.69064,
+   "address": "SW 12th Ave and Falcon St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/burlingame-park"
+  },
+  {
+   "name": "Clinton Park",
+   "lat": 45.5018,
+   "lon": -122.60518,
+   "address": "SE 55th Ave and Woodward St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's tennis page lists lights here, but its park page doesn't",
+   "url": "https://www.portland.gov/parks/clinton-park"
+  },
+  {
+   "name": "Colonel Summers Park",
+   "lat": 45.51616,
+   "lon": -122.64676,
+   "address": "SE 17th Ave and Taylor St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/colonel-summers-park"
+  },
+  {
+   "name": "Columbia Park",
+   "lat": 45.58029,
+   "lon": -122.70955,
+   "address": "N Lombard St and Woolsey Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/columbia-park-and-annex"
+  },
+  {
+   "name": "Essex Park",
+   "lat": 45.49414,
+   "lon": -122.58433,
+   "address": "SE 79th Ave and Center St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/essex-park"
+  },
+  {
+   "name": "Fernhill Park",
+   "lat": 45.56756,
+   "lon": -122.62511,
+   "address": "NE 37th Ave and Ainsworth St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/fernhill-park"
+  },
+  {
+   "name": "Gabriel Park",
+   "lat": 45.47379,
+   "lon": -122.72118,
+   "address": "SW 45th Ave and Vermont St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Separate pickleball courts in the same park",
+   "url": "https://www.portland.gov/parks/gabriel-park"
+  },
+  {
+   "name": "Glenhaven Park",
+   "lat": 45.54319,
+   "lon": -122.58256,
+   "address": "NE 82nd Ave and Siskiyou St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/glenhaven-park"
+  },
+  {
+   "name": "Grant Park",
+   "lat": 45.53991,
+   "lon": -122.6294,
+   "address": "NE 33rd Ave and US Grant Pl",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/grant-park"
+  },
+  {
+   "name": "Hamilton Park",
+   "lat": 45.49189,
+   "lon": -122.7211,
+   "address": "SW 45th Ave and Hamilton St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/hamilton-park"
+  },
+  {
+   "name": "Hillside Park",
+   "lat": 45.52752,
+   "lon": -122.70941,
+   "address": "653 NW Culpepper Ter",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also has pickleball lines, and the city's pickleball page calls it pickleball only",
+   "url": "https://www.portland.gov/parks/hillside-park"
+  },
+  {
+   "name": "Irving Park",
+   "lat": 45.54616,
+   "lon": -122.65793,
+   "address": "NE 7th Ave and Fremont St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lights go off at 10 p.m. from June to September and at 9:30 the rest of the year",
+   "url": "https://www.portland.gov/parks/irving-park"
+  },
+  {
+   "name": "Kenilworth Park",
+   "lat": 45.49088,
+   "lon": -122.6323,
+   "address": "SE 34th Ave and Holgate Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/kenilworth-park"
+  },
+  {
+   "name": "Lair Hill Park",
+   "lat": 45.50208,
+   "lon": -122.68055,
+   "address": "SW 2nd Ave and Woods St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "An older court. The lines looked faint from the air in March 2026",
+   "url": "https://www.portland.gov/parks/lair-hill-park"
+  },
+  {
+   "name": "Laurelhurst Park",
+   "lat": 45.51995,
+   "lon": -122.62541,
+   "address": "SE César E. Chávez Blvd and Stark St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/laurelhurst-park"
+  },
+  {
+   "name": "Lents Park",
+   "lat": 45.48566,
+   "lon": -122.56988,
+   "address": "SE 92nd Ave and Holgate Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/lents-park"
+  },
+  {
+   "name": "Mt. Scott Park",
+   "lat": 45.48111,
+   "lon": -122.58787,
+   "address": "SE 72nd Ave and Harold St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/mt-scott-park"
+  },
+  {
+   "name": "Mt. Tabor Park, east courts",
+   "lat": 45.5149,
+   "lon": -122.5903,
+   "address": "SE 69th Ave side of the park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/mt-tabor-park"
+  },
+  {
+   "name": "Mt. Tabor Park, west courts",
+   "lat": 45.5129,
+   "lon": -122.5993,
+   "address": "SE 60th Ave and Salmon St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/mt-tabor-park"
+  },
+  {
+   "name": "Parklane Park",
+   "lat": 45.51353,
+   "lon": -122.5043,
+   "address": "SE 155th Ave and Main St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/parklane-park"
+  },
+  {
+   "name": "Peninsula Park",
+   "lat": 45.5694,
+   "lon": -122.67271,
+   "address": "700 N Rosa Parks Way",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city turns the lights off at 10 p.m. here",
+   "url": "https://www.portland.gov/parks/peninsula-park"
+  },
+  {
+   "name": "Portland Heights Park",
+   "lat": 45.50391,
+   "lon": -122.70801,
+   "address": "SW Patton Rd and Old Orchard Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/portland-heights-park"
+  },
+  {
+   "name": "Rose City Park",
+   "lat": 45.53866,
+   "lon": -122.59846,
+   "address": "NE 62nd Ave and Tillamook St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/rose-city-park"
+  },
+  {
+   "name": "Sellwood Park",
+   "lat": 45.4664,
+   "lon": -122.6601,
+   "address": "SE 7th Ave and Miller St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "By the pool. The two lighted courts the city lists here are now laid out for pickleball",
+   "url": "https://www.portland.gov/parks/sellwood-park"
+  },
+  {
+   "name": "Wallace Park",
+   "lat": 45.53367,
+   "lon": -122.70641,
+   "address": "NW 25th Ave and Raleigh St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's tennis page lists lights here, but its park page doesn't",
+   "url": "https://www.portland.gov/parks/wallace-park"
+  },
+  {
+   "name": "Washington Park",
+   "lat": 45.51958,
+   "lon": -122.7065,
+   "address": "400 SW Kingston Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Free and first come, first served, next to the Rose Garden. No pickleball. Parking nearby is paid",
+   "url": "https://www.explorewashingtonpark.org/tennis-courts"
+  },
+  {
+   "name": "Westmoreland Park",
+   "lat": 45.47383,
+   "lon": -122.64079,
+   "address": "SE McLoughlin Blvd and Bybee Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/westmoreland-park"
+  },
+  {
+   "name": "Willamette Park",
+   "lat": 45.47416,
+   "lon": -122.67035,
+   "address": "S Macadam Ave and Nebraska St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/willamette-park"
+  },
+  {
+   "name": "Woodstock Park",
+   "lat": 45.48301,
+   "lon": -122.61119,
+   "address": "SE 47th Ave and Steele St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.portland.gov/parks/woodstock-park"
+  }
+ ],
+ "left_off": {
+  "Northgate Park": "on the city's list with two lighted courts; the March 2026 photo shows a slab with no nets and hardly any lines",
+  "Portland Tennis Center": "four outdoor courts, closed with the rest of the center since September 1, 2026",
+  "Alberta Park": "one old court, not on the city's tennis page",
+  "Creston Park": "dug up for construction",
+  "Glenwood Park": "a slab with no lines",
+  "Jackson Middle School": "a school",
+  "Sellwood Park, second pad": "now laid out for pickleball"
+ },
+ "sources_differ": [
+  "Brentwood, Clinton and Wallace: the city's tennis page says lights, its park pages and court map don't",
+  "Hillside: a tennis court on the tennis page and the park page, 'pickleball only' on the pickleball page; the photo shows a tennis court with pickleball lines",
+  "Sellwood: the tennis page lists two more lighted courts shared with pickleball; the photo shows only pickleball courts on that pad"
+ ]
+}
