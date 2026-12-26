@@ -1,5 +1,5 @@
 {
- "version": 2026122507,
+ "version": 2026122508,
  "generated": "2026-12-25T19:50:00",
  "records": [
   {
@@ -13937,14 +13937,17 @@
   },
   {
    "id": "sorenson-tennis-courts-western-michigan-universi",
-   "name": "Sorenson Tennis Courts-Western Michigan University",
-   "aliases": [],
+   "name": "Sorensen Tennis Courts-Western Michigan University",
+   "aliases": [
+    "Sorenson Tennis Courts-Western Michigan University",
+    "Sorensen Courts"
+   ],
    "lat": 42.286858,
    "lon": -85.610146,
    "address": "1708 W Michigan Ave, Kalamazoo, MI 49006",
    "facts": {
     "factId": "sorenson-tennis-courts-western-michigan-universi",
-    "name": "Sorenson Tennis Courts-Western Michigan University",
+    "name": "Sorensen Tennis Courts-Western Michigan University",
     "publicPlay": "unknown",
     "publicPlayNote": null,
     "accessLabel": null,
@@ -23580,8 +23583,8 @@
    "aliases": [
     "Southampton Racquet Club"
    ],
-   "lat": 40.915202,
-   "lon": -72.405003,
+   "lat": 40.91366,
+   "lon": -72.4049,
    "address": "665 Majors Path, Southampton, NY 11968",
    "facts": {
     "factId": "cliff-drysdale-tennis-at-southampton-racquet-clu",
