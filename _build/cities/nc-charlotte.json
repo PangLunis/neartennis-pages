@@ -1,0 +1,474 @@
+{
+ "city": "Charlotte",
+ "state": "NC",
+ "gov": "Mecklenburg County or the City of Charlotte",
+ "checked": "2026-12-26",
+ "parks_word": "county parks",
+ "indoor_miles": 14,
+ "groups": [
+  "Parks where you can reserve",
+  "First come, first served"
+ ],
+ "locality": {
+  "Parks where you can reserve": "Charlotte",
+  "First come, first served": "Charlotte"
+ },
+ "words": {
+  "title": "Public tennis courts in Charlotte: map, walk-on courts, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} parks in Charlotte, NC: where they are, which ones you can reserve and which are first come, first served. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} county parks.",
+  "sub": "Walk on at any of them when a court is free. At 11 parks you can also reserve ahead for a small fee.",
+  "indoor": "The closest indoor courts we know of that non-members can play on. You need a day or guest pass.",
+  "indoor_head": "Indoor club nearby"
+ },
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/mecklenburgparks/reservation/landing/quick?locale=en-US",
+  "text": "Reserve a county court",
+  "more": [
+   [
+    "County court page",
+    "https://parkandrec.mecknc.gov/Activities/tennis-pickleball-volleyball"
+   ],
+   [
+    "Court closures calendar",
+    "https://apm.activecommunities.com/mecklenburgparks/ActiveNet_Calendar?defaultCalendarId=3"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "Every park here has courts you can just walk onto. The ones you can reserve are open for play too, unless someone has booked them."
+  ],
+  [
+   "Reserve",
+   "Book online from 7 days to 1 hour ahead, for up to two hours a day. The county charges a small fee, but its court page doesn't say how much."
+  ],
+  [
+   "Not for lessons",
+   "Online reservations are for playing for fun, not for lessons, leagues or tournaments. The county's region offices handle those."
+  ],
+  [
+   "Lights",
+   "The county's court page doesn't say which courts have lights, so this page doesn't either. Most of its parks are open in daylight only."
+  ],
+  [
+   "Clay courts",
+   "Charlotte Tennis on Sharon Lakes Rd rents outdoor clay and hard courts to non-members online."
+  ]
+ ],
+ "sources": [
+  [
+   "Mecklenburg County's court page",
+   "https://parkandrec.mecknc.gov/Activities/tennis-pickleball-volleyball"
+  ],
+  [
+   "its reservation page",
+   "https://anc.apm.activecommunities.com/mecklenburgparks/reservation/landing/quick?locale=en-US"
+  ],
+  [
+   "its park map data",
+   "https://www.arcgis.com/home/item.html?id=8007ae9329eb476eb17e8337ac149de7"
+  ]
+ ],
+ "source_from": "the county",
+ "runs": "The county",
+ "source_note": "The county doesn't publish how many courts every park has, so we counted them on aerial photos, most from March 2026.",
+ "labels": [
+  [
+   "Uptown",
+   35.2271,
+   -80.8431
+  ],
+  [
+   "University City",
+   35.308,
+   -80.74
+  ],
+  [
+   "Ballantyne",
+   35.054,
+   -80.845
+  ],
+  [
+   "SouthPark",
+   35.152,
+   -80.827
+  ],
+  [
+   "Steele Creek",
+   35.105,
+   -80.975
+  ],
+  [
+   "NoDa",
+   35.248,
+   -80.806
+  ],
+  [
+   "Northlake",
+   35.35,
+   -80.855
+  ],
+  [
+   "East Charlotte",
+   35.208,
+   -80.73
+  ],
+  [
+   "Airport",
+   35.214,
+   -80.947
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Alexander Street Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.22661,
+   "lon": -80.82663,
+   "address": "739 E 12th St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 2
+  },
+  {
+   "name": "Colonel Francis J. Beatty Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.06448,
+   "lon": -80.73221,
+   "address": "4330 Weddington Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "note": "Courts 1 to 3 are for pickleball, 4 to 6 for tennis"
+  },
+  {
+   "name": "Freedom Park, courts 1 to 6",
+   "area": "Parks where you can reserve",
+   "lat": 35.19537,
+   "lon": -80.83902,
+   "address": "2435 Cumberland Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "You can reserve all 6. Closed for resurfacing when we checked on Dec 26, 2026"
+  },
+  {
+   "name": "Freedom Park, courts 7 to 10",
+   "area": "Parks where you can reserve",
+   "lat": 35.1949,
+   "lon": -80.8437,
+   "address": "2435 Cumberland Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 4,
+   "note": "Next to 6 pickleball courts"
+  },
+  {
+   "name": "Hornets Nest Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.31914,
+   "lon": -80.87411,
+   "address": "6301 Beatties Ford Rd",
+   "courts": 12,
+   "lit": 0,
+   "reserve": 8,
+   "walkon": 4
+  },
+  {
+   "name": "Jeff Adams Tennis Center",
+   "area": "Parks where you can reserve",
+   "lat": 35.17247,
+   "lon": -80.90494,
+   "address": "1520 W Tyvola Rd",
+   "courts": 13,
+   "lit": 0,
+   "reserve": 8,
+   "walkon": 5,
+   "note": "Walk on at courts 1 to 4 and 13"
+  },
+  {
+   "name": "Latta Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.21199,
+   "lon": -80.85229,
+   "address": "601 E Park Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 2,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Mason Wallace Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.16998,
+   "lon": -80.75126,
+   "address": "7301 Monroe Rd",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 5,
+   "walkon": 3
+  },
+  {
+   "name": "Park Road Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.14725,
+   "lon": -80.84867,
+   "address": "6215 Park Rd",
+   "courts": 12,
+   "lit": 0,
+   "reserve": 8,
+   "walkon": 4
+  },
+  {
+   "name": "Sugaw Creek Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.27293,
+   "lon": -80.79537,
+   "address": "943 W Sugar Creek Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 2
+  },
+  {
+   "name": "Tuckaseegee Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.24905,
+   "lon": -80.90702,
+   "address": "4820 Tuckaseegee Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 2,
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Veterans Park",
+   "area": "Parks where you can reserve",
+   "lat": 35.21837,
+   "lon": -80.80361,
+   "address": "2136 Central Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 2
+  },
+  {
+   "name": "Abbott Park",
+   "area": "First come, first served",
+   "lat": 35.21473,
+   "lon": -80.87067,
+   "address": "1300 Spruce St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Carmel Road Park",
+   "area": "First come, first served",
+   "lat": 35.13389,
+   "lon": -80.80779,
+   "address": "2365 Carmel Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Collins Park",
+   "area": "First come, first served",
+   "lat": 35.18093,
+   "lon": -80.8716,
+   "address": "4525 Collingwood Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The county plans to close the whole park for storm pipe work, then repair the court in 2027"
+  },
+  {
+   "name": "Colonial Park",
+   "area": "First come, first served",
+   "lat": 35.20614,
+   "lon": -80.82387,
+   "address": "219 Providence Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "E.B. Moore Park",
+   "area": "First come, first served",
+   "lat": 35.1884,
+   "lon": -80.85898,
+   "address": "901 Marsh Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Edgehill Park",
+   "area": "First come, first served",
+   "lat": 35.20265,
+   "lon": -80.83162,
+   "address": "812 S Edgehill Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Enderly Park",
+   "area": "First come, first served",
+   "lat": 35.24031,
+   "lon": -80.88387,
+   "address": "1501 Enderly Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to 2 pickleball courts"
+  },
+  {
+   "name": "Five Points Park",
+   "area": "First come, first served",
+   "lat": 35.24662,
+   "lon": -80.86053,
+   "address": "200 French St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Frazier Park",
+   "area": "First come, first served",
+   "lat": 35.23383,
+   "lon": -80.85728,
+   "address": "1201 W 4th St Ext",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Huntingtowne Farms Park",
+   "area": "First come, first served",
+   "lat": 35.1294,
+   "lon": -80.86365,
+   "address": "2200 Ramblewood Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Independence Park",
+   "area": "First come, first served",
+   "lat": 35.21663,
+   "lon": -80.82473,
+   "address": "1631 Park Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "L.C. Coleman Park",
+   "area": "First come, first served",
+   "lat": 35.25771,
+   "lon": -80.85899,
+   "address": "1501 McDonald St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Park rebuilt and reopened in October 2026"
+  },
+  {
+   "name": "Marion Diehl Park",
+   "area": "First come, first served",
+   "lat": 35.16242,
+   "lon": -80.85697,
+   "address": "2219 Tyvola Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Courts 1 to 4 are open to everyone. The other 9 here are part of Queens University's tennis center"
+  },
+  {
+   "name": "Midwood Park",
+   "area": "First come, first served",
+   "lat": 35.22961,
+   "lon": -80.80364,
+   "address": "2100 Wilhelmina Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Sedgefield Park",
+   "area": "First come, first served",
+   "lat": 35.19859,
+   "lon": -80.85717,
+   "address": "600 Elmhurst Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Shamrock Park",
+   "area": "First come, first served",
+   "lat": 35.23445,
+   "lon": -80.78354,
+   "address": "2545 Jeff St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Sheffield Park",
+   "area": "First come, first served",
+   "lat": 35.20599,
+   "lon": -80.7688,
+   "address": "1311 Tarrington Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Unity Park",
+   "area": "First come, first served",
+   "lat": 35.25488,
+   "lon": -80.75354,
+   "address": "6401 Kelsey Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Coulwood": "4 courts behind Coulwood Middle School, about 160 m outside the park's edge on the county's map; no court seen in the park itself",
+  "Kilborne, Grayson, Mallard Creek": "no tennis court seen",
+  "Prosperity Park, Cameron South, Allyson": "neighborhood associations' own courts",
+  "Marion Diehl, courts 5 to 13": "Queens University; the county lists only 1 to 4 as open play",
+  "Huntersville, Cornelius, Davidson, Mint Hill, Matthews": "outside the city"
+ }
+}
