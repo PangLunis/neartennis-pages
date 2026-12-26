@@ -251,6 +251,16 @@ def town_index(clubs):
                    for r in sorted(clubs, key=lambda r: (town_of(r["address"]).lower(), r["name"].lower())))
     return f'<details class="towns"><summary>Find your town</summary><ul>{rows}</ul></details>\n'
 
+def city_line(st):
+    """'Playing outside?' line with links to this state's city pages (tennis-courts/, from _build/cities/*.json)."""
+    links = []
+    for p in sorted((ROOT / "_build/cities").glob("*.json")):
+        c = json.loads(p.read_text())
+        if c.get("state") != st: continue
+        url = c.get("path") or f"/tennis-courts/{path_of(st).strip('/').split('/')[-1]}/{re.sub(r'[^a-z0-9]+', '-', c['city'].lower()).strip('-')}/"
+        assert (ROOT / url.strip("/") / "index.html").exists(), url
+        links.append(f'<a href="{url}" style="color:inherit">public courts in {esc(c["city"])}</a>')
+    return f'<p class="sub">Playing outside? See the {" and the ".join(links)}.</p>' if links else ""
 def state_page(st):
     name = NAMES[st]; clubs = indoor[st]; by = collections.defaultdict(list)
     for r in clubs: by[facts(r)["publicPlay"]].append(r)
@@ -291,7 +301,7 @@ def state_page(st):
     out = head(title, desc, path_of(st), ld)
     jump = "".join(f'<a href="#{a}">{mark(k)}<span>{h}</span><b>{len(by[k])}</b></a>' for k, a, h, _ in GROUPS if by[k])
     out += f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{WORDMARK}</a><a class="up" href="/indoor-tennis/">All states</a></nav>
-<div class="cols"><div><h1>Indoor tennis in {esc(name)}</h1><p class="lead">{esc(s1)}</p>{f'<p class="sub">{esc(s2)}</p>' if s2 else ''}
+<div class="cols"><div><h1>Indoor tennis in {esc(name)}</h1><p class="lead">{esc(s1)}</p>{f'<p class="sub">{esc(s2)}</p>' if s2 else ''}{city_line(st)}
 <nav class="jump" aria-label="On this page">{jump}</nav><p class="when">Checked {esc(span)}. Each list runs A to Z by town.</p></div>
 {state_map(st, clubs)}</div></div></header>
 <main class="wrap">
