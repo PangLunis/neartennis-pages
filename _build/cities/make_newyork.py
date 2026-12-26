@@ -46,7 +46,7 @@ SITES = [
  ("Van Voorhees Playground", ["One Van Voorhees Park"], "B050", None, {}), ("Shore Road Park", ["Shore Road Playground"], "B082", None, {}), ("South Oxford Park", ["South Oxford Park"], "B407", None, {}),
  ("Crotona Park, Cary Leeds Center", ["Cary Leeds Tennis Center at Crotona Park"], "X010", None, W("10 courts under bubbles mid-October to late April, 10 stay outdoors")),
  ("Mill Pond Park, Stadium Tennis Center", ["Stadium Tennis Center at Mill Pond Park"], "X344", None, {"reserve": 3, **W("12 courts under bubbles mid-October to late April, 4 stay outdoors")}),
- ("Governor Smith Playground", ["Governor Smith Playground"], None, (40.8194, -73.9204), {"courts": 2}), ("Haffen Park", ["Haffen Park"], "X196", None, {}),
+ ("Haffen Park", ["Haffen Park"], "X196", None, {}),
  ("Pelham Bay Park, Orchard Beach", ["Orchard Beach"], "X039", 40.8696, {"courts": 3}), ("Pelham Bay Park, Middletown Road", ["Pelham Bay Park"], "X039", 40.8498, {}),
  ("Seton Park", ["Seton Park"], "X201", None, {}), ("St. James Park", ["St. James Park"], "X044", None, {}), ("St. Mary's Park", ["St. Mary's Park"], "X045", 40.8125, {}),
  ("Van Cortlandt Park, by the lake", ["Van Cortlandt Park|Stadium"], "X092", 40.8909, {"courts": 6}), ("Van Cortlandt Park, Woodlawn", ["Van Cortlandt Park|Woodlawn"], "X092", 40.8958, {"courts": 6}),
@@ -66,6 +66,7 @@ ADDED = [("Crocheron Park", "Q012", "Queens", 8, "33rd to 35th Aves at the Cross
  ("Tilden Playground", "B234", "Brooklyn", 1, "4802 Tilden Ave", "/parks/tilden-playground", {}), ("Stars & Stripes Playground", "X193", "Bronx", 2, "3800 Baychester Ave", "/parks/stars-and-stripes-playground", {}),
  ("Kissena Corridor Park, Ella Fitzgerald Playground", "Q300A", "Queens", 1, "", "/parks/kissena-corridor-park", {}), ("John Jay Park", "M045", "Manhattan", 1, "76-01 FDR Drive", "/parks/john-jay-park-and-pool", {})]
 OFF = {"Louis Pasteur Park": "on the list and the map with 2 courts; from the air there are only handball walls and a ball field",
+ "Governor Smith Playground": "on the list with 3 courts, not on the map; from the air there are only handball and paddleball walls",
  "Van Cortlandt Park, stadium": "the list says 10 at the stadium; from the air there is no tennis court there. The 6 counted are north of it, by the parade ground",
  **{k: "on the map only; tennis lines painted on a play yard" for k in ("De Hostos Playground", "Russell Sage Playground", "Rory Staunton Field", "Dutch Kills Playground", "Clintonville Playground", "Spirit Playground", "Fountain of Youth Playground", "Robert E. Venable Park", "Playground One Twenty Five")},
  **{k: "on the map only; no tennis court from the air" for k in ("Winthrop Playground", "St. Catherine's Park", "Wald Playground", "Oakland Gardens", "Midland Field", "Moore Playground", "Peter's Field", "Paul Raimonda Playground", "Ericsson Playground", "Riverside Park South", "Colden Playground")},
@@ -104,7 +105,7 @@ for name, keys, prop, pick, extra in SITES:
     page = extra.get("page") or mine[0]["page"]
     if page: r["url"] = PARKS + page
     out.append(r)
-left = [r["name"] for r in rows if id(r) not in used]; assert left == ["Louis Pasteur Park"], left
+left = [r["name"] for r in rows if id(r) not in used]; assert sorted(left) == ["Governor Smith Playground", "Louis Pasteur Park"], left
 for name, prop, area, n, where, page, extra in ADDED:
     g, = [g for g in groups if g[0][0] == prop]; lat, lon = mid(g)
     if len(g) != n: differ.append(f"{name}: list none, map {len(g)}, on the page {n}")

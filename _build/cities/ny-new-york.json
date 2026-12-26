@@ -417,15 +417,6 @@
    "url": "https://www.nycgovparks.org/parks/friends-field"
   },
   {
-   "name": "Governor Smith Playground",
-   "area": "Bronx",
-   "lat": 40.8194,
-   "lon": -73.9204,
-   "address": "Morris Ave between E 151st and E 153rd Sts",
-   "courts": 2,
-   "lit": 0
-  },
-  {
    "name": "Greenbelt Recreation Center",
    "area": "Staten Island",
    "lat": 40.59207,
@@ -1002,6 +993,7 @@
  "schools": [],
  "left_off": {
   "Louis Pasteur Park": "on the list and the map with 2 courts; from the air there are only handball walls and a ball field",
+  "Governor Smith Playground": "on the list with 3 courts, not on the map; from the air there are only handball and paddleball walls",
   "Van Cortlandt Park, stadium": "the list says 10 at the stadium; from the air there is no tennis court there. The 6 counted are north of it, by the parade ground",
   "De Hostos Playground": "on the map only; tennis lines painted on a play yard",
   "Russell Sage Playground": "on the map only; tennis lines painted on a play yard",
@@ -1036,7 +1028,6 @@
   "John J. Carty Park: list 10, map 8, on the page 10",
   "Marine Park: list 15, map 12, on the page 15",
   "Crotona Park, Cary Leeds Center: list 22, map 20, on the page 22",
-  "Governor Smith Playground: list 3, map none, on the page 2",
   "Pelham Bay Park, Orchard Beach: list 4, map 3, on the page 3",
   "Van Cortlandt Park, by the lake: list 10, map 6, on the page 6",
   "Van Cortlandt Park, Woodlawn: list 8, map 6, on the page 6",
