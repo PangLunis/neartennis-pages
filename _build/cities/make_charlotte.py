@@ -16,7 +16,7 @@ ROWS = {RES: [
   ("Freedom Park, courts 1 to 6", 35.19537, -80.83902, "2435 Cumberland Ave", 6, 6, "You can reserve all 6. Closed for resurfacing when we checked on Dec 26, 2026"),
   ("Freedom Park, courts 7 to 10", 35.19490, -80.84370, "2435 Cumberland Ave", 4, 0, "Next to 6 pickleball courts"),
   ("Hornets Nest Park", 35.31914, -80.87411, "6301 Beatties Ford Rd", 12, 8, None),
-  ("Jeff Adams Tennis Center", 35.17247, -80.90494, "1520 W Tyvola Rd", 13, 8, "Walk on at courts 1 to 4 and 13"),
+  ("Jeff Adams Tennis Center", 35.17250, -80.90370, "1520 W Tyvola Rd", 13, 8, "Walk on at courts 1 to 4 and 13"),
   ("Latta Park", 35.21199, -80.85229, "601 E Park Ave", 6, 4, "Also lined for pickleball"),
   ("Mason Wallace Park", 35.16998, -80.75126, "7301 Monroe Rd", 8, 5, None),
   ("Park Road Park", 35.14725, -80.84867, "6215 Park Rd", 12, 8, None),
