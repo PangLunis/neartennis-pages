@@ -1,0 +1,653 @@
+{
+ "city": "Boston",
+ "state": "MA",
+ "checked": "2026-12-26",
+ "parks_word": "city and state parks",
+ "book": {
+  "url": "https://www.boston.gov/departments/parks-and-recreation/parks-sports-and-activities",
+  "text": "Boston Parks sports page",
+  "phone": "617-635-4505"
+ },
+ "words": {
+  "title": "Public tennis courts in Boston: map, lights, court rules",
+  "desc": "{courts} outdoor tennis courts at {parks} city and state parks in Boston, MA: where they are, which have lights, when the lights go off and how long you can play. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city and state parks. We could confirm tennis lights at 12 of them.",
+  "sub": "Walk on: we found no way to reserve a city court, and state courts are first come, first served.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts with no lights listed"
+ },
+ "rules": [
+  [
+   "City courts",
+   "Walk on. The time limit is one hour. We found no way to reserve one. PlayLocal, the app the city once used for a few parks, lists no Boston courts now."
+  ],
+  [
+   "State courts",
+   "The state's guide, from 2006, says its courts are free and first come, first served. If people are waiting, play for an hour, then give up the court."
+  ],
+  [
+   "Lights",
+   "City court lights run from about mid-April to the end of November and stay off in winter. In season they go off at 10 p.m. Boston Common stays lit until 11. Savin Hill, Ripley and Titus Sparrow go dark at 9. At some parks you press a button to turn them on."
+  ],
+  [
+   "Carter Playground",
+   "Northeastern University has three of the five courts from 6 p.m. Monday to Friday and from 1 to 5 p.m. on Saturday. The two nearest the train tracks stay open to everyone, and on Sunday all five do."
+  ],
+  [
+   "New or being rebuilt",
+   "Franklin Park has five new courts, open since summer 2026. Ringer and Walsh have reopened. Billings Field is still listed as under construction, so call before you go."
+  ]
+ ],
+ "sources": [
+  [
+   "Boston park features data",
+   "https://data.boston.gov/dataset/park-features"
+  ],
+  [
+   "Boston's 311 replies about court lights",
+   "https://data.boston.gov/dataset/311-service-requests"
+  ],
+  [
+   "Franklin Park tennis",
+   "https://www.boston.gov/departments/parks-and-recreation/franklin-park-tennis-expansion"
+  ],
+  [
+   "Titus Sparrow Park",
+   "https://www.boston.gov/news/mayor-wu-and-boston-parks-and-recreation-department-celebrate-improvements-titus-sparrow-park"
+  ],
+  [
+   "the city's 2023 open space plan",
+   "https://www.boston.gov/sites/default/files/file/2023/07/Appendices_0.pdf"
+  ],
+  [
+   "a copy of the state's field and court guide (2006)",
+   "https://cdn2.sportngin.com/attachments/document/0089/1446/field_guide.pdf"
+  ],
+  [
+   "Northeastern on Carter Playground",
+   "https://news.northeastern.edu/2025/03/24/faculty-staff/carter-playground-tennis-courts-perk/"
+  ],
+  [
+   "Simmons on Daly Field",
+   "https://www.simmons.edu/student-experience/athletics-and-fitness/daly-field/features-daly-field"
+  ]
+ ],
+ "source_from": "the city, the state and the universities that share two of the parks",
+ "source_note": "We list lights only where the city or the operator says a court has them.",
+ "labels": [
+  [
+   "Downtown",
+   42.3575,
+   -71.061
+  ],
+  [
+   "East Boston",
+   42.376,
+   -71.033
+  ],
+  [
+   "Charlestown",
+   42.38,
+   -71.066
+  ],
+  [
+   "Brighton",
+   42.351,
+   -71.153
+  ],
+  [
+   "Roxbury",
+   42.326,
+   -71.083
+  ],
+  [
+   "South Boston",
+   42.335,
+   -71.04
+  ],
+  [
+   "Jamaica Plain",
+   42.313,
+   -71.117
+  ],
+  [
+   "Dorchester",
+   42.295,
+   -71.062
+  ],
+  [
+   "West Roxbury",
+   42.28,
+   -71.162
+  ],
+  [
+   "Mattapan",
+   42.272,
+   -71.092
+  ],
+  [
+   "Hyde Park",
+   42.256,
+   -71.122
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Billings Field",
+   "lat": 42.2819,
+   "lon": -71.15548,
+   "address": "369 LaGrange St, West Roxbury",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Being rebuilt: the city still lists this project as under construction"
+  },
+  {
+   "name": "Boston Common",
+   "lat": 42.35378,
+   "lon": -71.06608,
+   "address": "Charles St near Boylston St, Downtown",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lights on until 11 p.m. in season"
+  },
+  {
+   "name": "Bynoe Park",
+   "lat": 42.32917,
+   "lon": -71.07658,
+   "address": "50 Orchard Park St, Roxbury",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Byrne Playground",
+   "lat": 42.30071,
+   "lon": -71.0522,
+   "address": "23 Everett St, Dorchester",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Camp Meigs Playground",
+   "lat": 42.23488,
+   "lon": -71.13273,
+   "address": "Hyde Park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Carter Playground",
+   "lat": 42.33954,
+   "lon": -71.08428,
+   "address": "709 Columbus Ave, Roxbury",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Northeastern has three of the five on weekday evenings and Saturday afternoons"
+  },
+  {
+   "name": "Cassidy Playground",
+   "lat": 42.33426,
+   "lon": -71.15312,
+   "address": "379 Chestnut Hill Ave, Brighton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Clifford Playground",
+   "lat": 42.32568,
+   "lon": -71.06943,
+   "address": "160 Norfolk Ave, Roxbury",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2026. The city planned to reopen it in September; we couldn't confirm that it has",
+   "url": "https://www.boston.gov/departments/parks-and-recreation/project/clifford-playground-improvements"
+  },
+  {
+   "name": "Connell Fields and Hickey Courts",
+   "lat": 42.25473,
+   "lon": -71.13428,
+   "address": "Stony Brook Reservation, Hyde Park",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Constitution Beach",
+   "lat": 42.38161,
+   "lon": -71.01182,
+   "address": "East Boston",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Daly Field",
+   "lat": 42.35866,
+   "lon": -71.16781,
+   "address": "10 Nonantum Rd, Brighton",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Simmons University's home courts. The state parks agency, DCR, schedules public use, so ask before you go"
+  },
+  {
+   "name": "Dorchester Park",
+   "lat": 42.27674,
+   "lon": -71.06321,
+   "address": "2180 Dorchester Ave, Dorchester",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "East Boston Memorial Park",
+   "lat": 42.37033,
+   "lon": -71.0277,
+   "address": "143 Porter St, East Boston",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "English High School Courts",
+   "lat": 42.30848,
+   "lon": -71.10742,
+   "address": "20 Williams St, Jamaica Plain",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Four pickleball courts next to them",
+   "url": "https://www.boston.gov/departments/parks-and-recreation/improvements-english-high-school-courts"
+  },
+  {
+   "name": "Fallon Field",
+   "lat": 42.28743,
+   "lon": -71.13626,
+   "address": "910 South St, Roslindale",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Franklin Park",
+   "lat": 42.30031,
+   "lon": -71.09993,
+   "address": "Franklin Park, Jamaica Plain",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "All five are new in 2026. New lights are in, but not switched on yet",
+   "url": "https://www.boston.gov/departments/parks-and-recreation/franklin-park-tennis-expansion"
+  },
+  {
+   "name": "George Wright Golf Course",
+   "lat": 42.2693,
+   "lon": -71.13258,
+   "address": "420 West St, Hyde Park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Hunt-Almont Park",
+   "lat": 42.27487,
+   "lon": -71.09692,
+   "address": "40 Almont St, Mattapan",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Plus two short courts for kids"
+  },
+  {
+   "name": "Iacono Playground",
+   "lat": 42.23898,
+   "lon": -71.13504,
+   "address": "150 Readville St, Hyde Park",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Madison Park High School Fields",
+   "lat": 42.33179,
+   "lon": -71.08602,
+   "address": "55 Malcolm X Blvd, Roxbury",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Malcolm X Park",
+   "lat": 42.32066,
+   "lon": -71.08896,
+   "address": "150 Martin Luther King Jr Blvd, Roxbury",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Marcella Playground",
+   "lat": 42.32353,
+   "lon": -71.09648,
+   "address": "260 Highland St, Roxbury",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city says there are no lights here"
+  },
+  {
+   "name": "Marine Park",
+   "lat": 42.33724,
+   "lon": -71.0248,
+   "address": "South Boston",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Martini Playground",
+   "lat": 42.24495,
+   "lon": -71.12678,
+   "address": "Hyde Park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Moakley Park",
+   "lat": 42.32791,
+   "lon": -71.05056,
+   "address": "1005 Columbia Rd, South Boston",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Monsignor Ryan Park",
+   "lat": 42.27028,
+   "lon": -71.08535,
+   "address": "Mattapan",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Moynihan Playground",
+   "lat": 42.2442,
+   "lon": -71.126,
+   "address": "Hyde Park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Peter Looney Park",
+   "lat": 42.37433,
+   "lon": -71.0655,
+   "address": "34 Union St, Charlestown",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Peters Park",
+   "lat": 42.34307,
+   "lon": -71.06754,
+   "address": "230 Shawmut Ave, South End",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park has court lights; the city doesn't say if they cover tennis"
+  },
+  {
+   "name": "Porzio Park",
+   "lat": 42.36445,
+   "lon": -71.02882,
+   "address": "14 Jeffries St, East Boston",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Prince Street Park",
+   "lat": 42.36753,
+   "lon": -71.05849,
+   "address": "North End",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Ramsay Park",
+   "lat": 42.3348,
+   "lon": -71.0803,
+   "address": "1917 Washington St, Roxbury",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Ringer Park",
+   "lat": 42.35084,
+   "lon": -71.13895,
+   "address": "85 Allston St, Allston",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "New lights in 2026",
+   "url": "https://www.boston.gov/departments/parks-and-recreation/project/ringer-park-improvements"
+  },
+  {
+   "name": "Ripley Playground",
+   "lat": 42.29971,
+   "lon": -71.07617,
+   "address": "25 Ripley Rd, Dorchester",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lights until 9 p.m. in season. Plus one short court for kids"
+  },
+  {
+   "name": "Rogers Park",
+   "lat": 42.34724,
+   "lon": -71.15905,
+   "address": "30 Rogers Park Ave, Brighton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Ross Playground",
+   "lat": 42.26345,
+   "lon": -71.11363,
+   "address": "145 Westminster St, Hyde Park",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Savin Hill Park",
+   "lat": 42.31014,
+   "lon": -71.04864,
+   "address": "25 Caspian Way, Dorchester",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lights until 9 p.m. in season"
+  },
+  {
+   "name": "South Street Courts",
+   "lat": 42.30795,
+   "lon": -71.11508,
+   "address": "52 South St, Jamaica Plain",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Southwest Corridor Park, near Ruggles",
+   "lat": 42.33532,
+   "lon": -71.09072,
+   "address": "Roxbury",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Southwest Corridor Park, south of Stony Brook station",
+   "lat": 42.31452,
+   "lon": -71.10596,
+   "address": "Jamaica Plain",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Tenean Beach",
+   "lat": 42.29076,
+   "lon": -71.04291,
+   "address": "Dorchester",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "Thetford Evans Playground",
+   "lat": 42.28329,
+   "lon": -71.07797,
+   "address": "15 Evans St, Dorchester",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Titus Sparrow Park",
+   "lat": 42.34341,
+   "lon": -71.0806,
+   "address": "75 W Rutland Sq, South End",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Push-button lights until 9 p.m. in season"
+  },
+  {
+   "name": "Walker Playground",
+   "lat": 42.27825,
+   "lon": -71.0899,
+   "address": "550 Norfolk St, Mattapan",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Walsh Playground",
+   "lat": 42.27656,
+   "lon": -71.07153,
+   "address": "1005 Washington St, Dorchester",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Reopened after a rebuild. The city says only the basketball courts have lights",
+   "url": "https://www.boston.gov/departments/parks-and-recreation/project/walsh-playground-improvements"
+  },
+  {
+   "name": "Weider Park",
+   "lat": 42.27131,
+   "lon": -71.12409,
+   "address": "Hyde Park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park"
+  },
+  {
+   "name": "West Roxbury High School Fields",
+   "lat": 42.28257,
+   "lon": -71.1759,
+   "address": "1205 VFW Pkwy, West Roxbury",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "left_off": {
+  "White Stadium": "two courts inside a stadium that is being rebuilt",
+  "Long Island": "two courts on a harbor island the public can't reach",
+  "Melnea Cass": "the 2023 plan lists four courts; none seen on the March 2025 photo",
+  "Charlesbank": "on the 2023 plan; no tennis court found on the photo",
+  "Winthrop Playground": "on the 2023 plan, not in the city's current court data",
+  "Mel Stillman Community Tennis Center": "three courts in Charlestown run on memberships and lessons, closed until April",
+  "Charlestown Navy Yard": "two courts; no page found that says who may play",
+  "Riverdale, Harbor Point and other apartment courts": "private"
+ },
+ "sources_differ": [
+  "Franklin Park has two courts in the city's data; its July 2026 update says all five new ones are finished and in use",
+  "Billings Field has two full courts and a half court in the city's data; the photo and the city's plan show three full courts",
+  "The state guide linked here is a copy from 2006; the state's current one doesn't open for us, so the state rules could have changed"
+ ]
+}
