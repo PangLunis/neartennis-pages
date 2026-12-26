@@ -1,0 +1,716 @@
+{
+ "city": "Washington, DC",
+ "state": "DC",
+ "path": "/tennis-courts/washington-dc/",
+ "gov": "the District of Columbia, the National Park Service",
+ "source_from": "the city and the National Park Service",
+ "locality": {
+  "Northwest": "Washington",
+  "Northeast": "Washington",
+  "Southeast": "Washington",
+  "Southwest": "Washington"
+ },
+ "indoor_inside": true,
+ "indoor_links": [
+  [
+   "Maryland",
+   "/indoor-tennis/maryland/"
+  ],
+  [
+   "Virginia",
+   "/indoor-tennis/virginia/"
+  ]
+ ],
+ "checked": "2026-12-26",
+ "parks_word": "parks",
+ "groups": [
+  "Northwest",
+  "Northeast",
+  "Southeast",
+  "Southwest"
+ ],
+ "words": {
+  "title": "Public tennis courts in Washington, DC: map, lights, fees",
+  "desc": "{courts} public tennis courts at {parks} parks and recreation centers in Washington, DC: which have lights or pickleball lines, how to reserve and what it costs. Checked {date}.",
+  "lead": "{courts} public courts at {parks} parks and recreation centers, in all four parts of the city.",
+  "sub": "Reserve a city court for $25 an hour if you live in DC, or $38 if you don't.",
+  "indoor_head": "Indoor courts in the city",
+  "indoor": "Places where non-members can rent a court or join a class."
+ },
+ "book": {
+  "url": "https://dcwashingtonweb.myvscloud.com/webtrac/web/search.html?module=FR&class=Tennis+Court",
+  "text": "Reserve a court",
+  "phone": "(202) 673-7647",
+  "more": [
+   [
+    "City court rules",
+    "https://dpr.dc.gov/tennisrules"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserve",
+   "City courts can be reserved online. Adults pay $25 an hour with a DC address and $38 without one. For youth it's $5 or $8."
+  ],
+  [
+   "Time limit",
+   "When players are waiting at a city court, play one hour of singles or an hour and a half of doubles. Anyone with a permit for the court goes first."
+  ],
+  [
+   "On the court",
+   "City courts allow four players at most and no ball machines. Children under 15 need an adult with them."
+  ],
+  [
+   "Rock Creek Park",
+   "Montrose Park and Francis Field belong to the National Park Service. They're first come, first served and open in daylight only. Play for an hour at most when others are waiting."
+  ],
+  [
+   "Tennis centers",
+   "East Potomac rents outdoor and indoor courts to anyone, all year. The Rock Creek Park Tennis Center isn't in our count: it's changing hands, and its hours and fees aren't posted yet."
+  ],
+  [
+   "Pickleball",
+   "On city courts, only where pickleball lines are painted. Those courts are first come, first served."
+  ]
+ ],
+ "sources": [
+  [
+   "DC Parks and Recreation tennis rules",
+   "https://dpr.dc.gov/tennisrules"
+  ],
+  [
+   "fees",
+   "https://dpr.dc.gov/page/fee-schedule"
+  ],
+  [
+   "pickleball",
+   "https://dpr.dc.gov/node/1633916"
+  ],
+  [
+   "court work",
+   "https://dgs.dc.gov/page/basketball-and-tennis-court-improvements"
+  ],
+  [
+   "Rock Creek Park tennis",
+   "https://www.nps.gov/rocr/tennis-in-rock-creek-park.htm"
+  ],
+  [
+   "East Potomac tennis",
+   "https://www.nps.gov/places/000/east-potomac-park-tennis-courts.htm"
+  ],
+  [
+   "Open Data DC, Recreation Facilities (CC BY 4.0)",
+   "https://www.arcgis.com/home/item.html?id=7122c1c815314588abe5c1864da8a355"
+  ]
+ ],
+ "source_note": "The city's numbers are sometimes old, so we counted the courts on aerial photos. Lights are marked where we could see the poles.",
+ "labels": [
+  [
+   "Northwest",
+   38.9455,
+   -77.048
+  ],
+  [
+   "Northeast",
+   38.913,
+   -76.985
+  ],
+  [
+   "Southeast",
+   38.864,
+   -76.99
+  ],
+  [
+   "Southwest",
+   38.83,
+   -77.02
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Anacostia Recreation Center",
+   "area": "Southeast",
+   "lat": 38.87321,
+   "lon": -76.98143,
+   "address": "1800 Anacostia Dr SE",
+   "courts": 9,
+   "lit": 0,
+   "lights": true
+  },
+  {
+   "name": "Arboretum Community Center",
+   "area": "Northeast",
+   "lat": 38.91416,
+   "lon": -76.97139,
+   "address": "2412 Rand Pl NE",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 673-4507",
+   "pickleball": 1
+  },
+  {
+   "name": "Bald Eagle Recreation Center",
+   "area": "Southwest",
+   "lat": 38.81752,
+   "lon": -77.01017,
+   "address": "100 Joliet St SW",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 671-5125",
+   "lights": true
+  },
+  {
+   "name": "Banneker Community Center",
+   "area": "Northwest",
+   "lat": 38.92243,
+   "lon": -77.02377,
+   "address": "2500 Georgia Ave NW",
+   "courts": 8,
+   "lit": 0,
+   "phone": "(202) 673-6861",
+   "lights": true
+  },
+  {
+   "name": "Benning Park (Woody Ward Community Center)",
+   "area": "Southeast",
+   "lat": 38.88004,
+   "lon": -76.92925,
+   "address": "5100 Southern Ave SE",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 645-3957",
+   "lights": true
+  },
+  {
+   "name": "Benning Stoddert Recreation Center",
+   "area": "Southeast",
+   "lat": 38.88802,
+   "lon": -76.94845,
+   "address": "100 Stoddert Pl SE",
+   "courts": 9,
+   "lit": 0,
+   "phone": "(202) 698-1873"
+  },
+  {
+   "name": "Brentwood Hamilton Park",
+   "area": "Northeast",
+   "lat": 38.90834,
+   "lon": -76.99528,
+   "address": "600 Neal Pl NE",
+   "courts": 1,
+   "lit": 0
+  },
+  {
+   "name": "Bruce Monroe Community Park",
+   "area": "Northwest",
+   "lat": 38.9283,
+   "lon": -77.02417,
+   "address": "Irving St and Georgia Ave NW",
+   "courts": 1,
+   "lit": 0,
+   "note": "The surface looked worn in 2025"
+  },
+  {
+   "name": "Chevy Chase Recreation Center",
+   "area": "Northwest",
+   "lat": 38.96432,
+   "lon": -77.0807,
+   "address": "5500 41st St NW",
+   "courts": 2,
+   "lit": 0
+  },
+  {
+   "name": "Congress Heights Recreation Center",
+   "area": "Southeast",
+   "lat": 38.84222,
+   "lon": -76.9974,
+   "address": "611 Alabama Ave SE",
+   "courts": 1,
+   "lit": 0,
+   "lights": true,
+   "note": "The center is being rebuilt until spring 2027, call the city first"
+  },
+  {
+   "name": "Dakota Park",
+   "area": "Northeast",
+   "lat": 38.92198,
+   "lon": -76.9615,
+   "address": "2350 South Dakota Ave NE",
+   "courts": 1,
+   "lit": 0
+  },
+  {
+   "name": "Deanwood Community Center",
+   "area": "Northeast",
+   "lat": 38.9074,
+   "lon": -76.93199,
+   "address": "1350 49th St NE",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 671-3077",
+   "lights": true,
+   "note": "The surface looked worn in 2025"
+  },
+  {
+   "name": "Dwight A. Moseley Recreation Complex",
+   "area": "Northeast",
+   "lat": 38.93537,
+   "lon": -76.97665,
+   "address": "1800 Perry St NE",
+   "courts": 5,
+   "lit": 0
+  },
+  {
+   "name": "East Potomac Tennis Center",
+   "area": "Southwest",
+   "lat": 38.8786,
+   "lon": -77.0311,
+   "address": "1090 Ohio Dr SW",
+   "courts": 19,
+   "lit": 0,
+   "lights": true,
+   "surface": "10 clay, 9 hard",
+   "phone": "(202) 554-5962",
+   "url": "https://www.nps.gov/places/000/east-potomac-park-tennis-courts.htm",
+   "note": "Courts are rented by the hour. More courts indoors"
+  },
+  {
+   "name": "Edgewood Recreation Center",
+   "area": "Northeast",
+   "lat": 38.92528,
+   "lon": -77.00228,
+   "address": "301 Franklin St NE",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 788-2204",
+   "lights": true,
+   "pickleball": 1,
+   "url": "https://dpr.dc.gov/page/edgewood-recreation-center-01"
+  },
+  {
+   "name": "Forest Hills Playground",
+   "area": "Northwest",
+   "lat": 38.95005,
+   "lon": -77.06555,
+   "address": "32nd and Chesapeake St NW",
+   "courts": 2,
+   "lit": 0
+  },
+  {
+   "name": "Fort Davis Recreation Center",
+   "area": "Southeast",
+   "lat": 38.87008,
+   "lon": -76.94503,
+   "address": "1400 41st St SE",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 645-9212",
+   "lights": true
+  },
+  {
+   "name": "Fort Dupont Park",
+   "area": "Southeast",
+   "lat": 38.88336,
+   "lon": -76.95444,
+   "address": "Ely Pl SE",
+   "courts": 4,
+   "lit": 0,
+   "note": "The surface looked worn in 2025"
+  },
+  {
+   "name": "Fort Lincoln Park",
+   "area": "Northeast",
+   "lat": 38.92461,
+   "lon": -76.95874,
+   "address": "3201 Fort Lincoln Dr NE",
+   "courts": 8,
+   "lit": 0,
+   "lights": true,
+   "note": "Closed for a new surface that was due by fall 2026, check before you go"
+  },
+  {
+   "name": "Fort Reno Park",
+   "area": "Northwest",
+   "lat": 38.95105,
+   "lon": -77.07942,
+   "address": "41st and Chesapeake St NW",
+   "courts": 3,
+   "lit": 0,
+   "note": "Court work planned from fall 2026 to spring 2027, check before you go"
+  },
+  {
+   "name": "Fort Stanton Recreation Center",
+   "area": "Southeast",
+   "lat": 38.85788,
+   "lon": -76.97983,
+   "address": "1812 Erie St SE",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 671-1040",
+   "lights": true
+  },
+  {
+   "name": "Fort Stevens Recreation Center",
+   "area": "Northwest",
+   "lat": 38.97058,
+   "lon": -77.03018,
+   "address": "1327 Van Buren St NW",
+   "courts": 4,
+   "lit": 0,
+   "phone": "(202) 541-3754",
+   "lights": true
+  },
+  {
+   "name": "Francis Field",
+   "area": "Northwest",
+   "lat": 38.90782,
+   "lon": -77.05046,
+   "address": "25th and N St NW",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nps.gov/rocr/tennis-in-rock-creek-park.htm",
+   "note": "First come, first served. The surface looked worn in 2025"
+  },
+  {
+   "name": "Garfield Park",
+   "area": "Southeast",
+   "lat": 38.88125,
+   "lon": -77.00273,
+   "address": "F St and Virginia Ave SE",
+   "courts": 2,
+   "lit": 0,
+   "lights": true
+  },
+  {
+   "name": "Hardy Recreation Center",
+   "area": "Northwest",
+   "lat": 38.90951,
+   "lon": -77.0854,
+   "address": "4500 Q St NW",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 282-2190"
+  },
+  {
+   "name": "Harry Thomas Recreation Center",
+   "area": "Northeast",
+   "lat": 38.91396,
+   "lon": -77.00674,
+   "address": "1743 Lincoln Rd NE",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 576-5642",
+   "note": "Court work planned from fall 2026 to spring 2027, check before you go"
+  },
+  {
+   "name": "Hearst Recreation Center",
+   "area": "Northwest",
+   "lat": 38.93852,
+   "lon": -77.07161,
+   "address": "3950 37th St NW",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 282-2207",
+   "pickleball": 1
+  },
+  {
+   "name": "Hillcrest Recreation Center",
+   "area": "Southeast",
+   "lat": 38.86064,
+   "lon": -76.96273,
+   "address": "3100 Denver St SE",
+   "courts": 4,
+   "lit": 0,
+   "phone": "(202) 645-9200",
+   "pickleball": 1
+  },
+  {
+   "name": "Jefferson Field",
+   "area": "Southwest",
+   "lat": 38.88081,
+   "lon": -77.02353,
+   "address": "7th and G St SW",
+   "courts": 1,
+   "lit": 0,
+   "note": "Separate pickleball courts"
+  },
+  {
+   "name": "Kelly Miller Park",
+   "area": "Northeast",
+   "lat": 38.893,
+   "lon": -76.93113,
+   "address": "49th and Brooks St NE",
+   "courts": 3,
+   "lit": 0
+  },
+  {
+   "name": "Kenilworth Park",
+   "area": "Northeast",
+   "lat": 38.90701,
+   "lon": -76.94532,
+   "address": "Anacostia Ave NE",
+   "courts": 4,
+   "lit": 0,
+   "note": "The surface looked worn in 2025"
+  },
+  {
+   "name": "Kennedy Recreation Center",
+   "area": "Northwest",
+   "lat": 38.90919,
+   "lon": -77.02101,
+   "address": "1401 7th St NW",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 671-4794",
+   "lights": true,
+   "note": "Court work planned from fall 2026 to spring 2027, check before you go"
+  },
+  {
+   "name": "King-Greenleaf Recreation Center",
+   "area": "Southwest",
+   "lat": 38.87557,
+   "lon": -77.01239,
+   "address": "201 N St SW",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 645-7454",
+   "lights": true,
+   "url": "https://dpr.dc.gov/page/king-greenleaf-recreation-center",
+   "note": "Separate pickleball courts"
+  },
+  {
+   "name": "Lafayette-Pointer Recreation Center",
+   "area": "Northwest",
+   "lat": 38.96835,
+   "lon": -77.06667,
+   "address": "5900 33rd St NW",
+   "courts": 4,
+   "lit": 0,
+   "phone": "(202) 282-2206"
+  },
+  {
+   "name": "Langdon Park",
+   "area": "Northeast",
+   "lat": 38.9269,
+   "lon": -76.97744,
+   "address": "2901 20th St NE",
+   "courts": 4,
+   "lit": 0,
+   "phone": "(202) 654-6102",
+   "lights": true,
+   "note": "Pickleball lines on at least one court"
+  },
+  {
+   "name": "Marie Reed Community Center",
+   "area": "Northwest",
+   "lat": 38.91845,
+   "lon": -77.04137,
+   "address": "2200 Champlain St NW",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 673-7768",
+   "lights": true
+  },
+  {
+   "name": "Montrose Park",
+   "area": "Northwest",
+   "lat": 38.91331,
+   "lon": -77.06161,
+   "address": "R St NW",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.nps.gov/rocr/tennis-in-rock-creek-park.htm",
+   "note": "First come, first served. The Park Service says 4 courts, the newest air photo shows 3"
+  },
+  {
+   "name": "Newark Street Park",
+   "area": "Northwest",
+   "lat": 38.93464,
+   "lon": -77.0762,
+   "address": "39th and Newark St NW",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Palisades Community Center",
+   "area": "Northwest",
+   "lat": 38.92607,
+   "lon": -77.10538,
+   "address": "5200 Sherier Pl NW",
+   "courts": 3,
+   "lit": 0,
+   "phone": "(202) 545-7201",
+   "pickleball": 3,
+   "url": "https://dpr.dc.gov/page/palisades-community-center"
+  },
+  {
+   "name": "Powell Playground",
+   "area": "Northwest",
+   "lat": 38.93061,
+   "lon": -77.03594,
+   "address": "16th and Lamont St NW",
+   "courts": 2,
+   "lit": 0
+  },
+  {
+   "name": "Randall Recreation Center",
+   "area": "Southwest",
+   "lat": 38.88035,
+   "lon": -77.00969,
+   "address": "820 South Capitol St SW",
+   "courts": 3,
+   "lit": 0,
+   "lights": true
+  },
+  {
+   "name": "Randle Highlands Playground",
+   "area": "Southeast",
+   "lat": 38.87037,
+   "lon": -76.9638,
+   "address": "3000 R St SE",
+   "courts": 2,
+   "lit": 0,
+   "lights": true,
+   "note": "The surface looked worn in 2025"
+  },
+  {
+   "name": "Raymond Recreation Center",
+   "area": "Northwest",
+   "lat": 38.93661,
+   "lon": -77.02595,
+   "address": "3725 10th St NW",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 671-2181"
+  },
+  {
+   "name": "River Terrace Park",
+   "area": "Northeast",
+   "lat": 38.8962,
+   "lon": -76.9603,
+   "address": "By the Anacostia Riverwalk Trail NE",
+   "courts": 2,
+   "lit": 0,
+   "lights": true,
+   "note": "The surface looked worn in 2025"
+  },
+  {
+   "name": "Rose Park",
+   "area": "Northwest",
+   "lat": 38.9083,
+   "lon": -77.0553,
+   "address": "2609 Dumbarton St NW",
+   "courts": 3,
+   "lit": 0,
+   "phone": "(202) 316-4210",
+   "note": "Separate pickleball courts"
+  },
+  {
+   "name": "Sherwood Recreation Center",
+   "area": "Northeast",
+   "lat": 38.89859,
+   "lon": -76.99349,
+   "address": "640 10th St NE",
+   "courts": 1,
+   "lit": 0,
+   "phone": "(202) 698-3075",
+   "lights": true
+  },
+  {
+   "name": "Southeast Tennis and Learning Center",
+   "area": "Southeast",
+   "lat": 38.83822,
+   "lon": -76.99552,
+   "address": "701 Mississippi Ave SE",
+   "courts": 7,
+   "lit": 0,
+   "phone": "(202) 645-6242",
+   "lights": true,
+   "note": "6 more courts indoors. Separate pickleball courts"
+  },
+  {
+   "name": "Takoma Community Center",
+   "area": "Northwest",
+   "lat": 38.96964,
+   "lon": -77.01682,
+   "address": "300 Van Buren St NW",
+   "courts": 5,
+   "lit": 0,
+   "phone": "(202) 576-7068",
+   "lights": true,
+   "note": "Separate pickleball courts"
+  },
+  {
+   "name": "Turkey Thicket Recreation Center",
+   "area": "Northeast",
+   "lat": 38.93873,
+   "lon": -76.99201,
+   "address": "1100 Michigan Ave NE",
+   "courts": 6,
+   "lit": 0,
+   "phone": "(202) 576-9238",
+   "lights": true,
+   "url": "https://dpr.dc.gov/page/turkey-thicket-recreation-center",
+   "note": "4 separate pickleball courts, and pickleball lines on tennis courts"
+  },
+  {
+   "name": "Turtle Park (Friendship Recreation Center)",
+   "area": "Northwest",
+   "lat": 38.9429,
+   "lon": -77.08866,
+   "address": "4500 Van Ness St NW",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 282-2198",
+   "pickleball": 1
+  },
+  {
+   "name": "Volta Park",
+   "area": "Northwest",
+   "lat": 38.91052,
+   "lon": -77.06704,
+   "address": "1555 34th St NW",
+   "courts": 2,
+   "lit": 0,
+   "phone": "(202) 645-5668"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Roosevelt High School": "a school's courts, and no page says when the public may play",
+  "Hardy Middle School": "a school's courts, and no page says when the public may play",
+  "Benjamin Banneker High School": "a school's courts, and no page says when the public may play",
+  "Ron Brown High School": "a school's courts, and no page says when the public may play",
+  "H.D. Woodson High School": "a school's courts, and no page says when the public may play",
+  "Eastern High School": "a school's courts, and no page says when the public may play",
+  "Turner Elementary School": "a school's courts, and no page says when the public may play",
+  "Payne Elementary School": "a school's courts, and no page says when the public may play",
+  "Fletcher-Johnson": "a closed school",
+  "Rock Creek Park Tennis Center": "25 courts between two operators; the Park Service hasn't posted hours or fees yet (Dec 2, 2026)",
+  "Mitchell Park": "the city says 1 court; from the air it has volleyball lines",
+  "Rosedale": "the city's park list gives it a tennis court; none seen from the air",
+  "Barry Farm": "the city's park list gives it a tennis court; none seen from the air",
+  "Emery Heights": "the city's park list gives it a tennis court; none seen from the air",
+  "Fort Greble": "the city's park list gives it a tennis court; none seen from the air",
+  "Oxon Run Park": "the city's park list gives it a tennis court; none seen from the air",
+  "K C Lewis": "the city's park list gives it a tennis court; none seen from the air",
+  "Evans Park": "the city's park list gives it a tennis court; none seen from the air"
+ },
+ "sources_differ": [
+  "Hearst Recreation Center: the city's park list says 3, on the page 2",
+  "Lafayette-Pointer Recreation Center: the city's park list says 2, on the page 4",
+  "Raymond Recreation Center: the city's park list says 2, on the page 1",
+  "Takoma Community Center: the city's park list says 6, on the page 5",
+  "Brentwood Hamilton Park: the city's park list says 2, on the page 1",
+  "Deanwood Community Center: the city's park list says 3, on the page 1",
+  "Harry Thomas Recreation Center: the city's park list says 2, on the page 1",
+  "Benning Park (Woody Ward Community Center): the city's park list says 2, on the page 1",
+  "Congress Heights Recreation Center: the city's park list says 3, on the page 1",
+  "Fort Stanton Recreation Center: the city's park list says 3, on the page 1",
+  "Jefferson Field: the city's park list says 2, on the page 1",
+  "King-Greenleaf Recreation Center: the city's park list says 2, on the page 1",
+  "Montrose Park: the Park Service says 4, on the page 3 (photos of April 2022 and 2025)"
+ ]
+}
