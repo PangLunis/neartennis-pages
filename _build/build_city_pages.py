@@ -4,10 +4,11 @@
 # ///
 """Builds /tennis-courts/<state>/<city>/ from _build/cities/<st>-<city>.json (the city's own court facts, with sources and the
 date we checked), the land outline next to it and data/club_facts.json for the indoor clubs nearby.
+Without "groups" a page sorts its parks by lights. With "groups" (boroughs) it sorts them by each park's "area", and "words" holds its own text.
 Run: uv run _build/build_city_pages.py, then uv run _build/build_club_pages.py for the sitemap."""
 import collections, math, json, re, sys
 from pathlib import Path
-from shapely.geometry import shape, box
+from shapely.geometry import shape, Point
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_club_pages as B
 esc, slug, plural, SITE, NAMES = B.esc, B.slug, B.plural, B.SITE, B.NAMES
@@ -21,6 +22,8 @@ GLYPH = {
 mark = lambda k: f'<svg class="mk ct-{k}" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">{GLYPH[k]}</svg>'
 miles = lambda a, b: math.hypot((a["lat"] - b["lat"]) * 69.05, (a["lon"] - b["lon"]) * 69.17 * math.cos(math.radians(a["lat"])))
 rid = lambda r: slug(r["name"])
+park = lambda r: re.sub(r",.*", "", r["name"])     # "Riverside Park, 96th Street" is part of Riverside Park
+kind_of = lambda r: "indoor" if r.get("winter") else "lit" if r.get("lights") else "day"     # only on pages with boroughs
 
 def city_map(c, land, kinds):
     k = math.cos(math.radians(land.centroid.y)); x0, y0, x1, y1 = land.bounds
@@ -30,7 +33,7 @@ def city_map(c, land, kinds):
     W, H = (x1 - x0) * k * s + 2 * pad, (y1 - y0) * s + 2 * pad
     d = "".join("M" + "L".join(f"{X(a):.1f} {Y(b):.1f}" for a, b in ring.coords[:-1]) + "Z" for p in (land.geoms if land.geom_type == "MultiPolygon" else [land]) for ring in (p.exterior, *p.interiors))
     dots = ""; taken = []
-    for kind in ("day", "school", "lit"):
+    for kind in ("day", "school", "lit", "indoor"):
         for r in kinds.get(kind, []):
             x, y = X(r["lon"]), Y(r["lat"]); taken.append((x - 8, y - 8, x + 8, y + 8))
             dots += f'<a href="#{rid(r)}" tabindex="-1"><title>{esc(r["name"])}, {plural(r["courts"], "court")}</title><g class="ct-{kind}" transform="translate({x-7:.1f} {y-7:.1f}) scale(.875)"><circle class="halo" cx="8" cy="8" r="8.4"/>{GLYPH[kind]}</g></a>'
@@ -60,63 +63,78 @@ def how(r):
 def court_row(r):
     bits = []
     if 0 < r.get("lit", 0) < r["courts"]: bits.append(f'Lights on {r["lit"]} of {r["courts"]}')
+    if r.get("lights"): bits.append("Lights")
     bits.append(how(r))
     if r.get("backboard"): bits.append("Backboard")
     if r.get("surface"): bits.append(r["surface"])
     p = r.get("pickleball") or 0
     if p: bits.append("Pickleball lines" if p == r["courts"] else f"Pickleball lines on {p}")
-    if r.get("note"): bits.append(r["note"].rstrip("."))
+    for k in ("winter", "note"):
+        if r.get(k): bits.append(r[k].rstrip("."))
     links = f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={r["lat"]},{r["lon"]}" rel="noopener" aria-label="Directions to {esc(r["name"])}">Directions</a>'
     if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="City page for {esc(r["name"])}">Park page</a>'
-    return (f'<li id="{rid(r)}"><h3>{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(r["address"])}</p>' if r.get("address") else "")
+    if r.get("phone"): links += f'<a href="tel:{B.phone(r["phone"])[1]}" aria-label="Call {esc(r["name"])}">{esc(r["phone"])}</a>'
+    return (f'<li id="{rid(r)}"><h3>{mark(kind_of(r)) if kind_of(r) != "day" else ""}{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(r["address"])}</p>' if r.get("address") else "")
             + f'<p class="what">{esc(". ".join(b for b in bits if b))}</p><p class="links">{links}</p></li>')
 
 def city_page(c, land):
     city, st = c["city"], c["state"]; path = f"/tennis-courts/{slug(NAMES[st])}/{slug(city)}/"
     lit = [r for r in c["parks"] if r["lit"]]; day = [r for r in c["parks"] if not r["lit"]]; sch = c.get("schools", [])
-    parks = len({re.sub(r",.*", "", r["name"]) for r in c["parks"]}); courts = sum(r["courts"] for r in c["parks"]); nl = len({re.sub(r",.*", "", r["name"]) for r in lit})
+    parks = len({park(r) for r in c["parks"]}); courts = sum(r["courts"] for r in c["parks"]); nl = len({park(r) for r in lit}); checked = B.nice_date(c["checked"], True)
+    say = {k: v.format(courts=courts, parks=parks, date=checked) for k, v in c.get("words", {}).items()}
     here = {"lat": land.centroid.y, "lon": land.centroid.x}
     clubs = []
     for r in B.data["records"]:
         f = B.facts(r); d = miles(here, r)
-        if f["indoor"] is True and not f.get("hide") and f["publicPlay"] in ("yes", "limited") and d < c.get("indoor_miles", 11): clubs.append((f["publicPlay"] != "yes", d, r))
+        if f["indoor"] is True and not f.get("hide") and f["publicPlay"] in ("yes", "limited") and (land.buffer(0.002).covers(Point(r["lon"], r["lat"])) if c.get("indoor_inside") else d < c.get("indoor_miles", 11)): clubs.append((f["publicPlay"] != "yes", d, r))
     clubs = [r for *_, r in sorted(clubs, key=lambda x: x[:2])]
-    title = f"Public tennis courts in {city}: map, lights, reservations"
-    desc = f"{courts} outdoor tennis courts at {parks} {c['parks_word']} in {city}, {st}: which have lights, which are walk-on, how to reserve and what it costs. Checked {B.nice_date(c['checked'], True)}."
-    items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "SportsActivityLocation", "name": f'{r["name"]} tennis courts', "address": {k: v for k, v in {"@type": "PostalAddress", "streetAddress": r.get("address") or None, "addressLocality": city, "addressRegion": st, "addressCountry": "US"}.items() if v},
-              "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]}}} for i, r in enumerate(lit + day)]
+    title = say.get("title") or f"Public tennis courts in {city}: map, lights, reservations"
+    desc = say.get("desc") or f"{courts} outdoor tennis courts at {parks} {c['parks_word']} in {city}, {st}: which have lights, which are walk-on, how to reserve and what it costs. Checked {checked}."
+    items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "SportsActivityLocation", "name": f'{r["name"]} tennis courts', "address": {k: v for k, v in {"@type": "PostalAddress", "streetAddress": r.get("address") or None, "addressLocality": c.get("locality", {}).get(r.get("area"), r.get("area") or city), "addressRegion": st, "addressCountry": "US"}.items() if v},
+              "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]}}} for i, r in enumerate(lit + day)]     # lit is empty on pages with boroughs
     ld = {"@context": "https://schema.org", "@graph": [B.crumbs(("NearTennis", "/"), (f"Tennis courts in {city}", path)), {"@type": "ItemList", "name": f"Public tennis courts in {city}", "numberOfItems": len(items), "itemListElement": items}]}
     groups = [("lit", "lights", "Courts with lights", lit), ("day", "no-lights", "Courts without lights", day), ("school", "schools", "High school courts you can reserve", sch)]
     nlit = sum(r["lit"] for r in lit); count = {"lit": nlit, "day": courts - nlit, "school": sum(r["courts"] for r in sch)}     # a park with lights on some courts is in the first list
-    jump = "".join(f'<a href="#{a}">{mark(k)}<span>{h}</span><b>{count[k]}</b></a>' for k, a, h, v in groups if v)
-    if clubs: jump += f'<a href="#indoor">{mark("indoor")}<span>Indoor clubs nearby</span><b>{len(clubs)}</b></a>'
+    key = ""; kinds = {"lit": lit, "day": day, "school": sch}
+    if c.get("groups"):
+        groups = [(None, slug(g), g, [r for r in c["parks"] if r["area"] == g]) for g in c["groups"]]; assert sum(len(v) for *_, v in groups) == len(c["parks"]), "a park without a borough"
+        count = {None: 0}; kinds = {k: [r for r in c["parks"] if kind_of(r) == k] for k in ("day", "lit", "indoor")}
+        key = '<p class="key">' + "".join(f"<span>{mark(k)}{t}</span>" for k, t in (("indoor", "Covered in winter"), ("lit", "Lights"), ("day", "Other courts")) if kinds[k]) + "</p>"
+    total = lambda k, v: count[k] if k else sum(r["courts"] for r in v)
+    jump = "".join(f'<a href="#{a}">{mark(k) if k else ""}<span>{h}</span><b>{total(k, v)}</b></a>' for k, a, h, v in groups if v)
+    if clubs: jump += f'<a href="#indoor">{mark("indoor")}<span>{esc(say.get("indoor_head", "Indoor clubs nearby"))}</span><b>{len(clubs)}</b></a>'
+    more = "".join(f'<a href="{esc(u)}" rel="noopener">{esc(t)}</a>' for t, u in c["book"].get("more", []))
+    if c["book"].get("phone"): more += f'<a href="tel:{B.phone(c["book"]["phone"])[1]}">{esc(c["book"]["phone"])}</a>'
     out = B.head(title, desc, path, ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{B.WORDMARK}</a><a class="up" href="/indoor-tennis/{slug(NAMES[st])}/">Indoor in {esc(NAMES[st])}</a></nav>
-<div class="cols"><div><h1>Tennis courts in {esc(city)}</h1><p class="lead">{courts} public outdoor courts at {parks} {esc(c["parks_word"])}, and {nl} of those parks have lights.</p><p class="sub">Walk on to an open court, or reserve one for {esc(c["price"])}.</p>
-<nav class="jump" aria-label="On this page">{jump}</nav><p class="when">Checked {B.nice_date(c["checked"], True)}. Numbers are courts, not parks.</p></div>
-{city_map(c, land, {"lit": lit, "day": day, "school": sch})}</div></div></header>
+<div class="cols"><div><h1>Tennis courts in {esc(city)}</h1><p class="lead">{esc(say["lead"]) if "lead" in say else f"{courts} public outdoor courts at {parks} {esc(c['parks_word'])}, and {nl} of those parks have lights."}</p><p class="sub">{esc(say["sub"]) if "sub" in say else f"Walk on to an open court, or reserve one for {esc(c['price'])}."}</p>
+<nav class="jump" aria-label="On this page">{jump}</nav>{key}<p class="when">Checked {checked}. Numbers are courts, not parks.</p></div>
+{city_map(c, land, kinds)}</div></div></header>
 <main class="wrap">
 <section id="how"><h2>How to get a court</h2><dl class="how">{"".join(f"<div><dt>{esc(a)}</dt><dd>{esc(b)}</dd></div>" for a, b in c["rules"])}</dl>
-<p class="links"><a class="book" href="{esc(c["book"]["url"])}" rel="noopener">Reserve a court</a><a href="tel:{B.phone(c["book"]["phone"])[1]}">{esc(c["book"]["phone"])}</a></p></section>
+<p class="links"><a class="book" href="{esc(c["book"]["url"])}" rel="noopener">{esc(c["book"].get("text", "Reserve a court"))}</a>{more}</p></section>
 '''
     for k, a, h, v in groups:
         if not v: continue
-        blurb = {"lit": "", "day": "", "school": "The city takes reservations for these too. They aren't walk-on courts."}[k]
-        out += f'<section id="{a}"><h2>{mark(k)}{h}</h2>' + (f'<p class="blurb">{esc(blurb)}</p>' if blurb else "") + f'<ul class="courts">{"".join(court_row(r) for r in v)}</ul></section>\n'
-        if k == "lit": out += f'<aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which court is closest to you</b>The free NearTennis app sorts courts by drive time. No account needed.</p>{B.BADGE}</aside>\n'
+        blurb = "The city takes reservations for these too. They aren't walk-on courts." if k == "school" else ""
+        out += f'<section id="{a}"><h2>{mark(k) if k else ""}{h}</h2>' + (f'<p class="blurb">{esc(blurb)}</p>' if blurb else "") + f'<ul class="courts">{"".join(court_row(r) for r in v)}</ul></section>\n'
+        if a == groups[0][1]: out += f'<aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which court is closest to you</b>The free NearTennis app sorts courts by drive time. No account needed.</p>{B.BADGE}</aside>\n'
     if clubs:
-        rows = ""
+        rows = ""; zips = c.get("zip_area", {})     # in New York many addresses say only "New York", so go by zip code
+        def town(r):
+            z = re.findall(r"\b\d{5}\b", r["address"]); return zips.get(z[-1][:3], B.town_of(r["address"])) if z else B.town_of(r["address"])
         for r in clubs:
             f = B.facts(r); link = f.get("website") or f.get("sourceURL"); price = f.get("nonMemberRate")
-            rows += f'<li><b><a href="{esc(link)}" rel="noopener">{esc(r["name"])}</a></b> <span>{esc(B.town_of(r["address"]))}</span><p>{esc(B.money_words(f.get("publicPlayNote") or ""))}</p></li>'
-        out += f'<section id="indoor"><h2>{mark("indoor")}Indoor clubs nearby</h2><p class="blurb">Clubs in and around {esc(city)} where non-members can play, a few only as the guest of a member. Prices and hours are on the <a href="/indoor-tennis/{slug(NAMES[st])}/">{esc(NAMES[st])} indoor page</a>.</p><ul class="outdoor">{rows}</ul></section>\n'
+            rows += f'<li><b><a href="{esc(link)}" rel="noopener">{esc(r["name"])}</a></b> <span>{esc(town(r))}</span><p>{esc(B.money_words(f.get("publicPlayNote") or ""))}</p></li>'
+        who = say.get("indoor") or f"Clubs in and around {city} where non-members can play, a few only as the guest of a member."
+        out += f'<section id="indoor"><h2>{mark("indoor")}{esc(say.get("indoor_head", "Indoor clubs nearby"))}</h2><p class="blurb">{esc(who)} Prices and hours are on the <a href="/indoor-tennis/{slug(NAMES[st])}/">{esc(NAMES[st])} indoor page</a>.</p><ul class="outdoor">{rows}</ul></section>\n'
     src = ", ".join(f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' for n, u in c["sources"])
-    foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], f'<p>Court facts come from the city: {src}. Checked {B.nice_date(c["checked"], True)}. The city can close or change a court at any time, so look at its page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", f"affiliated with the City of {esc(city)} or these clubs")
+    foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], f'<p>Court facts come from the city: {src}. {esc(c["source_note"]) + " " if c.get("source_note") else ""}Checked {checked}. The city can close or change a court at any time, so look at its page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", f"affiliated with {esc(c.get("gov", "the City of " + city))} or these clubs")
     return path, out + "</main>\n" + foot
 
 def main():
     for p in sorted((B.ROOT / "_build/cities").glob("*.json")):
         c = json.loads(p.read_text()); land = shape(json.loads(p.with_suffix("").with_suffix(".land.geojson").read_text())["geometry"])
-        for r in c["parks"] + c.get("schools", []): assert land.buffer(0.004).covers(shape({"type": "Point", "coordinates": [r["lon"], r["lat"]]})), r["name"]
+        for r in c["parks"] + c.get("schools", []): assert land.buffer(0.004).covers(Point(r["lon"], r["lat"])), r["name"]
         ids = [rid(r) for r in c["parks"] + c.get("schools", [])]; assert len(ids) == len(set(ids)), "two rows with one name"
         path, page = city_page(c, land); d = B.ROOT / path.strip("/"); d.mkdir(parents=True, exist_ok=True); (d / "index.html").write_text(page); print(path, len(page) // 1024, "KB")
 if __name__ == "__main__": main()

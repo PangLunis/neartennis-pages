@@ -1,0 +1,1047 @@
+{
+ "city": "New York City",
+ "state": "NY",
+ "gov": "the City of New York",
+ "locality": {
+  "Manhattan": "New York"
+ },
+ "indoor_inside": true,
+ "zip_area": {
+  "100": "Manhattan",
+  "101": "Manhattan",
+  "102": "Manhattan",
+  "103": "Staten Island",
+  "104": "Bronx",
+  "112": "Brooklyn",
+  "110": "Queens",
+  "111": "Queens",
+  "113": "Queens",
+  "114": "Queens",
+  "116": "Queens"
+ },
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "groups": [
+  "Manhattan",
+  "Brooklyn",
+  "Queens",
+  "Bronx",
+  "Staten Island"
+ ],
+ "words": {
+  "title": "NYC public tennis courts: map, permits, winter bubbles",
+  "desc": "{courts} public tennis courts at {parks} city parks in all five boroughs: what a permit costs, where you can reserve, and which courts are covered in winter. Checked {date}.",
+  "lead": "{courts} public courts at {parks} city parks, in all five boroughs.",
+  "sub": "You need a city permit from April to late November: $15 for one visit, or $100 for the season.",
+  "indoor_head": "Indoor clubs in the city",
+  "indoor": "Clubs where non-members can rent a court or join a class. Some are the winter bubbles listed above."
+ },
+ "book": {
+  "url": "https://www.nycgovparks.org/permits/tennis-permits",
+  "text": "Get a permit",
+  "more": [
+   [
+    "Reserve a court",
+    "https://www.nycgovparks.org/tennisreservation"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Permit",
+   "Outdoor courts need a city tennis permit from the first Saturday in April to the Sunday before Thanksgiving. A season costs $100 for adults, $20 from age 62 and $10 under 18."
+  ],
+  [
+   "One visit",
+   "A single-play permit is $15 for an hour of singles or two hours of doubles, in any borough. Online orders come by mail and can take three weeks, so for the same day buy it in person, at a permit office or at the Central Park, Prospect Park, Alley Pond or Randall's Island courts."
+  ],
+  [
+   "Walk on",
+   "Courts nobody is using are open for walk-on play. Many parks have a same-day sign-up sheet. Most courts run from 8 AM to dusk, and Central Park opens at 7 AM."
+  ],
+  [
+   "Reserve",
+   "$15 an hour per court at the parks marked “to reserve” below, up to 7 days ahead but not for the same day. Everyone who plays still needs a permit. Central Park has its own rules."
+  ],
+  [
+   "Winter",
+   "Nine tennis centers cover courts from about October to April and rent them by the hour. You don't need a city permit to play indoors. Phone numbers and the prices we found are below."
+  ],
+  [
+   "Surface",
+   "Hard courts, unless the list says clay. Wear smooth-soled tennis shoes and use no more than six balls."
+  ]
+ ],
+ "sources": [
+  [
+   "NYC Parks tennis courts",
+   "https://www.nycgovparks.org/facilities/tennis"
+  ],
+  [
+   "tennis permits",
+   "https://www.nycgovparks.org/permits/tennis-permits"
+  ],
+  [
+   "online reservations",
+   "https://www.nycgovparks.org/tennisreservation"
+  ],
+  [
+   "court rules",
+   "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-87913"
+  ],
+  [
+   "NYC Open Data, Athletic Facilities, updated July 23, 2026",
+   "https://data.cityofnewyork.us/d/qnem-b8re"
+  ]
+ ],
+ "source_note": "Where the city's list and its map disagree, we counted the courts on aerial photos.",
+ "labels": [
+  [
+   "Manhattan",
+   40.748,
+   -73.987
+  ],
+  [
+   "Brooklyn",
+   40.64,
+   -73.948
+  ],
+  [
+   "Queens",
+   40.712,
+   -73.82
+  ],
+  [
+   "Bronx",
+   40.86,
+   -73.865
+  ],
+  [
+   "Staten Island",
+   40.58,
+   -74.155
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Alley Pond Park, Commonpoint center",
+   "area": "Queens",
+   "lat": 40.73921,
+   "lon": -73.73638,
+   "address": "79-20 Winchester Blvd, Queens Village",
+   "courts": 16,
+   "lit": 0,
+   "reserve": 4,
+   "winter": "11 courts indoors October to April",
+   "phone": "(718) 255-2127",
+   "url": "https://www.nycgovparks.org/parks/alley-pond-park"
+  },
+  {
+   "name": "Archie Spigner Park",
+   "area": "Queens",
+   "lat": 40.69386,
+   "lon": -73.78012,
+   "address": "Merrick Blvd and 172nd St",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/archie-spigner-park"
+  },
+  {
+   "name": "Astoria Heights Playground",
+   "area": "Queens",
+   "lat": 40.76034,
+   "lon": -73.91175,
+   "address": "30th Rd, 45th to 46th St",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/astoria-heights-playground"
+  },
+  {
+   "name": "Astoria Park",
+   "area": "Queens",
+   "lat": 40.77562,
+   "lon": -73.92436,
+   "address": "21st St and Hoyt Ave",
+   "courts": 14,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/astoria-park"
+  },
+  {
+   "name": "Baisley Pond Park, north courts",
+   "area": "Queens",
+   "lat": 40.68082,
+   "lon": -73.78713,
+   "address": "155th St and 118th Ave",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/baisley-pond-park"
+  },
+  {
+   "name": "Baisley Pond Park, south courts",
+   "area": "Queens",
+   "lat": 40.66962,
+   "lon": -73.78827,
+   "address": "N Conduit Ave and 150th St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/baisley-pond-park"
+  },
+  {
+   "name": "Bayswater Park",
+   "area": "Queens",
+   "lat": 40.59868,
+   "lon": -73.76802,
+   "address": "32nd St and Dickens Ave",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/bayswater-park"
+  },
+  {
+   "name": "Bensonhurst Park",
+   "area": "Brooklyn",
+   "lat": 40.59523,
+   "lon": -74.0016,
+   "address": "9000 Bay Parkway",
+   "courts": 7,
+   "lit": 0,
+   "winter": "All 7 under a bubble mid-October to late April",
+   "phone": "(718) 866-1031",
+   "url": "https://www.nycgovparks.org/parks/bensonhurst-park"
+  },
+  {
+   "name": "Broad Channel Park",
+   "area": "Queens",
+   "lat": 40.60074,
+   "lon": -73.81962,
+   "address": "Cross Bay Blvd, E 16th to E 18th Rd",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/broad-channel-park"
+  },
+  {
+   "name": "Brookville Park",
+   "area": "Queens",
+   "lat": 40.66174,
+   "lon": -73.74447,
+   "address": "Brookville Blvd and Southern Pkwy",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/brookville-park"
+  },
+  {
+   "name": "Central Park",
+   "area": "Manhattan",
+   "lat": 40.78989,
+   "lon": -73.96215,
+   "address": "93rd St near West Drive",
+   "courts": 30,
+   "lit": 0,
+   "reserve": 6,
+   "surface": "26 clay, 4 hard",
+   "phone": "(212) 280-0206",
+   "url": "https://www.nycgovparks.org/parks/central-park"
+  },
+  {
+   "name": "Cooper Park",
+   "area": "Brooklyn",
+   "lat": 40.71599,
+   "lon": -73.93636,
+   "address": "Morgan Ave, between Maspeth Ave and Sharon St",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/cooper-park"
+  },
+  {
+   "name": "Crocheron Park",
+   "area": "Queens",
+   "lat": 40.77219,
+   "lon": -73.76879,
+   "address": "33rd to 35th Aves at the Cross Island Pkwy",
+   "courts": 8,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/crocheron-park"
+  },
+  {
+   "name": "Crotona Park, Cary Leeds Center",
+   "area": "Bronx",
+   "lat": 40.83995,
+   "lon": -73.89476,
+   "address": "E 173rd St and Crotona Ave",
+   "courts": 22,
+   "lit": 0,
+   "lights": true,
+   "winter": "10 courts under bubbles mid-October to late April, 10 stay outdoors",
+   "phone": "(718) 247-7420",
+   "url": "https://www.nycgovparks.org/parks/crotona-park"
+  },
+  {
+   "name": "Cunningham Park",
+   "area": "Queens",
+   "lat": 40.7298,
+   "lon": -73.77274,
+   "address": "196-00 Union Turnpike, Fresh Meadows",
+   "courts": 20,
+   "lit": 0,
+   "winter": "10 courts under bubbles mid-October to late April",
+   "phone": "(718) 740-6800",
+   "url": "https://www.nycgovparks.org/parks/cunningham-park"
+  },
+  {
+   "name": "Decatur Playground",
+   "area": "Brooklyn",
+   "lat": 40.68139,
+   "lon": -73.93627,
+   "address": "Decatur St, Marcus Garvey Blvd to Lewis Ave",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/decatur-playground"
+  },
+  {
+   "name": "Detective Keith L. Williams Park",
+   "area": "Queens",
+   "lat": 40.70366,
+   "lon": -73.78502,
+   "address": "Liberty Ave and 173rd St",
+   "courts": 10,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/detective-keith-l-williams-park-liberty-park"
+  },
+  {
+   "name": "Dyker Beach Park",
+   "area": "Brooklyn",
+   "lat": 40.60604,
+   "lon": -74.0169,
+   "address": "Cropsey Ave, Bay 8th St and Poly Place",
+   "courts": 9,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/dyker-beach-park"
+  },
+  {
+   "name": "Fairview Park",
+   "area": "Staten Island",
+   "lat": 40.5315,
+   "lon": -74.23168,
+   "address": "Bricktown Way, near the parking lot",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/fairview-park"
+  },
+  {
+   "name": "Flushing Fields",
+   "area": "Queens",
+   "lat": 40.77475,
+   "lon": -73.81659,
+   "address": "149th St and 25th Ave",
+   "courts": 8,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/flushing-fields"
+  },
+  {
+   "name": "Flushing Meadows Corona Park",
+   "area": "Queens",
+   "lat": 40.75174,
+   "lon": -73.8421,
+   "address": "",
+   "courts": 11,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/flushing-meadows-corona-park"
+  },
+  {
+   "name": "Flushing Meadows Corona Park, World's Fair Playground",
+   "area": "Queens",
+   "lat": 40.73748,
+   "lon": -73.84595,
+   "address": "62nd Drive and Grand Central Pkwy Extension",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/flushing-meadows-corona-park"
+  },
+  {
+   "name": "Forest Park",
+   "area": "Queens",
+   "lat": 40.69744,
+   "lon": -73.8566,
+   "address": "Park Lane South and 89th St",
+   "courts": 14,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/forest-park"
+  },
+  {
+   "name": "Fort Greene Park",
+   "area": "Brooklyn",
+   "lat": 40.69056,
+   "lon": -73.97546,
+   "address": "DeKalb and S. Portland Aves",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/fort-greene-park"
+  },
+  {
+   "name": "Fort Washington Park",
+   "area": "Manhattan",
+   "lat": 40.84817,
+   "lon": -73.94629,
+   "address": "Hudson River at 170th St",
+   "courts": 10,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/fort-washington-park"
+  },
+  {
+   "name": "Frank Principe Park",
+   "area": "Queens",
+   "lat": 40.72744,
+   "lon": -73.90403,
+   "address": "Maurice Ave and the LIE service road",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/frank-principe-park"
+  },
+  {
+   "name": "Frederick Johnson Playground",
+   "area": "Manhattan",
+   "lat": 40.82478,
+   "lon": -73.93553,
+   "address": "151st St east of 7th Ave",
+   "courts": 8,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/M159"
+  },
+  {
+   "name": "Friends Field",
+   "area": "Brooklyn",
+   "lat": 40.6184,
+   "lon": -73.97232,
+   "address": "Ave L and East 4th St",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/friends-field"
+  },
+  {
+   "name": "Governor Smith Playground",
+   "area": "Bronx",
+   "lat": 40.8194,
+   "lon": -73.9204,
+   "address": "Morris Ave between E 151st and E 153rd Sts",
+   "courts": 2,
+   "lit": 0
+  },
+  {
+   "name": "Greenbelt Recreation Center",
+   "area": "Staten Island",
+   "lat": 40.59207,
+   "lon": -74.13999,
+   "address": "501 Brielle Ave",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/the-greenbelt"
+  },
+  {
+   "name": "Haffen Park",
+   "area": "Bronx",
+   "lat": 40.87392,
+   "lon": -73.84014,
+   "address": "Hammersley, Ely, and Gunther Aves",
+   "courts": 6,
+   "lit": 0,
+   "lights": true,
+   "url": "https://www.nycgovparks.org/parks/haffen-park"
+  },
+  {
+   "name": "Helen Marshall Playground",
+   "area": "Queens",
+   "lat": 40.76513,
+   "lon": -73.87066,
+   "address": "25th Ave, 98th to 100th St",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/helen-marshall-playground"
+  },
+  {
+   "name": "Highland Park",
+   "area": "Queens",
+   "lat": 40.68398,
+   "lon": -73.88759,
+   "address": "Elton St and Jamaica Ave",
+   "courts": 18,
+   "lit": 0,
+   "lights": true,
+   "note": "10 full-size courts and 8 small ones for kids",
+   "url": "https://www.nycgovparks.org/parks/Q020"
+  },
+  {
+   "name": "Howard Bennett Playground",
+   "area": "Manhattan",
+   "lat": 40.81363,
+   "lon": -73.93843,
+   "address": "W 136th St",
+   "courts": 6,
+   "lit": 0,
+   "note": "2 full-size courts and 4 small ones for kids",
+   "url": "https://www.nycgovparks.org/parks/howard-bennett-playground"
+  },
+  {
+   "name": "Inwood Hill Park",
+   "area": "Manhattan",
+   "lat": 40.86995,
+   "lon": -73.92179,
+   "address": "207th St and Seaman Ave",
+   "courts": 9,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/inwood-hill-park"
+  },
+  {
+   "name": "Jackie Robinson Park Playground",
+   "area": "Brooklyn",
+   "lat": 40.6803,
+   "lon": -73.92802,
+   "address": "Malcolm X Blvd and Chauncey St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/jackie-robinson-park_brooklyn"
+  },
+  {
+   "name": "John J. Carty Park",
+   "area": "Brooklyn",
+   "lat": 40.61208,
+   "lon": -74.03101,
+   "address": "95th St and Fort Hamilton Pkwy",
+   "courts": 10,
+   "lit": 0,
+   "note": "Some are small courts for kids",
+   "url": "https://www.nycgovparks.org/parks/john-j-carty-park"
+  },
+  {
+   "name": "John Jay Park",
+   "area": "Manhattan",
+   "lat": 40.76907,
+   "lon": -73.94959,
+   "address": "76-01 FDR Drive",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/john-jay-park-and-pool"
+  },
+  {
+   "name": "Juniper Valley Park",
+   "area": "Queens",
+   "lat": 40.72035,
+   "lon": -73.87674,
+   "address": "62nd Ave and 80th St",
+   "courts": 8,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/juniper-valley-park"
+  },
+  {
+   "name": "Kaiser Park",
+   "area": "Brooklyn",
+   "lat": 40.57842,
+   "lon": -73.99437,
+   "address": "Neptune Ave and W 25th St",
+   "courts": 12,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/leon-s-kaiser-park"
+  },
+  {
+   "name": "Kelly Park Playground",
+   "area": "Brooklyn",
+   "lat": 40.60462,
+   "lon": -73.95773,
+   "address": "Ave S and E 14th St",
+   "courts": 7,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/kelly-park"
+  },
+  {
+   "name": "Kissena Corridor Park, Ella Fitzgerald Playground",
+   "area": "Queens",
+   "lat": 40.74481,
+   "lon": -73.78717,
+   "address": "",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/kissena-corridor-park"
+  },
+  {
+   "name": "Kissena Park",
+   "area": "Queens",
+   "lat": 40.74783,
+   "lon": -73.80963,
+   "address": "Rose and Oak Aves",
+   "courts": 12,
+   "lit": 0,
+   "surface": "8 clay, 4 hard",
+   "url": "https://www.nycgovparks.org/parks/kissena-park"
+  },
+  {
+   "name": "Leif Ericson Park",
+   "area": "Brooklyn",
+   "lat": 40.6319,
+   "lon": -74.0137,
+   "address": "8th Ave and 66th St",
+   "courts": 9,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/leif-ericson-park"
+  },
+  {
+   "name": "Lincoln Terrace Park",
+   "area": "Brooklyn",
+   "lat": 40.66682,
+   "lon": -73.92521,
+   "address": "Buffalo and Rochester Aves",
+   "courts": 11,
+   "lit": 0,
+   "lights": true,
+   "url": "https://www.nycgovparks.org/parks/lincoln-terrace-arthur-s-somers-park"
+  },
+  {
+   "name": "Linden Park",
+   "area": "Brooklyn",
+   "lat": 40.6584,
+   "lon": -73.88685,
+   "address": "Linden Blvd and Vermont St",
+   "courts": 5,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/linden-park"
+  },
+  {
+   "name": "Manhattan Beach Park",
+   "area": "Brooklyn",
+   "lat": 40.57756,
+   "lon": -73.93967,
+   "address": "Oriental Blvd",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/manhattan-beach-park"
+  },
+  {
+   "name": "Marcy Playground",
+   "area": "Brooklyn",
+   "lat": 40.69535,
+   "lon": -73.95197,
+   "address": "753 Myrtle Ave",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/marcy-playground"
+  },
+  {
+   "name": "Marine Park",
+   "area": "Brooklyn",
+   "lat": 40.60858,
+   "lon": -73.93555,
+   "address": "Fillmore Ave and Stuart St",
+   "courts": 15,
+   "lit": 0,
+   "note": "12 full-size courts, the rest small ones for kids",
+   "url": "https://www.nycgovparks.org/parks/marine-park"
+  },
+  {
+   "name": "McCarren Park",
+   "area": "Brooklyn",
+   "lat": 40.72174,
+   "lon": -73.95457,
+   "address": "N 13th St between Berry St and Bedford Ave",
+   "courts": 7,
+   "lit": 0,
+   "reserve": 2,
+   "winter": "All 7 under a bubble mid-October to late April",
+   "phone": "(347) 873-9698",
+   "url": "https://www.nycgovparks.org/parks/mccarren-park"
+  },
+  {
+   "name": "McDonald Playground",
+   "area": "Brooklyn",
+   "lat": 40.60014,
+   "lon": -73.97192,
+   "address": "McDonald Ave and Ave S",
+   "courts": 7,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/mcdonald-playground"
+  },
+  {
+   "name": "McGuire Fields",
+   "area": "Brooklyn",
+   "lat": 40.61999,
+   "lon": -73.89866,
+   "address": "Ave W and Bergen Ave",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/joseph-t-mcguire-park"
+  },
+  {
+   "name": "McKinley Park",
+   "area": "Brooklyn",
+   "lat": 40.62578,
+   "lon": -74.01749,
+   "address": "7th Ave and 75th St",
+   "courts": 8,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/mckinley-park"
+  },
+  {
+   "name": "Mill Pond Park, Stadium Tennis Center",
+   "area": "Bronx",
+   "lat": 40.82337,
+   "lon": -73.93165,
+   "address": "Gateway Center Blvd and E 150th St",
+   "courts": 16,
+   "lit": 0,
+   "reserve": 3,
+   "winter": "12 courts under bubbles mid-October to late April, 4 stay outdoors",
+   "phone": "(718) 665-4684",
+   "url": "https://www.nycgovparks.org/parks/mill-pond-park"
+  },
+  {
+   "name": "Pelham Bay Park, Middletown Road",
+   "area": "Bronx",
+   "lat": 40.84979,
+   "lon": -73.82339,
+   "address": "Bruckner Blvd and Middletown Rd",
+   "courts": 10,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/pelham-bay-park"
+  },
+  {
+   "name": "Pelham Bay Park, Orchard Beach",
+   "area": "Bronx",
+   "lat": 40.86958,
+   "lon": -73.79162,
+   "address": "1 Orchard Beach Rd",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/pelham-bay-park"
+  },
+  {
+   "name": "Pier 42",
+   "area": "Manhattan",
+   "lat": 40.70998,
+   "lon": -73.98301,
+   "address": "East River Greenway at Gouverneur St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/pier-42"
+  },
+  {
+   "name": "Police Officer Edward Byrne Park",
+   "area": "Queens",
+   "lat": 40.66722,
+   "lon": -73.80718,
+   "address": "N Conduit Ave, 134th to 135th St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/police-officer-edward-byrne-park"
+  },
+  {
+   "name": "Prospect Park Tennis Center",
+   "area": "Brooklyn",
+   "lat": 40.65129,
+   "lon": -73.97017,
+   "address": "Parkside Ave at the Parade Ground",
+   "courts": 11,
+   "lit": 0,
+   "surface": "9 clay, 2 hard",
+   "winter": "All 11 under bubbles late October to early May",
+   "phone": "(718) 436-2500",
+   "url": "https://www.nycgovparks.org/parks/prospect-park"
+  },
+  {
+   "name": "Queensboro Oval, Sutton East",
+   "area": "Manhattan",
+   "lat": 40.7594,
+   "lon": -73.9602,
+   "address": "York Ave, E 59th to E 60th St",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 2,
+   "surface": "Clay",
+   "note": "Open to city permits April 14 to September 14",
+   "winter": "Under bubbles from mid-September to mid-April",
+   "phone": "(212) 751-3452",
+   "url": "https://www.nycgovparks.org/parks/queensboro-oval"
+  },
+  {
+   "name": "Randall's Island Park, Sportime",
+   "area": "Manhattan",
+   "lat": 40.793,
+   "lon": -73.91896,
+   "address": "1 Randall's Island Greenway",
+   "courts": 29,
+   "lit": 0,
+   "lights": true,
+   "reserve": 4,
+   "surface": "Hard and clay",
+   "note": "Half the courts open to city permits, Friday before Memorial Day to Labor Day. Register with Sportime first",
+   "winter": "20 courts indoors",
+   "phone": "(212) 427-6150",
+   "url": "https://www.nycgovparks.org/parks/randalls-island"
+  },
+  {
+   "name": "Riverside Park, 119th Street",
+   "area": "Manhattan",
+   "lat": 40.812,
+   "lon": -73.96533,
+   "address": "Riverside Drive and W 119th St",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 2,
+   "phone": "(212) 408-0266",
+   "url": "https://www.nycgovparks.org/parks/southernriverside-park"
+  },
+  {
+   "name": "Riverside Park, 96th Street",
+   "area": "Manhattan",
+   "lat": 40.79684,
+   "lon": -73.977,
+   "address": "Riverside Drive and W 96th St",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 2,
+   "surface": "Clay",
+   "phone": "(212) 978-0277",
+   "url": "https://www.nycgovparks.org/parks/southernriverside-park"
+  },
+  {
+   "name": "Rochdale Park",
+   "area": "Queens",
+   "lat": 40.6744,
+   "lon": -73.77381,
+   "address": "Guy Brewer Blvd and 134th Ave",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/rochdale-park"
+  },
+  {
+   "name": "Rockaway Community Park",
+   "area": "Queens",
+   "lat": 40.59848,
+   "lon": -73.78324,
+   "address": "Almeda Ave, Beach 51st to Beach 56th St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/rockaway-community-park"
+  },
+  {
+   "name": "Roy Wilkins Park",
+   "area": "Queens",
+   "lat": 40.68591,
+   "lon": -73.76981,
+   "address": "Merrick Blvd and 119th Ave",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/roy-wilkins-recreation-center"
+  },
+  {
+   "name": "Seton Park",
+   "area": "Bronx",
+   "lat": 40.88545,
+   "lon": -73.9167,
+   "address": "W 232nd to 235th St, Palisade and Independence Aves",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/seton-park"
+  },
+  {
+   "name": "Shore Road Park",
+   "area": "Brooklyn",
+   "lat": 40.6124,
+   "lon": -74.03688,
+   "address": "Shore Rd and 95th St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/shore-park-and-parkway"
+  },
+  {
+   "name": "Silver Lake Park",
+   "area": "Staten Island",
+   "lat": 40.62786,
+   "lon": -74.09935,
+   "address": "927 Victory Blvd",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/silver-lake-park"
+  },
+  {
+   "name": "South Oxford Park",
+   "area": "Brooklyn",
+   "lat": 40.68362,
+   "lon": -73.97224,
+   "address": "Cumberland St, Atlantic Commons to Atlantic Ave",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/south-oxford-park"
+  },
+  {
+   "name": "Sperandeo Brothers Playground",
+   "area": "Brooklyn",
+   "lat": 40.67666,
+   "lon": -73.88463,
+   "address": "343 Cleveland St",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/sperandeo-brothers-playground"
+  },
+  {
+   "name": "Springfield Park",
+   "area": "Queens",
+   "lat": 40.65985,
+   "lon": -73.76242,
+   "address": "147th Ave and Springfield Ave",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/springfield-park"
+  },
+  {
+   "name": "St. James Park",
+   "area": "Bronx",
+   "lat": 40.86534,
+   "lon": -73.89748,
+   "address": "Jerome Ave and E 193rd St",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/st-james-park"
+  },
+  {
+   "name": "St. Mary's Park",
+   "area": "Bronx",
+   "lat": 40.8125,
+   "lon": -73.91356,
+   "address": "E 145th St and St Ann's Ave",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/st-marys-park"
+  },
+  {
+   "name": "Stars & Stripes Playground",
+   "area": "Bronx",
+   "lat": 40.88535,
+   "lon": -73.8399,
+   "address": "3800 Baychester Ave",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/stars-and-stripes-playground"
+  },
+  {
+   "name": "Tilden Playground",
+   "area": "Brooklyn",
+   "lat": 40.64745,
+   "lon": -73.93117,
+   "address": "4802 Tilden Ave",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/tilden-playground"
+  },
+  {
+   "name": "Van Cortlandt Park, Woodlawn",
+   "area": "Bronx",
+   "lat": 40.89582,
+   "lon": -73.87941,
+   "address": "W 233rd St and Jerome Ave",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/VanCortlandtPark"
+  },
+  {
+   "name": "Van Cortlandt Park, by the lake",
+   "area": "Bronx",
+   "lat": 40.8909,
+   "lon": -73.89284,
+   "address": "Off Broadway near W 242nd St",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/VanCortlandtPark"
+  },
+  {
+   "name": "Van Voorhees Playground",
+   "area": "Brooklyn",
+   "lat": 40.68981,
+   "lon": -73.99999,
+   "address": "Pacific, Congress and Hicks Sts",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/van-voorhees-park"
+  },
+  {
+   "name": "Walker Park",
+   "area": "Staten Island",
+   "lat": 40.64315,
+   "lon": -74.10871,
+   "address": "Bard Ave and Delafield Place",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/walker-park"
+  },
+  {
+   "name": "Washington Market Park",
+   "area": "Manhattan",
+   "lat": 40.71715,
+   "lon": -74.01222,
+   "address": "Chambers St and West St",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/washington-market-park"
+  },
+  {
+   "name": "Williamsbridge Oval",
+   "area": "Bronx",
+   "lat": 40.878,
+   "lon": -73.87792,
+   "address": "E 208th St and Bainbridge Ave",
+   "courts": 8,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/williamsbridge-oval"
+  },
+  {
+   "name": "Wolfe's Pond Park",
+   "area": "Staten Island",
+   "lat": 40.51941,
+   "lon": -74.18671,
+   "address": "Cornelia Ave off Hylan Blvd",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.nycgovparks.org/parks/wolfes-pond-park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Louis Pasteur Park": "on the list and the map with 2 courts; from the air there are only handball walls and a ball field",
+  "Van Cortlandt Park, stadium": "the list says 10 at the stadium; from the air there is no tennis court there. The 6 counted are north of it, by the parade ground",
+  "De Hostos Playground": "on the map only; tennis lines painted on a play yard",
+  "Russell Sage Playground": "on the map only; tennis lines painted on a play yard",
+  "Rory Staunton Field": "on the map only; tennis lines painted on a play yard",
+  "Dutch Kills Playground": "on the map only; tennis lines painted on a play yard",
+  "Clintonville Playground": "on the map only; tennis lines painted on a play yard",
+  "Spirit Playground": "on the map only; tennis lines painted on a play yard",
+  "Fountain of Youth Playground": "on the map only; tennis lines painted on a play yard",
+  "Robert E. Venable Park": "on the map only; tennis lines painted on a play yard",
+  "Playground One Twenty Five": "on the map only; tennis lines painted on a play yard",
+  "Winthrop Playground": "on the map only; no tennis court from the air",
+  "St. Catherine's Park": "on the map only; no tennis court from the air",
+  "Wald Playground": "on the map only; no tennis court from the air",
+  "Oakland Gardens": "on the map only; no tennis court from the air",
+  "Midland Field": "on the map only; no tennis court from the air",
+  "Moore Playground": "on the map only; no tennis court from the air",
+  "Peter's Field": "on the map only; no tennis court from the air",
+  "Paul Raimonda Playground": "on the map only; no tennis court from the air",
+  "Ericsson Playground": "on the map only; no tennis court from the air",
+  "Riverside Park South": "on the map only; no tennis court from the air",
+  "Colden Playground": "on the map only; no tennis court from the air",
+  "East River Park": "on the map only; the park is a building site"
+ },
+ "sources_differ": [
+  "Lights: the map marks 2 of 19 courts at Cunningham Park and 1 of 6 at Brookville Park, not said on the page",
+  "Cunningham Park: list 20, map 19, on the page 20",
+  "Detective Keith L. Williams Park: list 10, map 8, on the page 10",
+  "Flushing Meadows Corona Park: list 11, map 12, on the page 11",
+  "Juniper Valley Park: list 8, map 10, on the page 8",
+  "Rockaway Community Park: list 3, map 4, on the page 4",
+  "Bensonhurst Park: list 7, map 8, on the page 7",
+  "John J. Carty Park: list 10, map 8, on the page 10",
+  "Marine Park: list 15, map 12, on the page 15",
+  "Crotona Park, Cary Leeds Center: list 22, map 20, on the page 22",
+  "Governor Smith Playground: list 3, map none, on the page 2",
+  "Pelham Bay Park, Orchard Beach: list 4, map 3, on the page 3",
+  "Van Cortlandt Park, by the lake: list 10, map 6, on the page 6",
+  "Van Cortlandt Park, Woodlawn: list 8, map 6, on the page 6",
+  "Central Park: list 30, map 23, on the page 30",
+  "Randall's Island Park, Sportime: list 29, map 20, on the page 29",
+  "Crocheron Park: list none, map 10, on the page 8"
+ ]
+}

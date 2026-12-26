@@ -83,6 +83,7 @@ h3{ font-size:19px; font-weight:700; line-height:1.25; letter-spacing:-.01em; }
 
 /* City court pages (/tennis-courts/) */
 .ct-lit{ fill:#c98a00; stroke:#c98a00; stroke-width:1.5; stroke-linecap:round; } .ct-day{ fill:var(--yes-bg); } .ct-school{ fill:var(--members); } .ct-indoor{ fill:var(--ink); }
+.key{ display:flex; flex-wrap:wrap; gap:6px 20px; margin-top:16px; font-size:14.5px; color:#e8eef5; } .key span{ display:inline-flex; align-items:center; gap:7px; } .courts h3 .mk{ margin-right:7px; vertical-align:-2px; }
 .hero .ct-lit{ fill:#ffd23d; stroke:#ffd23d; } .hero .ct-day{ fill:#2fd06c; } .hero .ct-school{ fill:#9fb0c2; } .hero .ct-indoor{ fill:#e8eef5; } .map .halo{ stroke:none; }
 .how{ margin-top:16px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 48px; } .how dt{ color:var(--ink); font-weight:700; } .how dd{ color:var(--ink-2); } #how .links{ margin-top:16px; }
 .courts{ margin-top:18px; border-top:2px solid var(--ink); display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:48px; }
