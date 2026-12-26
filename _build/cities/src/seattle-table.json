@@ -1,0 +1,533 @@
+{
+ "Alki Playground": {
+  "courts": 2,
+  "lit": 2,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Amy Yee Tennis Center": {
+  "courts": 6,
+  "lit": 0,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Beacon Hill Playground": {
+  "courts": 2,
+  "lit": 0,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Bitter Lake Playfield": {
+  "courts": 4,
+  "lit": 4,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Brighton Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Bryant Neighborhood Playground": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Bobby Morris at Cal Anderson": {
+  "courts": 1,
+  "lit": 1,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Cleveland Playfield": {
+  "courts": 3,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Cowen Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [
+   "under construction"
+  ],
+  "sub": {}
+ },
+ "David Rodgers Park": {
+  "courts": 3,
+  "lit": 0,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Dearborn Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Delridge Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Discovery Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Froula Playground": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Garfield Playfield": {
+  "courts": 2,
+  "lit": 2,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Georgetown Playfield": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Gilman Playground": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Green Lake Park": {
+  "courts": 5,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {
+   "EAST": 3,
+   "WEST": 2
+  }
+ },
+ "Hiawatha Playfield": {
+  "courts": 3,
+  "lit": 3,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Highland Park Playground": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Hutchinson Playground": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Jefferson Park": {
+  "courts": 4,
+  "lit": 4,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Kinnear Park": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Blacktop"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Laurelhurst Playfield": {
+  "courts": 4,
+  "lit": 4,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Leschi Park": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Lowman Beach Park": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Madison Park": {
+  "courts": 2,
+  "lit": 2,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Madrona Playground": {
+  "courts": 2,
+  "lit": 2,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Magnolia Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Magnolia Playfield": {
+  "courts": 4,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Meadowbrook Playfield": {
+  "courts": 6,
+  "lit": 6,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Miller Playfield": {
+  "courts": 2,
+  "lit": 2,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Montlake Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Mount Baker Park": {
+  "courts": 2,
+  "lit": 2,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Observatory Courts": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Rainier Beach Playfield": {
+  "courts": 4,
+  "lit": 4,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Rainier Playfield": {
+  "courts": 4,
+  "lit": 4,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Ravenna Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Ravenna-Eckstein Park": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Riverview Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Sam Smith Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Rogers Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Seward Park": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Solstice Park": {
+  "courts": 6,
+  "lit": 6,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Soundview Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "South Park Playground": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "University Playground": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Victory Heights Playground": {
+  "courts": 1,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Volunteer Park": {
+  "courts": 4,
+  "lit": 2,
+  "back": 1,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {
+   "Lower": 2,
+   "Upper": 2
+  }
+ },
+ "Wallingford Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 2,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Walt Hundley Playfield": {
+  "courts": 2,
+  "lit": 0,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {}
+ },
+ "Woodland Park": {
+  "courts": 14,
+  "lit": 10,
+  "back": 0,
+  "surface": [
+   "Concrete"
+  ],
+  "note": [],
+  "sub": {
+   "Lower": 10,
+   "Upper": 4
+  }
+ }
+}

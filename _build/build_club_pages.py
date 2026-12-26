@@ -350,11 +350,12 @@ def main():
     (out / "index.html").write_text(hub())
     if old: print("NOT in this build any more (left in place):", sorted(old))
     day = str(data["generated"])[:10]
-    urls = ["/", "/indoor-tennis/"] + [path_of(s) for s in PAGES] + ["/support.html"]
+    cities = sorted("/" + str(p.parent.relative_to(ROOT)) + "/" for p in (ROOT / "tennis-courts").glob("**/index.html"))      # written by build_city_pages.py
+    urls = ["/", "/indoor-tennis/"] + [path_of(s) for s in PAGES] + cities + ["/support.html"]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{day}</lastmod>" if "indoor-tennis" in u or u == "/" else "") + "</url>\n" for u in urls) + "</urlset>\n")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     home_numbers()
     (ROOT / "404.html").write_text(not_found())
     small = {NAMES[s]: len(v) for s, v in indoor.items() if s not in PAGES}
     print(f"{len(PAGES)} state pages, {sum(len(indoor[s]) for s in PAGES)} indoor clubs. Too few for a page: {small}")
-main()
+if __name__ == "__main__": main()
