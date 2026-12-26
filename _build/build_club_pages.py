@@ -345,16 +345,23 @@ def home_numbers():
 def main():
     out = ROOT / "indoor-tennis"
     old = {p.parent.name for p in out.glob("*/index.html")} if out.exists() else set()
-    for s in PAGES:
-        d = ROOT / path_of(s).strip("/"); d.mkdir(parents=True, exist_ok=True); (d / "index.html").write_text(state_page(s)); old.discard(d.name)
-    (out / "index.html").write_text(hub())
-    if old: print("NOT in this build any more (left in place):", sorted(old))
+    # A page's date in the sitemap only moves when the page itself changed.
+    dates = dict(re.findall(r"<loc>" + re.escape(SITE) + r"([^<]*)</loc><lastmod>([^<]*)<", (ROOT / "sitemap.xml").read_text())) if (ROOT / "sitemap.xml").exists() else {}
     day = str(data["generated"])[:10]
+    def put(url, text):
+        p = ROOT / url.strip("/") / "index.html"; p.parent.mkdir(parents=True, exist_ok=True)
+        if not p.exists() or p.read_text() != text: dates[url] = day
+        p.write_text(text)
+    for s in PAGES:
+        put(path_of(s), state_page(s)); old.discard(path_of(s).strip("/").split("/")[-1])
+    put("/indoor-tennis/", hub())
+    home = (ROOT / "index.html").read_text(); home_numbers()
+    if (ROOT / "index.html").read_text() != home: dates["/"] = day
+    if old: print("NOT in this build any more (left in place):", sorted(old))
     cities = sorted("/" + str(p.parent.relative_to(ROOT)) + "/" for p in (ROOT / "tennis-courts").glob("**/index.html"))      # written by build_city_pages.py
     urls = ["/", "/indoor-tennis/"] + [path_of(s) for s in PAGES] + cities + ["/support.html"]
-    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{day}</lastmod>" if "indoor-tennis" in u or u == "/" else "") + "</url>\n" for u in urls) + "</urlset>\n")
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{dates.get(u, day)}</lastmod>" if "indoor-tennis" in u or u == "/" else "") + "</url>\n" for u in urls) + "</urlset>\n")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
-    home_numbers()
     (ROOT / "404.html").write_text(not_found())
     small = {NAMES[s]: len(v) for s, v in indoor.items() if s not in PAGES}
     print(f"{len(PAGES)} state pages, {sum(len(indoor[s]) for s in PAGES)} indoor clubs. Too few for a page: {small}")
