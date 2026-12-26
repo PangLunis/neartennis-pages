@@ -100,7 +100,7 @@ def city_page(c, land):
     if c.get("groups"):
         groups = [(None, slug(g), g, [r for r in c["parks"] if r["area"] == g]) for g in c["groups"]]; assert sum(len(v) for *_, v in groups) == len(c["parks"]), "a park without a borough"
         count = {None: 0}; kinds = {k: [r for r in c["parks"] if kind_of(r) == k] for k in ("day", "lit", "indoor")}
-        key = '<p class="key">' + "".join(f"<span>{mark(k)}{t}</span>" for k, t in (("indoor", "Covered in winter"), ("lit", "Lights"), ("day", "Other courts")) if kinds[k]) + "</p>"
+        key = '<p class="key">' + "".join(f"<span>{mark(k)}{t}</span>" for k, t in (("indoor", "Covered in winter"), ("lit", "Lights"), ("day", "Other courts")) if kinds[k]) + "</p>" if sum(map(bool, kinds.values())) > 1 else ""     # one kind of dot needs no key
     total = lambda k, v: count[k] if k else sum(r["courts"] for r in v)
     jump = "".join(f'<a href="#{a}">{mark(k) if k else ""}<span>{h}</span><b>{total(k, v)}</b></a>' for k, a, h, v in groups if v)
     if clubs: jump += f'<a href="#indoor">{mark("indoor")}<span>{esc(say.get("indoor_head", "Indoor clubs nearby"))}</span><b>{len(clubs)}</b></a>'

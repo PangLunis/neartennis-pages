@@ -1,0 +1,1494 @@
+{
+ "city": "Chicago",
+ "state": "IL",
+ "gov": "the Chicago Park District or the City of Chicago",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "indoor_miles": 15,
+ "groups": [
+  "North Side",
+  "Northwest Side",
+  "Downtown and West Side",
+  "South Side",
+  "Southwest Side",
+  "Far South Side"
+ ],
+ "locality": {
+  "North Side": "Chicago",
+  "Northwest Side": "Chicago",
+  "Downtown and West Side": "Chicago",
+  "South Side": "Chicago",
+  "Southwest Side": "Chicago",
+  "Far South Side": "Chicago"
+ },
+ "words": {
+  "title": "Public tennis courts in Chicago: map, clay courts, what it costs",
+  "desc": "{courts} public tennis courts at {parks} Chicago parks, counted from the air: where they are, which look worn, and how to book clay at Diversey. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks, grouped by part of town.",
+  "sub": "Walk on when a court is free. The clay courts on Diversey take bookings, $28 an hour.",
+  "indoor": "Clubs in and around Chicago where non-members can rent a court or take a class."
+ },
+ "book": {
+  "url": "https://www.diverseytenniscenter.com/book-court",
+  "text": "Book clay at Diversey",
+  "more": [
+   [
+    "Park District tennis page",
+    "https://www.chicagoparkdistrict.com/facilities/tennis-courts"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "Park courts are open to everyone, first come, first served, when no class, city event or permit has them."
+  ],
+  [
+   "What it costs",
+   "The Park District's 2026 budget lets a park charge up to $35 an hour for court time, and up to double that if you live outside Chicago. It doesn't list which parks charge, so call the park before you go."
+  ],
+  [
+   "Clay courts",
+   "Diversey in Lincoln Park has the city's only public clay courts. $28 an hour with taxes and fees, two hours at most, up to 7 days ahead, and walk-ins are welcome. Open mid-May to mid-October from 7 AM. Wear smooth-soled tennis shoes."
+  ],
+  [
+   "Worn courts",
+   "“Worn” means the surface looked cracked or faded on aerial photos from March 2026. It may have been fixed since."
+  ],
+  [
+   "Not counted",
+   "Tuley Park reopened in June 2026 with new tennis courts, but we couldn't confirm how many. Bogan, Hamlin and the north end of Jackson Park were being redone when the photos were taken."
+  ],
+  [
+   "Lights",
+   "The Park District doesn't say which courts have lights, so this page doesn't either. Ask the park if you want to play after dark."
+  ]
+ ],
+ "sources": [
+  [
+   "Chicago Park District tennis courts",
+   "https://www.chicagoparkdistrict.com/facilities/tennis-courts"
+  ],
+  [
+   "its 2026 budget",
+   "https://files.chicagoparkdistrict.com/2025-12/2026%20Budget%20Appropriations.pdf"
+  ],
+  [
+   "Diversey Tennis Center",
+   "https://www.diverseytenniscenter.com/rates-rules"
+  ],
+  [
+   "City of Chicago park data",
+   "https://data.cityofchicago.org/d/eix4-gf83"
+  ]
+ ],
+ "source_note": "The Park District doesn't publish how many courts each park has, so we counted them on aerial photos from March 2026.",
+ "labels": [
+  [
+   "O'Hare",
+   41.978,
+   -87.905
+  ],
+  [
+   "North Side",
+   41.956,
+   -87.675
+  ],
+  [
+   "Northwest Side",
+   41.968,
+   -87.76
+  ],
+  [
+   "West Side",
+   41.878,
+   -87.73
+  ],
+  [
+   "Downtown",
+   41.881,
+   -87.635
+  ],
+  [
+   "Southwest Side",
+   41.793,
+   -87.72
+  ],
+  [
+   "South Side",
+   41.808,
+   -87.62
+  ],
+  [
+   "Far South Side",
+   41.69,
+   -87.595
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Brands Park",
+   "area": "North Side",
+   "lat": 41.9416,
+   "lon": -87.69965,
+   "address": "3285 N. Elston Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/brands-tennis-courts"
+  },
+  {
+   "name": "Chase Park",
+   "area": "North Side",
+   "lat": 41.96818,
+   "lon": -87.66838,
+   "address": "4701 N. Ashland Ave.",
+   "courts": 4,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/chase-tennis-courts"
+  },
+  {
+   "name": "Clarendon Park",
+   "area": "North Side",
+   "lat": 41.96218,
+   "lon": -87.64911,
+   "address": "4501 N. Clarendon Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/clarendon-tennis-court"
+  },
+  {
+   "name": "Emmerson Park",
+   "area": "North Side",
+   "lat": 41.99461,
+   "lon": -87.67577,
+   "address": "1820 W. Granville Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/emmerson-tennis"
+  },
+  {
+   "name": "Eugene Field Park",
+   "area": "North Side",
+   "lat": 41.9744,
+   "lon": -87.72399,
+   "address": "5100 N. Ridgeway Ave.",
+   "courts": 4,
+   "lit": 0,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/eugene-field-tennis-court"
+  },
+  {
+   "name": "Gompers Park",
+   "area": "North Side",
+   "lat": 41.97394,
+   "lon": -87.7325,
+   "address": "4222 W. Foster Ave.",
+   "courts": 5,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/gompers-park-tennis-courts"
+  },
+  {
+   "name": "Green Briar Park",
+   "area": "North Side",
+   "lat": 41.99116,
+   "lon": -87.69608,
+   "address": "2650 W. Peterson Ave.",
+   "courts": 1,
+   "lit": 0,
+   "pickleball": 1,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/green-briar-tennis-court"
+  },
+  {
+   "name": "Hollywood Park",
+   "area": "North Side",
+   "lat": 41.98912,
+   "lon": -87.7124,
+   "address": "3312 W. Thorndale Ave.",
+   "courts": 1,
+   "lit": 0,
+   "pickleball": 1,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/hollywood-tennis-court"
+  },
+  {
+   "name": "Indian Boundary Park",
+   "area": "North Side",
+   "lat": 42.00942,
+   "lon": -87.69467,
+   "address": "2500 W. Lunt Ave.",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/indian-boundary-tennis"
+  },
+  {
+   "name": "Jonquil Park",
+   "area": "North Side",
+   "lat": 41.92867,
+   "lon": -87.65533,
+   "address": "1023 W. Wrightwood Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/jonquil-playlot-tennis-courts"
+  },
+  {
+   "name": "Kosciuszko Park",
+   "area": "North Side",
+   "lat": 41.93032,
+   "lon": -87.72355,
+   "address": "2732 N. Avers Ave.",
+   "courts": 1,
+   "lit": 0,
+   "pickleball": 1,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/kosciuszko-tennis-court"
+  },
+  {
+   "name": "Legion Park",
+   "area": "North Side",
+   "lat": 41.98815,
+   "lon": -87.70918,
+   "address": "Peterson Ave. and Jersey Ave.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/legion-tennis-court"
+  },
+  {
+   "name": "Lerner Park",
+   "area": "North Side",
+   "lat": 42.00704,
+   "lon": -87.70493,
+   "address": "7000 N. Sacramento Ave.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/lerner-tennis-courts"
+  },
+  {
+   "name": "Lincoln Park, Diversey clay courts",
+   "area": "North Side",
+   "lat": 41.93404,
+   "lon": -87.63298,
+   "address": "140 W. Diversey Pkwy.",
+   "courts": 10,
+   "lit": 0,
+   "surface": "Clay",
+   "note": "$28 an hour, book ahead or walk in. Mid-May to mid-October",
+   "url": "https://www.diverseytenniscenter.com/",
+   "book": "https://www.diverseytenniscenter.com/book-court",
+   "phone": "+1 (773) 799-7641"
+  },
+  {
+   "name": "Lincoln Park, Waveland north courts",
+   "area": "North Side",
+   "lat": 41.95258,
+   "lon": -87.64355,
+   "address": "3700 N. Recreation Dr.",
+   "courts": 10,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/lincoln-park-waveland-tennis-court"
+  },
+  {
+   "name": "Lincoln Park, Waveland south courts",
+   "area": "North Side",
+   "lat": 41.95025,
+   "lon": -87.64274,
+   "address": "3700 N. Recreation Dr.",
+   "courts": 10,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/lincoln-park-waveland-tennis-court"
+  },
+  {
+   "name": "Loyola Park",
+   "area": "North Side",
+   "lat": 42.00644,
+   "lon": -87.65842,
+   "address": "1230 W. Greenleaf Ave.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/loyola-tennis-court"
+  },
+  {
+   "name": "Mather Park",
+   "area": "North Side",
+   "lat": 41.99012,
+   "lon": -87.70249,
+   "address": "5941 N. Richmond St.",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mather-tennis-court"
+  },
+  {
+   "name": "Oz Park",
+   "area": "North Side",
+   "lat": 41.92037,
+   "lon": -87.64446,
+   "address": "2021 N. Burling St.",
+   "courts": 4,
+   "lit": 0,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/oz-tennis-court"
+  },
+  {
+   "name": "Peterson Park",
+   "area": "North Side",
+   "lat": 41.98738,
+   "lon": -87.71953,
+   "address": "5801 N. Pulaski Rd.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/peterson-tennis-courts"
+  },
+  {
+   "name": "Revere Park",
+   "area": "North Side",
+   "lat": 41.9526,
+   "lon": -87.69109,
+   "address": "2509 W. Irving Park Rd.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/revere-tennis-courts"
+  },
+  {
+   "name": "River Park",
+   "area": "North Side",
+   "lat": 41.97446,
+   "lon": -87.70203,
+   "address": "5100 N. Francisco Ave.",
+   "courts": 5,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/river-tennis-court"
+  },
+  {
+   "name": "Rogers Beach Park",
+   "area": "North Side",
+   "lat": 42.02091,
+   "lon": -87.66447,
+   "address": "7705 N. Eastlake Ter.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Rogers Park",
+   "area": "North Side",
+   "lat": 42.01454,
+   "lon": -87.69557,
+   "address": "7345 N. Washtenaw Ave.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/rogers-tennis-court"
+  },
+  {
+   "name": "Senn Park",
+   "area": "North Side",
+   "lat": 41.98939,
+   "lon": -87.66897,
+   "address": "5887 N. Ridge Ave.",
+   "courts": 1,
+   "lit": 0
+  },
+  {
+   "name": "Touhy Park",
+   "area": "North Side",
+   "lat": 42.01409,
+   "lon": -87.67458,
+   "address": "7348 N. Paulina St.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/touhy-tennis-court"
+  },
+  {
+   "name": "Warren Park",
+   "area": "North Side",
+   "lat": 42.00081,
+   "lon": -87.68893,
+   "address": "6601 N. Western Ave.",
+   "courts": 6,
+   "lit": 0,
+   "pickleball": 6,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/warren-park-tennis-court"
+  },
+  {
+   "name": "Welles Park",
+   "area": "North Side",
+   "lat": 41.96162,
+   "lon": -87.68645,
+   "address": "2333 W. Sunnyside Ave.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "note": "3 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/welles-tennis-court"
+  },
+  {
+   "name": "Winnemac Park",
+   "area": "North Side",
+   "lat": 41.97349,
+   "lon": -87.68382,
+   "address": "5001 N. Leavitt St.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 1,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/winnemac-tennis-court"
+  },
+  {
+   "name": "Athletic Field Park",
+   "area": "Northwest Side",
+   "lat": 41.94723,
+   "lon": -87.71674,
+   "address": "3546 W. Addison St.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/athletic-field-tennis-courts"
+  },
+  {
+   "name": "Bell Park",
+   "area": "Northwest Side",
+   "lat": 41.93486,
+   "lon": -87.7962,
+   "address": "3020 N. Oak Park Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/bell-tennis-courts"
+  },
+  {
+   "name": "Blackhawk Park",
+   "area": "Northwest Side",
+   "lat": 41.92349,
+   "lon": -87.7515,
+   "address": "2318 N. Lavergne Ave.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/blackhawk-tennis-courts"
+  },
+  {
+   "name": "Brooks Park",
+   "area": "Northwest Side",
+   "lat": 42.01006,
+   "lon": -87.8103,
+   "address": "7100 N. Harlem Ave.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/brooks-tennis"
+  },
+  {
+   "name": "California Park",
+   "area": "Northwest Side",
+   "lat": 41.95014,
+   "lon": -87.69741,
+   "address": "3843 N. California Ave.",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/california-tennis-court-outdoor"
+  },
+  {
+   "name": "Chopin Park",
+   "area": "Northwest Side",
+   "lat": 41.94377,
+   "lon": -87.76224,
+   "address": "3420 N. Long Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/chopin-tennis-courts"
+  },
+  {
+   "name": "Cragin Park",
+   "area": "Northwest Side",
+   "lat": 41.92805,
+   "lon": -87.75716,
+   "address": "2611 N. Lockwood Ave.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn, and due to be redone",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/cragin-tennis-court"
+  },
+  {
+   "name": "Dunham Park",
+   "area": "Northwest Side",
+   "lat": 41.96578,
+   "lon": -87.78647,
+   "address": "4638 N. Melvina Ave.",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/dunham-tennis-court"
+  },
+  {
+   "name": "Horner Park",
+   "area": "Northwest Side",
+   "lat": 41.96091,
+   "lon": -87.69598,
+   "address": "2741 W. Montrose Ave.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/horner-tennis-court"
+  },
+  {
+   "name": "Independence Park",
+   "area": "Northwest Side",
+   "lat": 41.95217,
+   "lon": -87.72337,
+   "address": "3945 N. Springfield Ave.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/independence-tennis-court"
+  },
+  {
+   "name": "Jefferson Memorial Park",
+   "area": "Northwest Side",
+   "lat": 41.96795,
+   "lon": -87.76307,
+   "address": "4822 N. Long Ave.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/jefferson-memorial-tennis-court"
+  },
+  {
+   "name": "Kelvyn Park",
+   "area": "Northwest Side",
+   "lat": 41.9303,
+   "lon": -87.7385,
+   "address": "4438 W. Wrightwood Ave.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/kelvyn-tennis-court"
+  },
+  {
+   "name": "Kilbourn Park",
+   "area": "Northwest Side",
+   "lat": 41.94378,
+   "lon": -87.7391,
+   "address": "3501 N. Kilbourn Ave.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/kilbourn-tennis-courts"
+  },
+  {
+   "name": "Norwood Park",
+   "area": "Northwest Side",
+   "lat": 41.9859,
+   "lon": -87.79308,
+   "address": "5801 N. Natoma Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/norwood-tennis-court"
+  },
+  {
+   "name": "Olympia Park",
+   "area": "Northwest Side",
+   "lat": 41.99813,
+   "lon": -87.81719,
+   "address": "6566 N. Avondale Ave.",
+   "courts": 3,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/olympia-tennis-courts"
+  },
+  {
+   "name": "Oriole Park",
+   "area": "Northwest Side",
+   "lat": 41.97746,
+   "lon": -87.81496,
+   "address": "5430 N. Olcott Ave.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/oriole-tennis"
+  },
+  {
+   "name": "Portage Park",
+   "area": "Northwest Side",
+   "lat": 41.95648,
+   "lon": -87.76483,
+   "address": "4100 N. Long Ave.",
+   "courts": 4,
+   "lit": 0,
+   "note": "4 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/portage-tennis-courts"
+  },
+  {
+   "name": "Riis Park",
+   "area": "Northwest Side",
+   "lat": 41.92711,
+   "lon": -87.78012,
+   "address": "6100 W. Fullerton Ave.",
+   "courts": 10,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/riis-tennis-courts"
+  },
+  {
+   "name": "Rutherford Sayre Park",
+   "area": "Northwest Side",
+   "lat": 41.92043,
+   "lon": -87.79656,
+   "address": "6871 W. Belden Ave.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/rutherford-sayre-tennis-court"
+  },
+  {
+   "name": "Sauganash Park",
+   "area": "Northwest Side",
+   "lat": 41.98721,
+   "lon": -87.73728,
+   "address": "5861 N. Kostner Ave.",
+   "courts": 2,
+   "lit": 0,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/sauganash-tennis-court"
+  },
+  {
+   "name": "Shabbona Park",
+   "area": "Northwest Side",
+   "lat": 41.94324,
+   "lon": -87.80078,
+   "address": "6935 W. Addison St.",
+   "courts": 3,
+   "lit": 0,
+   "note": "4 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/shabbona-tennis-courts"
+  },
+  {
+   "name": "Wildwood Park",
+   "area": "Northwest Side",
+   "lat": 42.00669,
+   "lon": -87.77922,
+   "address": "6950 N. Hiawatha Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/wildwood-tennis-court"
+  },
+  {
+   "name": "Wilson Park",
+   "area": "Northwest Side",
+   "lat": 41.96397,
+   "lon": -87.75944,
+   "address": "4630 N. Milwaukee Ave.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/wilson-frank-j-tennis-court"
+  },
+  {
+   "name": "Columbus Park",
+   "area": "Downtown and West Side",
+   "lat": 41.87726,
+   "lon": -87.77383,
+   "address": "500 S. Central Ave.",
+   "courts": 4,
+   "lit": 0,
+   "note": "4 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/columbus-tennis-court"
+  },
+  {
+   "name": "Douglass Park",
+   "area": "Downtown and West Side",
+   "lat": 41.86032,
+   "lon": -87.69706,
+   "address": "1401 S. Sacramento Dr.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/douglass-tennis-courts"
+  },
+  {
+   "name": "Garfield Park",
+   "area": "Downtown and West Side",
+   "lat": 41.87832,
+   "lon": -87.71709,
+   "address": "100 N. Central Park Ave.",
+   "courts": 4,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/garfield-tennis-courts"
+  },
+  {
+   "name": "Grant Park",
+   "area": "Downtown and West Side",
+   "lat": 41.87099,
+   "lon": -87.62144,
+   "address": "South end of the park",
+   "courts": 6,
+   "lit": 0,
+   "note": "16 separate pickleball courts"
+  },
+  {
+   "name": "Harrison Park",
+   "area": "Downtown and West Side",
+   "lat": 41.85743,
+   "lon": -87.67221,
+   "address": "1824 S. Wood St.",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/harrison-tennis-courts"
+  },
+  {
+   "name": "Humboldt Park",
+   "area": "Downtown and West Side",
+   "lat": 41.90591,
+   "lon": -87.69742,
+   "address": "Luis Munoz Marin Dr., in the park",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/humboldt-tennis"
+  },
+  {
+   "name": "La Follette Park",
+   "area": "Downtown and West Side",
+   "lat": 41.90437,
+   "lon": -87.75442,
+   "address": "1333 N. Laramie Ave.",
+   "courts": 1,
+   "lit": 0,
+   "pickleball": 1,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/la-follette-tennis-court"
+  },
+  {
+   "name": "Lake Shore Park",
+   "area": "Downtown and West Side",
+   "lat": 41.89723,
+   "lon": -87.61992,
+   "address": "808 N. Lake Shore Dr.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/lake-shore-tennis-court"
+  },
+  {
+   "name": "Maggie Daley Park",
+   "area": "Downtown and West Side",
+   "lat": 41.88394,
+   "lon": -87.61595,
+   "address": "337 E. Randolph St.",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/maggie-daley-tennis-courts"
+  },
+  {
+   "name": "Roosevelt Park",
+   "area": "Downtown and West Side",
+   "lat": 41.86777,
+   "lon": -87.62995,
+   "address": "62 W. Roosevelt Rd.",
+   "courts": 2,
+   "lit": 0,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/roosevelt-park-tennis-court-b"
+  },
+  {
+   "name": "Sheridan Park",
+   "area": "Downtown and West Side",
+   "lat": 41.87011,
+   "lon": -87.6549,
+   "address": "910 S. Aberdeen St.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/sheridan-tennis-court"
+  },
+  {
+   "name": "Smith Park",
+   "area": "Downtown and West Side",
+   "lat": 41.89345,
+   "lon": -87.69129,
+   "address": "2526 W. Grand Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/smith-tennis-court"
+  },
+  {
+   "name": "Union Park",
+   "area": "Downtown and West Side",
+   "lat": 41.88356,
+   "lon": -87.66457,
+   "address": "1501 W. Randolph St.",
+   "courts": 1,
+   "lit": 0,
+   "note": "4 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/union-tennis-courts"
+  },
+  {
+   "name": "Armour Square Park",
+   "area": "South Side",
+   "lat": 41.83302,
+   "lon": -87.63469,
+   "address": "3309 S. Shields Ave.",
+   "courts": 1,
+   "lit": 0,
+   "pickleball": 1,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/armour-square-tennis-court"
+  },
+  {
+   "name": "Arthur Ashe Beach Park",
+   "area": "South Side",
+   "lat": 41.76223,
+   "lon": -87.55821,
+   "address": "2701 E. 74th St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/ashe-beach-tennis-courts"
+  },
+  {
+   "name": "Dunbar Park",
+   "area": "South Side",
+   "lat": 41.84118,
+   "lon": -87.62147,
+   "address": "200 E. 31st St.",
+   "courts": 6,
+   "lit": 0
+  },
+  {
+   "name": "Fuller Park",
+   "area": "South Side",
+   "lat": 41.8105,
+   "lon": -87.63374,
+   "address": "331 W. 45th St.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/fuller-tennis-court"
+  },
+  {
+   "name": "Grand Crossing Park",
+   "area": "South Side",
+   "lat": 41.75644,
+   "lon": -87.59972,
+   "address": "7655 S. Ingleside Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/grand-crossing-tennis-court"
+  },
+  {
+   "name": "Harold Washington Park",
+   "area": "South Side",
+   "lat": 41.80014,
+   "lon": -87.58222,
+   "address": "5200 S. Hyde Park Blvd.",
+   "courts": 8,
+   "lit": 0
+  },
+  {
+   "name": "Jackson Park",
+   "area": "South Side",
+   "lat": 41.77947,
+   "lon": -87.58383,
+   "address": "S. Cornell Dr., south part of the park",
+   "courts": 9,
+   "lit": 0,
+   "note": "Old, 3 of them badly cracked",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/jackson-tennis-courts"
+  },
+  {
+   "name": "Kenwood Community Park",
+   "area": "South Side",
+   "lat": 41.80578,
+   "lon": -87.59223,
+   "address": "1330 E. 50th St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/kenwood-tennis-court"
+  },
+  {
+   "name": "Mandrake Park",
+   "area": "South Side",
+   "lat": 41.82357,
+   "lon": -87.60769,
+   "address": "900 E. Pershing Rd.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mandrake-tennis-courts"
+  },
+  {
+   "name": "McGuane Park",
+   "area": "South Side",
+   "lat": 41.84133,
+   "lon": -87.64702,
+   "address": "2901 S. Poplar Ave.",
+   "courts": 5,
+   "lit": 0,
+   "pickleball": 5,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mcguane-tennis-court"
+  },
+  {
+   "name": "Metcalfe Park",
+   "area": "South Side",
+   "lat": 41.81835,
+   "lon": -87.62689,
+   "address": "4134 S. State St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/metcalfe-tennis-courts"
+  },
+  {
+   "name": "Nichols Park",
+   "area": "South Side",
+   "lat": 41.79774,
+   "lon": -87.59461,
+   "address": "1342 E. 54th St.",
+   "courts": 2,
+   "lit": 0
+  },
+  {
+   "name": "Rainbow Beach Park",
+   "area": "South Side",
+   "lat": 41.75698,
+   "lon": -87.55094,
+   "address": "3111 E. 77th St.",
+   "courts": 12,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/rainbow-beach-tennis-court"
+  },
+  {
+   "name": "Robert Taylor Park",
+   "area": "South Side",
+   "lat": 41.80721,
+   "lon": -87.62823,
+   "address": "100 W. 47th St.",
+   "courts": 1,
+   "lit": 0
+  },
+  {
+   "name": "Rosenblum Park",
+   "area": "South Side",
+   "lat": 41.75855,
+   "lon": -87.58066,
+   "address": "2000 E. 75th St.",
+   "courts": 2,
+   "lit": 0
+  },
+  {
+   "name": "Washington Park, 51st Street courts",
+   "area": "South Side",
+   "lat": 41.80182,
+   "lon": -87.60936,
+   "address": "E. 51st St. side of the park",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-tennis-court"
+  },
+  {
+   "name": "Washington Park, King Drive courts",
+   "area": "South Side",
+   "lat": 41.78896,
+   "lon": -87.61553,
+   "address": "5531 S. King Dr.",
+   "courts": 7,
+   "lit": 0,
+   "pickleball": 2,
+   "note": "5 of the 7 are worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/washington-tennis-court"
+  },
+  {
+   "name": "Gage Park",
+   "area": "Southwest Side",
+   "lat": 41.79313,
+   "lon": -87.68597,
+   "address": "2411 W. 55th St.",
+   "courts": 2,
+   "lit": 0,
+   "note": "6 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/gage-tennis-courts"
+  },
+  {
+   "name": "Hale Park",
+   "area": "Southwest Side",
+   "lat": 41.78101,
+   "lon": -87.77972,
+   "address": "6258 W. 62nd St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/hale-tennis-court"
+  },
+  {
+   "name": "Hamilton Park",
+   "area": "Southwest Side",
+   "lat": 41.76293,
+   "lon": -87.63606,
+   "address": "513 W. 72nd St.",
+   "courts": 5,
+   "lit": 0,
+   "pickleball": 5,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/hamilton-tennis-courts"
+  },
+  {
+   "name": "LeClaire-Hearst Park",
+   "area": "Southwest Side",
+   "lat": 41.81323,
+   "lon": -87.7522,
+   "address": "5120 W. 44th St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/leclaire-hearst-tennis-courts"
+  },
+  {
+   "name": "Lindblom Park",
+   "area": "Southwest Side",
+   "lat": 41.78236,
+   "lon": -87.67542,
+   "address": "6054 S. Damen Ave.",
+   "courts": 1,
+   "lit": 0,
+   "pickleball": 1,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/lindblom-tennis-courts"
+  },
+  {
+   "name": "Marquette Park, east courts",
+   "area": "Southwest Side",
+   "lat": 41.77014,
+   "lon": -87.69413,
+   "address": "S. California Ave. side of the park",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/marquette-tennis-court"
+  },
+  {
+   "name": "Marquette Park, west courts",
+   "area": "Southwest Side",
+   "lat": 41.7707,
+   "lon": -87.71075,
+   "address": "Mann Dr., west side of the park",
+   "courts": 3,
+   "lit": 0,
+   "note": "6 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/marquette-tennis-court"
+  },
+  {
+   "name": "McKinley Park, 37th Street courts",
+   "area": "Southwest Side",
+   "lat": 41.82635,
+   "lon": -87.67698,
+   "address": "W. 37th St. side of the park",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mckinley-tennis-courts"
+  },
+  {
+   "name": "McKinley Park, west courts",
+   "area": "Southwest Side",
+   "lat": 41.82432,
+   "lon": -87.68383,
+   "address": "Western Blvd. side of the park",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mckinley-tennis-courts"
+  },
+  {
+   "name": "Minuteman Park",
+   "area": "Southwest Side",
+   "lat": 41.78458,
+   "lon": -87.76531,
+   "address": "5940 S. Central Ave.",
+   "courts": 1,
+   "lit": 0,
+   "note": "4 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/minuteman-tennis-court"
+  },
+  {
+   "name": "Ogden Park",
+   "area": "Southwest Side",
+   "lat": 41.77285,
+   "lon": -87.65508,
+   "address": "6500 S. Racine Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/ogden-tennis-court"
+  },
+  {
+   "name": "Pasteur Park",
+   "area": "Southwest Side",
+   "lat": 41.78797,
+   "lon": -87.73073,
+   "address": "5825 S. Kostner Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/pasteur-tennis-court"
+  },
+  {
+   "name": "Sherman Park",
+   "area": "Southwest Side",
+   "lat": 41.79833,
+   "lon": -87.65827,
+   "address": "1301 W. 52nd St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/sherman-tennis-court"
+  },
+  {
+   "name": "Vittum Park",
+   "area": "Southwest Side",
+   "lat": 41.80352,
+   "lon": -87.74713,
+   "address": "5010 W. 50th St.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/vittum-tennis-court"
+  },
+  {
+   "name": "Abbott Park",
+   "area": "Far South Side",
+   "lat": 41.7207,
+   "lon": -87.62325,
+   "address": "49 E. 95th St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/abbott-tennis-court"
+  },
+  {
+   "name": "Ada Park",
+   "area": "Far South Side",
+   "lat": 41.68781,
+   "lon": -87.65632,
+   "address": "11250 S. Ada St.",
+   "courts": 4,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/ada-tennis-court"
+  },
+  {
+   "name": "Avalon Park",
+   "area": "Far South Side",
+   "lat": 41.74139,
+   "lon": -87.5973,
+   "address": "1215 E. 83rd St.",
+   "courts": 5,
+   "lit": 0,
+   "note": "1 of the 5 is worn. 4 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/avalon-tennis-court"
+  },
+  {
+   "name": "Bessemer Park",
+   "area": "Far South Side",
+   "lat": 41.73113,
+   "lon": -87.55609,
+   "address": "8930 S. Muskegon Ave.",
+   "courts": 4,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/bessemer-tennis-court"
+  },
+  {
+   "name": "Beverly Park",
+   "area": "Far South Side",
+   "lat": 41.70686,
+   "lon": -87.68374,
+   "address": "2460 W. 102nd St.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/beverly-tennis-courts"
+  },
+  {
+   "name": "Bradley Park",
+   "area": "Far South Side",
+   "lat": 41.71863,
+   "lon": -87.5637,
+   "address": "9729 S. Yates Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/bradley-tennis-courts"
+  },
+  {
+   "name": "Brainerd Park",
+   "area": "Far South Side",
+   "lat": 41.7283,
+   "lon": -87.65502,
+   "address": "1246 W. 92nd St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/brainerd-tennis-courts"
+  },
+  {
+   "name": "Brown Memorial Park",
+   "area": "Far South Side",
+   "lat": 41.73788,
+   "lon": -87.60763,
+   "address": "634 E. 86th St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/brown-memorial-tennis-courts"
+  },
+  {
+   "name": "Calumet Park",
+   "area": "Far South Side",
+   "lat": 41.7164,
+   "lon": -87.53013,
+   "address": "9801 S. Ave. G",
+   "courts": 16,
+   "lit": 0,
+   "note": "Old and cracked, 4 with hardly any lines",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/calumet-tennis-court"
+  },
+  {
+   "name": "Cooper Park",
+   "area": "Far South Side",
+   "lat": 41.681,
+   "lon": -87.65578,
+   "address": "11712 S. Ada St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/cooper-tennis-courts"
+  },
+  {
+   "name": "Cosme Park",
+   "area": "Far South Side",
+   "lat": 41.72672,
+   "lon": -87.66777,
+   "address": "9201 S. Longwood Dr.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/cosme-tennis-courts"
+  },
+  {
+   "name": "Crescent Park",
+   "area": "Far South Side",
+   "lat": 41.69757,
+   "lon": -87.67681,
+   "address": "2200 W. 108th Pl.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/crescent-tennis-courts"
+  },
+  {
+   "name": "Edward White Park",
+   "area": "Far South Side",
+   "lat": 41.67251,
+   "lon": -87.6494,
+   "address": "1120 W. 122nd St.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/white-edward-h-tennis-court"
+  },
+  {
+   "name": "Euclid Park",
+   "area": "Far South Side",
+   "lat": 41.71579,
+   "lon": -87.63785,
+   "address": "9800 S. Parnell Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/euclid-tennis-court"
+  },
+  {
+   "name": "Fernwood Park",
+   "area": "Far South Side",
+   "lat": 41.70304,
+   "lon": -87.63834,
+   "address": "10436 S. Wallace St.",
+   "courts": 4,
+   "lit": 0,
+   "pickleball": 4,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/fernwood-tennis-courts"
+  },
+  {
+   "name": "Foster Park, east courts",
+   "area": "Far South Side",
+   "lat": 41.74226,
+   "lon": -87.65868,
+   "address": "1440 W. 84th St.",
+   "courts": 2,
+   "lit": 0,
+   "note": "8 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/foster-tennis-courts"
+  },
+  {
+   "name": "Foster Park, west courts",
+   "area": "Far South Side",
+   "lat": 41.74239,
+   "lon": -87.66128,
+   "address": "1440 W. 84th St.",
+   "courts": 3,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/foster-tennis-courts"
+  },
+  {
+   "name": "Graver Park",
+   "area": "Far South Side",
+   "lat": 41.70824,
+   "lon": -87.66115,
+   "address": "1518 W. 102nd Pl.",
+   "courts": 3,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/graver-tennis-court"
+  },
+  {
+   "name": "Jesse Owens Park",
+   "area": "Far South Side",
+   "lat": 41.73445,
+   "lon": -87.57363,
+   "address": "8800 S. Clyde Ave.",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/owens-tennis-courts"
+  },
+  {
+   "name": "Kennedy Park",
+   "area": "Far South Side",
+   "lat": 41.68662,
+   "lon": -87.68146,
+   "address": "11320 S. Western Ave.",
+   "courts": 1,
+   "lit": 0,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/kennedy-pickleballtennis-courts"
+  },
+  {
+   "name": "Mahalia Jackson Park",
+   "area": "Far South Side",
+   "lat": 41.74242,
+   "lon": -87.63841,
+   "address": "8407 S. Kerfoot Ave.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Very worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mahalia-jackson-tennis-court"
+  },
+  {
+   "name": "Mann Park",
+   "area": "Far South Side",
+   "lat": 41.65604,
+   "lon": -87.55155,
+   "address": "3035 E. 130th St.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "note": "Worn",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mann-tennis-courts"
+  },
+  {
+   "name": "Mount Greenwood Park",
+   "area": "Far South Side",
+   "lat": 41.69068,
+   "lon": -87.71483,
+   "address": "3721 W. 111th St.",
+   "courts": 3,
+   "lit": 0,
+   "pickleball": 3,
+   "note": "2 separate pickleball courts",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/mt-greenwood-tennis-court"
+  },
+  {
+   "name": "O'Hallaren Park",
+   "area": "Far South Side",
+   "lat": 41.7415,
+   "lon": -87.66846,
+   "address": "8335 S. Honore St.",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/ohallaren-tennis-court"
+  },
+  {
+   "name": "Palmer Park",
+   "area": "Far South Side",
+   "lat": 41.69114,
+   "lon": -87.61674,
+   "address": "201 E. 111th St.",
+   "courts": 6,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/palmer-tennis-court"
+  },
+  {
+   "name": "Rainey Park",
+   "area": "Far South Side",
+   "lat": 41.75098,
+   "lon": -87.73026,
+   "address": "4350 W. 79th St.",
+   "courts": 1,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/rainey-tennis-court"
+  },
+  {
+   "name": "Ridge Park",
+   "area": "Far South Side",
+   "lat": 41.71905,
+   "lon": -87.66775,
+   "address": "1817 W. 96th St.",
+   "courts": 2,
+   "lit": 0,
+   "pickleball": 2,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/ridge-tennis-courts"
+  },
+  {
+   "name": "Robichaux Park",
+   "area": "Far South Side",
+   "lat": 41.72712,
+   "lon": -87.63411,
+   "address": "9247 S. Eggleston Ave.",
+   "courts": 2,
+   "lit": 0,
+   "note": "Worn, with the lines almost gone",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/robichaux-tennis-court"
+  },
+  {
+   "name": "Trumbull Park",
+   "area": "Far South Side",
+   "lat": 41.70493,
+   "lon": -87.56517,
+   "address": "2400 E. 105th St.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/trumbull-tennis-court"
+  },
+  {
+   "name": "West Chatham Park",
+   "area": "Far South Side",
+   "lat": 41.74511,
+   "lon": -87.62952,
+   "address": "8223 S. Princeton Ave.",
+   "courts": 2,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/west-chatham-tennis-court"
+  },
+  {
+   "name": "West Pullman Park",
+   "area": "Far South Side",
+   "lat": 41.67031,
+   "lon": -87.63283,
+   "address": "401 W. 123rd St.",
+   "courts": 5,
+   "lit": 0,
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/west-pullman-tennis-court"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bogan": "fresh pavement without lines in March 2026",
+  "Hamlin": "fresh pavement without lines in March 2026",
+  "Tuley": "reopened June 18, 2026 with new tennis and pickleball courts; number of tennis courts not published",
+  "Jackson Park, north courts": "dug up in March 2026",
+  "Cornell Square": "futsal now",
+  "Valley Forge": "futsal now",
+  "Curie": "cracked pad, no lines",
+  "Hiawatha": "no tennis court seen",
+  "Rosedale": "no tennis court seen",
+  "Piotrowski": "no clear lines",
+  "Grand Crossing, two other pads": "pickleball and mini soccer",
+  "Jackson Park, 8 pickleball courts": "pickleball",
+  "Katrina Adams Tennis Courts": "not a Park District park",
+  "Amundsen, Anderson, Ellis, Russell Square, Orr": "no tennis court seen"
+ }
+}
