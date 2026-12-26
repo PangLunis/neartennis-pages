@@ -1,0 +1,757 @@
+{
+ "city": "Seattle",
+ "state": "WA",
+ "checked": "2026-12-25",
+ "parks_word": "city parks",
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/seattle/reservation/search?keyword=tennis%20court&resourceType=0&equipmentQty=0",
+  "phone": "(206) 684-4764"
+ },
+ "price": "$16 an hour",
+ "rules": [
+  [
+   "Walk on",
+   "City rules keep at least one court open for walk-on play at every park, but not at Amy Yee Tennis Center. If people are waiting, play for an hour, or an hour and a half for doubles."
+  ],
+  [
+   "Reserve",
+   "$16 an hour for adults, at least a day ahead. Book online with a city account, call Amy Yee Tennis Center, or go there in person."
+  ],
+  [
+   "On the day",
+   "Bring proof that you paid. If it rains, contact Amy Yee within 48 hours for a refund."
+  ],
+  [
+   "Surface",
+   "Concrete everywhere except Kinnear Park, which has blacktop. Pickleball is only allowed on courts with pickleball lines."
+  ]
+ ],
+ "sources": [
+  [
+   "Seattle Parks and Recreation, tennis court reservations",
+   "https://www.seattle.gov/parks/reserve/tennis-courts"
+  ],
+  [
+   "court rules",
+   "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Athletic%20Scheduling/Outdoor%20Tennis%20Court%20Use%20and%20Rules%20revised%201980%20_ADA.pdf"
+  ],
+  [
+   "City of Seattle court map data",
+   "https://data-seattlecitygis.opendata.arcgis.com/"
+  ]
+ ],
+ "labels": [
+  [
+   "Ballard",
+   47.6705,
+   -122.387
+  ],
+  [
+   "Magnolia",
+   47.649,
+   -122.403
+  ],
+  [
+   "Queen Anne",
+   47.6385,
+   -122.359
+  ],
+  [
+   "Downtown",
+   47.608,
+   -122.335
+  ],
+  [
+   "U District",
+   47.661,
+   -122.311
+  ],
+  [
+   "West Seattle",
+   47.56,
+   -122.387
+  ],
+  [
+   "Lake City",
+   47.719,
+   -122.296
+  ],
+  [
+   "Beacon Hill",
+   47.565,
+   -122.308
+  ],
+  [
+   "Rainier Beach",
+   47.518,
+   -122.269
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Alki Playground",
+   "lat": 47.57925,
+   "lon": -122.40769,
+   "address": "5817 SW Lander St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/alki-playground"
+  },
+  {
+   "name": "Amy Yee Tennis Center",
+   "lat": 47.58524,
+   "lon": -122.29762,
+   "address": "2000 Martin Luther King Jr. Way S",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 6,
+   "walkon": 0,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/amy-yee-tennis-center-park"
+  },
+  {
+   "name": "Beacon Hill Playground",
+   "lat": 47.58677,
+   "lon": -122.31564,
+   "address": "1902 13th Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "backboard": true,
+   "url": "https://www.seattle.gov/parks/parks/beacon-hill-playfield"
+  },
+  {
+   "name": "Bitter Lake Playfield",
+   "lat": 47.72352,
+   "lon": -122.34981,
+   "address": "13035 Linden Ave N",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 4,
+   "url": "https://www.seattle.gov/parks/parks/bitter-lake-playfield"
+  },
+  {
+   "name": "Brighton Playfield",
+   "lat": 47.54792,
+   "lon": -122.28291,
+   "address": "6000 39th Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/brighton-playfield"
+  },
+  {
+   "name": "Bryant Neighborhood Playground",
+   "lat": 47.67508,
+   "lon": -122.28398,
+   "address": "4103 NE 65th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/bryant-neighborhood-playground"
+  },
+  {
+   "name": "Cal Anderson Park",
+   "lat": 47.61576,
+   "lon": -122.31987,
+   "address": "1635 11th Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/cal-anderson-park"
+  },
+  {
+   "name": "David Rodgers Park",
+   "lat": 47.6448,
+   "lon": -122.35869,
+   "address": "2800 1st Ave W",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "pickleball": 0,
+   "backboard": true,
+   "url": "https://www.seattle.gov/parks/parks/david-rodgers-park"
+  },
+  {
+   "name": "Dearborn Park",
+   "lat": 47.55223,
+   "lon": -122.29514,
+   "address": "2919 S Brandon St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2
+  },
+  {
+   "name": "Delridge Playfield",
+   "lat": 47.56329,
+   "lon": -122.36494,
+   "address": "4458 Delridge Way SW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/delridge-playfield"
+  },
+  {
+   "name": "Discovery Park",
+   "lat": 47.65682,
+   "lon": -122.40483,
+   "address": "3801 W Government Way",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/allparks/discovery-park"
+  },
+  {
+   "name": "Froula Playground",
+   "lat": 47.68061,
+   "lon": -122.31529,
+   "address": "7200 12th Ave NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/froula-playground"
+  },
+  {
+   "name": "Garfield Playfield",
+   "lat": 47.60774,
+   "lon": -122.30031,
+   "address": "23rd Ave and E Cherry St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/garfield-playfield"
+  },
+  {
+   "name": "Georgetown Playfield",
+   "lat": 47.55237,
+   "lon": -122.32208,
+   "address": "750 S Homer St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 1,
+   "url": "https://www.seattle.gov/parks/parks/georgetown-playfield"
+  },
+  {
+   "name": "Gilman Playground",
+   "lat": 47.66696,
+   "lon": -122.37024,
+   "address": "923 NW 54th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/gilman-playground"
+  },
+  {
+   "name": "Green Lake Park, east side",
+   "lat": 47.68154,
+   "lon": -122.32837,
+   "address": "7201 E Green Lake Dr N",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "pickleball": 3,
+   "url": "https://www.seattle.gov/parks/parks/green-lake-park"
+  },
+  {
+   "name": "Green Lake Park, west side",
+   "lat": 47.68111,
+   "lon": -122.34274,
+   "address": "Green Lake Trail, west shore",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/green-lake-park"
+  },
+  {
+   "name": "Hiawatha Playfield",
+   "lat": 47.57895,
+   "lon": -122.3852,
+   "address": "2700 California Ave SW",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 2,
+   "walkon": 1,
+   "pickleball": 0,
+   "backboard": true,
+   "url": "https://www.seattle.gov/parks/parks/hiawatha-playfield"
+  },
+  {
+   "name": "Highland Park Playground",
+   "lat": 47.52675,
+   "lon": -122.34982,
+   "address": "1100 SW Cloverdale St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/highland-park-playground"
+  },
+  {
+   "name": "Hutchinson Playground",
+   "lat": 47.51495,
+   "lon": -122.2604,
+   "address": "S Norfolk St and 59th Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/hutchinson-playground"
+  },
+  {
+   "name": "Jefferson Park",
+   "lat": 47.57015,
+   "lon": -122.30822,
+   "address": "4165 16th Ave S",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/jefferson-park"
+  },
+  {
+   "name": "Kinnear Park",
+   "lat": 47.62626,
+   "lon": -122.36494,
+   "address": "899 W Olympic Pl",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 1,
+   "surface": "Blacktop",
+   "url": "https://www.seattle.gov/parks/parks/kinnear-park"
+  },
+  {
+   "name": "Laurelhurst Playfield",
+   "lat": 47.65916,
+   "lon": -122.27887,
+   "address": "4544 NE 41st St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 0,
+   "backboard": true,
+   "url": "https://www.seattle.gov/parks/parks/laurelhurst-playfield"
+  },
+  {
+   "name": "Leschi Park",
+   "lat": 47.60136,
+   "lon": -122.28771,
+   "address": "201 Lakeside Ave S",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/leschi-park"
+  },
+  {
+   "name": "Madison Park",
+   "lat": 47.63487,
+   "lon": -122.27813,
+   "address": "E Madison St and E Howe St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/madison-park"
+  },
+  {
+   "name": "Madrona Playground",
+   "lat": 47.6114,
+   "lon": -122.29009,
+   "address": "3211 E Spring St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/madrona-playground"
+  },
+  {
+   "name": "Magnolia Park",
+   "lat": 47.63561,
+   "lon": -122.39752,
+   "address": "1461 Magnolia Blvd W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/magnolia-park"
+  },
+  {
+   "name": "Magnuson Park",
+   "lat": 47.68136,
+   "lon": -122.25231,
+   "address": "7400 Sand Point Way NE",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 6,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/magnuson-park"
+  },
+  {
+   "name": "Meadowbrook Playfield",
+   "lat": 47.70617,
+   "lon": -122.29548,
+   "address": "10533 35th Ave NE",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 3,
+   "walkon": 3,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/meadowbrook-playfield"
+  },
+  {
+   "name": "Miller Playfield",
+   "lat": 47.62077,
+   "lon": -122.30697,
+   "address": "330 19th Ave E",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 1,
+   "url": "https://www.seattle.gov/parks/parks/miller-playfield"
+  },
+  {
+   "name": "Montlake Playfield",
+   "lat": 47.64138,
+   "lon": -122.31035,
+   "address": "1618 E Calhoun St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/montlake-playfield"
+  },
+  {
+   "name": "Mount Baker Park",
+   "lat": 47.57957,
+   "lon": -122.28852,
+   "address": "2521 Lake Park Dr S",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/mount-baker-park"
+  },
+  {
+   "name": "Observatory Courts",
+   "lat": 47.63157,
+   "lon": -122.35505,
+   "address": "1405 Warren Ave N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/observatory-courts"
+  },
+  {
+   "name": "Rainier Beach Playfield",
+   "lat": 47.52396,
+   "lon": -122.27354,
+   "address": "8802 Rainier Ave S",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 0,
+   "pickleball": 4,
+   "url": "https://www.seattle.gov/parks/parks/rainier-beach-playfield"
+  },
+  {
+   "name": "Rainier Playfield",
+   "lat": 47.56245,
+   "lon": -122.28694,
+   "address": "3700 S Alaska St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/rainier-playfield"
+  },
+  {
+   "name": "Ravenna Park",
+   "lat": 47.66944,
+   "lon": -122.30291,
+   "address": "5520 Ravenna Ave NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 0,
+   "backboard": true,
+   "url": "https://www.seattle.gov/parks/parks/ravenna-park"
+  },
+  {
+   "name": "Ravenna-Eckstein Park",
+   "lat": 47.67641,
+   "lon": -122.30483,
+   "address": "6535 Ravenna Ave NE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/ravenna-eckstein-park"
+  },
+  {
+   "name": "Riverview Playfield",
+   "lat": 47.54001,
+   "lon": -122.34994,
+   "address": "7226 12th Ave SW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/riverview-playfield"
+  },
+  {
+   "name": "Rogers Playground",
+   "lat": 47.64294,
+   "lon": -122.3254,
+   "address": "Eastlake Ave E and E Roanoke St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/rogers-playground"
+  },
+  {
+   "name": "Sam Smith Park",
+   "lat": 47.59002,
+   "lon": -122.29613,
+   "address": "1400 Martin Luther King Jr Way S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/sam-smith-park"
+  },
+  {
+   "name": "Seward Park",
+   "lat": 47.54823,
+   "lon": -122.25765,
+   "address": "5898 Lake Washington Blvd S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/seward-park"
+  },
+  {
+   "name": "Solstice Park",
+   "lat": 47.53646,
+   "lon": -122.39165,
+   "address": "7400 Fauntleroy Way SW",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 3,
+   "walkon": 2,
+   "pickleball": 0,
+   "backboard": true,
+   "url": "https://www.seattle.gov/parks/parks/solstice-park"
+  },
+  {
+   "name": "Soundview Playfield",
+   "lat": 47.69589,
+   "lon": -122.38052,
+   "address": "1590 NW 90th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/soundview-playfield"
+  },
+  {
+   "name": "University Playground",
+   "lat": 47.66471,
+   "lon": -122.31988,
+   "address": "9th Ave NE and NE 50th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/university-playground"
+  },
+  {
+   "name": "Victory Heights Playground",
+   "lat": 47.70587,
+   "lon": -122.30823,
+   "address": "1737 NE 106th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/victory-heights-playground"
+  },
+  {
+   "name": "Volunteer Park",
+   "lat": 47.6318,
+   "lon": -122.31775,
+   "address": "1247 15th Ave E",
+   "courts": 4,
+   "lit": 2,
+   "backboard": true,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 0,
+   "note": "The lower pair has the lights.",
+   "url": "https://www.seattle.gov/parks/parks/volunteer-park"
+  },
+  {
+   "name": "Wallingford Playfield",
+   "lat": 47.65841,
+   "lon": -122.33653,
+   "address": "4219 Wallingford Ave N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/wallingford-playfield"
+  },
+  {
+   "name": "Walt Hundley Playfield",
+   "lat": 47.54025,
+   "lon": -122.37471,
+   "address": "6920 34th Ave SW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "pickleball": 2,
+   "url": "https://www.seattle.gov/parks/parks/walt-hundley-playfield"
+  },
+  {
+   "name": "West Magnolia Playfield",
+   "lat": 47.64096,
+   "lon": -122.40033,
+   "address": "2518 34th Ave W",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 4,
+   "url": "https://www.seattle.gov/parks/parks/west-magnolia-playfield"
+  },
+  {
+   "name": "Woodland Park, lower courts",
+   "lat": 47.66955,
+   "lon": -122.34332,
+   "address": "1000 N 50th St",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 6,
+   "walkon": 4,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/woodland-park"
+  },
+  {
+   "name": "Woodland Park, upper courts",
+   "lat": 47.66548,
+   "lon": -122.34365,
+   "address": "Aurora Ave N and N 59th St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "pickleball": 0,
+   "url": "https://www.seattle.gov/parks/parks/woodland-park"
+  }
+ ],
+ "schools": [
+  {
+   "name": "Ballard High School",
+   "lat": 47.67755,
+   "lon": -122.37452,
+   "address": "",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 4,
+   "walkon": 0,
+   "pickleball": 0
+  },
+  {
+   "name": "Chief Sealth High School",
+   "lat": 47.52778,
+   "lon": -122.3698,
+   "address": "",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 6,
+   "walkon": 0,
+   "pickleball": 0
+  },
+  {
+   "name": "Ingraham High School",
+   "lat": 47.72524,
+   "lon": -122.33823,
+   "address": "",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 4,
+   "walkon": 0,
+   "pickleball": 0
+  }
+ ],
+ "left_off": {
+  "South Park Playground": "rebuilt in 2025 with a basketball and street hockey court; no tennis court from the air"
+ },
+ "sources_differ": [
+  "Amy Yee Tennis Center: backboard in only one city source",
+  "Bryant Neighborhood Playground: backboard in only one city source",
+  "University Playground: backboard in only one city source",
+  "Wallingford Playfield: backboard in only one city source",
+  "Warren G. Magnuson Park: not on the reservation page"
+ ]
+}
