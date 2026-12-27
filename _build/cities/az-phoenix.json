@@ -1,0 +1,554 @@
+{
+ "city": "Phoenix",
+ "state": "AZ",
+ "gov": "the City of Phoenix",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "groups": [
+  "Central and east",
+  "North Phoenix",
+  "West Phoenix",
+  "South Phoenix and Ahwatukee"
+ ],
+ "locality": {
+  "Central and east": "Phoenix",
+  "North Phoenix": "Phoenix",
+  "West Phoenix": "Phoenix",
+  "South Phoenix and Ahwatukee": "Phoenix"
+ },
+ "words": {
+  "title": "Public tennis courts in Phoenix: map, lights, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} city parks in Phoenix, AZ: which you can reserve, what they cost, and which have lights. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "The Phoenix Tennis Center has 25 you can reserve, from $8 an hour. The city says dozens of its parks have courts that can't be reserved."
+ },
+ "book": {
+  "url": "https://phxtenniscenter.com/courts",
+  "text": "Reserve at the tennis center",
+  "phone": "602-249-3712",
+  "more": [
+   [
+    "City tennis page",
+    "https://www.phoenix.gov/administration/departments/parks/activities-facilities/sports-complexes/tennis-pickleball.html"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "Phoenix Tennis Center courts can be reserved online or by phone up to 2 days ahead, for at least an hour. You can also walk in, but the center calls that risky at busy times. Cancel at least 24 hours ahead, or you get no refund unless it rains or the center has a problem."
+  ],
+  [
+   "Price",
+   "At the tennis center a court is $8 an hour for singles and $16 for doubles. Lights add $4 an hour. A ball machine is $25 an hour."
+  ],
+  [
+   "Other parks",
+   "The city says dozens of its parks have tennis and multi-use courts that can't be reserved. It also says several smaller tennis places have courts you can reserve, but doesn't name them. Encanto (602-261-8443) and Rose Mofford (602-261-8011) are city sports complexes, so call before you count on a court there."
+  ],
+  [
+   "Hours",
+   "Many of these parks open at 5:30 am and close at 10 or 11 pm. The tennis center closes in the middle of the day: from September to May its weekday hours are 7:30 am to 12:30 pm and 3 to 9 pm. In summer it opens at 7 am, closes at noon and opens again from 5:30 to 9 pm, except Saturday evening."
+  ],
+  [
+   "Lights",
+   "Parks marked with lights are the ones the city or the tennis center says have them. For most parks that comes from the city's older park pages, from 2023, and we haven't checked that they all work."
+  ],
+  [
+   "Not counted here",
+   "Scottsdale, Tempe, Glendale, Chandler and other nearby cities have public courts of their own."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.phoenix.gov/administration/departments/parks/activities-facilities/sports-complexes/tennis-pickleball.html"
+  ],
+  [
+   "the Phoenix Tennis Center",
+   "https://phxtenniscenter.com/courts"
+  ],
+  [
+   "the city's news about Pierce Park",
+   "https://www.phoenix.gov/newsroom/parks-news/celebrating-the-ribbon-cutting-of-pierce-park-sports-courts-.html"
+  ],
+  [
+   "its fall 2026 pickleball flyer",
+   "https://www.phoenix.gov/content/dam/phoenix/parkssite/documents/pickleball/2026/2026%20Fall%20Pickleball%20Flyer.pdf"
+  ],
+  [
+   "its October 2026 project report",
+   "https://www.phoenix.gov/content/dam/phoenix/bondsite/documents/October-2026-GO-Bond-Status-Update-2.pdf"
+  ],
+  [
+   "its open data on courts",
+   "https://maps.phoenix.gov/pub/rest/services/Public/ParksOpenData/MapServer/9"
+  ]
+ ],
+ "source_note": "Each park's own page is linked above. Court locations come from City of Phoenix open data (CC BY). Some courts in that data are now pickleball or gone, so we counted what is there on aerial photos from October 2025 to May 2026. Pierce Park was rebuilt after that, so its count comes from the city. Mountain View was renovated after our photo too: the city's plan was to keep its 6 tennis courts.",
+ "labels": [
+  [
+   "Downtown",
+   33.4484,
+   -112.074
+  ],
+  [
+   "Sky Harbor",
+   33.435,
+   -112.008
+  ],
+  [
+   "Maryvale",
+   33.5,
+   -112.18
+  ],
+  [
+   "Laveen",
+   33.365,
+   -112.17
+  ],
+  [
+   "Ahwatukee",
+   33.33,
+   -112.015
+  ],
+  [
+   "Arcadia",
+   33.495,
+   -111.985
+  ],
+  [
+   "Sunnyslope",
+   33.567,
+   -112.07
+  ],
+  [
+   "Deer Valley",
+   33.69,
+   -112.12
+  ],
+  [
+   "Desert Ridge",
+   33.68,
+   -111.97
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Phoenix Tennis Center",
+   "area": "Central and east",
+   "lat": 33.53062,
+   "lon": -112.10505,
+   "address": "6330 N 21st Ave",
+   "courts": 25,
+   "lit": 25,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://phxtenniscenter.com/",
+   "lights": true,
+   "note": "At Washington Park. $8 an hour for singles, $16 for doubles, plus $4 for lights. Free hitting wall",
+   "phone": "602-249-3712",
+   "book": "https://phxtenniscenter.com/courts"
+  },
+  {
+   "name": "Coronado Park",
+   "area": "Central and east",
+   "lat": 33.469,
+   "lon": -112.05598,
+   "address": "1717 N 12th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/coronado-park.html",
+   "lights": true
+  },
+  {
+   "name": "Encanto Park",
+   "area": "Central and east",
+   "lat": 33.47269,
+   "lon": -112.09088,
+   "address": "2121 N 15th Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/sports-complexes/encanto-sports-complex.html",
+   "lights": true,
+   "note": "3 pickleball courts beside them",
+   "phone": "602-261-8443"
+  },
+  {
+   "name": "G.R. Herberger Park",
+   "area": "Central and east",
+   "lat": 33.49115,
+   "lon": -111.9566,
+   "address": "5802 E Indian School Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/gr-herberger-park.html",
+   "lights": true,
+   "note": "4 pickleball courts beside them"
+  },
+  {
+   "name": "Granada Park",
+   "area": "Central and east",
+   "lat": 33.53149,
+   "lon": -112.03505,
+   "address": "6505 N 20th St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/granada-park.html",
+   "lights": true
+  },
+  {
+   "name": "Madison Park",
+   "area": "Central and east",
+   "lat": 33.49872,
+   "lon": -112.05142,
+   "address": "1440 E Glenrosa Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/madison-park.html",
+   "lights": true,
+   "note": "Surface looked worn in May 2026"
+  },
+  {
+   "name": "Pierce Park",
+   "area": "Central and east",
+   "lat": 33.46981,
+   "lon": -111.98388,
+   "address": "2150 N 46th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/pierce-park.html",
+   "lights": true,
+   "note": "New courts, opened August 2026. 6 pickleball courts too"
+  },
+  {
+   "name": "Deem Hills Park",
+   "area": "North Phoenix",
+   "lat": 33.72777,
+   "lon": -112.1677,
+   "address": "5050 W Andrea Ln",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/deem-hills-park.html",
+   "lights": true,
+   "note": "2 pickleball courts beside it"
+  },
+  {
+   "name": "Deer Valley Park",
+   "area": "North Phoenix",
+   "lat": 33.66364,
+   "lon": -112.10249,
+   "address": "19602 N 19th Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/deer-valley-park.html",
+   "lights": true,
+   "note": "6 pickleball courts beside them"
+  },
+  {
+   "name": "Dynamite Park",
+   "area": "North Phoenix",
+   "lat": 33.74239,
+   "lon": -111.98228,
+   "address": "4550 E Dynamite Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/dynamite-park.html",
+   "lights": true
+  },
+  {
+   "name": "Lookout Mountain Park",
+   "area": "North Phoenix",
+   "lat": 33.61788,
+   "lon": -112.04323,
+   "address": "14441 N 18th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/lookout-mountain-park.html",
+   "lights": true
+  },
+  {
+   "name": "Moon Valley Park",
+   "area": "North Phoenix",
+   "lat": 33.62653,
+   "lon": -112.08113,
+   "address": "502 W Coral Gables Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/moon-valley-park.html",
+   "lights": true
+  },
+  {
+   "name": "Mountain View Community Center Park",
+   "area": "North Phoenix",
+   "lat": 33.64829,
+   "lon": -112.05881,
+   "address": "1104 E Grovers Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/mountain-view-community-center-park.html",
+   "note": "Renovated in 2026, with pickleball courts added. We counted these 6 before the work, and the city planned to keep them all"
+  },
+  {
+   "name": "Roadrunner Park",
+   "area": "North Phoenix",
+   "lat": 33.59753,
+   "lon": -112.00804,
+   "address": "3502 E Cactus Rd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/roadrunner-park.html",
+   "lights": true,
+   "note": "4 pickleball courts beside them"
+  },
+  {
+   "name": "Rose Mofford Sports Complex",
+   "area": "North Phoenix",
+   "lat": 33.57645,
+   "lon": -112.11044,
+   "address": "9833 N 25th Ave",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/sports-complexes/rose-mofford-sports-complex.html",
+   "note": "3 pickleball courts beside them. The city says to call for hours",
+   "phone": "602-261-8011"
+  },
+  {
+   "name": "Sandpiper Park",
+   "area": "North Phoenix",
+   "lat": 33.61565,
+   "lon": -111.94006,
+   "address": "6530 E Hearn Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/sandpiper-park.html",
+   "lights": true,
+   "note": "4 pickleball courts beside them"
+  },
+  {
+   "name": "Cielito Park",
+   "area": "West Phoenix",
+   "lat": 33.50309,
+   "lon": -112.13253,
+   "address": "3402 W Campbell Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/cielito-park.html",
+   "lights": true
+  },
+  {
+   "name": "Desert West Park",
+   "area": "West Phoenix",
+   "lat": 33.4762,
+   "lon": -112.20213,
+   "address": "6501 W Encanto Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/desert-west-park.html",
+   "lights": true
+  },
+  {
+   "name": "La Pradera Park",
+   "area": "West Phoenix",
+   "lat": 33.53669,
+   "lon": -112.14357,
+   "address": "6830 N 39th Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/la-pradera-park.html",
+   "lights": true,
+   "note": "2 pickleball courts beside it"
+  },
+  {
+   "name": "Mariposa Park",
+   "area": "West Phoenix",
+   "lat": 33.54838,
+   "lon": -112.12815,
+   "address": "3203 W Morten Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/mariposa-park.html",
+   "lights": true
+  },
+  {
+   "name": "Aguila Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.37395,
+   "lon": -112.14408,
+   "address": "7858 S 35th Ave",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/aguila-park.html",
+   "note": "Cesar Chavez Park on the city's older pages"
+  },
+  {
+   "name": "Desert Foothills Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.30609,
+   "lon": -112.0602,
+   "address": "1010 E Marketplace SE",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/desert-foothills-park.html",
+   "lights": true,
+   "pickleball": 2,
+   "phone": "602-534-2562"
+  },
+  {
+   "name": "El Reposo Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.39059,
+   "lon": -112.06708,
+   "address": "502 E Alta Vista Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/el-reposo-park.html",
+   "lights": true,
+   "note": "Surface looked badly worn in May 2026, with a net on only one court"
+  },
+  {
+   "name": "Esteban Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.39821,
+   "lon": -112.01055,
+   "address": "3345 E Roeser Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/esteban-park.html",
+   "lights": true
+  },
+  {
+   "name": "Harmon Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.43461,
+   "lon": -112.0791,
+   "address": "1425 S 5th Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/harmon-park.html",
+   "lights": true
+  },
+  {
+   "name": "Highline Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.37116,
+   "lon": -112.05632,
+   "address": "1346 E South Mountain Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/highline-park.html",
+   "lights": true,
+   "note": "Circle K Park on the city's older pages"
+  },
+  {
+   "name": "Nevitt Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.38645,
+   "lon": -111.98395,
+   "address": "6815 S 44th Way",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/nevitt-park.html",
+   "lights": true,
+   "note": "2 pickleball courts beside it"
+  },
+  {
+   "name": "Pecos Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.29269,
+   "lon": -111.97946,
+   "address": "17010 S 48th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/pecos-park.html",
+   "note": "16 pickleball courts beside them"
+  },
+  {
+   "name": "Sun Ray Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.31989,
+   "lon": -111.99661,
+   "address": "4059 E Ray Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/sun-ray-park.html",
+   "lights": true
+  },
+  {
+   "name": "Western Star Park",
+   "area": "South Phoenix and Ahwatukee",
+   "lat": 33.3532,
+   "lon": -111.98664,
+   "address": "4425 E Western Star Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/city-parks/western-star-park.html",
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Perry Park": "the tennis court became a skate plaza; the court with lines is for volleyball",
+  "Farmland Park, Harvest Park, Solano Park, Paseo Highlands Park, Telephone Pioneers of America Park": "pickleball courts only",
+  "Eastlake Park, Hermoso Park, Nueve Park, Playa Margarita Park, Starlight Park": "tennis on the city's older pages, no tennis court on the newest photo",
+  "Club West, Aviano and Ranch Circle parks": "not city parks"
+ }
+}

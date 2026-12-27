@@ -106,7 +106,9 @@ def city_page(c, land):
     if clubs: jump += f'<a href="#indoor">{mark("indoor")}<span>{esc(say.get("indoor_head", "Indoor clubs nearby"))}</span><b>{len(clubs)}</b></a>'
     more = "".join(f'<a href="{esc(u)}" rel="noopener">{esc(t)}</a>' for t, u in c["book"].get("more", []))
     if c["book"].get("phone"): more += f'<a href="tel:{B.phone(c["book"]["phone"])[1]}">{esc(c["book"]["phone"])}</a>'
-    out = B.head(title, desc, path, ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{B.WORDMARK}</a><a class="up" href="/indoor-tennis/{slug(NAMES[st])}/">Indoor in {esc(NAMES[st])}</a></nav>
+    has_state = (B.ROOT / "indoor-tennis" / slug(NAMES[st]) / "index.html").exists()      # no indoor clubs in a state (Arizona) = no state page to go up to
+    up = f'<a class="up" href="/indoor-tennis/{slug(NAMES[st])}/">Indoor in {esc(NAMES[st])}</a>' if has_state else '<a class="up" href="/indoor-tennis/">Indoor tennis</a>'
+    out = B.head(title, desc, path, ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{B.WORDMARK}</a>{up}</nav>
 <div class="cols"><div><h1>Tennis courts in {esc(city)}</h1><p class="lead">{esc(say["lead"]) if "lead" in say else f"{courts} public outdoor courts at {parks} {esc(c['parks_word'])}, and {nl} of those parks have lights."}</p><p class="sub">{esc(say["sub"]) if "sub" in say else f"Walk on to an open court, or reserve one for {esc(c['price'])}."}</p>
 <nav class="jump" aria-label="On this page">{jump}</nav>{key}<p class="when">Checked {checked}. Numbers are courts, not parks.</p></div>
 {city_map(c, land, kinds)}</div></div></header>
