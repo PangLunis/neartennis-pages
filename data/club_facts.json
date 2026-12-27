@@ -1,6 +1,6 @@
 {
- "version": 2026122709,
- "generated": "2026-12-27T17:16:48",
+ "version": 2026122710,
+ "generated": "2026-12-27T18:53:04",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -54977,7 +54977,7 @@
     "factId": "independence-park-tennis-center-baton-rouge",
     "name": "Independence Park Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Indoor tennis is $12 an hour. Outdoor courts are $5 an hour for adults before 6pm or $8 after. Call the center to reserve.",
+    "publicPlayNote": "2 indoor courts at $12 an hour. Outdoor courts are $5 an hour for adults before 6pm or $8 after. Call the center to reserve.",
     "accessLabel": null,
     "nonMemberRate": "$12/hr",
     "hours": "Mon - Thurs: 8 a.m. - 10 p.m. Fri - Sun: 8 a.m. - 6 p.m.",
@@ -54989,7 +54989,7 @@
     "website": "https://www.brec.org/facility/IndependenceTennisCenter",
     "bookingURL": null,
     "sourceURL": "https://www.brec.org/tennis",
-    "checked": "2026-12-13",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -55039,7 +55039,7 @@
     "factId": "highland-road-tennis-center-baton-rouge",
     "name": "Highland Road Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "BREC public tennis center, call to reserve a court. Outdoor tennis for adults is $5 an hour before 6pm or $8 after. There is also a $3 drop-in round robin on Wednesday evenings.",
+    "publicPlayNote": "Public tennis center run by BREC, the parish parks agency. Adults pay $5 an hour before 6pm or $8 after. Courts are being resurfaced in stages and some may be closed, so call first. $3 drop-in round robin on Wednesday evenings.",
     "accessLabel": null,
     "nonMemberRate": "$5–$8/hr",
     "hours": "Mon - Thurs: 8 a.m. - 10 p.m. Fri - Sun: 8 a.m. - 6 p.m.",
@@ -55051,7 +55051,7 @@
     "website": "https://www.brec.org/facility/HighlandTennis",
     "bookingURL": null,
     "sourceURL": "https://www.brec.org/tennis",
-    "checked": "2026-12-13",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -65410,6 +65410,82 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "lamar-tennis-center-ymca-baton-rouge",
+   "name": "Lamar Tennis Center (Paula G. Manship YMCA)",
+   "aliases": [
+    "Lamar Tennis Center"
+   ],
+   "lat": 30.37396,
+   "lon": -91.07484,
+   "address": "8100 YMCA Plaza Dr, Baton Rouge, LA 70810",
+   "facts": {
+    "factId": "lamar-tennis-center-ymca-baton-rouge",
+    "name": "Lamar Tennis Center (Paula G. Manship YMCA)",
+    "publicPlay": "limited",
+    "publicPlayNote": "YMCA tennis center with 10 hard and 10 clay courts, outdoors. The Y says you need a tennis membership to play here; call for the price. Lessons, clinics and camps also have a price for non-members.",
+    "accessLabel": "Lessons and programs",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (225) 767-9622",
+    "website": "https://www.ymcabr.org/tennis",
+    "bookingURL": "https://www.tennis.ymcabr.org/pages/index.cfm?siteid=18265",
+    "sourceURL": "https://www.ymcabr.org/tennis",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.ymcabr.org/membership"
+   }
+  },
+  {
+   "id": "americana-ymca-tennis-courts-zachary",
+   "name": "Americana YMCA Tennis Courts",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 30.6478465,
+   "lon": -91.2083138,
+   "address": "4200 Liberty Way, Zachary, LA 70791",
+   "facts": {
+    "factId": "americana-ymca-tennis-courts-zachary",
+    "name": "Americana YMCA Tennis Courts",
+    "publicPlay": "limited",
+    "publicPlayNote": "6 outdoor hard courts at the Americana YMCA. Members book the courts online. Junior lessons and tennis camps also have a price for non-members.",
+    "accessLabel": "Lessons and programs",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (225) 767-9622",
+    "website": "https://www.ymcabr.org/tennis",
+    "bookingURL": "https://www.tennis.ymcabr.org/pages/index.cfm?siteid=18265",
+    "sourceURL": "https://www.ymcabr.org/tennis",
+    "checked": "2026-12-27",
+    "dues": [
+     {
+      "plan": "Premier (includes tennis courts)",
+      "price": "$65",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$25",
+    "duesNote": "Posted as an offer for new members.",
+    "duesURL": "https://www.ymcabr.org/membership"
    }
   }
  ]
