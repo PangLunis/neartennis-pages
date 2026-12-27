@@ -1,0 +1,243 @@
+{
+ "city": "New Orleans",
+ "state": "LA",
+ "gov": "City of New Orleans",
+ "checked": "2026-12-27",
+ "parks_word": "parks and tennis centers",
+ "words": {
+  "title": "Public tennis courts in New Orleans: map, lights, clay courts and prices",
+  "desc": "{courts} public tennis courts at {parks} parks and tennis centers in New Orleans: where they are, which have lights, where the clay courts are, and what an hour costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks and tennis centers.",
+  "sub": "The biggest is City Park: 25 lighted courts, $22 an hour. The cheapest centers are the city's own, Atkinson-Stern and Joe W. Brown, at $5 to $7 an hour.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://neworleanscitypark.org/visit-city-park/tennis/",
+  "text": "City Park Tennis Center",
+  "phone": "504-483-9422",
+  "more": [
+   [
+    "Privateer Tennis Center",
+    "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx"
+   ],
+   [
+    "Audubon Park",
+    "https://audubonnatureinstitute.org/tennis"
+   ],
+   [
+    "Goldring",
+    "https://tulanegreenwave.com/feature/goldring-tennis-center"
+   ],
+   [
+    "the city's tennis page",
+    "https://nordc.org/sports/tennis/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "City Park",
+   "Open Monday to Thursday 7 a.m. to 9 p.m., Friday to Sunday 7 a.m. to 7 p.m. You book online with a CourtReserve account."
+  ],
+  [
+   "The city's two tennis centers",
+   "Atkinson-Stern is open until 9 p.m. Monday to Thursday and until 4 p.m. on weekends; the city's pages differ on whether it opens at 8 or 9 a.m. Joe W. Brown is open 11 a.m. to 9 p.m. Monday to Thursday and 8 a.m. to 4 p.m. on weekends. Both are closed on Friday."
+  ],
+  [
+   "The city's free courts",
+   "The city's recreation department, NORD, lists open play every day from 9 a.m. to 9 p.m. with no fee, first come, first served. It says its courts are open to all Orleans Parish residents."
+  ],
+  [
+   "Being rebuilt",
+   "The city lists the courts at A.L. Davis Park, Oliver Bush Park and Pontchartrain Park as under construction, so they aren't counted here."
+  ],
+  [
+   "Lights",
+   "We list lights where the owner says so, or where we saw light poles at the courts on aerial photos."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://nordc.org/sports/tennis/"
+  ],
+  [
+   "City Park's tennis page",
+   "https://neworleanscitypark.org/visit-city-park/tennis/"
+  ],
+  [
+   "LSU New Orleans' court rental page",
+   "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx"
+  ],
+  [
+   "Audubon's tennis page",
+   "https://audubonnatureinstitute.org/tennis"
+  ],
+  [
+   "Tulane's Goldring Tennis Center page",
+   "https://tulanegreenwave.com/feature/goldring-tennis-center"
+  ]
+ ],
+ "source_from": "the city and the tennis centers",
+ "source_note": "We checked the courts on aerial photos from October and November 2025, so a court changed since then may differ. Goldring opened after those photos, so its count is Tulane's own.",
+ "sources_differ": [
+  "Union Playground: the city counts 2 tennis courts; the November 2025 photo shows two pickleball-size slabs",
+  "Atkinson-Stern and Joe W. Brown: the city's tennis page says no reservations required; its park pages say reservations only",
+  "Privateer Tennis Center: 6 worn clay courts beside the 20 hard ones aren't on the owner's page, so they aren't counted"
+ ],
+ "labels": [
+  [
+   "French Quarter",
+   29.9595,
+   -90.0655
+  ],
+  [
+   "Lakeview",
+   30.0046,
+   -90.1081
+  ],
+  [
+   "Algiers",
+   29.9413,
+   -90.0376
+  ],
+  [
+   "New Orleans East",
+   30.0402,
+   -89.979
+  ],
+  [
+   "Gentilly",
+   30.0156,
+   -90.0518
+  ],
+  [
+   "Uptown",
+   29.9364,
+   -90.1012
+  ],
+  [
+   "Mid-City",
+   29.9687,
+   -90.0929
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Atkinson-Stern Tennis Center",
+   "lat": 29.9321,
+   "lon": -90.0982,
+   "address": "4025 S Saratoga St",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://nordc.org/Parks/atkinson-stern",
+   "surface": "9 clay, 1 hard",
+   "note": "Open until 9 p.m. Monday to Thursday, closed Friday. $5 an hour before 4 p.m. Monday to Thursday, $7 after 4 p.m. and on weekends. The city's pages differ on whether you need to reserve, so call first",
+   "phone": "504-658-3060"
+  },
+  {
+   "name": "Audubon Park Tennis Courts",
+   "lat": 29.91853,
+   "lon": -90.12851,
+   "address": "6320 Tchoupitoulas St",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://audubonnatureinstitute.org/tennis",
+   "surface": "Clay",
+   "note": "$18 an hour. Open 8 a.m. to 5 p.m. Tuesday to Sunday",
+   "phone": "504-895-1042",
+   "book": "https://app.courtreserve.com/Account/Login"
+  },
+  {
+   "name": "City Park Tennis Center",
+   "lat": 29.99795,
+   "lon": -90.0985,
+   "address": "5900 Marconi Dr",
+   "courts": 25,
+   "lit": 25,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://neworleanscitypark.org/visit-city-park/tennis/",
+   "surface": "15 hard, 10 clay",
+   "note": "$22 an hour per court, taxes included. No cash. Also has a practice court with two backboards, and 4 pickleball courts",
+   "phone": "504-483-9422"
+  },
+  {
+   "name": "Goldring Tennis Center",
+   "lat": 29.93214,
+   "lon": -90.13293,
+   "address": "200 Broadway St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://tulanegreenwave.com/feature/goldring-tennis-center",
+   "note": "Tulane's center, opened in 2026. $18 an hour per court, plus taxes and fees. No cash. Public times vary around the teams. Also has 4 pickleball courts",
+   "phone": "504-247-1025",
+   "book": "https://tulane.emscloudservice.com/web/"
+  },
+  {
+   "name": "Joe W. Brown Tennis Center",
+   "lat": 30.02909,
+   "lon": -89.9689,
+   "address": "5601 Read Blvd",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://nordc.org/Parks/Joe-W-Brown-Park",
+   "surface": "Hard",
+   "note": "Refurbished in 2025. Closed Friday. $5 an hour before 4 p.m. Monday to Thursday, $7 after 4 p.m. and on weekends. The city's pages differ on whether you need to reserve, so call first",
+   "phone": "504-658-3071"
+  },
+  {
+   "name": "Morris F.X. Jeff Park",
+   "lat": 29.94024,
+   "lon": -90.03022,
+   "address": "2529 General Meyer Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://nordc.org/Parks/behrman",
+   "note": "Used to be called Behrman Park. Also has 2 pickleball courts"
+  },
+  {
+   "name": "Oak Park Playground",
+   "lat": 30.00926,
+   "lon": -90.07781,
+   "address": "1468 Riviera Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://nordc.org/Parks/Oak-Park"
+  },
+  {
+   "name": "Privateer Tennis Center",
+   "lat": 30.0286,
+   "lon": -90.0474,
+   "address": null,
+   "courts": 20,
+   "lit": 20,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
+   "surface": "Hard",
+   "note": "At LSU New Orleans, which used to be the University of New Orleans. The way in is normally from Franklin Drive, near Lakefront Arena. From $15 an hour per court. No cash. Its online booking link wasn't working on December 27, 2026, so contact the center first"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "A.L. Davis Park, Oliver Bush Park, Pontchartrain Park": "under construction, says the city",
+  "Union Playground": "two pickleball-size slabs on the photo",
+  "Lafitte": "two worn courts with no net on the photo",
+  "St. James Playspot": "one court on the photo, but no page from the owner mentions it",
+  "New Orleans Lawn Tennis Club": "private club"
+ }
+}
