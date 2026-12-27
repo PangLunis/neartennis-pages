@@ -1,6 +1,6 @@
 {
- "version": 2026122702,
- "generated": "2026-12-27T04:40:00",
+ "version": 2026122703,
+ "generated": "2026-12-27T06:05:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -55058,19 +55058,21 @@
   },
   {
    "id": "university-tennis-center-of-new-orleans-privatee",
-   "name": "University Tennis Center of New Orleans (Privateer Tennis Center)",
+   "name": "Privateer Tennis Center (LSU New Orleans)",
    "aliases": [
     "Privateer Tennis Center",
-    "UNO Tennis Center"
+    "UNO Tennis Center",
+    "University Tennis Center of New Orleans",
+    "University Tennis Center"
    ],
    "lat": 30.028908,
    "lon": -90.048079,
    "address": "6500 Press Dr, New Orleans, LA 70126",
    "facts": {
     "factId": "university-tennis-center-of-new-orleans-privatee",
-    "name": "University Tennis Center of New Orleans (Privateer Tennis Center)",
+    "name": "Privateer Tennis Center (LSU New Orleans)",
     "publicPlay": "yes",
-    "publicPlayNote": "Outdoor lighted hard courts. Court rentals start at $15 an hour. Book online, then pay at the clubhouse.",
+    "publicPlayNote": "20 outdoor hard courts with lights. Court rentals start at $15 an hour. Book online, then check in and pay at the clubhouse. Cards or checks, no cash.",
     "accessLabel": null,
     "nonMemberRate": "$15/hr",
     "hours": null,
@@ -55083,8 +55085,8 @@
     "phone": "+1 (504) 284-3914",
     "website": "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
     "bookingURL": "https://uno.skedda.com",
-    "sourceURL": "https://unoprivateers.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
-    "checked": "2026-12-13",
+    "sourceURL": "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -55156,7 +55158,10 @@
   {
    "id": "atkinson-stern-tennis-center-new-orleans",
    "name": "Atkinson-Stern Tennis Center",
-   "aliases": [],
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
    "lat": 29.931858,
    "lon": -90.098313,
    "address": "4025 S Saratoga St, New Orleans, LA 70115",
@@ -55164,21 +55169,21 @@
     "factId": "atkinson-stern-tennis-center-new-orleans",
     "name": "Atkinson-Stern Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "NORDC public center with courts open by reservation. It's $5 an hour Mon-Fri before 4pm, and $7 an hour Mon-Fri after 4pm and Sat-Sun.",
+    "publicPlayNote": "City tennis center, outdoors: 9 clay courts and 1 hard court. $5 an hour before 4pm Monday to Thursday, $7 after 4pm and on weekends. The city's pages differ on whether you need to reserve, so call first.",
     "accessLabel": null,
     "nonMemberRate": "$5–$7/hr",
-    "hours": "Monday-Thursday : 9:00 am - 9:00 pm Friday Closed Saturday and Sunday: 9:00am-4:00pm",
+    "hours": "Mon-Thu until 9pm, Sat-Sun until 4pm, closed Fri. Call for the opening time.",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
     "surfaces": [
      "Hart-Tru clay"
     ],
-    "phone": "504-658-3060",
+    "phone": "+1 (504) 658-3060",
     "website": "https://nordc.org/parks/atkinson-stern/",
     "bookingURL": null,
     "sourceURL": "https://nordc.org/parks/atkinson-stern/",
-    "checked": "2026-12-13",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -65017,6 +65022,107 @@
     "bookingURL": "https://www.denvertennispark.org/copy-of-adult-programs",
     "sourceURL": "https://www.denvertennispark.org/faq",
     "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "joe-w-brown-tennis-center-new-orleans",
+   "name": "Joe W. Brown Tennis Center",
+   "aliases": [
+    "Joe W. Brown Park"
+   ],
+   "lat": 30.02909,
+   "lon": -89.9689,
+   "address": "5601 Read Blvd, New Orleans, LA 70127",
+   "facts": {
+    "factId": "joe-w-brown-tennis-center-new-orleans",
+    "name": "Joe W. Brown Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 10 outdoor hard courts, refurbished in 2025. $5 an hour before 4pm Monday to Thursday, $7 after 4pm and on weekends. The city's pages differ on whether you need to reserve, so call first.",
+    "accessLabel": null,
+    "nonMemberRate": "$5–$7/hr",
+    "hours": "Mon-Thu 11am-9pm, Sat-Sun 8am-4pm, closed Fri",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (504) 658-3071",
+    "website": "https://nordc.org/sports/tennis/",
+    "bookingURL": null,
+    "sourceURL": "https://nordc.org/sports/tennis/",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "audubon-park-tennis-courts-new-orleans",
+   "name": "Audubon Park Tennis Courts",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 29.91853,
+   "lon": -90.12851,
+   "address": "6320 Tchoupitoulas St, New Orleans, LA 70118",
+   "facts": {
+    "factId": "audubon-park-tennis-courts-new-orleans",
+    "name": "Audubon Park Tennis Courts",
+    "publicPlay": "yes",
+    "publicPlayNote": "Public clay courts in Audubon Park, outdoors. $18 an hour. Make a free CourtReserve profile to book and pay online.",
+    "accessLabel": null,
+    "nonMemberRate": "$18/hr",
+    "hours": "Tue-Sun 8am-5pm, closed Mon",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay"
+    ],
+    "phone": "+1 (504) 895-1042",
+    "website": "https://audubonnatureinstitute.org/tennis",
+    "bookingURL": "https://app.courtreserve.com/Account/Login",
+    "sourceURL": "https://audubonnatureinstitute.org/tennis",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "goldring-tennis-center-new-orleans",
+   "name": "Goldring Tennis Center (Tulane)",
+   "aliases": [
+    "Goldring Tennis Center"
+   ],
+   "lat": 29.93214,
+   "lon": -90.13293,
+   "address": "200 Broadway St, New Orleans, LA 70118",
+   "facts": {
+    "factId": "goldring-tennis-center-new-orleans",
+    "name": "Goldring Tennis Center (Tulane)",
+    "publicPlay": "yes",
+    "publicPlayNote": "Tulane's outdoor tennis center, open to the public around team times. $18 an hour per court, plus taxes and fees. Book online. No cash.",
+    "accessLabel": null,
+    "nonMemberRate": "$18/hr + tax",
+    "hours": "Tue-Sun, times vary. Closed Mon.",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (504) 247-1025",
+    "website": "https://tulanegreenwave.com/feature/goldring-tennis-center",
+    "bookingURL": "https://tulane.emscloudservice.com/web/",
+    "sourceURL": "https://tulanegreenwave.com/feature/goldring-tennis-center",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
