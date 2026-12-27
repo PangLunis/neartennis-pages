@@ -1,6 +1,6 @@
 {
- "version": 2026122708,
- "generated": "2026-12-27T12:22:46",
+ "version": 2026122709,
+ "generated": "2026-12-27T17:16:48",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -65124,6 +65124,287 @@
     "website": "https://tulanegreenwave.com/feature/goldring-tennis-center",
     "bookingURL": "https://tulane.emscloudservice.com/web/",
     "sourceURL": "https://tulanegreenwave.com/feature/goldring-tennis-center",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "eastside-tennis-fitness-club-detroit",
+   "name": "Eastside Tennis & Fitness Club",
+   "aliases": [
+    "Eastside Athletic Club"
+   ],
+   "lat": 42.41186,
+   "lon": -82.91805,
+   "address": "18201 E Warren Ave, Detroit, MI 48224",
+   "facts": {
+    "factId": "eastside-tennis-fitness-club-detroit",
+    "name": "Eastside Tennis & Fitness Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Guests can buy a $10 day pass up to 5 times in the indoor season; after that you need a membership. Court time is $32 to $48 an hour by time of day. Drop-in drills are $45 for non-members.",
+    "accessLabel": "Guest fee, 5 visits per season",
+    "nonMemberRate": "$10 pass + court",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 7,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (313) 886-2944",
+    "website": "https://www.eastsideclub.com/",
+    "bookingURL": "https://app.courtreserve.com/Online/Portal/Index/7710",
+    "sourceURL": "https://www.eastsideclub.com/membership",
+    "checked": "2026-12-27",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$350",
+      "period": "year"
+     },
+     {
+      "plan": "Couple",
+      "price": "$500",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$650",
+      "period": "year"
+     },
+     {
+      "plan": "Senior 65+",
+      "price": "$220",
+      "period": "year"
+     },
+     {
+      "plan": "Junior under 18",
+      "price": "$150",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.eastsideclub.com/membership"
+   }
+  },
+  {
+   "id": "franklin-athletic-club-southfield",
+   "name": "Franklin Athletic Club",
+   "aliases": [],
+   "lat": 42.5048,
+   "lon": -83.3129,
+   "address": "29350 Northwestern Hwy, Southfield, MI 48034",
+   "facts": {
+    "factId": "franklin-athletic-club-southfield",
+    "name": "Franklin Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with 13 indoor courts. Non-members can join organized practice ($50 for 2 hours) and cardio tennis ($43 for 1.5 hours), and leagues for an extra fee.",
+    "accessLabel": "Classes open to non-members",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 6am-10pm, Sat-Sun 7am-7pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 13,
+    "surfaces": null,
+    "phone": "+1 (248) 352-8000",
+    "website": "https://franklinclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://franklinclub.com/adult-tennis",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "beverly-hills-club-beverly-hills",
+   "name": "Beverly Hills Club",
+   "aliases": [],
+   "lat": 42.52155,
+   "lon": -83.2252,
+   "address": "31555 Southfield Rd, Beverly Hills, MI 48025",
+   "facts": {
+    "factId": "beverly-hills-club-beverly-hills",
+    "name": "Beverly Hills Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with 6 indoor courts. Members book the courts. Non-members can play with a member for a guest fee. Call for the price.",
+    "accessLabel": "Guest fee with a member",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-9pm, Fri 5am-8pm, Sat-Sun 7am-7pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (248) 642-8500",
+    "website": "https://www.beverlyhillsclub.net/",
+    "bookingURL": null,
+    "sourceURL": "https://www.beverlyhillsclub.net/tennis/",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "deer-lake-athletic-club-clarkston",
+   "name": "Deer Lake Athletic Club",
+   "aliases": [],
+   "lat": 42.7274,
+   "lon": -83.4298,
+   "address": "6167 White Lake Rd, Clarkston, MI 48346",
+   "facts": {
+    "factId": "deer-lake-athletic-club-clarkston",
+    "name": "Deer Lake Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with 8 indoor and 2 outdoor courts. Court time and some programs are for members only. Call for the programs non-members can join and their prices.",
+    "accessLabel": "Lessons and programs",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 6am-10pm, Sat-Sun 7am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 8,
+    "surfaces": null,
+    "phone": "+1 (248) 625-8686",
+    "website": "https://deerlakeathleticclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://deerlakeathleticclub.com/index.php/athletic-club/tennis/",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "novi-athletic-club-novi",
+   "name": "Novi Athletic Club",
+   "aliases": [
+    "Sports Club of Novi"
+   ],
+   "lat": 42.46193,
+   "lon": -83.46956,
+   "address": "42500 Nick Lidstrom Dr, Novi, MI 48375",
+   "facts": {
+    "factId": "novi-athletic-club-novi",
+    "name": "Novi Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Guests of a member pay $6 a day for tennis. Court time is $32 to $44 an hour by time of day. The $139 yearly family sports membership lets you reserve courts all year.",
+    "accessLabel": "Guest fee with a member",
+    "nonMemberRate": "$6 + court fee",
+    "hours": "Mon-Thu 5:30am-10pm, Fri 5:30am-9pm, Sat-Sun 6:30am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 12,
+    "surfaces": null,
+    "phone": "+1 (248) 735-8850",
+    "website": "https://sportsclubnovi.com/",
+    "bookingURL": null,
+    "sourceURL": "https://sportsclubnovi.com/default.asp?pid=1271",
+    "checked": "2026-12-27",
+    "dues": [
+     {
+      "plan": "Family sports",
+      "price": "$139",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-sports-club-of-west-bloomfield-west-bloomfie",
+   "name": "The Sports Club of West Bloomfield",
+   "aliases": [],
+   "lat": 42.5446,
+   "lon": -83.3796,
+   "address": "6343 Farmington Rd, West Bloomfield, MI 48322",
+   "facts": {
+    "factId": "the-sports-club-of-west-bloomfield-west-bloomfie",
+    "name": "The Sports Club of West Bloomfield",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Membership club. Its website doesn't say if non-members can play tennis. Call first.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-11pm, Fri 5am-10pm, Sat-Sun 6am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (248) 626-9880",
+    "website": "https://thesportsclubs.com/",
+    "bookingURL": null,
+    "sourceURL": "https://thesportsclubs.com/adult-tennis/",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-rochester-hills-rochester-hills",
+   "name": "Life Time Rochester Hills",
+   "aliases": [],
+   "lat": 42.6673,
+   "lon": -83.1377,
+   "address": "200 W Avon Rd, Rochester Hills, MI 48307",
+   "facts": {
+    "factId": "life-time-rochester-hills-rochester-hills",
+    "name": "Life Time Rochester Hills",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": null,
+    "website": "https://www.lifetime.life/locations/mi/rochester-hills/sports/tennis.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mi/rochester-hills/sports/tennis.html",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "dearborn-racquet-health-club-dearborn",
+   "name": "Dearborn Racquet & Health Club",
+   "aliases": [
+    "DRHC"
+   ],
+   "lat": 42.2917,
+   "lon": -83.2845,
+   "address": "2727 S Gulley Rd, Dearborn, MI 48124",
+   "facts": {
+    "factId": "dearborn-racquet-health-club-dearborn",
+    "name": "Dearborn Racquet & Health Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Tennis and racquetball club where courts are reserved ahead. Its website doesn't say if non-members can play. Call first.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-11pm, Sat-Sun 7am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (313) 562-1296",
+    "website": "https://thedrhc.com/",
+    "bookingURL": null,
+    "sourceURL": "https://thedrhc.com/tennis-racquet-ball/",
     "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
