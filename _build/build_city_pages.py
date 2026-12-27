@@ -75,7 +75,7 @@ def court_row(r):
     if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="{"Park Service" if "nps.gov" in r["url"] else "City"} page for {esc(r["name"])}">Park page</a>'
     if r.get("book"): links += f'<a href="{esc(r["book"])}" rel="noopener" aria-label="Reserve at {esc(r["name"])}">Reserve</a>'
     if r.get("phone"): links += f'<a href="tel:{B.phone(r["phone"])[1]}" aria-label="Call {esc(r["name"])}">{esc(r["phone"])}</a>'
-    return (f'<li id="{rid(r)}"><h3>{mark(kind_of(r)) if kind_of(r) != "day" else ""}{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(r["address"])}</p>' if r.get("address") else "")
+    return (f'<li id="{rid(r)}"><h3>{mark(kind_of(r)) if kind_of(r) != "day" else ""}{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(", ".join(x for x in (r["address"], r.get("town")) if x))}</p>' if r.get("address") else "")
             + f'<p class="what">{esc(". ".join(b for b in bits if b))}</p><p class="links">{links}</p></li>')
 
 def city_page(c, land):
@@ -91,7 +91,7 @@ def city_page(c, land):
     clubs = [r for *_, r in sorted(clubs, key=lambda x: x[:2])]
     title = say.get("title") or f"Public tennis courts in {city}: map, lights, reservations"
     desc = say.get("desc") or f"{courts} outdoor tennis courts at {parks} {c['parks_word']} in {city}, {st}: which have lights, which are walk-on, how to reserve and what it costs. Checked {checked}."
-    items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "SportsActivityLocation", "name": f'{r["name"]} tennis courts', "address": {k: v for k, v in {"@type": "PostalAddress", "streetAddress": r.get("address") or None, "addressLocality": c.get("locality", {}).get(r.get("area"), r.get("area") or city), "addressRegion": st, "addressCountry": "US"}.items() if v},
+    items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "SportsActivityLocation", "name": f'{r["name"]} tennis courts', "address": {k: v for k, v in {"@type": "PostalAddress", "streetAddress": r.get("address") or None, "addressLocality": r.get("town") or c.get("locality", {}).get(r.get("area"), r.get("area") or city), "addressRegion": st, "addressCountry": "US"}.items() if v},
               "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]}}} for i, r in enumerate(lit + day)]     # lit is empty on pages with boroughs
     ld = {"@context": "https://schema.org", "@graph": [B.crumbs(("NearTennis", "/"), (f"Tennis courts in {city}", path)), {"@type": "ItemList", "name": f"Public tennis courts in {city}", "numberOfItems": len(items), "itemListElement": items}]}
     groups = [("lit", "lights", say.get("lit_head", "Courts with lights"), lit), ("day", "no-lights", say.get("day_head", "Courts without lights"), day), ("school", "schools", "High school courts you can reserve", sch)]
