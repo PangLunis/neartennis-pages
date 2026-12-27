@@ -1,0 +1,284 @@
+{
+ "city": "Virginia Beach",
+ "state": "VA",
+ "gov": "City of Virginia Beach",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "indoor_miles": 19,
+ "words": {
+  "title": "Public tennis courts in Virginia Beach, VA: map and lights",
+  "desc": "{courts} public tennis courts at {parks} city parks in Virginia Beach, Virginia: where they are, which have lights, how to rent one, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "The biggest is Lynnhaven Park, with 12 lighted courts. Bayville Farms and Lark Downs have 6 each. The city rents courts for practices, games and tournaments.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor": "The closest indoor courts we know of that non-members can play on. The two in Norfolk let anyone book a court. Cape Henry takes drop-ins, so call it first.",
+  "indoor_head": "Indoor clubs nearby"
+ },
+ "book": {
+  "url": "https://vbforms.forms.govos.com/f/SportsFacilityRental",
+  "text": "Ask to rent a court",
+  "phone": "757-385-0478",
+  "more": [
+   [
+    "How court rentals work",
+    "https://parks.virginiabeach.gov/sports/sports-facility-rentals"
+   ],
+   [
+    "See when courts are rented",
+    "https://calendar.google.com/calendar/embed?src=11e0cbba7359677b207d0300104b0b8e52a4b26f68f640a2dd6b2b81f3741273%40group.calendar.google.com&ctz=America%2FNew_York"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Renting a court",
+   "The city rents courts for practices, games and tournaments. Check its online calendar for open dates, then send the request form. Staff write back with the rules and application. We didn't find a posted price for tennis courts. Questions: 757-385-0478."
+  ],
+  [
+   "Playing without a rental",
+   "We didn't find a city page that says how drop-in tennis works or what it costs, if anything. Before you go to Lynnhaven, Bayville Farms, Lark Downs or Red Wing, look at the rental calendar: almost all of its bookings are at those four."
+  ],
+  [
+   "Hours",
+   "Most of these parks are open from sunrise to sunset. Lynnhaven, Red Wing and Woodstock open at 7:30 a.m. and close at the time posted at the park."
+  ],
+  [
+   "Lights",
+   "The city lists lights at Bayville Farms, Little Island and Lynnhaven. At Lark Downs we saw light poles on air photos, and the city's calendar has winter rentals there that end at 7 or 8 p.m. We don't know how late the lights stay on, or whether every light works."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's park map",
+   "https://vbparkfinder.virginiabeach.gov/"
+  ],
+  [
+   "its park pages",
+   "https://parks.virginiabeach.gov/outdoors/city-parks"
+  ],
+  [
+   "its court rental page",
+   "https://parks.virginiabeach.gov/sports/sports-facility-rentals"
+  ],
+  [
+   "its Salt Marsh Point project page",
+   "https://parks.virginiabeach.gov/about-us/planning-design-development/salt-marsh-point-tennis-court-renovations"
+  ],
+  [
+   "its beach parking page",
+   "https://pw.virginiabeach.gov/parking/sandbridge-parking"
+  ]
+ ],
+ "source_note": "We counted the courts on the city's aerial photos from February and March 2026, so a court changed since then may differ. Salt Marsh Point's courts come from the city's project page.",
+ "sources_differ": [
+  "Lark Downs: the city's map layer says the courts have no lights; the 2026 photos show poles on both sides of each bank of 3, and the rental calendar has 7 bookings from November to February that end at 7 or 8 p.m.",
+  "Campbells Landing: floodlight poles at three corners on the 2026 photos; the city's map layer says not lighted",
+  "Birchwood-Malibu and Woodstock: the city's map layer calls the tennis court indoor; every photo shows it outdoors",
+  "Salt Marsh Point: the early 2026 photo still shows the 2 old tennis courts; the city's project page says the work is complete, with 1 tennis court and 2 pickleball courts",
+  "Red Wing: 5 courts by their paint, but the east one is fenced off with a practice wall across the middle"
+ ],
+ "labels": [
+  [
+   "Town Center",
+   36.8435491,
+   -76.1367855
+  ],
+  [
+   "Oceanfront",
+   36.8461916,
+   -75.9739047
+  ],
+  [
+   "Pungo",
+   36.7231742,
+   -76.017408
+  ],
+  [
+   "Princess Anne",
+   36.7515388,
+   -76.0529875
+  ],
+  [
+   "Creeds",
+   36.6048746,
+   -76.0263182
+  ],
+  [
+   "NAS Oceana",
+   36.8119877,
+   -76.0279192
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Bayville Farms Park",
+   "lat": 36.9039531,
+   "lon": -76.1194871,
+   "address": "4132 First Court Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "Next to Bayside Recreation Center",
+   "url": "https://parks.virginiabeach.gov/outdoors/city-parks/bayville-farms-park"
+  },
+  {
+   "name": "Birchwood-Malibu Park",
+   "lat": 36.8499233,
+   "lon": -76.0982618,
+   "address": "3632 Royal Palm Arch",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "2 separate pickleball courts beside it"
+  },
+  {
+   "name": "Campbells Landing Park",
+   "lat": 36.6089441,
+   "lon": -76.0111891,
+   "address": "1585 Campbells Landing Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand at the corners, but the city doesn't list these courts as lighted"
+  },
+  {
+   "name": "Kings Grant Park",
+   "lat": 36.8609706,
+   "lon": -76.1044127,
+   "address": "3797 Kings Grant Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Lago Mar Park",
+   "lat": 36.743,
+   "lon": -75.98389,
+   "address": "2701 Atwoodtown Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Lake Placid Park",
+   "lat": 36.78214,
+   "lon": -76.04943,
+   "address": "2420 Mirror Lake Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "4 separate pickleball courts beside it"
+  },
+  {
+   "name": "Lark Downs Park",
+   "lat": 36.8156029,
+   "lon": -76.1513275,
+   "address": "828 Monmouth Ln",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand along the courts on the 2026 photos, though the city's park map says no lights"
+  },
+  {
+   "name": "Little Island Park",
+   "lat": 36.6946446,
+   "lon": -75.9245154,
+   "address": "3820 Sandpiper Rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "2 separate pickleball courts beside it. Parking is $4 a day from May 1 to September 30 and free the rest of the year",
+   "url": "https://parks.virginiabeach.gov/outdoors/city-parks/little-island-park"
+  },
+  {
+   "name": "Little Neck Park",
+   "lat": 36.8768548,
+   "lon": -76.0984782,
+   "address": "1277 Little Neck Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Lynnhaven Park",
+   "lat": 36.8665255,
+   "lon": -76.0349146,
+   "address": "1246 Bayne Dr",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "Next to Lynnhaven Middle School"
+  },
+  {
+   "name": "Old Beach Park",
+   "lat": 36.85219,
+   "lon": -75.98564,
+   "address": "2520 Cypress Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "Near the oceanfront"
+  },
+  {
+   "name": "Red Wing Park",
+   "lat": 36.7913537,
+   "lon": -75.9882113,
+   "address": "1398 General Booth Blvd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "The courts are about 0.4 mile in from General Booth Blvd. A fifth court has a practice wall where the net would be",
+   "url": "https://parks.virginiabeach.gov/outdoors/city-parks/red-wing-park"
+  },
+  {
+   "name": "Salt Marsh Point Park",
+   "lat": 36.8360208,
+   "lon": -75.9924252,
+   "address": "141 Marshview Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Newly renovated, with 2 separate pickleball courts",
+   "url": "https://parks.virginiabeach.gov/about-us/planning-design-development/salt-marsh-point-tennis-court-renovations"
+  },
+  {
+   "name": "Woodstock Park",
+   "lat": 36.8125035,
+   "lon": -76.1920889,
+   "address": "5709 Providence Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "2 separate pickleball courts beside it",
+   "url": "https://parks.virginiabeach.gov/outdoors/city-parks/woodstock-park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Creeds (Wayside) Park": "the city's map layer says tennis, but no court shows within 300 m on the 2026 photos",
+  "Larkspur Greens Park": "the city's map layer says tennis, but no court shows on the 2026 photos",
+  "Owl Creek Tennis Center": "now Pickleball Virginia Beach, 44 pickleball courts and no tennis",
+  "Level Green Park": "rebuilt; the city's plan took out the old tennis courts and its page lists none"
+ }
+}
