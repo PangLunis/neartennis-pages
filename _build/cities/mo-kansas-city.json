@@ -1,0 +1,447 @@
+{
+ "city": "Kansas City",
+ "state": "MO",
+ "gov": "City of Kansas City, Missouri",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Kansas City, MO: map, lights, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} city parks in Kansas City, Missouri: where they are, which have lights and how to reserve. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks, and 5 of the parks have lights.",
+  "sub": "Most are first come, first served. The biggest two are the Plaza Tennis Center, with 14, and Minor Park, with 12.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor": "Clubs near Kansas City where non-members can play, at one of them only in some classes and leagues. Overland Park is on the Kansas side.",
+  "indoor_head": "Indoor clubs nearby"
+ },
+ "book": {
+  "url": "https://secure.rec1.com/MO/kansas-city-mo/catalog/index",
+  "text": "City booking site",
+  "phone": "816-513-7500",
+  "more": [
+   [
+    "Court rules",
+    "https://kcparks.org/field-court-reservations/"
+   ],
+   [
+    "Book at the Plaza",
+    "https://sites.google.com/movalley.usta.com/plazatenniscenter/book-a-court"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk-on play",
+   "First come, first served, with no reservation needed. People who hold a court rental or a permit go first."
+  ],
+  [
+   "Reserving",
+   "The city rents tennis courts for short-term use and charges a fee. We didn't find the price on its site, so ask before you book: 816-513-7500."
+  ],
+  [
+   "Plaza Tennis Center",
+   "14 lighted courts run by USTA Missouri Valley. Closed for the season, and it hopes to reopen March 1 if the weather allows. To book online you first make a CourtReserve account, or stop in and the front desk helps you."
+  ],
+  [
+   "Hours",
+   "The city's park pages say 5 a.m. to midnight every day. The Plaza Tennis Center keeps its own hours."
+  ],
+  [
+   "Not on this page",
+   "The city's site still lists courts at Central Park, Prospect Plaza Park, Sheffield Park, The Parade and Town Fork Creek Greenway. On our aerial photos from 2024 we found no court ready for tennis in those parks."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's park pages",
+   "https://kcparks.org/place_types/athletic-courts-fields/"
+  ],
+  [
+   "its court rules",
+   "https://kcparks.org/field-court-reservations/"
+  ],
+  [
+   "its 2024 parks plan",
+   "https://mail.kcparks.org/wp-content/uploads/2024/06/KCMO-Parks-Master-Plan_240423_Report-and-Appendix-compressed.pdf"
+  ],
+  [
+   "the Plaza Tennis Center's own site",
+   "https://sites.google.com/movalley.usta.com/plazatenniscenter"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from February and March 2024, so a court changed since then may differ.",
+ "indoor_miles": 16,
+ "indoor_links": [
+  [
+   "Kansas",
+   "/indoor-tennis/kansas/"
+  ]
+ ],
+ "sources_differ": [
+  "Anita B. Gorman Park: neither the city's page nor the 2024 plan mentions tennis courts; the photo shows two, inside the park in PAD-US (https://doi.org/10.5066/P96WBCHS)",
+  "Ashland Square and Budd Park: the city's pages say two courts; the February 2024 photo shows one and a mini-pitch",
+  "Penn Valley Park: the February 2024 photo shows four tennis courts; the city's page now says two tennis and four pickleball",
+  "Barry Road: the city's page says 8299 N Congress Ave, the 2024 plan 8290",
+  "Kansas City North Community Center: the city's page says tennis courts; the photo shows one"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   39.0978,
+   -94.5859
+  ],
+  [
+   "Westport",
+   39.0537,
+   -94.5906
+  ],
+  [
+   "Waldo",
+   38.9939,
+   -94.5919
+  ],
+  [
+   "Hickman Mills",
+   38.9196,
+   -94.5182
+  ],
+  [
+   "Martin City",
+   38.8853,
+   -94.5963
+  ],
+  [
+   "Gashland",
+   39.2464,
+   -94.5756
+  ],
+  [
+   "Nashua",
+   39.3014,
+   -94.5776
+  ],
+  [
+   "KCI Airport",
+   39.3023,
+   -94.721
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Anita B. Gorman Park",
+   "lat": 39.17933,
+   "lon": -94.56455,
+   "address": "555 NE Vivion Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/anita-b-gorman-park/",
+   "note": "East of the pool, behind the church. The city's page doesn't mention these courts"
+  },
+  {
+   "name": "Arbor Villa Park",
+   "lat": 39.00743,
+   "lon": -94.58847,
+   "address": "1 E 66th Ter",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/arbor-villa-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Ashland Square Park",
+   "lat": 39.08397,
+   "lon": -94.53098,
+   "address": "E 23rd St and Kensington Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/ashland-square-park-tennis-courts/",
+   "note": "The city's page says two, but one is now a soccer mini-pitch. We saw no net up in February 2024"
+  },
+  {
+   "name": "Barry Road Park",
+   "lat": 39.24402,
+   "lon": -94.66727,
+   "address": "8299 N Congress Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/barry-road-tennis-courts/"
+  },
+  {
+   "name": "Blue Hills Park",
+   "lat": 39.03058,
+   "lon": -94.55824,
+   "address": "E 53rd St and Brooklyn Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/blue-hill-park-tennis-courts/",
+   "note": "We see light poles around the courts, but the city doesn't list lights here"
+  },
+  {
+   "name": "Brookside Court",
+   "lat": 39.01311,
+   "lon": -94.59168,
+   "address": "W 63rd St and Brookside Blvd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/brookside-court/",
+   "note": "Pickleball lines on at least 2"
+  },
+  {
+   "name": "Brookside Park",
+   "lat": 39.02496,
+   "lon": -94.58406,
+   "address": "200 E 57th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/brookside-park/",
+   "pickleball": 1,
+   "note": "2 pickleball courts beside it"
+  },
+  {
+   "name": "Budd Park",
+   "lat": 39.1113,
+   "lon": -94.51969,
+   "address": "Anderson Ave and Hardesty Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/budd-park-tennis-courts-2/",
+   "note": "The city's page says two, but one is now a mini-pitch. The court looked worn, with no net up, in February 2024"
+  },
+  {
+   "name": "Chelsea Park",
+   "lat": 39.07778,
+   "lon": -94.526,
+   "address": "2601 Chelsea Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/chelsea-park/",
+   "note": "Beside a basketball court. We couldn't see a net in February 2024"
+  },
+  {
+   "name": "Clark-Ketterman Athletic Field",
+   "lat": 38.93161,
+   "lon": -94.49564,
+   "address": "8100 E 107th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/clark-ketterman-athletic-field/"
+  },
+  {
+   "name": "Gillham Park",
+   "lat": 39.05609,
+   "lon": -94.58044,
+   "address": "3900 Gillham Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/gillham-park-tennis-courts/",
+   "note": "Pickleball courts too"
+  },
+  {
+   "name": "Hyde Park",
+   "lat": 39.06128,
+   "lon": -94.58185,
+   "address": "E 36th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/hyde-park-tennis-courts/",
+   "note": "Pickleball courts too"
+  },
+  {
+   "name": "Kansas City North Community Center",
+   "lat": 39.1653,
+   "lon": -94.5491,
+   "address": "3930 NE Antioch Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/kansas-city-north-community-center/"
+  },
+  {
+   "name": "Loose Park",
+   "lat": 39.03208,
+   "lon": -94.59622,
+   "address": "Summit St and W 52nd Ter",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/loose-park-tennis-courts/",
+   "note": "Backboard for one player"
+  },
+  {
+   "name": "Martin Luther King, Jr. Park",
+   "lat": 39.04141,
+   "lon": -94.56217,
+   "address": "4653 Woodland Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/martin-luther-king-jr-tennis-courts/",
+   "note": "Handball court too"
+  },
+  {
+   "name": "Minor Park Tennis Complex",
+   "lat": 38.91879,
+   "lon": -94.57126,
+   "address": "11420 Blue River Rd",
+   "courts": 12,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/minor-park-tennis-complex/",
+   "note": "Practice boards. Pickleball courts too"
+  },
+  {
+   "name": "Nelson C. Crews Square",
+   "lat": 39.07889,
+   "lon": -94.56123,
+   "address": "E 27th St and Woodland Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/nelson-c-crews-square-tennis-courts/"
+  },
+  {
+   "name": "Penn Valley Park",
+   "lat": 39.07461,
+   "lon": -94.59221,
+   "address": "W 31st St and Penn Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/penn-valley-park-tennis-courts/",
+   "note": "4 pickleball courts too, the city says"
+  },
+  {
+   "name": "Plaza Tennis Center",
+   "lat": 39.04142,
+   "lon": -94.58727,
+   "address": "4747 Mill Creek Pkwy",
+   "courts": 14,
+   "lit": 14,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/plaza-tennis-center/",
+   "note": "Closed for the winter. It hopes to reopen March 1. 2 practice boards",
+   "book": "https://sites.google.com/movalley.usta.com/plazatenniscenter/book-a-court",
+   "phone": "816-531-2235"
+  },
+  {
+   "name": "Roanoke Park",
+   "lat": 39.05954,
+   "lon": -94.60231,
+   "address": "3759 E Roanoke Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/roanoke-park-tennis-courts/",
+   "note": "The city lists pickleball open play here"
+  },
+  {
+   "name": "Seven Oaks Park",
+   "lat": 39.05636,
+   "lon": -94.53469,
+   "address": "3747 Jackson Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/seven-oaks-park-tennis-courts/"
+  },
+  {
+   "name": "Sheila Kemper Dietrich Park",
+   "lat": 39.07899,
+   "lon": -94.57821,
+   "address": "E 27th St and Gillham Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/sheila-kemper-dietrich-park-tennis-courts/",
+   "pickleball": 2
+  },
+  {
+   "name": "Sunnyside Park",
+   "lat": 38.97869,
+   "lon": -94.599,
+   "address": "8201 Summit St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/sunnyside-park-tennis-courts/"
+  },
+  {
+   "name": "Swope Park",
+   "lat": 39.01071,
+   "lon": -94.53481,
+   "address": "6301 Walnut Ridge Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/swope-park-tennis-courts/",
+   "note": "Pickleball beside the courts"
+  },
+  {
+   "name": "Wilbur H. Dunn Park",
+   "lat": 39.00614,
+   "lon": -94.56247,
+   "address": "6699 The Paseo",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/wilbur-h-dunn-park-tennis-courts/"
+  },
+  {
+   "name": "Winnwood Park",
+   "lat": 39.17261,
+   "lon": -94.52749,
+   "address": "4400 N Cypress Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://kcparks.org/places/winnwood-park-tennis-courts/",
+   "note": "The courts looked worn in February 2024"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Central Park": "the city's page says four; the 2024 photo shows two mini-pitches and a blank slab with no lines or nets",
+  "Prospect Plaza Park": "the city's page says two; the 2024 photo shows basketball courts there",
+  "Sheffield Park": "the city's page says two; the 2024 photo shows a bare slab with no lines or nets, and the 2024 parks plan says to resurface it",
+  "The Parade": "the city's page says four lighted courts; none seen inside the park. Four courts stand just west of it on E Truman Rd, owner not confirmed",
+  "Town Fork Creek Greenway": "the city's page says four; none seen anywhere along it, and the 2024 parks plan lists none"
+ }
+}
