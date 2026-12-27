@@ -1,0 +1,478 @@
+{
+ "city": "Baton Rouge",
+ "state": "LA",
+ "gov": "BREC",
+ "checked": "2026-12-27",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Baton Rouge, LA: map and prices",
+  "desc": "{courts} public tennis courts at {parks} parks in and around Baton Rouge, Louisiana: where they are, which have lights, what they cost, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Baton Rouge, in St. George and right beside them.",
+  "sub": "Neighborhood park courts are free. The four staffed tennis centers charge adults $5 an hour before 6 p.m. and $8 after, and you reserve by phone.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor": "Two tennis centers in Baton Rouge rent indoor courts to the public.",
+  "indoor_head": "Indoor tennis centers nearby"
+ },
+ "book": {
+  "url": "https://www.brec.org/tennis",
+  "text": "BREC tennis page",
+  "more": [
+   [
+    "All of BREC's courts (PDF)",
+    "https://www.brec.org/assets/Tennis/2026/BRECTennisandPickleballCourts_REV10.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving a court",
+   "Call the tennis center you want. Every Sunday from 1 p.m. the centers take reservations for the following Monday through Sunday. You can book up to 2.5 hours per person per court, in half-hour steps. They need your name and phone number, and a court is released 15 minutes after the start if nobody shows up."
+  ],
+  [
+   "Prices at the tennis centers",
+   "Adults pay $5 an hour outdoors before 6 p.m. and $8 after. Players under 12 pay $2.50 an hour before 6 p.m. and $8 after. Indoor courts at Independence are $12 an hour. A ball machine is $8 an hour plus the court fee."
+  ],
+  [
+   "Tennis center hours",
+   "Monday to Thursday 8 a.m. to 10 p.m., Friday to Sunday 8 a.m. to 6 p.m. The centers close on January 1."
+  ],
+  [
+   "Neighborhood courts",
+   "BREC says tennis and pickleball on its neighborhood courts are at no charge. Neighborhood parks close at dark and community parks at 10 p.m."
+  ],
+  [
+   "Work at Highland Road",
+   "BREC is replacing and resurfacing the Highland Road courts in stages and expects to finish in winter 2026. Some courts may be closed, so call first."
+  ],
+  [
+   "Farther out",
+   "BREC also runs courts in Baker, Central, Zachary and other parts of the parish. Its court list has them all."
+  ]
+ ],
+ "source_from": "BREC, the parish's parks agency",
+ "runs": "BREC",
+ "sources": [
+  [
+   "Tennis page",
+   "https://www.brec.org/tennis"
+  ],
+  [
+   "Court list",
+   "https://www.brec.org/assets/Tennis/2026/BRECTennisandPickleballCourts_REV10.pdf"
+  ],
+  [
+   "Highland Road work",
+   "https://www.brec.org/page/HighlandImprovements"
+  ],
+  [
+   "Park rules",
+   "https://www.brec.org/ParkRules"
+  ]
+ ],
+ "source_note": "We checked the courts on aerial photos from October 2025, so a court changed since then may differ.",
+ "sources_differ": [
+  "Highland Road: BREC's list says 17 full-size courts; 18 were counted on the October 2025 photo. BREC's number is used.",
+  "Parklawn: BREC's list says 2; one of the two slabs shows only basketball. Counted as 1, with a note.",
+  "Gentilly Court: BREC's list says 14443, its map says 13750. The Census address file knows 13750."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   30.44837,
+   -91.18758
+  ],
+  [
+   "Mid City",
+   30.44725,
+   -91.14114
+  ],
+  [
+   "Shenandoah",
+   30.40377,
+   -91.00426
+  ],
+  [
+   "LSU",
+   30.4062,
+   -91.18541
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Highland Road Community Park",
+   "lat": 30.35229,
+   "lon": -91.07329,
+   "address": "14024 Highland Rd",
+   "courts": 17,
+   "lit": 17,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Staffed tennis center with a hitting wall, plus 5 youth courts not in our count. Courts are being resurfaced in stages, so call first",
+   "url": "https://www.brec.org/park/HighlandTennis",
+   "phone": "225-766-0247"
+  },
+  {
+   "name": "Forest Community Park",
+   "lat": 30.42646,
+   "lon": -91.0273,
+   "address": "13900 S Harrell's Ferry Rd",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Staffed tennis center with a hitting wall",
+   "url": "https://www.brec.org/park/ForestParkTennisCenter",
+   "phone": "225-756-3312"
+  },
+  {
+   "name": "Independence Community Park",
+   "lat": 30.44655,
+   "lon": -91.11039,
+   "address": "7505 Independence Blvd",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Staffed tennis center with a hitting wall. It also has 2 indoor courts, not in our count",
+   "url": "https://www.brec.org/park/IndependenceTennisCenter",
+   "phone": "225-923-2792"
+  },
+  {
+   "name": "City-Brooks Community Park",
+   "lat": 30.43492,
+   "lon": -91.1679,
+   "address": "1515 Dalrymple Dr",
+   "courts": 7,
+   "lit": 7,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Capital One Tennis Center, staffed, with a hitting wall. Two older courts elsewhere in the park aren't on BREC's list or in our count",
+   "url": "https://www.brec.org/park/CapitalOneTennisCenter",
+   "phone": "225-343-3767"
+  },
+  {
+   "name": "Jefferson Highway Park",
+   "lat": 30.42344,
+   "lon": -91.10279,
+   "address": "8133 Jefferson Hwy",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Parkview Park",
+   "lat": 30.44641,
+   "lon": -91.08947,
+   "address": "9000 N Parkview Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn surface. Pickleball lines too"
+  },
+  {
+   "name": "Mayfair Park",
+   "lat": 30.37512,
+   "lon": -91.10858,
+   "address": "655 S Sabine Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Antioch Boulevard Park",
+   "lat": 30.3939,
+   "lon": -91.00073,
+   "address": "6229 Antioch Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Baringer Road Park",
+   "lat": 30.38402,
+   "lon": -91.01822,
+   "address": "7401 Baringer Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Flannery Road Park",
+   "lat": 30.45113,
+   "lon": -91.0361,
+   "address": "801 S Flannery Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn surface. One court also has basketball lines"
+  },
+  {
+   "name": "Howell Community Park",
+   "lat": 30.48093,
+   "lon": -91.13682,
+   "address": "5509 Winbourne Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "Badly worn surface"
+  },
+  {
+   "name": "Jefferson Terrace Park",
+   "lat": 30.39899,
+   "lon": -91.06995,
+   "address": "10202 Cal Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Perkins Road Community Park",
+   "lat": 30.39883,
+   "lon": -91.11706,
+   "address": "7122 Perkins Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Riverbend Park",
+   "lat": 30.38571,
+   "lon": -91.20185,
+   "address": "5800 Riverbend Lakes Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Sharp Road Park",
+   "lat": 30.45,
+   "lon": -91.06915,
+   "address": "501 Sharp Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Bayou Manchac Park",
+   "lat": 30.34796,
+   "lon": -90.98738,
+   "address": "19010 Jefferson Hwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Brookfield Park",
+   "lat": 30.3585,
+   "lon": -90.99961,
+   "address": "17650 Brookfield Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Cedarcrest Park",
+   "lat": 30.42792,
+   "lon": -91.07191,
+   "address": "2490 Silverest Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net on the October 2025 photo"
+  },
+  {
+   "name": "Drusilla Lane Park",
+   "lat": 30.42763,
+   "lon": -91.0854,
+   "address": "2546 Drusilla Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Erich and Lea Sternberg Park",
+   "lat": 30.37044,
+   "lon": -90.99845,
+   "address": "8715 Round Oak Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Gentilly Court Park",
+   "lat": 30.37061,
+   "lon": -91.06362,
+   "address": "13750 Gentilly Ct",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Goodwood Park",
+   "lat": 30.44257,
+   "lon": -91.12841,
+   "address": "6025 Sevenoaks Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Lafitte Drive Park",
+   "lat": 30.45877,
+   "lon": -91.0288,
+   "address": "400 Lafitte Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn surface, and a basketball hoop on the court"
+  },
+  {
+   "name": "Longridge Park",
+   "lat": 30.42128,
+   "lon": -91.04598,
+   "address": "12127 Longridge Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Faint lines"
+  },
+  {
+   "name": "Meadow Park",
+   "lat": 30.37069,
+   "lon": -91.0684,
+   "address": "6951 Meadow Park Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lines nearly worn away"
+  },
+  {
+   "name": "North Sherwood Forest Community Park",
+   "lat": 30.47954,
+   "lon": -91.05745,
+   "address": "3140 N Sherwood Forest Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Old Hammond Highway Park",
+   "lat": 30.43153,
+   "lon": -91.08691,
+   "address": "8900 Old Hammond Hwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lines nearly worn away"
+  },
+  {
+   "name": "Parklawn Park",
+   "lat": 30.40392,
+   "lon": -91.04555,
+   "address": "12248 Parklawn Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "BREC lists 2 courts here. On the October 2025 photo the other one shows only basketball"
+  },
+  {
+   "name": "Red Oaks Park",
+   "lat": 30.46777,
+   "lon": -91.06275,
+   "address": "2100 Green Oak Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Rue LeBouef Park",
+   "lat": 30.36953,
+   "lon": -91.0916,
+   "address": "11600 Rue LeBouef",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Santa Maria Park",
+   "lat": 30.34185,
+   "lon": -91.01097,
+   "address": "18460 Santa Maria Pkwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Thomas Maher Park",
+   "lat": 30.48365,
+   "lon": -91.10408,
+   "address": "8200 Oak View Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "West Brookstown Park",
+   "lat": 30.49198,
+   "lon": -91.13123,
+   "address": "4500 E Brookstown Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net on the October 2025 photo"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Gus Young Park": "On BREC's list with 1 court, but the photo shows two basketball courts and no tennis court.",
+  "Scotlandville Parkway": "On BREC's map; cracked slabs and basketball only on the photo.",
+  "Anna T. Jordan Community Park": "BREC's 2026 list has it as pickleball only.",
+  "City-Brooks, older pair": "Two courts away from the tennis center, not on BREC's list. Named in the note, not counted."
+ }
+}
