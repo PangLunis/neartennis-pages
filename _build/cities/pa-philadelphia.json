@@ -1,0 +1,732 @@
+{
+ "city": "Philadelphia",
+ "state": "PA",
+ "gov": "the City of Philadelphia",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "indoor_miles": 13,
+ "groups": [
+  "Center City and South",
+  "West and Southwest",
+  "North",
+  "Northwest",
+  "Northeast"
+ ],
+ "locality": {
+  "Center City and South": "Philadelphia",
+  "West and Southwest": "Philadelphia",
+  "North": "Philadelphia",
+  "Northwest": "Philadelphia",
+  "Northeast": "Philadelphia"
+ },
+ "words": {
+  "title": "Public tennis courts in Philadelphia: map, how to reserve, indoor courts",
+  "desc": "{courts} public tennis courts at {parks} city parks, playgrounds and rec centers in Philadelphia, PA: where they are, how to reserve one and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks, playgrounds and rec centers.",
+  "sub": "Groups need a city permit to reserve a court.",
+  "indoor": "The closest indoor courts we know of that non-members can play on. Most rent courts by the hour. A few want a membership first or only take you in a class.",
+  "indoor_head": "Indoor courts nearby"
+ },
+ "book": {
+  "url": "https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/event-permits/events-in-a-city-park-field-or-rec-center/reserve-a-parks-recreation-facility/",
+  "text": "Reserve a court for a group",
+  "phone": "215-683-3600",
+  "more": [
+   [
+    "Permit fees (PDF)",
+    "https://www.phila.gov/media/20240213112044/Athletic-Fee-Schedule-2024.pdf"
+   ],
+   [
+    "Find a park or rec center",
+    "https://www.phila.gov/parks-rec-finder/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "The city says you need a permit to reserve one of its facilities for a group. Its 2024 fee list has a tennis court at $25 for two hours for adult groups."
+  ],
+  [
+   "Walking on",
+   "The city's pages don't spell out rules for playing without a permit. A group with a permit has the court to itself, so look for a sign or call first."
+  ],
+  [
+   "Hours",
+   "Rec centers and playgrounds close at 10 pm and most parks at 1 am. A few parks have their own hours, shown in the list."
+  ],
+  [
+   "Lights",
+   "The city doesn't say which courts have lights, so this page doesn't either."
+  ],
+  [
+   "Closed now",
+   "The city's site lists Cherashore, F.J. Myers, Olney, Simons, Vogt and Waterview as closed to the public, so their courts aren't counted here."
+  ],
+  [
+   "Worn courts",
+   "Some city courts are in rough shape. The list says so where the surface or lines looked bad on aerial photos from August 2025."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's park and rec center finder",
+   "https://www.phila.gov/parks-rec-finder/"
+  ],
+  [
+   "its permit page",
+   "https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/event-permits/events-in-a-city-park-field-or-rec-center/reserve-a-parks-recreation-facility/"
+  ],
+  [
+   "its 2024 fees",
+   "https://www.phila.gov/media/20240213112044/Athletic-Fee-Schedule-2024.pdf"
+  ],
+  [
+   "its park rules",
+   "https://www.phila.gov/media/20240228151106/Parks-and-Recreation-regulations-update-202308.pdf"
+  ],
+  [
+   "its address list",
+   "https://www.phila.gov/media/20240702154500/2024.07.02-Updated-Ex-A-for-EO-No-4-22.pdf"
+  ],
+  [
+   "the Garden Court group's page",
+   "https://www.gardencourtca.org/tennis"
+  ]
+ ],
+ "source_from": "the city and one neighborhood group",
+ "source_note": "The city's pages don't say how many courts each park has, so we counted them on aerial photos from August 2025.",
+ "labels": [
+  [
+   "Center City",
+   39.9526,
+   -75.1652
+  ],
+  [
+   "South Philly",
+   39.925,
+   -75.16
+  ],
+  [
+   "University City",
+   39.951,
+   -75.196
+  ],
+  [
+   "Germantown",
+   40.03,
+   -75.162
+  ],
+  [
+   "Chestnut Hill",
+   40.076,
+   -75.208
+  ],
+  [
+   "Roxborough",
+   40.04,
+   -75.233
+  ],
+  [
+   "Fishtown",
+   39.972,
+   -75.129
+  ],
+  [
+   "Fox Chase",
+   40.076,
+   -75.08
+  ],
+  [
+   "Far Northeast",
+   40.103,
+   -74.99
+  ],
+  [
+   "Airport",
+   39.875,
+   -75.243
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Barry Playground",
+   "area": "Center City and South",
+   "lat": 39.91609,
+   "lon": -75.17847,
+   "address": "2838 S 18th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "FDR Park",
+   "area": "Center City and South",
+   "lat": 39.90411,
+   "lon": -75.17568,
+   "address": "3500 S Broad St",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open 6 am to 6 pm in winter, to 9 pm from April"
+  },
+  {
+   "name": "FDR Park, south courts",
+   "area": "Center City and South",
+   "lat": 39.89844,
+   "lon": -75.18514,
+   "address": "3500 S Broad St",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Farther into the park, by the wetland"
+  },
+  {
+   "name": "Hawthorne Cultural Center",
+   "area": "Center City and South",
+   "lat": 39.9383,
+   "lon": -75.16375,
+   "address": "1200 Carpenter St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Markward Playground",
+   "area": "Center City and South",
+   "lat": 39.94807,
+   "lon": -75.1828,
+   "address": "400 S Taney St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In Schuylkill River Park"
+  },
+  {
+   "name": "Seger Recreation Center",
+   "area": "Center City and South",
+   "lat": 39.94351,
+   "lon": -75.15906,
+   "address": "1020 Lombard St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Wharton Square",
+   "area": "Center City and South",
+   "lat": 39.93538,
+   "lon": -75.18376,
+   "address": "1300 S 23rd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Chamounix Tennis Courts",
+   "area": "West and Southwest",
+   "lat": 39.99931,
+   "lon": -75.20142,
+   "address": "3601 Chamounix Dr",
+   "courts": 12,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In West Fairmount Park. A few courts looked cracked in 2025"
+  },
+  {
+   "name": "Cobbs Creek Park",
+   "area": "West and Southwest",
+   "lat": 39.95048,
+   "lon": -75.2499,
+   "address": "700 Cobbs Creek Pkwy",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Eastwick Regional Playground",
+   "area": "West and Southwest",
+   "lat": 39.90477,
+   "lon": -75.25058,
+   "address": "7899 Mercury Pl",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Garden Court Tennis Courts",
+   "area": "West and Southwest",
+   "lat": 39.95315,
+   "lon": -75.21657,
+   "address": "4710 Spruce St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Free and open to anyone, says the neighborhood group that looks after them"
+  },
+  {
+   "name": "J. Finnegan Playground",
+   "area": "West and Southwest",
+   "lat": 39.91417,
+   "lon": -75.23202,
+   "address": "6801 Grovers Ave",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked worn in 2025"
+  },
+  {
+   "name": "Kingsessing Recreation Center",
+   "area": "West and Southwest",
+   "lat": 39.94247,
+   "lon": -75.21835,
+   "address": "4901 Kingsessing Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Reopened in May 2026 after a renovation"
+  },
+  {
+   "name": "Lee Cultural Center",
+   "area": "West and Southwest",
+   "lat": 39.96096,
+   "lon": -75.21074,
+   "address": "4372 Haverford Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Parkside Evans",
+   "area": "West and Southwest",
+   "lat": 39.98397,
+   "lon": -75.22638,
+   "address": "5271 Parkside Ave",
+   "courts": 9,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Rose Recreation Center",
+   "area": "West and Southwest",
+   "lat": 39.97361,
+   "lon": -75.2606,
+   "address": "1225 N 75th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "West Mill Creek",
+   "area": "West and Southwest",
+   "lat": 39.9693,
+   "lon": -75.22506,
+   "address": "5100 Westminster Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "East Fairmount Park, 33rd Street courts",
+   "area": "North",
+   "lat": 39.99076,
+   "lon": -75.18808,
+   "courts": 10,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "East Poplar Playground",
+   "area": "North",
+   "lat": 39.96737,
+   "lon": -75.15111,
+   "address": "800 N 8th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "East Poplar Playground, ball field court",
+   "area": "North",
+   "lat": 39.96831,
+   "lon": -75.1502,
+   "address": "800 N 8th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Across the street, by the ball field"
+  },
+  {
+   "name": "Hunting Park",
+   "area": "North",
+   "lat": 40.01484,
+   "lon": -75.14178,
+   "address": "1101 W Hunting Park Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Morris Estate Cultural Center",
+   "area": "North",
+   "lat": 40.05031,
+   "lon": -75.14685,
+   "address": "1610 Chelten Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Penrose Playground",
+   "area": "North",
+   "lat": 39.98592,
+   "lon": -75.15154,
+   "address": "1101 W Susquehanna Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Reyburn Park",
+   "area": "North",
+   "lat": 39.99487,
+   "lon": -75.1654,
+   "address": "1950 W Lehigh Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked worn in 2025"
+  },
+  {
+   "name": "Sturgis Playground",
+   "area": "North",
+   "lat": 40.04951,
+   "lon": -75.12419,
+   "address": "6420 N 2nd St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked worn in 2025"
+  },
+  {
+   "name": "Allens Lane Art Center",
+   "area": "Northwest",
+   "lat": 40.05153,
+   "lon": -75.20275,
+   "address": "651 W Allens Ln",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open 6 am to 9 pm"
+  },
+  {
+   "name": "Awbury Park & Recreation Center",
+   "area": "Northwest",
+   "lat": 40.05276,
+   "lon": -75.16387,
+   "address": "6101 Ardleigh St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open 6 am to 9 pm"
+  },
+  {
+   "name": "Fernhill Park",
+   "area": "Northwest",
+   "lat": 40.02066,
+   "lon": -75.16868,
+   "address": "4600 Morris St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Finley Playground",
+   "area": "Northwest",
+   "lat": 40.06424,
+   "lon": -75.16965,
+   "address": "1006 E Hortter St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Houston Playground",
+   "area": "Northwest",
+   "lat": 40.06993,
+   "lon": -75.23182,
+   "address": "994 Sequoia Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "McDevitt Recreation Center",
+   "area": "Northwest",
+   "lat": 40.00899,
+   "lon": -75.18701,
+   "address": "3580 Scotts Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked worn in 2025"
+  },
+  {
+   "name": "Pleasant Playground",
+   "area": "Northwest",
+   "lat": 40.0571,
+   "lon": -75.18277,
+   "address": "305 Slocum St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Water Tower Recreation Center",
+   "area": "Northwest",
+   "lat": 40.07485,
+   "lon": -75.2003,
+   "address": "267 E Hartwell Ln",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "6 separate pickleball courts"
+  },
+  {
+   "name": "Bridesburg Recreation Center",
+   "area": "Northeast",
+   "lat": 39.99947,
+   "lon": -75.06861,
+   "address": "4625 Richmond St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lines looked faded in 2025"
+  },
+  {
+   "name": "Disston Park",
+   "area": "Northeast",
+   "lat": 40.01882,
+   "lon": -75.0487,
+   "address": "6447 Keystone St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lines looked faded in 2025"
+  },
+  {
+   "name": "Fox Chase Recreation Center",
+   "area": "Northeast",
+   "lat": 40.07431,
+   "lon": -75.08147,
+   "address": "7901 Ridgeway St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Separate pickleball courts"
+  },
+  {
+   "name": "Hayes Playground",
+   "area": "Northeast",
+   "lat": 40.09148,
+   "lon": -75.02154,
+   "address": "9949 President St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Jardel Memorial Field",
+   "area": "Northeast",
+   "lat": 40.05676,
+   "lon": -75.07685,
+   "address": "1400 Cottman Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 4
+  },
+  {
+   "name": "Junod Playground",
+   "area": "Northeast",
+   "lat": 40.10355,
+   "lon": -74.96964,
+   "address": "12770 Dunks Ferry Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked cracked in 2025"
+  },
+  {
+   "name": "Lackman Playground",
+   "area": "Northeast",
+   "lat": 40.1001,
+   "lon": -75.03328,
+   "address": "1165 Bartlett St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One is also lined for pickleball"
+  },
+  {
+   "name": "Max Myers Playground",
+   "area": "Northeast",
+   "lat": 40.03893,
+   "lon": -75.07128,
+   "address": "1805 Hellerman St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked very worn in 2025"
+  },
+  {
+   "name": "Mitchell Playground",
+   "area": "Northeast",
+   "lat": 40.06858,
+   "lon": -74.99193,
+   "address": "3694 Chesterfield Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Palmer Playground",
+   "area": "Northeast",
+   "lat": 40.09502,
+   "lon": -74.98899,
+   "address": "2972 Comly Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Pelbano Playground",
+   "area": "Northeast",
+   "lat": 40.06182,
+   "lon": -75.05142,
+   "address": "2138 Solly Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Picariello Playground",
+   "area": "Northeast",
+   "lat": 40.08001,
+   "lon": -74.98874,
+   "address": "10815 Calera Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Russo Playground",
+   "area": "Northeast",
+   "lat": 40.02903,
+   "lon": -75.03378,
+   "address": "7301 Torresdale Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Tacony Creek Park",
+   "area": "Northeast",
+   "lat": 40.03377,
+   "lon": -75.11018,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open 6 am to 9 pm"
+  },
+  {
+   "name": "Torresdale Recreation Center",
+   "area": "Northeast",
+   "lat": 40.05926,
+   "lon": -74.99797,
+   "address": "9501 Leon St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Wissinoming Park",
+   "area": "Northeast",
+   "lat": 40.02516,
+   "lon": -75.07,
+   "address": "5801 Frankford Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Cherashore Playground": "city's site says closed to the public, Dec 2026",
+  "Simons Recreation Center": "city's site says closed to the public, Dec 2026",
+  "Vogt Playground": "city's site says closed to the public, Dec 2026",
+  "Waterview Recreation Center": "city's site says closed to the public, Dec 2026",
+  "F.J. Myers Recreation Center": "city's site says closed to the public, Dec 2026 (renovation)",
+  "Olney Recreation Center": "city's site says closed to the public, Dec 2026 (renovation)",
+  "Lawncrest Recreation Center": "city's site says closed to the public, Dec 2026 (heating); no courts left on the 2025 photo",
+  "Boyle Recreation Center": "2 courts, but the lines can hardly be seen on the 2025 photo",
+  "Fisher Park": "no lines left on the 2025 photo",
+  "Dendy Recreation Center": "no lines left on the 2025 photo",
+  "Stenton Park": "no lines left on the 2025 photo",
+  "Weccacoe Playground": "no lines left on the 2025 photo",
+  "Pepper": "one of four courts left on the 2025 photo, the rest repainted",
+  "McArdle, Northwood Park and Gorgas Park": "lines almost gone on the 2025 photo",
+  "Ernie Field and the courts on Locust Ave": "owner not found",
+  "Schools and colleges": "Penn, Drexel, Saul High School and others: not city park courts"
+ }
+}
