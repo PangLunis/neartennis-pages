@@ -1,0 +1,1036 @@
+{
+ "city": "Houston",
+ "state": "TX",
+ "gov": "the City of Houston",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "indoor_miles": 14,
+ "groups": [
+  "City tennis centers",
+  "Central",
+  "North",
+  "East and southeast",
+  "South and southwest",
+  "West"
+ ],
+ "locality": {
+  "City tennis centers": "Houston",
+  "Central": "Houston",
+  "North": "Houston",
+  "East and southeast": "Houston",
+  "South and southwest": "Houston",
+  "West": "Houston"
+ },
+ "words": {
+  "title": "Public tennis courts in Houston: map, lights, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Houston, TX: where they are, which have lights and how to reserve one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "Two city tennis centers take reservations, from $4 for 90 minutes.",
+  "indoor": "The closest indoor courts we know of that non-members can play on. One rents courts to anyone by the hour. The other is a club that welcomes drop-ins, so call it first.",
+  "indoor_head": "Indoor courts nearby"
+ },
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/houstonparks/home?onlineSiteId=10&from_original_cui=true",
+  "text": "Reserve at Memorial Park",
+  "phone": "832-977-1745",
+  "more": [
+   [
+    "Reserve at Lee LeClear",
+    "https://anc.apm.activecommunities.com/houstonparks/home?onlineSiteId=11&from_original_cui=true"
+   ],
+   [
+    "City tennis page",
+    "https://www.houstontx.gov/parks/tennis.html"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "You can reserve a court online at Memorial Park and Lee LeClear. The city's fee list says $4 a court for 90 minutes, $6 at busier times, and $2 for juniors."
+  ],
+  [
+   "Walking on",
+   "At the two centers, walking on costs $3.50 a court for 90 minutes, or $5.50 at busier times. The city's tennis pages don't list a fee or a way to reserve for the neighborhood courts."
+  ],
+  [
+   "Hours",
+   "City parks are open from dawn to dusk unless a sign says otherwise. Call the tennis centers for their hours."
+  ],
+  [
+   "Lights",
+   "Parks marked with lights are the ones the city's own list says have them. We haven't checked that they all work."
+  ],
+  [
+   "Closed now",
+   "Homer Ford Tennis Center closed in August 2026 while MacGregor Park is rebuilt. Anderson Park has been closed since November. Their courts aren't counted here."
+  ],
+  [
+   "Worn courts",
+   "The list says so where the surface or lines looked bad on aerial photos taken between September 2025 and January 2026."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.houstontx.gov/parks/tennis.html"
+  ],
+  [
+   "its list of neighborhood courts",
+   "https://www.houstontx.gov/sites/default/files/parks/2026/tenniscenters.pdf"
+  ],
+  [
+   "its park inventory",
+   "https://www.houstontx.gov/sites/default/files/migrated/parks/pdfs/HPARDInventory.pdf"
+  ],
+  [
+   "its pickleball page",
+   "https://www.houstontx.gov/parks/pickleballcourts.html"
+  ],
+  [
+   "its fee schedule",
+   "https://cohweb.houstontx.gov/FIN_FeeSchedule/default.aspx"
+  ],
+  [
+   "its park rules",
+   "https://www.houstontx.gov/parks/parkrules.html"
+  ],
+  [
+   "its closure notices",
+   "https://www.houstontx.gov/parks/"
+  ],
+  [
+   "the Houston Parks Board on MacGregor Park",
+   "https://houstonparksboard.org/macgregor-park/"
+  ]
+ ],
+ "source_from": "the city and the Houston Parks Board",
+ "source_note": "Some courts on the city's list are gone or have become something else, so we counted what is there now on aerial photos taken between September 2025 and January 2026.",
+ "labels": [
+  [
+   "Downtown",
+   29.758,
+   -95.365
+  ],
+  [
+   "Montrose",
+   29.744,
+   -95.393
+  ],
+  [
+   "The Heights",
+   29.799,
+   -95.4
+  ],
+  [
+   "Galleria",
+   29.739,
+   -95.464
+  ],
+  [
+   "Meyerland",
+   29.687,
+   -95.468
+  ],
+  [
+   "Alief",
+   29.706,
+   -95.596
+  ],
+  [
+   "Memorial",
+   29.77,
+   -95.57
+  ],
+  [
+   "Spring Branch",
+   29.802,
+   -95.51
+  ],
+  [
+   "Acres Homes",
+   29.865,
+   -95.435
+  ],
+  [
+   "Hobby Airport",
+   29.646,
+   -95.277
+  ],
+  [
+   "East End",
+   29.738,
+   -95.31
+  ],
+  [
+   "Clear Lake",
+   29.58,
+   -95.12
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Memorial Park Tennis Center",
+   "area": "City tennis centers",
+   "lat": 29.776326,
+   "lon": -95.435186,
+   "address": "1500 Memorial Loop",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Reserve or walk on. $4 to $6 for 90 minutes",
+   "phone": "832-977-1745",
+   "book": "https://anc.apm.activecommunities.com/houstonparks/home?onlineSiteId=10&from_original_cui=true"
+  },
+  {
+   "name": "Lee LeClear Tennis Center",
+   "area": "City tennis centers",
+   "lat": 29.679021,
+   "lon": -95.529295,
+   "address": "9506 S Gessner",
+   "courts": 26,
+   "lit": 26,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "In Braeburn Glen Park. Reserve or walk on. $4 to $6 for 90 minutes",
+   "phone": "346-898-5172",
+   "book": "https://anc.apm.activecommunities.com/houstonparks/home?onlineSiteId=11&from_original_cui=true"
+  },
+  {
+   "name": "Cherryhurst Park",
+   "area": "Central",
+   "lat": 29.74442,
+   "lon": -95.39839,
+   "address": "1700 Missouri",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Cleveland Park",
+   "area": "Central",
+   "lat": 29.76355,
+   "lon": -95.4036,
+   "address": "4100 Memorial",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Emancipation Park",
+   "area": "Central",
+   "lat": 29.73624,
+   "lon": -95.36449,
+   "address": "3018 Emancipation",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Fleming Park",
+   "area": "Central",
+   "lat": 29.72228,
+   "lon": -95.40644,
+   "address": "1901 Sunset",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Halbert Park",
+   "area": "Central",
+   "lat": 29.80661,
+   "lon": -95.39589,
+   "address": "200 East 23rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Jaycee Park",
+   "area": "Central",
+   "lat": 29.79477,
+   "lon": -95.43646,
+   "address": "1300 Seamist",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "2 pickleball courts beside them"
+  },
+  {
+   "name": "Metropolitan Multi-Service Center",
+   "area": "Central",
+   "lat": 29.75223,
+   "lon": -95.40099,
+   "address": "1475 W Gray",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Milroy Park",
+   "area": "Central",
+   "lat": 29.79312,
+   "lon": -95.39992,
+   "address": "1205 Yale",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Montie Beach Park",
+   "area": "Central",
+   "lat": 29.79939,
+   "lon": -95.37837,
+   "address": "915 Northwood",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Moody Park",
+   "area": "Central",
+   "lat": 29.79346,
+   "lon": -95.36547,
+   "address": "3725 Fulton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Proctor Plaza Park",
+   "area": "Central",
+   "lat": 29.79331,
+   "lon": -95.38128,
+   "address": "803 W Temple",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "River Oaks Park",
+   "area": "Central",
+   "lat": 29.7418,
+   "lon": -95.43582,
+   "address": "3600 Locke Lane",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also called Pumpkin Park"
+  },
+  {
+   "name": "Settegast Park",
+   "area": "Central",
+   "lat": 29.75231,
+   "lon": -95.34329,
+   "address": "3001 Garrow",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Spotts Park",
+   "area": "Central",
+   "lat": 29.76611,
+   "lon": -95.39488,
+   "address": "401 S Heights",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Woodland Park",
+   "area": "Central",
+   "lat": 29.78302,
+   "lon": -95.37161,
+   "address": "212 Parkview",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Wright-Bembry Park",
+   "area": "Central",
+   "lat": 29.80607,
+   "lon": -95.41391,
+   "address": "850 W 23rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Cole Creek Park",
+   "area": "North",
+   "lat": 29.85604,
+   "lon": -95.49887,
+   "address": "7200 Drowsy Pine",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Dodson Lake Park",
+   "area": "North",
+   "lat": 29.84194,
+   "lon": -95.3315,
+   "address": "9010 Dodson",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Graham Park",
+   "area": "North",
+   "lat": 29.81801,
+   "lon": -95.40952,
+   "address": "540 West 34th",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Highland Park",
+   "area": "North",
+   "lat": 29.85475,
+   "lon": -95.4568,
+   "address": "3316 DeSoto",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Hutcheson Park",
+   "area": "North",
+   "lat": 29.80856,
+   "lon": -95.31554,
+   "address": "5400 Lockwood",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Independence Heights Park",
+   "area": "North",
+   "lat": 29.81878,
+   "lon": -95.391,
+   "address": "601 East 35th",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Keith-Wiess Park",
+   "area": "North",
+   "lat": 29.88947,
+   "lon": -95.35115,
+   "address": "12300 Aldine-Westfield",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Lincoln Park",
+   "area": "North",
+   "lat": 29.8801,
+   "lon": -95.42403,
+   "address": "979 Grenshaw",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Mangum Manor Park",
+   "area": "North",
+   "lat": 29.82612,
+   "lon": -95.4691,
+   "address": "5235 Saxon",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Melrose Park",
+   "area": "North",
+   "lat": 29.87701,
+   "lon": -95.37228,
+   "address": "12250 Melrose Park",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Oak Forest Park",
+   "area": "North",
+   "lat": 29.82096,
+   "lon": -95.43681,
+   "address": "1403 Du Barry",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "R.L. and Cora Johnson Park",
+   "area": "North",
+   "lat": 29.84875,
+   "lon": -95.53928,
+   "address": "9801 Tanner",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts. Carverdale Park on the city's tennis list"
+  },
+  {
+   "name": "Scenic Woods Park",
+   "area": "North",
+   "lat": 29.86352,
+   "lon": -95.29417,
+   "address": "7449 Lakewood",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Tidwell Park",
+   "area": "North",
+   "lat": 29.85258,
+   "lon": -95.30539,
+   "address": "9720 Spaulding",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Winzer Park",
+   "area": "North",
+   "lat": 29.86649,
+   "lon": -95.44526,
+   "address": "7300 Carver",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Beverly Hills Park",
+   "area": "East and southeast",
+   "lat": 29.61582,
+   "lon": -95.23637,
+   "address": "10201 Kingspoint",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Charlton Park",
+   "area": "East and southeast",
+   "lat": 29.68693,
+   "lon": -95.27279,
+   "address": "8200 Park Place",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Clinton Park",
+   "area": "East and southeast",
+   "lat": 29.74431,
+   "lon": -95.26296,
+   "address": "200 Mississippi",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Crestmont Park",
+   "area": "East and southeast",
+   "lat": 29.63587,
+   "lon": -95.34611,
+   "address": "5100 Selinsky",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Dow Park",
+   "area": "East and southeast",
+   "lat": 29.66508,
+   "lon": -95.27277,
+   "address": "7942 Rockhill",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Finnigan Park",
+   "area": "East and southeast",
+   "lat": 29.76923,
+   "lon": -95.32028,
+   "address": "4900 Providence",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Greenwood Park",
+   "area": "East and southeast",
+   "lat": 29.78476,
+   "lon": -95.19539,
+   "address": "602 Beresford",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Grimes Park",
+   "area": "East and southeast",
+   "lat": 29.65803,
+   "lon": -95.34622,
+   "address": "5150 Reed",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Hartman Park",
+   "area": "East and southeast",
+   "lat": 29.72156,
+   "lon": -95.26187,
+   "address": "9311 E Avenue P",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Law Park",
+   "area": "East and southeast",
+   "lat": 29.6608,
+   "lon": -95.32093,
+   "address": "6020 Vassar",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Mason Park",
+   "area": "East and southeast",
+   "lat": 29.72715,
+   "lon": -95.29572,
+   "address": "541 S 75th",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Meadowcreek Village Park",
+   "area": "East and southeast",
+   "lat": 29.68106,
+   "lon": -95.24195,
+   "address": "5333 Berry Creek",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Sagemont Park",
+   "area": "East and southeast",
+   "lat": 29.59918,
+   "lon": -95.21728,
+   "address": "11507 Hughes",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Walter Jones Park",
+   "area": "East and southeast",
+   "lat": 29.60617,
+   "lon": -95.27778,
+   "address": "8000 Coastway",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Wilson Memorial Park",
+   "area": "East and southeast",
+   "lat": 29.64073,
+   "lon": -95.22001,
+   "address": "100 Gilpin",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Alief Community Park",
+   "area": "South and southwest",
+   "lat": 29.7011,
+   "lon": -95.58912,
+   "address": "11903 Bellaire",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Bonham Park",
+   "area": "South and southwest",
+   "lat": 29.68754,
+   "lon": -95.52137,
+   "address": "8401 Braes Acres",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Gail Reeves Park",
+   "area": "South and southwest",
+   "lat": 29.68267,
+   "lon": -95.48783,
+   "address": "8800 Mullins",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Karl Young Park",
+   "area": "South and southwest",
+   "lat": 29.69374,
+   "lon": -95.44142,
+   "address": "7800 Stella Link",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Linkwood Park",
+   "area": "South and southwest",
+   "lat": 29.68709,
+   "lon": -95.43329,
+   "address": "3699 Norris",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Meyerland Park",
+   "area": "South and southwest",
+   "lat": 29.68227,
+   "lon": -95.471,
+   "address": "5151 Jason",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Sharpstown Park",
+   "area": "South and southwest",
+   "lat": 29.70565,
+   "lon": -95.52865,
+   "address": "8200 Bellaire",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Sunnyside Park",
+   "area": "South and southwest",
+   "lat": 29.66874,
+   "lon": -95.37305,
+   "address": "3502 Bellfort",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Westbury Park",
+   "area": "South and southwest",
+   "lat": 29.66562,
+   "lon": -95.48458,
+   "address": "5635 Willowbend",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Westwood Park",
+   "area": "South and southwest",
+   "lat": 29.67705,
+   "lon": -95.44174,
+   "address": "4045 Lemac",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Willow Park",
+   "area": "South and southwest",
+   "lat": 29.66805,
+   "lon": -95.4546,
+   "address": "10425 Cliffwood",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Windsor Village Park",
+   "area": "South and southwest",
+   "lat": 29.61773,
+   "lon": -95.47261,
+   "address": "14441 Croquet",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Zollie Scales Park",
+   "area": "South and southwest",
+   "lat": 29.689795,
+   "lon": -95.373642,
+   "address": "3501 Corder",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Bendwood Park",
+   "area": "West",
+   "lat": 29.77734,
+   "lon": -95.55608,
+   "address": "12700 Kimberley",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Briarmeadow Park",
+   "area": "West",
+   "lat": 29.73004,
+   "lon": -95.50453,
+   "address": "7703 Richmond",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Shared with 2 pickleball courts"
+  },
+  {
+   "name": "Grady Park",
+   "area": "West",
+   "lat": 29.74877,
+   "lon": -95.47038,
+   "address": "1700 Yorktown",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Nottingham Park",
+   "area": "West",
+   "lat": 29.77598,
+   "lon": -95.59492,
+   "address": "14205 Kimberley",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Schwartz Park",
+   "area": "West",
+   "lat": 29.81404,
+   "lon": -95.49439,
+   "address": "8203 Vogue",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Tanglewood Park",
+   "area": "West",
+   "lat": 29.76177,
+   "lon": -95.47997,
+   "address": "5801 Woodway",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Homer Ford Tennis Center": "closed since Aug 17, 2026 while MacGregor Park is rebuilt (16 courts)",
+  "Anderson Park": "closed Nov 16, 2026 until further notice (2 courts)",
+  "Herman Brown Park": "out of service since Mar 25, 2026; no court seen",
+  "Cloverland Park": "mini soccer pitches now; new lighted tennis courts are planned",
+  "Freeway Manor Park": "mini soccer pitch now",
+  "Townwood Park": "mini soccer and basketball now",
+  "Chimney Rock Park": "bare slab",
+  "Haviland Park": "bare slab",
+  "Jasper Smokey Park": "bare slab",
+  "Northline Park": "broken slab",
+  "Lee Hager Park": "repainted pad without tennis lines or a net",
+  "Nieto Park": "no court seen",
+  "J. Robinson Sr. Park": "no court seen",
+  "Williams Park": "slabs with ramps and a shelter"
+ }
+}
