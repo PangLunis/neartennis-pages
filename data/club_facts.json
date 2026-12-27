@@ -1,6 +1,6 @@
 {
- "version": 2026122611,
- "generated": "2026-12-26T20:03:00",
+ "version": 2026122612,
+ "generated": "2026-12-26T21:40:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -54794,10 +54794,10 @@
     "factId": "phoenix-tennis-center-phoenix",
     "name": "Phoenix Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City-run tennis center with courts you can reserve. Call for the price.",
+    "publicPlayNote": "City-run tennis center with 25 courts. A court is $8 an hour for singles or $16 for doubles, plus $4 an hour for lights. Book up to 2 days ahead, or walk in.",
     "accessLabel": null,
-    "nonMemberRate": null,
-    "hours": null,
+    "nonMemberRate": "$8–$16 an hour",
+    "hours": "Sep-May: Mon-Fri 7:30am-12:30pm and 3-9pm, Sat 7:30am-5:30pm, Sun 7:30am-7pm. Jun-Aug: Sun-Fri 7am-12pm and 5:30-9pm, Sat 7am-12pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -54805,10 +54805,10 @@
      "hard"
     ],
     "phone": "+1 (602) 249-3712",
-    "website": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/sports-complexes/tennis-pickleball.html",
-    "bookingURL": null,
-    "sourceURL": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/sports-complexes/tennis-pickleball.html",
-    "checked": "2026-12-13",
+    "website": "https://phxtenniscenter.com/",
+    "bookingURL": "https://phxtenniscenter.com/courts",
+    "sourceURL": "https://phxtenniscenter.com/courts",
+    "checked": "2026-12-26",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
