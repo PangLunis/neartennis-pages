@@ -1,0 +1,606 @@
+{
+ "city": "St. Paul",
+ "state": "MN",
+ "gov": "the City of Saint Paul",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "indoor_miles": 13.5,
+ "groups": [
+  "East Side",
+  "Central and North End",
+  "Midway and St. Anthony Park",
+  "South and the West Side"
+ ],
+ "locality": {
+  "East Side": "Saint Paul",
+  "Central and North End": "Saint Paul",
+  "Midway and St. Anthony Park": "Saint Paul",
+  "South and the West Side": "Saint Paul"
+ },
+ "words": {
+  "title": "Public tennis courts in St. Paul, MN: map, prices, who to call",
+  "desc": "{courts} public tennis courts at {parks} city parks in St. Paul, Minnesota: where they are, what it costs to reserve one, who to call and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "Reserving a city court costs $25 an hour plus tax. New prices start January 4, 2027.",
+  "indoor": "Outdoor courts can be under snow for months, so here are the closest indoor courts we know of that non-members can play on.",
+  "indoor_head": "Indoor tennis centers nearby"
+ },
+ "book": {
+  "url": "https://www.stpaul.gov/departments/parks-and-recreation/permits-rentals/renting-recreation-center-fields-indoor-spaces",
+  "text": "Rental prices and form",
+  "phone": "651-266-6400",
+  "more": [
+   [
+    "Who to call for each park",
+    "https://www.stpaul.gov/departments/parks-and-recreation/permits-rentals/field-athletic-facility-rentals"
+   ],
+   [
+    "The city's tennis map",
+    "https://www.google.com/maps/d/viewer?mid=1Oj-S2OPward3wpK4ZvYKYcoQpmNGMg0"
+   ],
+   [
+    "Eastview courts",
+    "https://www.stpaulurbantennis.org/eastview-rec-center"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "Call the number beside the park. If there isn't one, call the Parks Permit Office at 651-266-6400. The city asks for the form 21 days ahead."
+  ],
+  [
+   "Price",
+   "$25 an hour plus tax. There is also a $15 application fee, which counts toward your total."
+  ],
+  [
+   "New prices",
+   "From January 4, 2027 there are separate prices for residents and nonresidents. Bookings made before that day keep the current price, even for later dates."
+  ],
+  [
+   "Eastview",
+   "Saint Paul Urban Tennis runs these 7 courts. They are open to the public between its lessons, and you can reserve one for $5 an hour."
+  ],
+  [
+   "Walking on",
+   "The city's pages don't spell out rules for playing without a reservation. A group with a permit has the court to itself, so look for a sign or call first."
+  ],
+  [
+   "Lights",
+   "The city doesn't say which courts have lights. On aerial photos we saw light poles at the courts only at Phalen."
+  ],
+  [
+   "Hours",
+   "20 of these parks list sunrise to 11 pm on their city page. Most recreation center pages don't give park hours."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's park pages",
+   "https://www.stpaul.gov/departments/parks-and-recreation/parks/find-park-or-amenity"
+  ],
+  [
+   "its rental prices",
+   "https://www.stpaul.gov/departments/parks-and-recreation/permits-rentals/renting-recreation-center-fields-indoor-spaces"
+  ],
+  [
+   "its list of who to call",
+   "https://www.stpaul.gov/departments/parks-and-recreation/permits-rentals/field-athletic-facility-rentals"
+  ],
+  [
+   "its court projects",
+   "https://www.stpaul.gov/departments/parks-and-recreation/design-construction/current-projects/athletic-court-projects"
+  ],
+  [
+   "its tennis map",
+   "https://www.google.com/maps/d/viewer?mid=1Oj-S2OPward3wpK4ZvYKYcoQpmNGMg0"
+  ],
+  [
+   "Saint Paul Urban Tennis",
+   "https://www.stpaulurbantennis.org/eastview-rec-center"
+  ]
+ ],
+ "source_from": "the city and Saint Paul Urban Tennis",
+ "source_note": "We counted the courts on aerial photos from April 2026. The nets were up at every park.",
+ "sources_differ": [
+  "Baker Park's page doesn't list tennis; the city's tennis map does, and the photo shows 2 courts with nets",
+  "North End Community Center's page lists kato and badminton, not tennis; the city's tennis map and the photo show 2 tennis courts"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   44.94975,
+   -93.0931
+  ],
+  [
+   "Highland",
+   44.91253,
+   -93.1772
+  ],
+  [
+   "Dayton's Bluff",
+   44.95676,
+   -93.05581
+  ],
+  [
+   "Hamline-Midway",
+   44.96288,
+   -93.16707
+  ],
+  [
+   "Como",
+   44.9844,
+   -93.16156
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Arlington Arkwright Park",
+   "area": "East Side",
+   "lat": 44.98277,
+   "lon": -93.08336,
+   "address": "400 Arlington Ave E",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/arlington-arkwright-park",
+   "phone": "651-558-2255",
+   "pickleball": 2
+  },
+  {
+   "name": "Battle Creek Recreation Center",
+   "area": "East Side",
+   "lat": 44.94062,
+   "lon": -93.01284,
+   "address": "75 Winthrop St S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/battle-creek-recreation-center",
+   "phone": "651-501-6347"
+  },
+  {
+   "name": "Burns Avenue Park",
+   "area": "East Side",
+   "lat": 44.94916,
+   "lon": -93.03816,
+   "address": "1463 Burns Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/burns-avenue-park"
+  },
+  {
+   "name": "Conway Park",
+   "area": "East Side",
+   "lat": 44.95552,
+   "lon": -93.01113,
+   "address": "2090 Conway Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/conway-park",
+   "phone": "651-690-4855",
+   "note": "Run by the Sanneh Foundation. The courts looked cracked on the April 2026 photo"
+  },
+  {
+   "name": "Duluth and Case Recreation Center",
+   "area": "East Side",
+   "lat": 44.97183,
+   "lon": -93.05047,
+   "address": "1020 Duluth St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/duluth-and-case-recreation-center",
+   "phone": "651-298-5709",
+   "pickleball": 2
+  },
+  {
+   "name": "Eastview Park",
+   "area": "East Side",
+   "lat": 44.96055,
+   "lon": -93.02986,
+   "address": "1675 5th St E",
+   "courts": 7,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/eastview-park",
+   "backboard": true,
+   "phone": "651-222-2879",
+   "pickleball": 1,
+   "note": "Home of Saint Paul Urban Tennis. Open to the public between lessons"
+  },
+  {
+   "name": "Hayden Heights Recreation Center",
+   "area": "East Side",
+   "lat": 44.98972,
+   "lon": -93.01693,
+   "address": "1965 Hoyt Ave E",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/hayden-heights-recreation-center",
+   "phone": "651-298-5716"
+  },
+  {
+   "name": "Hazel Park Recreation Center",
+   "area": "East Side",
+   "lat": 44.96891,
+   "lon": -93.02051,
+   "address": "945 Hazel St N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/hazel-park-recreation-center",
+   "phone": "651-501-6350",
+   "pickleball": 2
+  },
+  {
+   "name": "Phalen Regional Park",
+   "area": "East Side",
+   "lat": 44.97598,
+   "lon": -93.04617,
+   "address": null,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/phalen-regional-park",
+   "lights": true,
+   "note": "At the south end of the park, near Johnson Pkwy and Maryland Ave E. Also has lines for 10 and under"
+  },
+  {
+   "name": "Prosperity Park",
+   "area": "East Side",
+   "lat": 44.98157,
+   "lon": -93.03062,
+   "address": "1371 Kennard St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/prosperity-park",
+   "pickleball": 1
+  },
+  {
+   "name": "Wic̣aḣapi",
+   "area": "East Side",
+   "lat": 44.94693,
+   "lon": -93.05716,
+   "address": "10 Mounds Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/wicahapi",
+   "note": "The city renamed Indian Mounds Regional Park in 2025"
+  },
+  {
+   "name": "Carty Park",
+   "area": "Central and North End",
+   "lat": 44.94987,
+   "lon": -93.13085,
+   "address": "705 Iglehart Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/carty-park",
+   "pickleball": 1
+  },
+  {
+   "name": "Central Village Park",
+   "area": "Central and North End",
+   "lat": 44.95337,
+   "lon": -93.12012,
+   "address": "457 Central Ave W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/central-village-park"
+  },
+  {
+   "name": "Martin Luther King Recreation Center",
+   "area": "Central and North End",
+   "lat": 44.94971,
+   "lon": -93.12204,
+   "address": "271 Mackubin St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/martin-luther-king-recreation-center",
+   "phone": "651-290-8695",
+   "pickleball": 1
+  },
+  {
+   "name": "McQuillan Park",
+   "area": "Central and North End",
+   "lat": 44.9458,
+   "lon": -93.1219,
+   "address": "515 Laurel Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/mcquillan-park"
+  },
+  {
+   "name": "North Dale Recreation Center",
+   "area": "Central and North End",
+   "lat": 44.98432,
+   "lon": -93.12811,
+   "address": "1414 St Albans St N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/north-dale-recreation-center",
+   "phone": "651-558-2329",
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "North End Community Center",
+   "area": "Central and North End",
+   "lat": 44.97285,
+   "lon": -93.10903,
+   "address": "145 Lawson Ave W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/north-end-community-center",
+   "phone": "651-558-2391",
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Orchard Park",
+   "area": "Central and North End",
+   "lat": 44.97269,
+   "lon": -93.13819,
+   "address": "875 Orchard Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/orchard-park",
+   "pickleball": 1,
+   "note": "2 separate pickleball courts beside it"
+  },
+  {
+   "name": "West Minnehaha Recreation Center",
+   "area": "Central and North End",
+   "lat": 44.96326,
+   "lon": -93.12833,
+   "address": "685 Minnehaha Ave W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/west-minnehaha-recreation-center",
+   "phone": "651-298-5823",
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Clayland Park",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.96684,
+   "lon": -93.17754,
+   "address": "901 Fairview Ave N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/clayland-park",
+   "pickleball": 2
+  },
+  {
+   "name": "College Park",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.98239,
+   "lon": -93.18931,
+   "address": "2223 Carter Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/college-park"
+  },
+  {
+   "name": "Desnoyer Park",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.95647,
+   "lon": -93.2012,
+   "address": "525 Pelham Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/desnoyer-park"
+  },
+  {
+   "name": "Dunning Park",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.94886,
+   "lon": -93.15002,
+   "address": "1221 Marshall Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/dunning-park",
+   "phone": "651-558-2255",
+   "note": "The Bucky Olson Tennis Courts, in the Dunning Sports Complex. Rebuilt in 2024, with lines for 10 and under too"
+  },
+  {
+   "name": "Langford Park Recreation Center",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.97672,
+   "lon": -93.19527,
+   "address": "30 Langford Park",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/langford-park-recreation-center",
+   "backboard": true,
+   "phone": "651-298-5765",
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Merriam Park Recreation Center",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.95196,
+   "lon": -93.18466,
+   "address": "2000 St Anthony Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/merriam-park-recreation-center",
+   "phone": "651-298-5766",
+   "note": "Court work is part of a park project planned for 2026 and 2027, so call first"
+  },
+  {
+   "name": "South Saint Anthony Park",
+   "area": "Midway and St. Anthony Park",
+   "lat": 44.96717,
+   "lon": -93.20061,
+   "address": "890 Cromwell Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/south-saint-anthony-park",
+   "phone": "651-298-5770",
+   "pickleball": 1
+  },
+  {
+   "name": "Baker Park",
+   "area": "South and the West Side",
+   "lat": 44.92506,
+   "lon": -93.09298,
+   "address": "209 Page St W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/baker-park",
+   "pickleball": 1
+  },
+  {
+   "name": "Cherokee Regional Park",
+   "area": "South and the West Side",
+   "lat": 44.92709,
+   "lon": -93.10513,
+   "address": "700 Cherokee Heights Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/cherokee-regional-park"
+  },
+  {
+   "name": "Edgcumbe Recreation Center",
+   "area": "South and the West Side",
+   "lat": 44.932,
+   "lon": -93.15005,
+   "address": "320 Griggs St S",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/edgcumbe-recreation-center",
+   "phone": "651-695-3711",
+   "pickleball": 2,
+   "note": "Lines for 10 and under on the other 2"
+  },
+  {
+   "name": "Groveland Recreation Center",
+   "area": "South and the West Side",
+   "lat": 44.93493,
+   "lon": -93.18466,
+   "address": "2021 St Clair Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/groveland-recreation-center",
+   "phone": "651-695-3714",
+   "note": "The city plans to start rebuilding the courts in spring 2027, so call first"
+  },
+  {
+   "name": "Homecroft Park",
+   "area": "South and the West Side",
+   "lat": 44.90112,
+   "lon": -93.17781,
+   "address": "1850 Sheridan Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/homecroft-park",
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Linwood Recreation Center",
+   "area": "South and the West Side",
+   "lat": 44.93379,
+   "lon": -93.13237,
+   "address": "860 St Clair Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/linwood-recreation-center",
+   "backboard": true,
+   "phone": "651-298-5660",
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "Mattocks Park",
+   "area": "South and the West Side",
+   "lat": 44.92829,
+   "lon": -93.17175,
+   "address": "441 Macalester St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/mattocks-park",
+   "note": "Also lined for pickleball"
+  },
+  {
+   "name": "St. Clair Park",
+   "area": "South and the West Side",
+   "lat": 44.93381,
+   "lon": -93.12365,
+   "address": "265 Oneida St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpaul.gov/facilities/st-clair-park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Mounds Park (by the maintenance yard)": "2 courts, not on the city's tennis map",
+  "Grove Park": "not a city park",
+  "Dayton's Bluff, Highland Park Community Center, Hamline Park, Barack and Michelle Obama Park": "no tennis court there now",
+  "Como Park Senior High": "the city calls 4 courts publicly accessible, no hours found",
+  "St. Paul Academy, Macalester, St. Catherine, other schools": "school courts, no public hours found",
+  "Town and Country Club, apartments": "private"
+ }
+}
