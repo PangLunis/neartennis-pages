@@ -1,0 +1,409 @@
+{
+ "city": "Nashville",
+ "state": "TN",
+ "gov": "Metro Nashville",
+ "checked": "2026-12-26",
+ "parks_word": "city parks and schools",
+ "indoor_miles": 21,
+ "words": {
+  "title": "Public tennis courts in Nashville: map, lights, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} places in Nashville, TN: which have lights, which you can reserve and what they cost, and which are closed right now. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places, and 16 of them have lights.",
+  "sub": "Most are first come, first served. At two tennis centers you can reserve by phone, from $7 an hour.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts with no lights listed",
+  "indoor_head": "Indoor tennis centers nearby",
+  "indoor": "Places that rent indoor courts by the hour, no membership needed. Two are city centers. The third is in Franklin, about 20 miles south."
+ },
+ "book": {
+  "url": "https://www.nashville.gov/departments/parks/athletics/tennis",
+  "text": "City tennis page",
+  "phone": "615-862-8490",
+  "more": [
+   [
+    "Centennial Sportsplex",
+    "https://www.nashville.gov/departments/parks/centennial-sportsplex/tennis"
+   ],
+   [
+    "Hadley Park",
+    "https://www.nashville.gov/departments/parks/community-centers-and-recreation/regional-recreation-centers/hadley/tennis"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "First come, first served",
+   "That's the rule on city park courts. If others are waiting, you can play for an hour and a half from when you started."
+  ],
+  [
+   "Reserving",
+   "Two tennis centers take bookings by phone: Centennial Sportsplex (615-862-8490) and Hadley Park (615-862-8395). At the Sportsplex you can book 3 days ahead, or 7 if you're a member. You pay when you book. Call before you go, because leagues and tournaments take courts too."
+  ],
+  [
+   "Price",
+   "Outdoor courts are $10 an hour at the Sportsplex and $7 at Hadley Park. Indoor courts are $25 and $15. That's per court, not per person. Paying by credit card adds 2.3%. Cancel 24 hours ahead to get a credit at the Sportsplex or a refund at Hadley Park."
+  ],
+  [
+   "Hours",
+   "The Sportsplex is open 5 am to 9 pm Monday to Thursday, 5 am to 7 pm Friday, 8 am to 5 pm Saturday and 10 am to 4 pm Sunday (to 7 pm in winter). Hadley Park is open 8 am to 8 pm Monday to Thursday, 8 am to 7 pm Friday and 9 am to 2 pm Saturday, and on Sunday only if you've reserved."
+  ],
+  [
+   "Closed right now",
+   "The city's closures page, updated December 21, 2026, says the courts at Sevier Park are closed for repairs and those at Cleveland Park are closed too. We don't count either here. The upper courts at Shelby Park are closed for maintenance."
+  ],
+  [
+   "Pickleball",
+   "Richland, Shelby, Cedar Hill and Madison have pickleball lines on tennis courts, so bring a net. Litton is still on the city's tennis list, but our January 2025 photo shows only pickleball courts there."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.nashville.gov/departments/parks/athletics/tennis"
+  ],
+  [
+   "its court rules",
+   "https://www.nashville.gov/departments/parks/athletics/court-rules"
+  ],
+  [
+   "Centennial Sportsplex",
+   "https://www.nashville.gov/departments/parks/centennial-sportsplex/tennis"
+  ],
+  [
+   "Hadley Park",
+   "https://www.nashville.gov/departments/parks/community-centers-and-recreation/regional-recreation-centers/hadley/tennis"
+  ],
+  [
+   "its pickleball page",
+   "https://www.nashville.gov/departments/parks/athletics/pickleball"
+  ],
+  [
+   "its closures page",
+   "https://www.nashville.gov/departments/parks/about-us/parks-and-recreation-closures"
+  ],
+  [
+   "its park list",
+   "https://www.nashville.gov/departments/parks/parks"
+  ]
+ ],
+ "source_note": "Lights are the city's own list. We counted the courts on aerial photos from January 2025 to January 2026, and left out the 8 small courts for young children at the Sportsplex.",
+ "sources_differ": [
+  "Hadley Park: the city says 9 outdoor courts, we see 10 on the May 2025 photo; the page uses 9",
+  "Madison Park: the city's list says 4, the January 2025 photo shows 2 tennis courts and 2 basketball courts",
+  "Sportsplex 19 and Hadley 13 on the city's list include small or indoor courts"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   36.1627,
+   -86.7816
+  ],
+  [
+   "East Nashville",
+   36.195,
+   -86.745
+  ],
+  [
+   "Madison",
+   36.265,
+   -86.715
+  ],
+  [
+   "Donelson",
+   36.165,
+   -86.665
+  ],
+  [
+   "Hermitage",
+   36.19,
+   -86.61
+  ],
+  [
+   "Antioch",
+   36.06,
+   -86.65
+  ],
+  [
+   "Bellevue",
+   36.075,
+   -86.94
+  ],
+  [
+   "Joelton",
+   36.32,
+   -86.88
+  ],
+  [
+   "Green Hills",
+   36.105,
+   -86.815
+  ],
+  [
+   "Bordeaux",
+   36.205,
+   -86.85
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Cane Ridge Park",
+   "lat": 35.99118,
+   "lon": -86.62263,
+   "address": "419 Battle Rd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cedar Hill Park",
+   "lat": 36.27491,
+   "lon": -86.74502,
+   "address": "860 Old Hickory Blvd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 3,
+   "note": "Bring your own pickleball net"
+  },
+  {
+   "name": "Centennial Sportsplex",
+   "lat": 36.15069,
+   "lon": -86.81013,
+   "address": "224 25th Ave N",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Reserve by phone, $10 an hour. Indoor courts and separate pickleball courts too",
+   "url": "https://www.nashville.gov/departments/parks/centennial-sportsplex/tennis",
+   "phone": "615-862-8490"
+  },
+  {
+   "name": "Charlotte Park",
+   "lat": 36.15377,
+   "lon": -86.87191,
+   "address": "6031 Deal Ave",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked old in May 2025"
+  },
+  {
+   "name": "Hadley Park",
+   "lat": 36.16699,
+   "lon": -86.82378,
+   "address": "1037B 28th Ave N",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Reserve by phone, $7 an hour. Practice wall, and indoor courts too",
+   "url": "https://www.nashville.gov/departments/parks/community-centers-and-recreation/regional-recreation-centers/hadley/tennis",
+   "phone": "615-862-8395"
+  },
+  {
+   "name": "Hartman Park",
+   "lat": 36.20992,
+   "lon": -86.82558,
+   "address": "2801 Tucker Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Joelton Park",
+   "lat": 36.31635,
+   "lon": -86.86957,
+   "address": "21 Joelton Community Center Rd, Joelton",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Joelton School on the city's tennis list"
+  },
+  {
+   "name": "Madison Park",
+   "lat": 36.26675,
+   "lon": -86.70172,
+   "address": "510 Cumberland Ave, Madison",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city lists 4, but 2 were basketball courts on our January 2025 photo. Lines for 2 pickleball courts, bring your own net"
+  },
+  {
+   "name": "McFerrin Park",
+   "lat": 36.18233,
+   "lon": -86.76837,
+   "address": "301 Grace St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Reservoir Park",
+   "lat": 36.13677,
+   "lon": -86.77976,
+   "address": "824 Argyle Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Richland Park",
+   "lat": 36.15159,
+   "lon": -86.84331,
+   "address": "4601 Charlotte Pike",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 4,
+   "note": "Tennis goes first on courts 1 and 2, pickleball on 3 and 4"
+  },
+  {
+   "name": "Seven Oaks Park",
+   "lat": 36.10944,
+   "lon": -86.6964,
+   "address": "3474 McGavock Pike",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "4 pickleball courts beside them"
+  },
+  {
+   "name": "Shelby Park",
+   "lat": 36.1701,
+   "lon": -86.73542,
+   "address": "401 S 20th St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 4,
+   "note": "The city says the upper courts are closed for maintenance for now"
+  },
+  {
+   "name": "Ted Rhodes Park",
+   "lat": 36.19297,
+   "lon": -86.8175,
+   "address": "720 Mainstream Dr",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Two Rivers Park",
+   "lat": 36.18764,
+   "lon": -86.67788,
+   "address": "3150 McGavock Pike",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "By McGavock High School. Surface looked very worn in April 2025, with faint lines"
+  },
+  {
+   "name": "Whites Creek High School",
+   "lat": 36.27525,
+   "lon": -86.81991,
+   "address": "7277 Old Hickory Blvd, Whites Creek",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "On the city's list of public courts. Surface looked old in February 2025"
+  },
+  {
+   "name": "Bordeaux Gardens Park",
+   "lat": 36.17862,
+   "lon": -86.8397,
+   "address": "Snell Blvd and Panorama Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked worn in May 2025"
+  },
+  {
+   "name": "Elmington Park",
+   "lat": 36.13298,
+   "lon": -86.82284,
+   "address": "3531 West End Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Fannie Mae Dees Park",
+   "lat": 36.13631,
+   "lon": -86.8065,
+   "address": "2400 Blakemore Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Green Hills Park",
+   "lat": 36.09611,
+   "lon": -86.80382,
+   "address": "1200 Lone Oak Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked worn in May 2025"
+  },
+  {
+   "name": "Parkwood Park",
+   "lat": 36.23578,
+   "lon": -86.77076,
+   "address": "3220 Vailview Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's list says \"not available\", but our May 2025 photo shows 2 newly painted courts"
+  },
+  {
+   "name": "Watkins Park",
+   "lat": 36.16248,
+   "lon": -86.79874,
+   "address": "616 17th Ave N",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Woodmont Park",
+   "lat": 36.11898,
+   "lon": -86.8355,
+   "address": "912 Estes Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Isaac Litton school park": "the city's list still says 2 tennis courts; the January 2025 photo shows 6 pickleball courts and no tennis",
+  "Cleveland Park": "closed while the courts are rebuilt (closures page, December 21, 2026)",
+  "Sevier Park": "closed for repairs (closures page, December 21, 2026)",
+  "Whitfield Park": "the old courts are a parking lot now",
+  "Granbery": "on an elementary school's grounds and not on the city's tennis list",
+  "Old Hickory": "pickleball only on the city's lists"
+ }
+}
