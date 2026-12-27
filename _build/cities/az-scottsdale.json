@@ -1,0 +1,279 @@
+{
+ "city": "Scottsdale",
+ "state": "AZ",
+ "gov": "City of Scottsdale",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Scottsdale, AZ: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Scottsdale, Arizona, all with lights: where they are, how to reserve, and what the two tennis centers cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks, all with lights.",
+  "sub": "Two tennis centers have 31 of them, from $3 a person for residents and $5 for everyone else. The rest are first come, first served. Three parks had closing notices when we checked, marked below.",
+  "lit_head": "Courts with lights"
+ },
+ "book": {
+  "url": "https://www.scottsdaleaz.gov/adult-sports/tennis/cost-policies",
+  "text": "How to reserve and what it costs",
+  "phone": "480-312-7774",
+  "more": [
+   [
+    "Drop-in doubles times",
+    "https://www.scottsdaleaz.gov/adult-sports/tennis/drop-in-schedule"
+   ],
+   [
+    "City tennis page",
+    "https://www.scottsdaleaz.gov/adult-sports/tennis"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving at a tennis center",
+   "Call Scottsdale Ranch Park at 480-312-7774 or Indian School Park at 480-312-2740. They take reservations one day ahead, from 9:30 a.m. A reservation is for 90 minutes and a time, not a particular court."
+  ],
+  [
+   "Prices at the tennis centers",
+   "Until 6 p.m. it's $3 a person for Scottsdale residents and $5 for everyone else. From 6 to 9 p.m. it's $5 and $8. That covers an hour and a half. Ages 12 and under pay less."
+  ],
+  [
+   "Tennis center hours",
+   "In winter, from the Monday after Thanksgiving until the day before Presidents' Day: weekdays 9 a.m. to 9 p.m., weekends 9 a.m. to 7 p.m. In fall and spring they open at 7:30 a.m. In summer they're open mornings from 6:30 to 10:30, and on weekdays again from 5:30 to 9 p.m."
+  ],
+  [
+   "Drop-in doubles",
+   "Both centers run drop-in doubles on some weekdays, with no partner needed, for $4 a person. Indian School asks you to register first, which is free. Call to check the day's times."
+  ],
+  [
+   "Neighborhood parks",
+   "Courts at the other parks are first come, first served, from sunrise until 10:30 p.m. When the courts are full and someone is waiting, play is limited to one hour."
+  ],
+  [
+   "Closing notices",
+   "On December 27, 2026 the city's pages still said the courts at Ironwood, Northsight and Thunderbird parks were closed for work that was due to finish by early December. We couldn't confirm that they're open again, so check with the city before you go."
+  ],
+  [
+   "Lights",
+   "The city says its neighborhood courts are lit after sundown. We saw light poles at every park on aerial photos."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.scottsdaleaz.gov/adult-sports/tennis"
+  ],
+  [
+   "its reservation and price page",
+   "https://www.scottsdaleaz.gov/adult-sports/tennis/cost-policies"
+  ],
+  [
+   "its drop-in schedule",
+   "https://www.scottsdaleaz.gov/adult-sports/tennis/drop-in-schedule"
+  ],
+  [
+   "its rate list from July 1, 2026",
+   "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/park---recreation/find-a-park-maps/community-services-rates.pdf"
+  ],
+  [
+   "its park pages",
+   "https://www.scottsdaleaz.gov/parks/find-a-park"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from October 2025, so a court changed since then may differ.",
+ "sources_differ": [
+  "Paiute Park: its own page shows only basketball; the city's tennis page lists 2 courts and the photo shows 2 with nets",
+  "Paiute Park: 3210 N 66th St on its park page, 6535 E Osborn Rd on the tennis page",
+  "Sonoran Hills Park: Williams Drive on its park page and map, Williams Road on the tennis page",
+  "Ironwood, Northsight and Thunderbird: the tennis page's table says open, the notices say closed"
+ ],
+ "labels": [
+  [
+   "Paradise Valley",
+   33.53243,
+   -111.95051
+  ],
+  [
+   "McCormick Ranch",
+   33.55254,
+   -111.90209
+  ],
+  [
+   "Scottsdale Airport",
+   33.62212,
+   -111.91258
+  ],
+  [
+   "WestWorld",
+   33.63385,
+   -111.87568
+  ],
+  [
+   "DC Ranch",
+   33.66943,
+   -111.86655
+  ],
+  [
+   "Pinnacle Peak",
+   33.73163,
+   -111.86466
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Aztec Park",
+   "lat": 33.61121,
+   "lon": -111.86455,
+   "address": "13636 N 100th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/aztec-park"
+  },
+  {
+   "name": "Chesnutt Park",
+   "lat": 33.50377,
+   "lon": -111.89812,
+   "address": "4565 N Granite Reef Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/chesnutt-park"
+  },
+  {
+   "name": "Comanche Park",
+   "lat": 33.54761,
+   "lon": -111.90001,
+   "address": "7639 Paseo del Norte",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/comanche-park"
+  },
+  {
+   "name": "Grayhawk Park",
+   "lat": 33.67361,
+   "lon": -111.91779,
+   "address": "20726 N 76th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/grayhawk-park"
+  },
+  {
+   "name": "Indian School Park & Tennis Center",
+   "lat": 33.49952,
+   "lon": -111.90719,
+   "address": "4289 N Hayden Rd",
+   "courts": 13,
+   "lit": 13,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/indian-school-park-tennis-center",
+   "phone": "480-312-2740",
+   "note": "Call a day ahead to reserve"
+  },
+  {
+   "name": "Ironwood Park",
+   "lat": 33.65502,
+   "lon": -111.87954,
+   "address": "18650 N 94th St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/ironwood-park",
+   "note": "May still be closed: the city's notice says it's being rebuilt, with work expected to last through late November 2026"
+  },
+  {
+   "name": "Mountain View Park",
+   "lat": 33.57076,
+   "lon": -111.89578,
+   "address": "8625 E Mountain View Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/mountain-view-park"
+  },
+  {
+   "name": "Northsight Park",
+   "lat": 33.6135,
+   "lon": -111.8986,
+   "address": "8400 E Thunderbird Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/northsight-park",
+   "note": "May still be closed: the city's notice says the courts are being improved, with work due to finish in early December 2026"
+  },
+  {
+   "name": "Paiute Park",
+   "lat": 33.48332,
+   "lon": -111.93933,
+   "address": "3210 N 66th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/paiute-park"
+  },
+  {
+   "name": "Rio Montaña Park",
+   "lat": 33.58723,
+   "lon": -111.79844,
+   "address": "11180 N 132nd St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/rio-monta%C3%B1a-park"
+  },
+  {
+   "name": "Scottsdale Ranch Park & Tennis Center",
+   "lat": 33.5754,
+   "lon": -111.8574,
+   "address": "10400 E Via Linda",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/scottsdale-ranch-park-tennis-center",
+   "phone": "480-312-7774",
+   "note": "Call a day ahead to reserve"
+  },
+  {
+   "name": "Sonoran Hills Park",
+   "lat": 33.6954,
+   "lon": -111.91243,
+   "address": "7625 E Williams Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/sonoran-hills-park"
+  },
+  {
+   "name": "Thunderbird Park",
+   "lat": 33.61199,
+   "lon": -111.88305,
+   "address": "9170 E Thunderbird Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.scottsdaleaz.gov/parks/find-a-park/thunderbird-park",
+   "note": "May still be closed: the city's notice says the courts are being rebuilt, with work expected to last through mid-November 2026"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Two courts just east of Sonoran Hills Park (33.69661, -111.91098)": "outside the park on the city's own map; owner not confirmed",
+  "High school courts": "no page from the owner says the public can play",
+  "Clubs, resorts and homeowners' association courts": "not public",
+  "Two small courts at Scottsdale Ranch Park": "junior size, not counted"
+ }
+}
