@@ -1,6 +1,6 @@
 {
- "version": 2026122612,
- "generated": "2026-12-26T21:40:00",
+ "version": 2026122613,
+ "generated": "2026-12-26T22:30:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -64986,6 +64986,36 @@
     "website": "https://www.bridgewater.town/parks/wellness_quarter/doug_will_tennis_center.php",
     "bookingURL": null,
     "sourceURL": "https://www.bridgewater.town/parks/wellness_quarter/doug_will_tennis_center.php",
+    "checked": "2026-12-26",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "denver-tennis-park-denver",
+   "name": "Denver Tennis Park",
+   "aliases": [],
+   "lat": 39.688285,
+   "lon": -104.967446,
+   "address": "1560 S Franklin St, Denver, CO 80210",
+   "facts": {
+    "factId": "denver-tennis-park-denver",
+    "name": "Denver Tennis Park",
+    "publicPlay": "yes",
+    "publicPlayNote": "Nonprofit center open to everyone, no membership needed. Indoor courts are $62 an hour in the school year and $27 in summer. Its 6 outdoor courts cost less. Make a free account to book, up to 7 days ahead.",
+    "accessLabel": null,
+    "nonMemberRate": "$27–$62/hr",
+    "hours": "School year: Mon 7am-10pm, Tue-Wed 7am-9pm, Thu 7am-10:30pm, Fri 7am-8pm, Sat 7am-7pm, Sun 8am-8:30pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 7,
+    "surfaces": null,
+    "phone": "+1 (303) 351-5045",
+    "website": "https://www.denvertennispark.org",
+    "bookingURL": "https://www.denvertennispark.org/copy-of-adult-programs",
+    "sourceURL": "https://www.denvertennispark.org/faq",
     "checked": "2026-12-26",
     "dues": null,
     "initiationFee": null,
