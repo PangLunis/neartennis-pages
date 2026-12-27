@@ -1,0 +1,374 @@
+{
+ "city": "Irvine",
+ "state": "CA",
+ "gov": "City of Irvine",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Irvine: map, lights, hours and rules",
+  "desc": "{courts} public tennis courts at {parks} city parks in Irvine, California, all with lights: where they are, when they're open, and how long you can play when others wait. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks, all with lights.",
+  "sub": "Open courts are first come, first served. The biggest is the Great Park Tennis Center, with 25 courts and drop-in play from 6 a.m. to 10 p.m.",
+  "lit_head": "Courts with lights"
+ },
+ "book": {
+  "url": "https://cityofirvine.gov/great-park/sports-complex-facilities",
+  "text": "Great Park Tennis Center",
+  "phone": "949-724-6400",
+  "more": [
+   [
+    "the city's court rules",
+    "https://cityofirvine.gov/racket-sports/court-regulations-and-map"
+   ],
+   [
+    "the city's court chart, with weekly cleaning times",
+    "https://cityofirvine.gov/sites/default/files/legacy-documents/civica-26114-2024-athletics-tennis-court-chart-flier.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "First come, first served",
+   "Open courts go to whoever is there first. Use the waiting board where there is one."
+  ],
+  [
+   "When others are waiting",
+   "Singles, doubles and rallying get 60 minutes, and one person alone gets 30, warm-up included. If no one is waiting, you can keep playing."
+  ],
+  [
+   "Hours",
+   "The city lists its community parks as open 6 a.m. to 10 p.m. daily, except Colonel Bill Barber Park. We found no posted hours for the smaller neighborhood parks."
+  ],
+  [
+   "Cleaning times",
+   "The city's court chart gives each park a weekly cleaning time, about 2 to 4 hours on one weekday."
+  ],
+  [
+   "Pickleball on tennis courts",
+   "Pickleball or badminton is allowed on a tennis court only when no tennis players are waiting. At the parks with both kinds of lines, a few courts are for either sport."
+  ],
+  [
+   "City programs and lessons",
+   "City programs come first. Special use needs the city's approval and a permit, and lessons the city hasn't authorized aren't allowed."
+  ],
+  [
+   "Lights",
+   "The city lists lights at its community parks and the Great Park. At the neighborhood parks we saw light poles at the courts on aerial photos."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's court rules page",
+   "https://cityofirvine.gov/racket-sports/court-regulations-and-map"
+  ],
+  [
+   "its court chart",
+   "https://cityofirvine.gov/sites/default/files/legacy-documents/civica-26114-2024-athletics-tennis-court-chart-flier.pdf"
+  ],
+  [
+   "its neighborhood parks page",
+   "https://cityofirvine.gov/parks-facilities/neighborhood-parks"
+  ],
+  [
+   "its pickleball page",
+   "https://cityofirvine.gov/racket-sports/pickleball"
+  ],
+  [
+   "the Great Park Sports Complex page",
+   "https://cityofirvine.gov/great-park/sports-complex-facilities"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from April 2026, so a court changed since then may differ.",
+ "sources_differ": [
+  "Heritage: the park page and the city's inventory say 12 courts; the city's chart and the April 2026 photo show 11, with one turned into pickleball courts",
+  "Los Olivos: the 2024 chart says 4 courts; the park page and the photo show 3",
+  "Racquet Club Park: 4030 Robon on the chart and the neighborhood parks page, 4050 in the inventory",
+  "The city gives different counts of courts with both kinds of lines, so we give none"
+ ],
+ "labels": [
+  [
+   "Woodbridge",
+   33.67592,
+   -117.79994
+  ],
+  [
+   "Turtle Rock",
+   33.64014,
+   -117.81234
+  ],
+  [
+   "Northwood",
+   33.71032,
+   -117.76787
+  ],
+  [
+   "Westpark",
+   33.69135,
+   -117.80884
+  ],
+  [
+   "Great Park",
+   33.66073,
+   -117.72791
+  ],
+  [
+   "Portola Springs",
+   33.69743,
+   -117.71565
+  ],
+  [
+   "Quail Hill",
+   33.6495,
+   -117.77504
+  ],
+  [
+   "University Park",
+   33.6626,
+   -117.81552
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Citrusglen Park",
+   "lat": 33.72177,
+   "lon": -117.74979,
+   "address": "12170 Citrusglen",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Colonel Bill Barber Marine Corps Memorial Park",
+   "lat": 33.68888,
+   "lon": -117.8208,
+   "address": "4 Civic Center Plaza",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park's page gives its hours as 9 a.m. to 6 p.m. daily",
+   "url": "https://cityofirvine.gov/parks-facilities/colonel-bill-barber-marine-corps-memorial-park"
+  },
+  {
+   "name": "Cypress Community Park",
+   "lat": 33.69171,
+   "lon": -117.76314,
+   "address": "255 Visions",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cityofirvine.gov/parks-facilities/cypress-community-park"
+  },
+  {
+   "name": "David Sills Lower Peters Canyon Park",
+   "lat": 33.71554,
+   "lon": -117.77945,
+   "address": "3901 Farwell Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cityofirvine.gov/parks-facilities/david-sills-lower-peters-canyon-park"
+  },
+  {
+   "name": "Deerfield Community Park",
+   "lat": 33.69235,
+   "lon": -117.79135,
+   "address": "55 Deerwood West",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts are at the northeast end, beside Venado Middle School",
+   "url": "https://cityofirvine.gov/parks-facilities/deerfield-community-park"
+  },
+  {
+   "name": "Eastwood Park",
+   "lat": 33.71662,
+   "lon": -117.75,
+   "address": "130 Frontier",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Great Park Tennis Center",
+   "lat": 33.67581,
+   "lon": -117.73653,
+   "address": "8000 Great Park Blvd",
+   "courts": 25,
+   "lit": 25,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Includes a championship court with seats. Drop-in courts are available daily from 6 a.m. to 10 p.m., says the city. Call first, because camps, leagues and tournaments play here too",
+   "url": "https://cityofirvine.gov/great-park/sports-complex-facilities",
+   "phone": "949-724-6400"
+  },
+  {
+   "name": "Heritage Community Park",
+   "lat": 33.70247,
+   "lon": -117.77921,
+   "address": "14301 Yale Ave",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some courts also have pickleball lines. The park's page still says 12 courts; one is now pickleball",
+   "url": "https://cityofirvine.gov/parks-facilities/heritage-community-park"
+  },
+  {
+   "name": "Hoeptner Park",
+   "lat": 33.68591,
+   "lon": -117.7758,
+   "address": "5331 Hoeptner",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Homestead Park",
+   "lat": 33.73018,
+   "lon": -117.78032,
+   "address": "8 Cliffwood",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Knollcrest Park",
+   "lat": 33.64878,
+   "lon": -117.77377,
+   "address": "2065 Knollcrest",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Las Lomas Community Park",
+   "lat": 33.62966,
+   "lon": -117.8285,
+   "address": "10 Federation Way",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cityofirvine.gov/parks-facilities/las-lomas-community-park"
+  },
+  {
+   "name": "Los Olivos Community Park",
+   "lat": 33.63635,
+   "lon": -117.74672,
+   "address": "101 Alfonso",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some courts also have pickleball lines. Also has separate pickleball courts",
+   "url": "https://cityofirvine.gov/parks-facilities/los-olivos-community-park"
+  },
+  {
+   "name": "Northwood Community Park",
+   "lat": 33.71093,
+   "lon": -117.76752,
+   "address": "4531 Bryan Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The playground is being rebuilt and is expected back in summer 2027. Until then some parking spaces may be closed on weekdays",
+   "url": "https://cityofirvine.gov/parks-facilities/northwood-community-park"
+  },
+  {
+   "name": "Portola Springs Community Park",
+   "lat": 33.69735,
+   "lon": -117.6989,
+   "address": "900 Tomato Springs",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some courts also have pickleball lines. Also has 6 pickleball courts",
+   "url": "https://cityofirvine.gov/parks-facilities/portola-springs-community-park"
+  },
+  {
+   "name": "Racquet Club Park",
+   "lat": 33.71341,
+   "lon": -117.77851,
+   "address": "4030 Robon",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A city park, not a club"
+  },
+  {
+   "name": "San Carlo Park",
+   "lat": 33.68062,
+   "lon": -117.82911,
+   "address": "15 San Carlo",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Stonegate Park",
+   "lat": 33.70638,
+   "lon": -117.74083,
+   "address": "280 Honors",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Turtle Rock Community Park",
+   "lat": 33.63274,
+   "lon": -117.80422,
+   "address": "1 Sunnyhill",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some courts also have pickleball lines",
+   "url": "https://cityofirvine.gov/parks-facilities/turtle-rock-community-park"
+  },
+  {
+   "name": "University Community Park",
+   "lat": 33.66141,
+   "lon": -117.81912,
+   "address": "1 Beech Tree Lane",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some courts also have pickleball lines",
+   "url": "https://cityofirvine.gov/parks-facilities/university-community-park"
+  },
+  {
+   "name": "Valley Oak Park",
+   "lat": 33.66657,
+   "lon": -117.77515,
+   "address": "16001 Valley Oak",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Homeowners' association and apartment courts": "for residents, not the public",
+  "School and college courts": "no page from the owner says the public can play",
+  "Racquet Club of Irvine": "private club, being rebuilt",
+  "North Lake Tennis Club": "members only"
+ }
+}
