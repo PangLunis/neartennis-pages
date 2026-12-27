@@ -1,6 +1,6 @@
 {
- "version": 2026122706,
- "generated": "2026-12-27T10:06:05",
+ "version": 2026122707,
+ "generated": "2026-12-27T10:54:10",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -38435,19 +38435,21 @@
     "factId": "st-petersburg-tennis-center-saint-petersburg",
     "name": "St Petersburg Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Visitors can book clinics and courts through public booking with no account needed. Non-members and guests pay a daily player fee of $14.95 plus tax per person.",
+    "publicPlayNote": "Anyone can book a clay court. Guests book online up to 24 hours ahead and pay when they book: $14.95 a day per player plus tax, free under 18. Clay-court or all-court shoes only.",
     "accessLabel": null,
     "nonMemberRate": "$14.95 a day",
     "hours": "Mon-Fri 8am-8:30pm (closed 1-3pm), Sat-Sun 8am-2pm (club hours)",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
-    "surfaces": null,
+    "surfaces": [
+     "clay"
+    ],
     "phone": "+1 (727) 823-2225",
-    "website": "http://www.stpetetenniscenter.com",
-    "bookingURL": null,
-    "sourceURL": "https://stpetetenniscenter.com/",
-    "checked": "2026-12-16",
+    "website": "https://stpetetenniscenter.com/",
+    "bookingURL": "https://stpetetenniscenter.com/book/",
+    "sourceURL": "https://stpetetenniscenter.com/rates/",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
