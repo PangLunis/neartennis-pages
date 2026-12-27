@@ -1,0 +1,461 @@
+{
+ "city": "Denver",
+ "state": "CO",
+ "gov": "Denver Parks and Recreation",
+ "checked": "2026-12-26",
+ "parks_word": "city parks",
+ "indoor_miles": 14,
+ "words": {
+  "title": "Public tennis courts in Denver: map, lights, how to reserve",
+  "desc": "{courts} public tennis courts in {parks} Denver, CO parks: which have lights, which you can reserve and what it costs, and which are closed for rebuilding. Checked {date}.",
+  "lead": "{courts} public outdoor courts in {parks} city parks, and 13 of the parks have lights.",
+  "sub": "From mid-March to late October you can reserve most of them for $7.50 an hour. In winter the park courts are drop-in only.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts with no lights listed",
+  "indoor_head": "Indoor tennis centers nearby",
+  "indoor": "Places near Denver where you can play indoors without being a member. Some charge non-members an extra fee, so check the price first."
+ },
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/denver/reservation/landing/search?locale=en-US&eventTypeIds=24",
+  "text": "Reserve a court",
+  "phone": "720-913-0700",
+  "more": [
+   [
+    "City courts page",
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Park-Permits/Athletic-Fields-Courts"
+   ],
+   [
+    "2027 court list (PDF)",
+    "https://www.denvergov.org/files/assets/public/v/1/parks-and-recreation/documents/rentals-amp-permits/athletics-amp-fields/tenniscourtinventory.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Drop-in play",
+   "The city says one drop-in court stays open for drop-in users at all times. At Washington Park that's the central courts, because all 7 south courts can be reserved. From late October to mid-March every park court is drop-in only."
+  ],
+  [
+   "Reserving",
+   "Ask for a court online with the city. Its permit office has to approve the request, so don't leave it to the last minute. Permits are for tennis practice, league and pickup games, and lessons. For spring 2027 the public can start asking on February 23, for summer on April 6 and for fall on July 7, each at 8 am."
+  ],
+  [
+   "Price",
+   "A reserved park court is $7.50 an hour. Gates Tennis Center runs its own bookings, and a court there is $8 an hour."
+  ],
+  [
+   "Lights",
+   "At most lighted parks the lights work from March to October, until 11 pm. At Bear Valley, Berkeley Lake, Bible, City Park, Parkfield Lake and Washington Park they work all year, from 4 to 9 pm in winter."
+  ],
+  [
+   "Closed or being rebuilt",
+   "La Alma/Lincoln Park is closed until March 2029, and the north courts at Sloan's Lake through August 30, 2027. At Rocky Mountain Lake and Montbello Central the old courts were gone on our fall 2025 photos and we couldn't confirm the new ones are open. We don't count any of these."
+  ],
+  [
+   "Pickleball",
+   "The city doesn't allow pickleball on its tennis courts. It has separate pickleball courts, and those are drop-in only."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's 2027 tennis court list",
+   "https://www.denvergov.org/files/assets/public/v/1/parks-and-recreation/documents/rentals-amp-permits/athletics-amp-fields/tenniscourtinventory.pdf"
+  ],
+  [
+   "its fields and courts page",
+   "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Park-Permits/Athletic-Fields-Courts"
+  ],
+  [
+   "its park amenities page",
+   "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Urban-Parks-Trails/Park-Amenities"
+  ],
+  [
+   "its permit fee sheet",
+   "https://www.denvergov.org/files/assets/public/v/1/parks-and-recreation/documents/rentals-amp-permits/athletics-amp-fields/parkpermitfees.pdf"
+  ],
+  [
+   "its 2027 park closures list",
+   "https://www.denvergov.org/files/assets/public/v/1/parks-and-recreation/documents/rentals-amp-permits/2027_parkclosures.pdf"
+  ],
+  [
+   "its park project pages",
+   "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Planning-Design-Construction-Community-Engagement/Park-Facility-Projects"
+  ],
+  [
+   "Gates Tennis Center",
+   "https://www.gatestenniscenter.info/"
+  ]
+ ],
+ "source_note": "Lights, drop-in courts and courts to reserve are from the city's 2027 list, updated November 25, 2026. We counted the courts on aerial photos from September to November 2025.",
+ "sources_differ": [
+  "Congress Park: the amenities page lists lights, the 2027 court list says no",
+  "Godsman Park: the city lists 2 courts, its 2022 map and the 2025 photo show 1",
+  "Observatory Park: closures list says the south half is closed August 2026 to July 2027, the later court list shows no closure"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   39.745,
+   -104.995
+  ],
+  [
+   "Highland",
+   39.765,
+   -105.017
+  ],
+  [
+   "Central Park",
+   39.762,
+   -104.88
+  ],
+  [
+   "Montbello",
+   39.785,
+   -104.835
+  ],
+  [
+   "Green Valley Ranch",
+   39.785,
+   -104.765
+  ],
+  [
+   "Cherry Creek",
+   39.719,
+   -104.95
+  ],
+  [
+   "Lowry",
+   39.723,
+   -104.898
+  ],
+  [
+   "University Hills",
+   39.668,
+   -104.935
+  ],
+  [
+   "Harvey Park",
+   39.672,
+   -105.04
+  ],
+  [
+   "Marston",
+   39.623,
+   -105.065
+  ],
+  [
+   "Hampden South",
+   39.645,
+   -104.908
+  ]
+ ],
+ "parks": [
+  {
+   "name": "42nd and Lisbon",
+   "lat": 39.77295,
+   "lon": -104.74553,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "address": "E 42nd Ave and N Lisbon St"
+  },
+  {
+   "name": "Bear Valley Park",
+   "lat": 39.6611,
+   "lon": -105.07615,
+   "courts": 6,
+   "lit": 6,
+   "reserve": 5,
+   "walkon": 1,
+   "note": "Lights all year. By W Dartmouth Ave"
+  },
+  {
+   "name": "Berkeley Lake Park",
+   "lat": 39.78095,
+   "lon": -105.04614,
+   "courts": 8,
+   "lit": 8,
+   "reserve": 7,
+   "walkon": 1,
+   "address": "4601 W 46th Ave",
+   "note": "Lights all year. 2 small courts for kids too"
+  },
+  {
+   "name": "Bible Park",
+   "lat": 39.66517,
+   "lon": -104.90395,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "6802 E Yale Ave",
+   "note": "Lights all year"
+  },
+  {
+   "name": "City Park",
+   "lat": 39.74925,
+   "lon": -104.95734,
+   "courts": 14,
+   "lit": 14,
+   "reserve": 13,
+   "walkon": 1,
+   "address": "1700 N York St",
+   "note": "Lights all year"
+  },
+  {
+   "name": "Congress Park",
+   "lat": 39.73067,
+   "lon": -104.95537,
+   "courts": 8,
+   "lit": 0,
+   "reserve": 7,
+   "walkon": 1,
+   "address": "850 N Josephine St",
+   "note": "One city page lists lights here, but its 2027 court list says no"
+  },
+  {
+   "name": "Crestmoor Park",
+   "lat": 39.71387,
+   "lon": -104.91484,
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "99 S Monaco Street Pkwy"
+  },
+  {
+   "name": "Eisenhower Park",
+   "lat": 39.6597,
+   "lon": -104.93929,
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "address": "4300 E Dartmouth Ave"
+  },
+  {
+   "name": "Garland Park",
+   "lat": 39.69447,
+   "lon": -104.91359,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "6300 E Mississippi Ave",
+   "note": "Lights March to October"
+  },
+  {
+   "name": "Gates Tennis Center",
+   "lat": 39.7139,
+   "lon": -104.94864,
+   "courts": 14,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "address": "3300 E Bayaud Ave",
+   "note": "In Pulaski Park. $8 an hour for a court. Reserve up to 5 days ahead online, or 1 day ahead by phone or in person",
+   "url": "https://www.gatestenniscenter.info/",
+   "book": "https://app.courtreserve.com/Online/Portal/Index/16863",
+   "phone": "303-355-4461"
+  },
+  {
+   "name": "Godsman Park",
+   "lat": 39.69051,
+   "lon": -105.01478,
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "address": "1400 S Zuni St",
+   "note": "The city lists 2, we see 1 on our photo"
+  },
+  {
+   "name": "Green Valley Ranch East Park",
+   "lat": 39.77769,
+   "lon": -104.7502,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "address": "4455 N Jebel St"
+  },
+  {
+   "name": "Greenway Park",
+   "lat": 39.7481,
+   "lon": -104.89794,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "note": "Lights March to October"
+  },
+  {
+   "name": "Huston Lake Park",
+   "lat": 39.70085,
+   "lon": -105.01755,
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "address": "850 S Bryant St"
+  },
+  {
+   "name": "Lindsley Park",
+   "lat": 39.73443,
+   "lon": -104.93337,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "4601 E Hale Pkwy",
+   "note": "Lights March to October. Closes September 4, 2027 for about a year"
+  },
+  {
+   "name": "Lowry Sports Complex",
+   "lat": 39.71689,
+   "lon": -104.89283,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "8200 E Sports Blvd",
+   "note": "Lights March to October"
+  },
+  {
+   "name": "Mestizo-Curtis Park",
+   "lat": 39.76246,
+   "lon": -104.97646,
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "address": "3000 Curtis St"
+  },
+  {
+   "name": "Montclair Park",
+   "lat": 39.73531,
+   "lon": -104.90908,
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "address": "6820 E 12th Ave"
+  },
+  {
+   "name": "Northfield Athletic Complex",
+   "lat": 39.79792,
+   "lon": -104.87957,
+   "courts": 6,
+   "lit": 6,
+   "reserve": 5,
+   "walkon": 1,
+   "address": "9550 E 56th Ave",
+   "note": "Lights March to October"
+  },
+  {
+   "name": "Observatory Park",
+   "lat": 39.67596,
+   "lon": -104.95249,
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "2100 S Fillmore St",
+   "note": "The city has the south half of this park, where the courts are, closed for new grass through July 2027. Its court list doesn't show the courts closed, so check first"
+  },
+  {
+   "name": "Parkfield Lake Park",
+   "lat": 39.79383,
+   "lon": -104.80623,
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "address": "15555 E 53rd Ave",
+   "note": "Lights all year"
+  },
+  {
+   "name": "Rosamond Park",
+   "lat": 39.63901,
+   "lon": -104.89444,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 3,
+   "walkon": 1,
+   "address": "8051 E Quincy Ave",
+   "note": "Lights March to October. New courts on our November 2025 photo"
+  },
+  {
+   "name": "Schafer Park",
+   "lat": 39.76904,
+   "lon": -104.95622,
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "address": "3724 N Columbine St"
+  },
+  {
+   "name": "Skyland Park",
+   "lat": 39.76514,
+   "lon": -104.92185,
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "address": "3334 N Holly St"
+  },
+  {
+   "name": "Sloan's Lake Park South",
+   "lat": 39.74431,
+   "lon": -105.04118,
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "note": "South side of the lake"
+  },
+  {
+   "name": "Southwest Auto Park",
+   "lat": 39.6317,
+   "lon": -105.09135,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "address": "8301 W Union Ave",
+   "note": "Closes September 4, 2027 for about a year"
+  },
+  {
+   "name": "Washington Park Central",
+   "lat": 39.69837,
+   "lon": -104.97262,
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 3,
+   "address": "701 S Franklin St",
+   "note": "Lights all year. The city planned to rebuild these in 2026, so check first"
+  },
+  {
+   "name": "Washington Park South",
+   "lat": 39.6936,
+   "lon": -104.97077,
+   "courts": 7,
+   "lit": 7,
+   "reserve": 7,
+   "walkon": 0,
+   "address": "701 S Franklin St",
+   "note": "Lights all year. By E Louisiana Ave"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "La Alma/Lincoln Park": "closed until March 2029 on the 2027 court list",
+  "Sloan's Lake Park North": "being rebuilt, closed through August 30, 2027",
+  "Rocky Mountain Lake Park": "old courts gone on the September 2025 photo, the city's project page says new ones are due in spring 2027",
+  "Montbello Central Park": "old courts gone on the November 2025 photo; the 2027 list shows 4 courts, but nothing says they're finished",
+  "Barnum Park": "the 2027 list says 2 drop-in courts, the September 2025 photo shows none"
+ }
+}
