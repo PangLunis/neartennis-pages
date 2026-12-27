@@ -1,0 +1,273 @@
+{
+ "city": "Fresno",
+ "state": "CA",
+ "gov": "City of Fresno",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Fresno, CA: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Fresno, California: where they are, which have lights, which had no net up, and what it costs to reserve one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "The biggest is Roeding Park, with 11 courts. Reserving a city court costs $5 an hour. At 6 of the smaller parks, no net was up on the February 2026 air photos.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://parcsonline.fresno.gov/webtrac/web/splash.html",
+  "text": "Reserve a city court",
+  "phone": "559-621-7529",
+  "more": [
+   [
+    "Court rules (PDF)",
+    "https://www.fresno.gov/wp-content/uploads/2026/08/Athletic-Facility-Reservation-Policy_Updated-8.24.26-10w1781.pdf"
+   ],
+   [
+    "City park maps",
+    "https://www.fresno.gov/parks/registration-reservations/individual-field-maps/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving a court",
+   "$5 an hour for each court, in 1-hour slots from 8 a.m. to 9 p.m. every day. Reserve online, by phone at 559-621-7529, or in person at Dickey Youth Center, 1515 E Divisadero St. You must be 18 or older, and one person can reserve up to twice a month. The city says same-day reservations may be available."
+  ],
+  [
+   "Canceling",
+   "Cancel at least 10 business days ahead and you get your money back less $15. After that, the fee is lost."
+  ],
+  [
+   "Playing without a reservation",
+   "The city's rules say a reservation comes before drop-in play, so give up the court if someone has it reserved. We didn't find a page that says what drop-in tennis costs, if anything."
+  ],
+  [
+   "Nets",
+   "On air photos from February 8, 2026, we saw no net at Einstein, Hinton, Holmes, Lafayette, Melody or Vinland. Nets may have gone up since. To ask, call the parks department at 559-621-7529."
+  ],
+  [
+   "Roeding Park entry",
+   "$5 a vehicle, $3 with a driver or passenger age 65 or older, and $7 on holidays. The park is open daily from 6 a.m. to 10 p.m."
+  ],
+  [
+   "Lights",
+   "The lights we list come from the city's parks plan, from light poles we saw at the courts on air photos, or from both. We don't know how late they stay on, or whether every light works."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's park maps",
+   "https://www.fresno.gov/parks/registration-reservations/individual-field-maps/"
+  ],
+  [
+   "its court rules",
+   "https://www.fresno.gov/wp-content/uploads/2026/08/Athletic-Facility-Reservation-Policy_Updated-8.24.26-10w1781.pdf"
+  ],
+  [
+   "its fee schedule for fiscal year 2026",
+   "https://www.fresno.gov/wp-content/uploads/2026/07/FY-2026-MFS-ED-2025.06.30-10w1678.pdf"
+  ],
+  [
+   "its parks plan",
+   "https://www.fresno.gov/wp-content/uploads/2024/12/PMP-Adopted-12_5_2024_s.pdf"
+  ],
+  [
+   "its park hours and entry fees",
+   "https://www.fresno.gov/parks/parks-trails-facilities/"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from February 2026, so a court changed since then may differ.",
+ "sources_differ": [
+  "Parks plan table (as of 2018) lists 14 courts at Roeding, 2 at Hinton, Holmes, Lions and Logan; the city's newer park maps and the 2026 photos show 11, 1, 1, 1 and 1",
+  "Parks plan table lists no tennis at Rotary East; the city's map (August 2025) and the photos show 2 courts",
+  "Hinton: the city's map calls the second court a tennis and soccer combo; on the photo it has futsal lines and goals and no tennis lines",
+  "Holmes: the city's map has Tennis Court 1 and Volleyball Court 1; both have tennis lines on the photo, neither has a net",
+  "Melody: the parks plan says the tennis court has no lights; the photo shows twin-head poles between it and the basketball court",
+  "Lions: the parks plan says lighted; fixtures are hard to make out on the photo",
+  "Rotary East: lights come from twin-head poles on the photo only, the parks plan has no tennis there"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   36.7396859,
+   -119.7844657
+  ],
+  [
+   "Tower District",
+   36.7580069,
+   -119.8014525
+  ],
+  [
+   "Fresno State",
+   36.8210007,
+   -119.7372795
+  ],
+  [
+   "Airport",
+   36.776006,
+   -119.7197446
+  ],
+  [
+   "Woodward Park",
+   36.8675359,
+   -119.7854835
+  ],
+  [
+   "Clovis",
+   36.8252277,
+   -119.7029194
+  ],
+  [
+   "Sunnyside",
+   36.7331133,
+   -119.692498
+  ],
+  [
+   "Highway City",
+   36.8123758,
+   -119.8861483
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Einstein Park",
+   "lat": 36.78657,
+   "lon": -119.76465,
+   "address": "3566 E Dakota Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net was up on the February 2026 air photo"
+  },
+  {
+   "name": "Hinton Park",
+   "lat": 36.71502,
+   "lon": -119.80406,
+   "address": "2385 S Fairview Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net was up on the February 2026 air photo. The court beside it is now marked for futsal"
+  },
+  {
+   "name": "Holmes Playground",
+   "lat": 36.74154,
+   "lon": -119.77347,
+   "address": "212 S First St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net was up on the February 2026 air photo. The court beside it has tennis lines too, but the city's map gives it to volleyball"
+  },
+  {
+   "name": "Lafayette Park",
+   "lat": 36.775435,
+   "lon": -119.791951,
+   "address": "1516 E Princeton Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net was up on the February 2026 air photo, and the courts looked worn and patched"
+  },
+  {
+   "name": "Lions Park",
+   "lat": 36.80165,
+   "lon": -119.84221,
+   "address": "4650 N Marks Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "The city's map shows volleyball on this court too"
+  },
+  {
+   "name": "Logan Park",
+   "lat": 36.81603,
+   "lon": -119.85159,
+   "address": "5450 N Santa Fe Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "The city's map shows volleyball on this court too"
+  },
+  {
+   "name": "Melody Park",
+   "lat": 36.77996,
+   "lon": -119.68427,
+   "address": "5935 E Shields Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No net was up on the February 2026 air photo. Light poles stand beside the court, but the city's parks plan lists it as unlit"
+  },
+  {
+   "name": "Orchid Park",
+   "lat": 36.83906,
+   "lon": -119.85343,
+   "address": "3420 W Fir Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Quigley Park",
+   "lat": 36.788181,
+   "lon": -119.821701,
+   "address": "808 W Dakota Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Roeding Park",
+   "lat": 36.75609,
+   "lon": -119.82592,
+   "address": "890 W Belmont Ave",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near the Olive Avenue entrance. Park entry is $5 a vehicle. 4 separate pickleball courts"
+  },
+  {
+   "name": "Rotary East Park",
+   "lat": 36.83095,
+   "lon": -119.75366,
+   "address": "6464 N Cedar Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "8 separate pickleball courts beside them"
+  },
+  {
+   "name": "Vinland Park",
+   "lat": 36.80246,
+   "lon": -119.74145,
+   "address": "4695 E Gettysburg Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "No net was up on the February 2026 air photo. 4 separate pickleball courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Cary Park": "the city's map (September 2026) gives the tennis-lined court to volleyball",
+  "Mosqueda": "the city's map shows basketball only",
+  "Calwa Park": "no tennis lines or net on the 2026 photo"
+ }
+}
