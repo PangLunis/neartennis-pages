@@ -1,6 +1,6 @@
 {
- "version": 2026122703,
- "generated": "2026-12-27T06:05:00",
+ "version": 2026122704,
+ "generated": "2026-12-27T06:12:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -55072,7 +55072,7 @@
     "factId": "university-tennis-center-of-new-orleans-privatee",
     "name": "Privateer Tennis Center (LSU New Orleans)",
     "publicPlay": "yes",
-    "publicPlayNote": "20 outdoor hard courts with lights. Court rentals start at $15 an hour. Book online, then check in and pay at the clubhouse. Cards or checks, no cash.",
+    "publicPlayNote": "20 outdoor hard courts with lights. Rentals start at $15 an hour. Its online booking link wasn't working on December 27, 2026, so contact the center first. No cash.",
     "accessLabel": null,
     "nonMemberRate": "$15/hr",
     "hours": null,
@@ -55084,7 +55084,7 @@
     ],
     "phone": "+1 (504) 284-3914",
     "website": "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
-    "bookingURL": "https://uno.skedda.com",
+    "bookingURL": "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
     "sourceURL": "https://privateersports.com/sports/2024/10/8/rent-privateer-tennis-center.aspx",
     "checked": "2026-12-27",
     "dues": null,
