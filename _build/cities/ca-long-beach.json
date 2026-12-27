@@ -1,0 +1,286 @@
+{
+ "city": "Long Beach",
+ "state": "CA",
+ "gov": "City of Long Beach",
+ "checked": "2026-12-27",
+ "parks_word": "city parks and tennis centers",
+ "words": {
+  "title": "Public tennis courts in Long Beach, CA: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Long Beach, California: where they are, which have lights, and what the two tennis centers cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "The city's two tennis centers have 23 lighted courts for $10 to $15 an hour, and you can reserve up to a week ahead. Park courts are first come, first served, and most have lights.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://lbctennis.clubautomation.com/",
+  "text": "Reserve at a tennis center",
+  "more": [
+   [
+    "The two tennis centers",
+    "https://lbctennis.com/"
+   ],
+   [
+    "City tennis page",
+    "https://www.longbeach.gov/park/recreation-programs/sports-and-athletics/tennis-courts/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Park courts",
+   "First come, first served, says the city's court rules sheet. When others are waiting, play is limited to one hour per court, per group. The city lists its park courts as free, but gives no price for the Naples courts."
+  ],
+  [
+   "Tennis centers",
+   "El Dorado has 15 courts and Billie Jean King has 8. Both are open Monday to Friday 7 a.m. to 9:30 p.m., and Saturday and Sunday 7 a.m. to 8 p.m."
+  ],
+  [
+   "Tennis center prices",
+   "$15 an hour Monday to Thursday from 4 p.m. and weekends until 1 p.m. $10 an hour Monday to Thursday before 4 p.m., all day Friday, and weekends from 1 p.m. There is no extra charge for lights."
+  ],
+  [
+   "Free hours at the centers",
+   "From 2 to 4 p.m. on weekdays that aren't holidays, play is free for ages 17 and under with a student card, and for ages 65 and over with ID. El Dorado's page says Monday to Thursday only."
+  ],
+  [
+   "Somerset Park",
+   "Pickleball shares the 2 courts. Tennis goes first Monday, Wednesday, Friday and Saturday 9 a.m. to 5 p.m., and Tuesday and Friday 5 to 8 p.m., except 7 to 8 p.m. when the city has a class. These times are from the city's December 2023 rules sheet."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.longbeach.gov/park/recreation-programs/sports-and-athletics/tennis-courts/"
+  ],
+  [
+   "its pickleball page",
+   "https://www.longbeach.gov/park/recreation-programs/sports-and-athletics/pickleball/"
+  ],
+  [
+   "its court rules sheet (PDF)",
+   "https://www.longbeach.gov/globalassets/park/media-library/documents/recreation-programs/pickelball/paddle-sports-court-rules-12-05-23"
+  ],
+  [
+   "its Silverado Park project page",
+   "https://www.longbeach.gov/pw/projects/silverado-park-sports-courts-improvements-project/"
+  ],
+  [
+   "the tennis centers' own site",
+   "https://lbctennis.com/"
+  ]
+ ],
+ "source_from": "the city and its tennis centers",
+ "source_note": "We counted the courts on aerial photos from April 2026, so a court changed since then may differ. The city's tennis page also names DeForest, Heartwell and Veterans parks. We left them out because we saw no tennis court there.",
+ "sources_differ": [
+  "The city's tennis page says there are 69 tennis courts in the city; it gives no list that adds up to that number",
+  "DeForest, Heartwell and Veterans parks: on the city's tennis list, but no tennis court on the April 2026 photos",
+  "Ramona Park: its park page says two tennis courts; the photo shows one, beside a soccer court",
+  "Marina Vista Park: the city's tennis page gives the corner Colorado and Santiago; its park page gives 5355 Eliot St",
+  "Free play for youth and seniors: Billie Jean King's page says Monday to Friday, El Dorado's says Monday to Thursday"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   33.768,
+   -118.193
+  ],
+  [
+   "Belmont Shore",
+   33.7572,
+   -118.137
+  ],
+  [
+   "Bixby Knolls",
+   33.8356,
+   -118.1767
+  ],
+  [
+   "North Long Beach",
+   33.86,
+   -118.1856
+  ],
+  [
+   "Long Beach Airport",
+   33.8156,
+   -118.1534
+  ],
+  [
+   "Cal State Long Beach",
+   33.7818,
+   -118.1152
+  ],
+  [
+   "Signal Hill",
+   33.8048,
+   -118.1683
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Billie Jean King Tennis Center",
+   "lat": 33.77937,
+   "lon": -118.13863,
+   "address": "1040 Park Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In Recreation Park. $10 to $15 an hour, no extra charge for lights",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/billie-jean-king-tennis-center/",
+   "phone": "562-438-8509",
+   "book": "https://lbctennis.clubautomation.com/"
+  },
+  {
+   "name": "Cherry Park",
+   "lat": 33.83886,
+   "lon": -118.16837,
+   "address": "1901 E 45th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/cherry-park/"
+  },
+  {
+   "name": "College Estates Park",
+   "lat": 33.77714,
+   "lon": -118.09849,
+   "address": "808 Stevely Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city says it has no lights",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/college-estates-park/"
+  },
+  {
+   "name": "Drake Park",
+   "lat": 33.77955,
+   "lon": -118.20162,
+   "address": "951 Maine Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/drake-park/"
+  },
+  {
+   "name": "El Dorado Tennis Center",
+   "lat": 33.8084,
+   "lon": -118.09664,
+   "address": "2800 N Studebaker Rd",
+   "courts": 15,
+   "lit": 15,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In El Dorado Park. $10 to $15 an hour, no extra charge for lights",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/el-dorado-tennis-center/",
+   "phone": "562-425-0553",
+   "book": "https://lbctennis.clubautomation.com/"
+  },
+  {
+   "name": "Houghton Park",
+   "lat": 33.87047,
+   "lon": -118.18351,
+   "address": "6301 Myrtle Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts looked cracked in April 2026",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/houghton-park/"
+  },
+  {
+   "name": "Los Cerritos Park",
+   "lat": 33.82592,
+   "lon": -118.19929,
+   "address": "3750 Del Mar Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/los-cerritos-park/"
+  },
+  {
+   "name": "Marina Vista Park",
+   "lat": 33.76888,
+   "lon": -118.12811,
+   "address": "Colorado St and Santiago Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city says it has no lights. 4 pickleball courts too",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/marina-vista-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Naples Tennis Courts",
+   "lat": 33.75612,
+   "lon": -118.12692,
+   "address": "Tivoli Dr, between Saint Irmo Way and 2nd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's page gives no price and doesn't mention lights. We saw light poles in April 2026"
+  },
+  {
+   "name": "Ramona Park",
+   "lat": 33.8736,
+   "lon": -118.15392,
+   "address": "3301 E 65th St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/ramona-park/"
+  },
+  {
+   "name": "Scherer Park",
+   "lat": 33.8445,
+   "lon": -118.18688,
+   "address": "4600 Long Beach Blvd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/scherer-park/"
+  },
+  {
+   "name": "Silverado Park",
+   "lat": 33.81427,
+   "lon": -118.2131,
+   "address": "1545 W 31st St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "4 pickleball courts too. Work on the basketball courts was due to start in fall 2026",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/silverado-park/"
+  },
+  {
+   "name": "Somerset Park",
+   "lat": 33.83212,
+   "lon": -118.17379,
+   "address": "1500 E Carson St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shared with pickleball, with set tennis times (see the rules)",
+   "url": "https://www.longbeach.gov/park/park-and-facilities/directory/somerset-park/",
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "DeForest Park": "8 pickleball courts and 2 small soccer courts on the April 2026 photo",
+  "Heartwell Park": "only a bare slab and a basketball court on the photo",
+  "Veterans Park": "8 pickleball courts and a volleyball court on the photo",
+  "Whaley, Stearns and Wardlow parks": "volleyball and pickleball courts",
+  "Bayshore Park": "basketball, pickleball and a roller rink",
+  "Atlantic Plaza Park": "a tennis-size slab with no lines, net or posts"
+ }
+}
