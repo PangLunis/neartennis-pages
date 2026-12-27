@@ -1,6 +1,6 @@
 {
- "version": 2026122613,
- "generated": "2026-12-26T22:30:00",
+ "version": 2026122701,
+ "generated": "2026-12-27T01:40:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -15349,11 +15349,11 @@
     "surfaces": [
      "hard"
     ],
-    "phone": "+1 (816) 663-8982",
+    "phone": "+1 (816) 531-2235",
     "website": "https://kcparks.org/places/plaza-tennis-center/",
-    "bookingURL": null,
+    "bookingURL": "https://sites.google.com/movalley.usta.com/plazatenniscenter/book-a-court",
     "sourceURL": "https://sites.google.com/movalley.usta.com/plazatenniscenter/home",
-    "checked": "2026-12-16",
+    "checked": "2026-12-27",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
