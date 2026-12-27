@@ -1,7 +1,7 @@
 """Philadelphia Parks & Recreation courts -> _build/cities/pa-philadelphia.json, which build_city_pages.py reads.
 Names come from the city's park finder pages and street addresses from its published list of rec centers and playgrounds (exhibit to executive order 4-22, July 2024).
 Permit fees: the city's 2024 athletic fee schedule. Hours: its park regulations of August 2023. Closed centers: the city's own page for each place.
-Courts were counted by eye on aerial photos from August 2025 and checked against the state's sharper winter photos from 2021-2023. Pins are ours. All read Dec 26, 2026.
+Courts were counted by eye on the newest aerial photos (Nov 15, 2024 to Aug 4, 2025, by place) and checked against the state's sharper winter photos from 2021-2023. Pins are ours. All read Dec 26, 2026.
 Run: python3 -I _build/cities/make_philadelphia.py"""
 import json
 from pathlib import Path
@@ -102,10 +102,10 @@ city = {"city": "Philadelphia", "state": "PA", "gov": "the City of Philadelphia"
     ["Hours", "Rec centers and playgrounds close at 10 pm and most parks at 1 am. A few parks have their own hours, shown in the list."],
     ["Lights", "The city doesn't say which courts have lights, so this page doesn't either."],
     ["Closed now", "The city's site lists Cherashore, F.J. Myers, Olney, Simons, Vogt and Waterview as closed to the public, so their courts aren't counted here."],
-    ["Worn courts", "Some city courts are in rough shape. The list says so where the surface or lines looked bad on aerial photos from August 2025."]],
+    ["Worn courts", "Some city courts are in rough shape. The list says so where the surface or lines looked bad on aerial photos taken between November 2024 and August 2025."]],
   "sources": [["The city's park and rec center finder", FINDER], ["its permit page", PERMIT], ["its 2024 fees", FEES], ["its park rules", RULES], ["its address list", ADDR], ["the Garden Court group's page", "https://www.gardencourtca.org/tennis"]],
   "source_from": "the city and one neighborhood group",
-  "source_note": "The city's pages don't say how many courts each park has, so we counted them on aerial photos from August 2025.",
+  "source_note": "The city's pages don't say how many courts each park has, so we counted them on aerial photos taken between November 2024 and August 2025.",
   "labels": [["Center City", 39.9526, -75.1652], ["South Philly", 39.9250, -75.1600], ["University City", 39.9510, -75.1960], ["Germantown", 40.0300, -75.1620], ["Chestnut Hill", 40.0760, -75.2080], ["Roxborough", 40.0400, -75.2330], ["Fishtown", 39.9720, -75.1290], ["Fox Chase", 40.0760, -75.0800], ["Far Northeast", 40.1030, -74.9900], ["Airport", 39.8750, -75.2430]],
   "parks": parks, "schools": [], "left_off": OFF}
 courts = sum(r["courts"] for r in parks); names = {r["name"].split(",")[0] for r in parks}

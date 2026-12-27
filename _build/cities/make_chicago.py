@@ -173,12 +173,12 @@ city = {"city": "Chicago", "state": "IL", "gov": "the Chicago Park District or t
     ["Walk on", "Park courts are open to everyone, first come, first served, when no class, city event or permit has them."],
     ["What it costs", "The Park District's 2026 budget lets a park charge up to $35 an hour for court time, and up to double that if you live outside Chicago. It doesn't list which parks charge, so call the park before you go."],
     ["Clay courts", "Diversey in Lincoln Park has the city's only public clay courts. $28 an hour with taxes and fees, two hours at most, up to 7 days ahead, and walk-ins are welcome. Open mid-May to mid-October from 7 AM. Wear smooth-soled tennis shoes."],
-    ["Worn courts", "“Worn” means the surface looked cracked or faded on aerial photos from March 2026. It may have been fixed since."],
+    ["Worn courts", "“Worn” means the surface looked cracked or faded on aerial photos, most from March 2026. It may have been fixed since."],
     ["Not counted", "Tuley Park reopened in June 2026 with new tennis courts, but we couldn't confirm how many. Bogan, Hamlin and the north end of Jackson Park were being redone when the photos were taken."],
     ["Lights", "The Park District doesn't say which courts have lights, so this page doesn't either. Ask the park if you want to play after dark."]],
   "sources": [["Chicago Park District tennis courts", "https://www.chicagoparkdistrict.com/facilities/tennis-courts"], ["its 2026 budget", "https://files.chicagoparkdistrict.com/2025-12/2026%20Budget%20Appropriations.pdf"],
     ["Diversey Tennis Center", "https://www.diverseytenniscenter.com/rates-rules"], ["City of Chicago park data", "https://data.cityofchicago.org/d/eix4-gf83"]],
-  "source_note": "The Park District doesn't publish how many courts each park has, so we counted them on aerial photos from March 2026.",
+  "source_note": "The Park District doesn't publish how many courts each park has, so we counted them on aerial photos, most from March 2026.",
   "labels": [["O'Hare", 41.9780, -87.9050], ["North Side", 41.9560, -87.6750], ["Northwest Side", 41.9680, -87.7600], ["West Side", 41.8780, -87.7300], ["Downtown", 41.8810, -87.6350], ["Southwest Side", 41.7930, -87.7200], ["South Side", 41.8080, -87.6200], ["Far South Side", 41.6900, -87.5950]],
   "parks": parks, "schools": [], "left_off": OFF}
 assert len({r["name"] for r in parks}) == len(parks) == 127 and sum(r["courts"] for r in parks) == 417, (len(parks), sum(r["courts"] for r in parks))
