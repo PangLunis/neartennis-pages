@@ -27,7 +27,7 @@
   "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
   "sub": "Two city tennis centers take reservations, from $4 for 90 minutes.",
   "indoor": "The closest indoor courts we know of that non-members can play on. One rents courts to anyone by the hour. The other is a club that welcomes drop-ins, so call it first.",
-  "indoor_head": "Indoor courts nearby"
+  "indoor_head": "Indoor tennis centers nearby"
  },
  "book": {
   "url": "https://anc.apm.activecommunities.com/houstonparks/home?onlineSiteId=10&from_original_cui=true",

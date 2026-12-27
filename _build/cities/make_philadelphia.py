@@ -94,7 +94,7 @@ city = {"city": "Philadelphia", "state": "PA", "gov": "the City of Philadelphia"
   "words": {"title": "Public tennis courts in Philadelphia: map, how to reserve, indoor courts",
     "desc": "{courts} public tennis courts at {parks} city parks, playgrounds and rec centers in Philadelphia, PA: where they are, how to reserve one and where to play indoors. Checked {date}.",
     "lead": "{courts} public outdoor courts at {parks} city parks, playgrounds and rec centers.", "sub": "Groups need a city permit to reserve a court.",
-    "indoor": "The closest indoor courts we know of that non-members can play on. Most rent courts by the hour. A few want a membership first or only take you in a class.", "indoor_head": "Indoor courts nearby"},
+    "indoor": "The closest indoor courts we know of that non-members can play on. Most rent courts by the hour. A few want a membership first or only take you in a class.", "indoor_head": "Indoor tennis centers nearby"},
   "book": {"url": PERMIT, "text": "Reserve a court for a group", "phone": "215-683-3600", "more": [["Permit fees (PDF)", FEES], ["Find a park or rec center", FINDER]]},
   "rules": [
     ["Reserving", "The city says you need a permit to reserve one of its facilities for a group. Its 2024 fee list has a tennis court at $25 for two hours for adult groups."],

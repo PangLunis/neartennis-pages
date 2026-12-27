@@ -25,7 +25,7 @@
   "lead": "{courts} public outdoor courts at {parks} city parks, playgrounds and rec centers.",
   "sub": "Groups need a city permit to reserve a court.",
   "indoor": "The closest indoor courts we know of that non-members can play on. Most rent courts by the hour. A few want a membership first or only take you in a class.",
-  "indoor_head": "Indoor courts nearby"
+  "indoor_head": "Indoor tennis centers nearby"
  },
  "book": {
   "url": "https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/event-permits/events-in-a-city-park-field-or-rec-center/reserve-a-parks-recreation-facility/",

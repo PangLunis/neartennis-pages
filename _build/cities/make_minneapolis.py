@@ -73,7 +73,7 @@ city = {"city": "Minneapolis", "state": "MN", "gov": "the Minneapolis Park and R
   "words": {"title": "Public tennis courts in Minneapolis: map, clay courts, how to reserve",
     "desc": "{courts} public tennis courts at {parks} parks in Minneapolis, MN: where they are, which are clay, how to reserve one and where to play indoors. Checked {date}.",
     "lead": "{courts} public outdoor courts at {parks} city parks.", "sub": "To hold a court for one game, call the park's recreation center. Two of the courts are clay.",
-    "indoor": "Outdoor courts can be under snow for months, so here are the closest indoor courts we know of that non-members can play on.", "indoor_head": "Indoor courts nearby"},
+    "indoor": "Outdoor courts can be under snow for months, so here are the closest indoor courts we know of that non-members can play on.", "indoor_head": "Indoor tennis centers nearby"},
   "book": {"url": RENT, "text": "Reserve a court for several dates", "phone": "612-230-6400", "more": [["2027 court fees (PDF)", FEES], ["Pickleball courts", PICKLE]]},
   "rules": [
     ["One game", "The park board says to call the recreation center directly to reserve a court for a single practice or game."],

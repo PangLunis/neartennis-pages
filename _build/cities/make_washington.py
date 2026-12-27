@@ -93,7 +93,7 @@ city = {"city": "Washington, DC", "state": "DC", "path": "/tennis-courts/washing
   "words": {"title": "Public tennis courts in Washington, DC: map, lights, fees",
     "desc": "{courts} public tennis courts at {parks} parks and recreation centers in Washington, DC: which have lights or pickleball lines, how to reserve and what it costs. Checked {date}.",
     "lead": "{courts} public courts at {parks} parks and recreation centers, in all four parts of the city.", "sub": "Reserve a city court for $25 an hour if you live in DC, or $38 if you don't.",
-    "indoor_head": "Indoor courts in the city", "indoor": "Places where non-members can rent a court or join a class."},
+    "indoor_head": "Indoor tennis centers in the city", "indoor": "Places where non-members can rent a court or join a class."},
   "book": {"url": "https://dcwashingtonweb.myvscloud.com/webtrac/web/search.html?module=FR&class=Tennis+Court", "text": "Reserve a court", "phone": "(202) 673-7647", "more": [["City court rules", "https://dpr.dc.gov/tennisrules"]]},
   "rules": [
     ["Reserve", "City courts can be reserved online. Adults pay $25 an hour with a DC address and $38 without one. For youth it's $5 or $8."],

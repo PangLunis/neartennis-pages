@@ -121,7 +121,7 @@ city = {"city": "Houston", "state": "TX", "gov": "the City of Houston", "checked
   "words": {"title": "Public tennis courts in Houston: map, lights, how to reserve",
     "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Houston, TX: where they are, which have lights and how to reserve one. Checked {date}.",
     "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.", "sub": "Two city tennis centers take reservations, from $4 for 90 minutes.",
-    "indoor": "The closest indoor courts we know of that non-members can play on. One rents courts to anyone by the hour. The other is a club that welcomes drop-ins, so call it first.", "indoor_head": "Indoor courts nearby"},
+    "indoor": "The closest indoor courts we know of that non-members can play on. One rents courts to anyone by the hour. The other is a club that welcomes drop-ins, so call it first.", "indoor_head": "Indoor tennis centers nearby"},
   "book": {"url": MEMORIAL, "text": "Reserve at Memorial Park", "phone": "832-977-1745", "more": [["Reserve at Lee LeClear", LECLEAR], ["City tennis page", TENNIS]]},
   "rules": [
     ["Reserving", "You can reserve a court online at Memorial Park and Lee LeClear. The city's fee list says $4 a court for 90 minutes, $6 at busier times, and $2 for juniors."],
