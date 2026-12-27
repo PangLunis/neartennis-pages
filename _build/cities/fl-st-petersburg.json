@@ -1,0 +1,307 @@
+{
+ "city": "St. Petersburg",
+ "state": "FL",
+ "gov": "City of St. Petersburg",
+ "checked": "2026-12-27",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in St. Petersburg, FL: map, lights, clay courts and prices",
+  "desc": "{courts} public tennis courts at {parks} places in St. Petersburg, Florida: where they are, which have lights, how to reserve one, and what a day on clay costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts: 15 city parks and one tennis center.",
+  "sub": "The biggest is the St. Petersburg Tennis Center: 20 clay courts, 14 with lights. Anyone can book. It's $14.95 a day per player plus tax, and free under 18.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/stpete/reservation/landing/quick?groupId=2",
+  "text": "Reserve a city park court",
+  "phone": "727-893-7298",
+  "more": [
+   [
+    "Book a clay court",
+    "https://stpetetenniscenter.com/book/"
+   ],
+   [
+    "City court fees",
+    "https://www.stpeteparksrec.org/rentals/athletic_fields.php"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "St. Petersburg Tennis Center",
+   "Monday to Friday 8 a.m. to 8:30 p.m., closed 1 to 3 p.m. for court care. Saturday and Sunday 8 a.m. to 2 p.m. Guests can book up to 24 hours ahead and pay when they book. Clay-court or all-court shoes only."
+  ],
+  [
+   "Reserving a park court",
+   "The city rents its park courts for $15 an hour. You reserve online with a Parks & Rec Connect account and pay when you book. Most courts can be used from 7 a.m. to 11 p.m."
+  ],
+  [
+   "Playing without a reservation",
+   "The city's pages don't say how walk-up play works on its tennis courts. To ask, call the Athletics office at 727-893-7298, Monday to Friday 9 a.m. to 5 p.m."
+  ],
+  [
+   "Lights",
+   "We list lights where the city or the tennis center says so, or where we saw light poles at the courts on aerial photos. We don't know how late they stay on at the parks."
+  ],
+  [
+   "Closed for now",
+   "The city says the 2 tennis courts at Crescent Lake Park are closed, so we don't count them. Its page doesn't say why or for how long."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's list of courts",
+   "https://www.stpeteparksrec.org/sports___fields/courts.php"
+  ],
+  [
+   "its court fees page",
+   "https://www.stpeteparksrec.org/rentals/athletic_fields.php"
+  ],
+  [
+   "its reservation page",
+   "https://anc.apm.activecommunities.com/stpete/reservation/landing/quick?groupId=2"
+  ],
+  [
+   "its Crescent Lake Park page",
+   "https://www.stpeteparksrec.org/parks___facilities/crescent_lake_park.php"
+  ],
+  [
+   "the St. Petersburg Tennis Center's site",
+   "https://stpetetenniscenter.com/courts/"
+  ]
+ ],
+ "source_from": "the city and its tennis center",
+ "source_note": "We counted the courts on aerial photos from January 2025 and on Pinellas County's 2026 photos, so a court changed since then may differ.",
+ "sources_differ": [
+  "Northwest Park: the park's page says 2 tennis courts; the city's reservation page and the 2026 photos show 4",
+  "Walter Fuller Park: the city's page says 4 pickleball courts; the 2026 photos show 6",
+  "Riviera Bay Park: the court is on the city's reservation page and on the photos; the park's own page is nearly empty",
+  "North Shore Park: the federal protected areas map (PAD-US, https://doi.org/10.5066/P96WBCHS) calls this ground Elva Rouse Park; the city lists the courts at North Shore Park",
+  "Woodlawn Park: school use and the rebuild plan are from the St. Pete Catalyst, May 30, 2025; the 2026 photos still show the 4 old courts"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   27.7713577,
+   -82.640387
+  ],
+  [
+   "Tyrone",
+   27.7933825,
+   -82.732732
+  ],
+  [
+   "Gulfport",
+   27.7483613,
+   -82.7034334
+  ],
+  [
+   "Kenneth City",
+   27.8155812,
+   -82.7201004
+  ],
+  [
+   "Gateway",
+   27.8786598,
+   -82.6407163
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Azalea Park",
+   "lat": 27.79134,
+   "lon": -82.73989,
+   "address": "1600 72nd St N",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R3.php",
+   "note": "The courts are about 0.4 mile north of the park's street address"
+  },
+  {
+   "name": "Bartlett Park",
+   "lat": 27.75047,
+   "lon": -82.64093,
+   "address": "2000 7th St S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R4.php",
+   "note": "Next to the tennis center's clay courts, with 6 separate pickleball courts beside them"
+  },
+  {
+   "name": "Campbell Park",
+   "lat": 27.76328,
+   "lon": -82.65331,
+   "address": "601 14th St S",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R5.php"
+  },
+  {
+   "name": "Childs Park",
+   "lat": 27.75787,
+   "lon": -82.69391,
+   "address": "4301 13th Ave S",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R6.php",
+   "note": "2 separate pickleball courts beside it"
+  },
+  {
+   "name": "Coquina Key Park",
+   "lat": 27.73708,
+   "lon": -82.63172,
+   "address": "3595 Locust St SE",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R8.php",
+   "note": "6 separate pickleball courts beside them"
+  },
+  {
+   "name": "Denver Park",
+   "lat": 27.82301,
+   "lon": -82.6116,
+   "address": "Denver St NE & Ohio Ave NE",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/parks___facilities/denver_park.php",
+   "note": "6 separate pickleball courts beside them. The park closes at 11 p.m. daily"
+  },
+  {
+   "name": "Fossil Park",
+   "lat": 27.83205,
+   "lon": -82.64595,
+   "address": "6635 Dr. Martin Luther King Jr. St N",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R9.php",
+   "note": "6 separate pickleball courts beside them"
+  },
+  {
+   "name": "Jack Puryear Park",
+   "lat": 27.82429,
+   "lon": -82.6238,
+   "address": "5701 Lee St NE",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R12.php"
+  },
+  {
+   "name": "Lake Vista Park",
+   "lat": 27.71306,
+   "lon": -82.65135,
+   "address": "1401 62nd Ave S",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R13.php"
+  },
+  {
+   "name": "North Shore Park",
+   "lat": 27.78355,
+   "lon": -82.62525,
+   "address": "901 North Shore Dr NE",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R18.php"
+  },
+  {
+   "name": "Northwest Park",
+   "lat": 27.7925,
+   "lon": -82.7149,
+   "address": "5801 22nd Ave N",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R20.php",
+   "note": "6 separate pickleball courts beside them"
+  },
+  {
+   "name": "Riviera Bay Park",
+   "lat": 27.84699,
+   "lon": -82.6293,
+   "address": "8131 Macoma Dr NE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R391.php",
+   "note": "2 separate pickleball courts beside it"
+  },
+  {
+   "name": "St. Petersburg Tennis Center",
+   "lat": 27.7512,
+   "lon": -82.64084,
+   "address": "650 18th Ave S",
+   "courts": 20,
+   "lit": 14,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://stpetetenniscenter.com/",
+   "note": "In the city's Bartlett Park. $14.95 a day per player plus tax if you aren't a member, free under 18",
+   "phone": "727-823-2225",
+   "surface": "Clay",
+   "book": "https://stpetetenniscenter.com/book/"
+  },
+  {
+   "name": "Walter Fuller Park",
+   "lat": 27.79581,
+   "lon": -82.746,
+   "address": "7891 26th Ave N",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R21.php",
+   "note": "Separate pickleball courts beside them"
+  },
+  {
+   "name": "Wildwood Park",
+   "lat": 27.75973,
+   "lon": -82.66848,
+   "address": "1000 28th St S",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R22.php"
+  },
+  {
+   "name": "Woodlawn Park",
+   "lat": 27.7873,
+   "lon": -82.65617,
+   "address": "1450 16th St N",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.stpeteparksrec.org/business_detail_T11_R23.php",
+   "note": "Older, worn courts. A May 2025 news report said Woodlawn Elementary School uses them and that the city plans to rebuild here with 2 tennis courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Crescent Lake Park": "2 courts, closed according to the city's park page; look again",
+  "Bay View Park": "not on the city's list of tennis courts"
+ }
+}
