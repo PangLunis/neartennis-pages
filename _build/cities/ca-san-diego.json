@@ -1,0 +1,688 @@
+{
+ "city": "San Diego",
+ "state": "CA",
+ "gov": "the City of San Diego",
+ "checked": "2026-12-27",
+ "parks_word": "city parks and tennis centers",
+ "groups": [
+  "North City",
+  "Beaches, La Jolla and Point Loma",
+  "Clairemont and Linda Vista",
+  "Balboa Park and Mid-City",
+  "Tierrasanta, Serra Mesa and Lake Murray",
+  "Southeast and San Ysidro"
+ ],
+ "locality": {
+  "North City": "San Diego",
+  "Beaches, La Jolla and Point Loma": "San Diego",
+  "Clairemont and Linda Vista": "San Diego",
+  "Balboa Park and Mid-City": "San Diego",
+  "Tierrasanta, Serra Mesa and Lake Murray": "San Diego",
+  "Southeast and San Ysidro": "San Diego"
+ },
+ "words": {
+  "title": "Public tennis courts in San Diego: map, lights, visitor fees",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in San Diego, CA: where they are, which have lights, and what a visitor pays. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "Tennis clubs run many of the bigger places. Most of them take visitors, often for $10 a day."
+ },
+ "book": {
+  "url": "https://www.sandiego.gov/park-and-recreation/activities/sports/tenniscourts",
+  "text": "City tennis page",
+  "more": [
+   [
+    "Morley Field",
+    "https://www.balboatennis.com/"
+   ],
+   [
+    "Barnes",
+    "https://www.barnestenniscenter.com/courtrentals"
+   ],
+   [
+    "Robb Field",
+    "https://www.peninsulatennis.org/court-reserve"
+   ],
+   [
+    "La Jolla",
+    "https://www.ljtc.org/general-membership"
+   ],
+   [
+    "Lake Murray",
+    "https://www.lakemurraytennisclub.com/about.html"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Clubs",
+   "Many of the bigger places are city courts run by a tennis club. Members get first pick of the times. Most take visitors too, but each club has its own rules, so check its site or call first."
+  ],
+  [
+   "Price",
+   "Visitors pay $10 a day at Morley Field, Lake Murray, Pacific Beach Tennis Club and Martin Luther King Jr., and $10 a person at La Jolla. Morley Field has lower prices for seniors, military and juniors. Carmel Valley is $5 a person per hour, with a $10 minimum. Robb Field charges a day fee, and Barnes takes reservations from visitors, but neither page says how much. The city's tennis page doesn't give prices for the other parks."
+  ],
+  [
+   "Reserving",
+   "Barnes takes reservations in its own app, and you need to cancel more than 24 hours ahead. At Carmel Valley visitors can book up to 3 days ahead. At La Jolla, call or text the pro shop. At Morley Field, reserving ahead is a member benefit, so call to ask for an open court."
+  ],
+  [
+   "Hours",
+   "The city lists hours for each place, but at Morley Field, Martin Luther King Jr., North Park and City Heights another page gives different ones. Call before an evening or weekend game."
+  ],
+  [
+   "Lights",
+   "The city lists courts as lighted or not, and that is what we show. The La Jolla club says 5 of its 9 courts have lights. At Barnes we saw lights along the courts on an aerial photo."
+  ],
+  [
+   "Pickleball",
+   "Some of the smaller places share their courts with pickleball at set times. The city's pickleball list has the days and hours."
+  ],
+  [
+   "Not counted here",
+   "Private clubs, most school courts, and courts in Coronado, La Mesa, Chula Vista and other nearby cities. The two courts at Mountain View Park are futsal courts now."
+  ]
+ ],
+ "source_from": "the city and the tennis clubs",
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.sandiego.gov/park-and-recreation/activities/sports/tenniscourts"
+  ],
+  [
+   "its pickleball list",
+   "https://www.sandiego.gov/sites/default/files/pballlocations.pdf"
+  ],
+  [
+   "its news about Mountain View Park",
+   "https://www.sandiego.gov/sites/default/files/2025-04/2025-04-30-city-of-san-diego-opens-new-sports-courts-in-mountain-view.pdf"
+  ],
+  [
+   "the Balboa Tennis Club",
+   "https://www.balboatennis.com/"
+  ],
+  [
+   "Barnes Tennis Center",
+   "https://www.barnestenniscenter.com/courtrentals"
+  ],
+  [
+   "the Peninsula Tennis Club",
+   "https://www.peninsulatennis.org/court-reserve"
+  ],
+  [
+   "the Lake Murray club",
+   "https://www.lakemurraytennisclub.com/about.html"
+  ],
+  [
+   "the La Jolla club",
+   "https://www.ljtc.org/general-membership"
+  ],
+  [
+   "the Mountain View club",
+   "https://www.mvsra.com/new-membership"
+  ],
+  [
+   "Pacific Beach Tennis Club",
+   "https://www.pbtennis.com/"
+  ],
+  [
+   "Carmel Valley Tennis",
+   "https://www.carmelvalleytennis.net/"
+  ],
+  [
+   "the Tierrasanta club",
+   "https://www.tierrasantatennisclub.net/"
+  ],
+  [
+   "the Point Loma/Cabrillo club",
+   "https://pointlomacabrillotennis.org/"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from April 2026. The counts match the city's list everywhere except Pacific Beach Tennis Club, where the city says 7 and the club and the photo say 8. Barnes isn't on the city's list. It says it has 25 tennis courts, and we count 23.",
+ "labels": [
+  [
+   "Downtown",
+   32.7089,
+   -117.1643
+  ],
+  [
+   "Airport",
+   32.7334,
+   -117.1922
+  ],
+  [
+   "La Jolla",
+   32.8402,
+   -117.2741
+  ],
+  [
+   "Pacific Beach",
+   32.7978,
+   -117.2403
+  ],
+  [
+   "Point Loma",
+   32.7265,
+   -117.2445
+  ],
+  [
+   "Rancho Bernardo",
+   33.0228,
+   -117.0744
+  ],
+  [
+   "Mira Mesa",
+   32.9156,
+   -117.1439
+  ],
+  [
+   "San Ysidro",
+   32.552,
+   -117.0431
+  ],
+  [
+   "Clairemont",
+   32.8195,
+   -117.1822
+  ],
+  [
+   "Tierrasanta",
+   32.8292,
+   -117.1036
+  ],
+  [
+   "Skyline",
+   32.7027,
+   -117.0306
+  ],
+  [
+   "Carmel Valley",
+   32.9434,
+   -117.214
+  ],
+  [
+   "Rancho Peñasquitos",
+   32.9577,
+   -117.1285
+  ],
+  [
+   "City Heights",
+   32.7497,
+   -117.101
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Canyonside Community Park",
+   "area": "North City",
+   "lat": 32.94295,
+   "lon": -117.13157,
+   "address": "12350 Black Mountain Rd",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/canyonside",
+   "lights": true,
+   "note": "Call to ask about playing as a visitor",
+   "phone": "858-538-8131"
+  },
+  {
+   "name": "Carmel Valley Community Park",
+   "area": "North City",
+   "lat": 32.94916,
+   "lon": -117.23273,
+   "address": "3777 Townsgate Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/carmelvalley",
+   "lights": true,
+   "note": "$5 a person per hour, at least $10 an hour. Visitors can book up to 3 days ahead",
+   "phone": "858-504-4181",
+   "book": "https://www.carmelvalleytennis.net/"
+  },
+  {
+   "name": "Hourglass Park",
+   "area": "North City",
+   "lat": 32.90699,
+   "lon": -117.1199,
+   "address": "10440 Black Mountain Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/hourglass",
+   "lights": true,
+   "note": "Beside Miramar College",
+   "phone": "858-538-8153"
+  },
+  {
+   "name": "Jerabek Park",
+   "area": "North City",
+   "lat": 32.91008,
+   "lon": -117.0833,
+   "address": "10060 Avenida Magnifica",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No lights",
+   "phone": "858-538-8085"
+  },
+  {
+   "name": "Rancho Bernardo Community Park",
+   "area": "North City",
+   "lat": 33.04769,
+   "lon": -117.07692,
+   "address": "18402 W Bernardo Dr",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/rancho",
+   "lights": true,
+   "phone": "858-538-8129"
+  },
+  {
+   "name": "Standley Park",
+   "area": "North City",
+   "lat": 32.85042,
+   "lon": -117.2108,
+   "address": "3585 Governor Dr",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/standley",
+   "lights": true,
+   "note": "Home of the University City Racquet Club. Call to ask about playing as a visitor",
+   "phone": "858-552-1652"
+  },
+  {
+   "name": "Barnes Tennis Center",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.75387,
+   "lon": -117.23523,
+   "address": "4490 W Point Loma Blvd",
+   "courts": 23,
+   "lit": 23,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.barnestenniscenter.com/courtrentals",
+   "lights": true,
+   "note": "21 hard and 2 clay courts. Visitors are welcome and reserve in the Barnes app. The center lists 25 courts, we count 23 from the air",
+   "phone": "619-221-9000"
+  },
+  {
+   "name": "Cabrillo Recreation Center",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.72152,
+   "lon": -117.23297,
+   "address": "3051 Cañon St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/cabrillo",
+   "pickleball": 1,
+   "note": "No lights. The club that runs them keeps them locked, so call first",
+   "phone": "619-531-1534"
+  },
+  {
+   "name": "La Jolla Tennis Courts",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.84255,
+   "lon": -117.27758,
+   "address": "7632 Draper Ave",
+   "courts": 9,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ljtc.org/general-membership",
+   "note": "$10 a person for visitors. Call or text the pro shop to book",
+   "phone": "858-454-4434"
+  },
+  {
+   "name": "Pacific Beach Recreation Center",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.80126,
+   "lon": -117.24437,
+   "address": "1405 Diamond St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/pacificb",
+   "lights": true,
+   "pickleball": 2,
+   "note": "The east court is set aside for pickleball on weekdays from 3:30 pm and Sundays from 1 pm",
+   "phone": "858-581-9927"
+  },
+  {
+   "name": "Pacific Beach Tennis Club",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.8004,
+   "lon": -117.21969,
+   "address": "2639 Grand Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.pbtennis.com/",
+   "lights": true,
+   "note": "At Bob McEvoy Fields. $10 a day for visitors. The city lists 7 courts, the club has 8",
+   "phone": "858-273-9177"
+  },
+  {
+   "name": "Point Loma Park",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.72406,
+   "lon": -117.24332,
+   "address": "1049 Catalina Blvd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://pointlomacabrillotennis.org/",
+   "note": "No lights. The club that runs them says visitors can play when no members are waiting",
+   "phone": "619-531-1534"
+  },
+  {
+   "name": "Robb Athletic Field",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.75513,
+   "lon": -117.23926,
+   "address": "2525 Bacon St",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/robb",
+   "lights": true,
+   "note": "Run by the Peninsula Tennis Club. Visitors check in at the front desk and pay a day fee when a court is open",
+   "phone": "619-226-3407"
+  },
+  {
+   "name": "Santa Clara Recreation Center",
+   "area": "Beaches, La Jolla and Point Loma",
+   "lat": 32.78383,
+   "lon": -117.2493,
+   "address": "1008 Santa Clara Pl",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/santaclara",
+   "lights": true,
+   "phone": "858-581-9928"
+  },
+  {
+   "name": "Cadman Recreation Center",
+   "area": "Clairemont and Linda Vista",
+   "lat": 32.82059,
+   "lon": -117.21556,
+   "address": "4680 Avati Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/cadman",
+   "note": "No lights. Shares its slab with basketball, and the lines looked faded in April 2026",
+   "phone": "858-581-9929"
+  },
+  {
+   "name": "Gershwin Park",
+   "area": "Clairemont and Linda Vista",
+   "lat": 32.83478,
+   "lon": -117.21083,
+   "address": "3508 Conrad Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No lights",
+   "phone": "858-581-9926"
+  },
+  {
+   "name": "Linda Vista Recreation Center",
+   "area": "Clairemont and Linda Vista",
+   "lat": 32.79282,
+   "lon": -117.17041,
+   "address": "7064 Levant St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/lindavista",
+   "lights": true,
+   "note": "The city lists pickleball here too",
+   "phone": "858-573-1392"
+  },
+  {
+   "name": "North Clairemont Recreation Center",
+   "area": "Clairemont and Linda Vista",
+   "lat": 32.83216,
+   "lon": -117.19687,
+   "address": "4421 Bannock Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/nclairemont",
+   "lights": true,
+   "pickleball": 1,
+   "note": "The city lists daytime pickleball here most days",
+   "phone": "858-581-9926"
+  },
+  {
+   "name": "South Clairemont Recreation Center",
+   "area": "Clairemont and Linda Vista",
+   "lat": 32.80638,
+   "lon": -117.1999,
+   "address": "3605 Clairemont Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/sclairemont",
+   "lights": true,
+   "phone": "858-581-9924"
+  },
+  {
+   "name": "City Heights Recreation Center",
+   "area": "Balboa Park and Mid-City",
+   "lat": 32.74653,
+   "lon": -117.10049,
+   "address": "4380 Landis St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/cityhts",
+   "lights": true,
+   "note": "Open Monday to Saturday",
+   "phone": "619-641-6125"
+  },
+  {
+   "name": "Colina del Sol Park",
+   "area": "Balboa Park and Mid-City",
+   "lat": 32.75274,
+   "lon": -117.08101,
+   "address": "5319 Orange Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/colina",
+   "lights": true,
+   "pickleball": 1,
+   "phone": "619-235-1144"
+  },
+  {
+   "name": "Morley Field",
+   "area": "Balboa Park and Mid-City",
+   "lat": 32.73944,
+   "lon": -117.1408,
+   "address": "2221 Morley Field Dr",
+   "courts": 25,
+   "lit": 25,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/morley",
+   "lights": true,
+   "note": "Home of the Balboa Tennis Club. Day pass $10, seniors $8, juniors $6. Call to ask for an open court",
+   "phone": "619-295-9278"
+  },
+  {
+   "name": "North Park Recreation Center",
+   "area": "Balboa Park and Mid-City",
+   "lat": 32.75059,
+   "lon": -117.13423,
+   "address": "4044 Idaho St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/northpark",
+   "lights": true,
+   "pickleball": 1,
+   "note": "Court 3 is used for pickleball every day",
+   "phone": "619-235-1152"
+  },
+  {
+   "name": "Pioneer Park",
+   "area": "Balboa Park and Mid-City",
+   "lat": 32.75019,
+   "lon": -117.1771,
+   "address": "1500 Washington Pl",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No lights",
+   "phone": "619-235-1100"
+  },
+  {
+   "name": "Canyon Hills High School",
+   "area": "Tierrasanta, Serra Mesa and Lake Murray",
+   "lat": 32.82437,
+   "lon": -117.10583,
+   "address": "5156 Santo Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "On the city's list: weekdays after school until 9 pm, weekends from dawn to 9 pm. Used to be Serra High",
+   "phone": "858-573-1393"
+  },
+  {
+   "name": "Lake Murray Park",
+   "area": "Tierrasanta, Serra Mesa and Lake Murray",
+   "lat": 32.79005,
+   "lon": -117.04953,
+   "address": "7003 Murray Park Dr",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lakemurraytennisclub.com/about.html",
+   "lights": true,
+   "note": "Run by the Lake Murray Tennis Club. $10 a day for visitors, paid when you get your court",
+   "phone": "619-469-3232"
+  },
+  {
+   "name": "Murray Ridge Park",
+   "area": "Tierrasanta, Serra Mesa and Lake Murray",
+   "lat": 32.79001,
+   "lon": -117.14601,
+   "address": "8651 Celestine Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No lights. The city lists pickleball here too",
+   "phone": "858-573-1408"
+  },
+  {
+   "name": "Tierrasanta Recreation Center",
+   "area": "Tierrasanta, Serra Mesa and Lake Murray",
+   "lat": 32.83107,
+   "lon": -117.08807,
+   "address": "11220 Clairemont Mesa Blvd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/tierrasanta",
+   "lights": true,
+   "note": "The tennis club's visitor hours are weekdays 3 to 7 pm and Saturdays 9 am to 1 pm",
+   "phone": "858-278-3009"
+  },
+  {
+   "name": "Emerald Hills Park",
+   "area": "Southeast and San Ysidro",
+   "lat": 32.72192,
+   "lon": -117.07272,
+   "address": "Bethune Ct and Kelton Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "phone": "619-527-3411"
+  },
+  {
+   "name": "Encanto Park",
+   "area": "Southeast and San Ysidro",
+   "lat": 32.71549,
+   "lon": -117.05639,
+   "address": "6508 Wunderlin Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/encanto",
+   "lights": true,
+   "phone": "619-527-3411"
+  },
+  {
+   "name": "Martin Luther King Jr. Recreation Center",
+   "area": "Southeast and San Ysidro",
+   "lat": 32.69902,
+   "lon": -117.06207,
+   "address": "6401 Skyline Dr",
+   "courts": 7,
+   "lit": 7,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/dr-mlk-jr",
+   "lights": true,
+   "note": "Home of the Mountain View Sports & Racquet Club. Day pass $10",
+   "phone": "619-527-3415"
+  },
+  {
+   "name": "San Ysidro Recreation Center",
+   "area": "Southeast and San Ysidro",
+   "lat": 32.55363,
+   "lon": -117.04439,
+   "address": "125 E Park Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sandiego.gov/park-and-recreation/centers/recctr/colonel",
+   "lights": true,
+   "note": "The city says its activity center nearby is closed for maintenance, so call before you go",
+   "phone": "619-424-0472"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Mountain View Park": "its two tennis courts became futsal courts in 2025",
+  "Montgomery-Waller Park": "no tennis courts there now",
+  "Del Cero Park, La Jolla Village Park, Pacific Isle and other neighborhood courts": "not on the city's tennis list",
+  "Tidelands Park": "in Coronado"
+ }
+}
