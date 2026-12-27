@@ -1,0 +1,288 @@
+{
+ "city": "Orlando",
+ "state": "FL",
+ "gov": "City of Orlando",
+ "checked": "2026-12-27",
+ "parks_word": "city and county parks",
+ "words": {
+  "title": "Public tennis courts in Orlando: map, lights, clay courts and prices",
+  "desc": "{courts} public tennis courts at {parks} city and county parks in and around Orlando: where they are, which have lights, and what a day at the city's tennis center costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city and county parks.",
+  "sub": "The biggest is the city's Orlando Tennis Centre: 17 lighted courts, 11 of them clay, for $12 a day per player if you aren't a member. It's open to 10 p.m. on weekdays.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Orlando-Tennis-Centre",
+  "text": "Orlando Tennis Centre",
+  "phone": "407-246-4469",
+  "more": [
+   [
+    "USTA National Campus",
+    "https://www.ustanationalcampus.com/en/home/play/book-a-court.html"
+   ],
+   [
+    "Fort Gatlin",
+    "https://fortgatlin.com"
+   ],
+   [
+    "Lake Cane",
+    "https://www.mgtennis.com/services"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Orlando Tennis Centre",
+   "Open Monday to Friday 8 a.m. to 10 p.m., Saturday and Sunday 8 a.m. to 5 p.m. Non-members pay $12 a day per player. Everyone checks in at the welcome desk and pays before playing. Only members can reserve a court."
+  ],
+  [
+   "Park hours",
+   "Delaney, Demetree and East Lake parks are open sunrise to sunset. The three county parks (Barnett, Turnbull and Warren) are open 8 a.m. to 8 p.m. in summer and 8 a.m. to 6 p.m. in winter."
+  ],
+  [
+   "Lights",
+   "We list lights where the city says so, or where we saw light poles at the courts on aerial photos. We don't know how late they stay on at the parks."
+  ],
+  [
+   "Other places anyone can pay to play",
+   "The USTA National Campus in Lake Nona isn't a city park, but anyone can book online: $24 an hour on clay or $20 on a hard court, plus tax. Fort Gatlin and Lake Cane, two county tennis centers just outside the city line, are $4 an hour on weekdays until 5 p.m., then $6, and $6 on weekends."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's Orlando Tennis Centre page",
+   "https://www.orlando.gov/Parks-the-Environment/Directory/Orlando-Tennis-Centre"
+  ],
+  [
+   "its rules page",
+   "https://www.orlando.gov/Parks-the-Environment/Directory/Orlando-Tennis-Centre/Orlando-Tennis-Centre-Rules"
+  ],
+  [
+   "the city's park directory",
+   "https://www.orlando.gov/Parks-the-Environment/Directory"
+  ],
+  [
+   "Orange County's park pages",
+   "https://www.ocfl.net/CultureParks/Parks.aspx?m=dtlvw&d=3"
+  ]
+ ],
+ "source_from": "the city and the county",
+ "source_note": "We counted the courts on aerial photos from April 2024, so a court changed since then may differ.",
+ "sources_differ": [
+  "Hankins, Jackson and Langford: the city's 2023 parks inventory says 2, 4 and 2 courts; the April 2024 photos show 1, 2 and 1",
+  "Northwest Neighborhood Center: the city's directory lists a hard tennis court; the photo shows tennis lines painted over a basketball slab, with no net",
+  "Pleasant Valley Park: a photo on its page is captioned as a tennis court; the aerial photo shows basketball only",
+  "Wadeview Park: only the Spanish copy of the city's table lists 3 courts there, shared with Boone High School",
+  "Warren Park: the federal protected areas map (PAD-US, https://doi.org/10.5066/P96WBCHS) shows it as city land; the county has the park page"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   28.5376,
+   -81.3797
+  ],
+  [
+   "College Park",
+   28.572,
+   -81.3895
+  ],
+  [
+   "Baldwin Park",
+   28.5699,
+   -81.3275
+  ],
+  [
+   "MetroWest",
+   28.5157,
+   -81.4789
+  ],
+  [
+   "Lake Nona",
+   28.3976,
+   -81.2639
+  ],
+  [
+   "Orlando Airport",
+   28.4129,
+   -81.3094
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Barnett Park",
+   "lat": 28.56058,
+   "lon": -81.44456,
+   "address": "4801 W Colonial Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ocfl.net/CultureParks/Parks.aspx?m=dtlvw&d=3",
+   "note": "A county park. The courts are about half a mile north of its street address. In winter it closes at 6 p.m. daily"
+  },
+  {
+   "name": "Blue Jacket Park",
+   "lat": 28.57711,
+   "lon": -81.3368,
+   "address": "2501 General Rees Ave",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Blue-Jacket-Park",
+   "note": "The park is open 6 a.m. to 11 p.m. daily"
+  },
+  {
+   "name": "Delaney Park",
+   "lat": 28.52877,
+   "lon": -81.37162,
+   "address": "1055 Delaney Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Delaney-Park"
+  },
+  {
+   "name": "Demetree Park",
+   "lat": 28.53319,
+   "lon": -81.31954,
+   "address": "650 Santiago Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Demetree-Park"
+  },
+  {
+   "name": "East Lake Park",
+   "lat": 28.42269,
+   "lon": -81.23372,
+   "address": "10193 Lake District Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/East-Lake-Park",
+   "note": "Also called East Park. The city said its separate pickleball courts would close for maintenance from October 1, 2026"
+  },
+  {
+   "name": "Hankins Park",
+   "lat": 28.52521,
+   "lon": -81.4197,
+   "address": "1340 Lake Park Ct",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Hankins-Park-Neighborhood-Center",
+   "note": "The neighborhood center's page lists tennis court rental at $2 a day"
+  },
+  {
+   "name": "Ivey Lane Park",
+   "lat": 28.54513,
+   "lon": -81.43607,
+   "address": "291 Silverton St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Ivey-Lane-Park"
+  },
+  {
+   "name": "Jackson Neighborhood Center",
+   "lat": 28.53444,
+   "lon": -81.39397,
+   "address": "1002 W Carter St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Jackson-Neighborhood-Center",
+   "note": "The center's page lists tennis court rental at $2 an hour"
+  },
+  {
+   "name": "Langford Park",
+   "lat": 28.54086,
+   "lon": -81.35758,
+   "address": "1808 E Central Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Langford-Neighborhood-Center",
+   "note": "Shares its slab with two basketball half courts"
+  },
+  {
+   "name": "Orlando Tennis Centre",
+   "lat": 28.5683,
+   "lon": -81.41095,
+   "address": "2055 W New Hampshire St",
+   "courts": 17,
+   "lit": 17,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Orlando-Tennis-Centre",
+   "note": "Pay to play, open to 10 p.m. on weekdays. 11 clay and 6 hard courts, and a practice wall. 4 pickleball courts are lined on 2 of the hard courts",
+   "phone": "407-246-4469"
+  },
+  {
+   "name": "Rock Lake Neighborhood Center",
+   "lat": 28.54891,
+   "lon": -81.4076,
+   "address": "440 N Tampa Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Rock-Lake-Neighborhood-Center"
+  },
+  {
+   "name": "Rosemont Neighborhood Center",
+   "lat": 28.60056,
+   "lon": -81.43987,
+   "address": "4872 Rose Bay Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Rosemont-Neighborhood-Center-and-Pool",
+   "note": "The center's page lists tennis court rental at $2 an hour"
+  },
+  {
+   "name": "Turnbull Park",
+   "lat": 28.48312,
+   "lon": -81.31186,
+   "address": "4941 Turnbull Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ocfl.net/CultureParks/Parks.aspx?m=dtlvw&d=41",
+   "note": "A county park. In winter it closes at 6 p.m. daily. Pickleball lines too"
+  },
+  {
+   "name": "Warren Park",
+   "lat": 28.46206,
+   "lon": -81.33915,
+   "address": "3406 Warren Park Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ocfl.net/CultureParks/Parks.aspx?m=dtlvw&d=42",
+   "note": "A county park. In winter it closes at 6 p.m. daily. Pickleball lines too"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Northwest Neighborhood Center": "tennis lines on a basketball slab, no net on the photo",
+  "Pleasant Valley Park": "basketball only on the photo",
+  "Wadeview Park": "shared with Boone High School; not in the English table",
+  "Engelwood": "the courts are on school grounds",
+  "Dover Shores": "pickleball only",
+  "Fort Gatlin and Lake Cane tennis centers": "county centers about 500 m outside the line; named in the rules",
+  "USTA National Campus": "not a city or county park; named in the rules"
+ }
+}
