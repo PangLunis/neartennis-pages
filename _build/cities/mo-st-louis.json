@@ -1,0 +1,438 @@
+{
+ "city": "St. Louis",
+ "state": "MO",
+ "gov": "City of St. Louis",
+ "checked": "2026-12-27",
+ "parks_word": "city parks and tennis centers",
+ "words": {
+  "title": "Public tennis courts in St. Louis, MO: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in St. Louis, Missouri: where they are, which have lights, and what the tennis centers cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "Forest Park has the most: 18 lighted courts at Dwight Davis for $12 an hour, 13 clay courts at Highlands, and 4 more by the hospital. The courts at 17 other city parks can't be reserved.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "Clubs near St. Louis where non-members can play, each with limits. O'Fallon is on the Illinois side."
+ },
+ "indoor_miles": 17.5,
+ "indoor_links": [
+  [
+   "Illinois",
+   "/indoor-tennis/illinois/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.dwightdavistennis.com/reserve-a-court",
+  "text": "Reserve at Dwight Davis",
+  "more": [
+   [
+    "City court list",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenities.cfm?amenitySubtypeID=46"
+   ],
+   [
+    "Tower Grove Park tennis",
+    "https://www.towergrovepark.org/tennisandpickleball"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Dwight Davis",
+   "$12 an hour per court in 2026, in Forest Park. It was open April 1 to October 30 in 2026, and the 2027 dates and price weren't posted when we checked."
+  ],
+  [
+   "Highlands",
+   "13 clay courts, also in Forest Park. Forest Park's map site calls them the only public clay courts in the city. They're open in daylight, and four have lights for after sunset. We found no tennis price online, so call first."
+  ],
+  [
+   "Tower Grove Park",
+   "Nine hard courts, first come, first served. You need a membership or a $5 day pass, except in the free public hours: Monday to Friday noon to 5 p.m., and weekends noon to 10 p.m. Those hours can change, so check with the club house."
+  ],
+  [
+   "Tower Grove in winter",
+   "From late fall through winter only tennis courts 7, 8 and 9 are open, 7 a.m. to 9 p.m. The club house and restrooms are closed."
+  ],
+  [
+   "Grass courts",
+   "Tower Grove Park also rents out three grass courts from July to October. We don't count them in the total."
+  ],
+  [
+   "Other city parks",
+   "The city says the courts at these 17 parks can't be reserved. Its court pages don't say whether there is a charge. At Francis Park, tournaments can rent courts for $12 an hour each."
+  ],
+  [
+   "Hudlin courts",
+   "They're missing from the city's tennis list, but Forest Park's map site shows them, with park hours of 6 a.m. to 10 p.m. It says there are 6 courts. We saw 4 in March 2026."
+  ],
+  [
+   "Fewer courts than listed",
+   "At Carondelet, Fairground, Francis, Sublette, Tilles and Willmore parks the city's pages give more tennis courts than we saw in March 2026. All six parks now have pickleball courts too. At Gregory J. Carter Park the city says 2 and we saw 1."
+  ],
+  [
+   "Not counted",
+   "O'Fallon Park's courts had no lines or nets in March 2026, and Windsor Park's court was broken up. Marquette Park now has pickleball and basketball courts instead. The city's list still shows all three."
+  ]
+ ],
+ "source_from": "the city and the tennis centers",
+ "sources": [
+  [
+   "The city's tennis court list",
+   "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenities.cfm?amenitySubtypeID=46"
+  ],
+  [
+   "its Francis Park page",
+   "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=284"
+  ],
+  [
+   "its Marquette Park news",
+   "https://www.stlouis-mo.gov/government/departments/mayor/news/marquette-park-courts.cfm"
+  ],
+  [
+   "Dwight Davis Tennis Center",
+   "https://www.dwightdavistennis.com/about-us"
+  ],
+  [
+   "its 2026 court rates",
+   "https://form.jotform.com/252517098370056"
+  ],
+  [
+   "Highlands",
+   "https://arcisgolf.com/clubs/highlands-golf-and-tennis-center/home"
+  ],
+  [
+   "Forest Park's map pages for Highlands",
+   "https://www.forestparkmap.org/highlands-golf-tennis-center"
+  ],
+  [
+   "and Hudlin",
+   "https://www.forestparkmap.org/richard-hudlin-playground-tennis-courts"
+  ],
+  [
+   "Tower Grove Park",
+   "https://www.towergrovepark.org/tennisandpickleball"
+  ],
+  [
+   "its membership prices",
+   "https://www.towergrovepark.org/tennis_membership"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from March 2026, so a court changed since then may differ.",
+ "sources_differ": [
+  "Forest Park: the city's court page says 17 lighted courts by permit; Dwight Davis Tennis Center's own page says 18, and we saw 18",
+  "City counts that are higher than ours: Carondelet 5, Fairground 8, Francis 8, Gregory J. Carter 2, Sublette 4, Tilles 3, Willmore 4",
+  "Penrose Park: the city's page says 1 court at a spot that is bare ground now; we saw 3 courts by Penrose St",
+  "Hudlin courts: Forest Park's map site says 6; the third pair was taken up by the hospital's construction offices",
+  "Lindenwood and Sherman parks: the city lists tennis courts without a number; we saw 2 at each"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   38.62587,
+   -90.19002
+  ],
+  [
+   "Central West End",
+   38.64245,
+   -90.25798
+  ],
+  [
+   "The Hill",
+   38.61718,
+   -90.27452
+  ],
+  [
+   "Soulard",
+   38.60449,
+   -90.20935
+  ],
+  [
+   "Dutchtown",
+   38.58134,
+   -90.24609
+  ],
+  [
+   "St. Louis Hills",
+   38.58697,
+   -90.2959
+  ],
+  [
+   "The Ville",
+   38.65874,
+   -90.24014
+  ],
+  [
+   "Baden",
+   38.7152,
+   -90.23384
+  ],
+  [
+   "Saint Louis Zoo",
+   38.63517,
+   -90.29091
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Benton Park",
+   "lat": 38.59791,
+   "lon": -90.22417,
+   "address": "S Jefferson Ave at Arsenal St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=212",
+   "note": "We saw light poles, but no park page says the courts are lighted. 2 pickleball courts too"
+  },
+  {
+   "name": "Carondelet Park",
+   "lat": 38.559,
+   "lon": -90.26273,
+   "address": null,
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=228",
+   "note": "By Loughborough Ave. 8 pickleball courts too"
+  },
+  {
+   "name": "Chambers Park",
+   "lat": 38.64078,
+   "lon": -90.22366,
+   "address": null,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=173",
+   "note": "By N Compton Ave"
+  },
+  {
+   "name": "Compton Hill Reservoir Park",
+   "lat": 38.61366,
+   "lon": -90.2362,
+   "address": "S Grand Blvd at Russell Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=277",
+   "note": "Park open 6 a.m. to 10 at night"
+  },
+  {
+   "name": "Dwight Davis Tennis Center",
+   "lat": 38.64267,
+   "lon": -90.28476,
+   "address": "5620 Grand Dr, Forest Park",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dwightdavistennis.com/about-us",
+   "phone": "314-361-0177",
+   "book": "https://www.dwightdavistennis.com/reserve-a-court",
+   "note": "$12 an hour per court. Closed for the winter. 12 pickleball courts too"
+  },
+  {
+   "name": "Fairground Park",
+   "lat": 38.66614,
+   "lon": -90.22638,
+   "address": null,
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 6,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=128",
+   "note": "By Natural Bridge Ave. 6 pickleball courts too"
+  },
+  {
+   "name": "Francis Park",
+   "lat": 38.58302,
+   "lon": -90.3023,
+   "address": null,
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 6,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=284",
+   "note": "By Eichelberger St. Pickleball courts too"
+  },
+  {
+   "name": "Francis R. Slay Park",
+   "lat": 38.60815,
+   "lon": -90.31035,
+   "address": null,
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=287",
+   "note": "By Canterbury Ave"
+  },
+  {
+   "name": "Franz Park",
+   "lat": 38.62205,
+   "lon": -90.30261,
+   "address": "Prather Ave at Mitchell Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=292"
+  },
+  {
+   "name": "Gregory J. Carter Park",
+   "lat": 38.69928,
+   "lon": -90.25733,
+   "address": null,
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=200",
+   "note": "By Lillian Ave"
+  },
+  {
+   "name": "Highlands Golf & Tennis Center",
+   "lat": 38.6358,
+   "lon": -90.27145,
+   "address": "5163 Clayton Ave, Forest Park",
+   "courts": 13,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://arcisgolf.com/clubs/highlands-golf-and-tennis-center/home",
+   "phone": "314-531-7773",
+   "surface": "Clay",
+   "note": "Call for tennis prices"
+  },
+  {
+   "name": "Lindenwood Park",
+   "lat": 38.59653,
+   "lon": -90.30671,
+   "address": null,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=466",
+   "note": "By Prather Ave"
+  },
+  {
+   "name": "Penrose Park",
+   "lat": 38.68275,
+   "lon": -90.24904,
+   "address": null,
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 3,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=370",
+   "note": "By Penrose St"
+  },
+  {
+   "name": "Richard Hudlin Tennis Courts",
+   "lat": 38.63422,
+   "lon": -90.26511,
+   "address": "Forest Park, near Barnes-Jewish Hospital",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.forestparkmap.org/richard-hudlin-playground-tennis-courts",
+   "note": "We saw light poles, but no park page says the courts are lighted"
+  },
+  {
+   "name": "Sherman Park",
+   "lat": 38.665,
+   "lon": -90.2625,
+   "address": "Academy Ave at Theodosia Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=386"
+  },
+  {
+   "name": "Sublette Park",
+   "lat": 38.60663,
+   "lon": -90.28198,
+   "address": null,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=326",
+   "note": "By Arsenal St. We saw light poles, but no park page says the courts are lighted. 6 pickleball courts too"
+  },
+  {
+   "name": "Tandy Park",
+   "lat": 38.66094,
+   "lon": -90.23939,
+   "address": null,
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 4,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=138",
+   "note": "By Billups Ave"
+  },
+  {
+   "name": "Tilles Park",
+   "lat": 38.60016,
+   "lon": -90.28898,
+   "address": "Hampton Ave at Marquette Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=334",
+   "note": "6 pickleball courts too"
+  },
+  {
+   "name": "Tower Grove Park",
+   "lat": 38.60732,
+   "lon": -90.25969,
+   "address": "4256 Magnolia Ave",
+   "courts": 9,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.towergrovepark.org/tennisandpickleball",
+   "phone": "314-771-2679",
+   "note": "$5 a day outside the free hours. First come, first served. We saw light poles, but no park page says the courts are lighted. 8 pickleball courts and 3 grass courts too"
+  },
+  {
+   "name": "Willmore Park",
+   "lat": 38.56666,
+   "lon": -90.2968,
+   "address": null,
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=337",
+   "note": "6 pickleball courts too"
+  },
+  {
+   "name": "Yeatman Square Park",
+   "lat": 38.64887,
+   "lon": -90.21706,
+   "address": null,
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 5,
+   "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/amenity.cfm?id=162",
+   "note": "By Magazine St. The surface looked very worn in March 2026, with moss on three courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "O'Fallon Park": "dark slab with no lines and no nets in March 2026; the city lists 6 lighted courts, so look again on a newer photo",
+  "Windsor Park": "broken slab, no clear lines or net in March 2026",
+  "Marquette Park": "basketball and pickleball courts now (city news item, July 2024)",
+  "Father Filipiak Park": "2 tennis courts on the photo, but the city's page for the park doesn't mention tennis"
+ }
+}
