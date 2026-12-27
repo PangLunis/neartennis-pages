@@ -1,0 +1,795 @@
+{
+ "city": "Jacksonville",
+ "state": "FL",
+ "gov": "the City of Jacksonville",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "groups": [
+  "Northside",
+  "Westside and Riverside",
+  "Arlington and the east side",
+  "Southside and Mandarin"
+ ],
+ "locality": {
+  "Northside": "Jacksonville",
+  "Westside and Riverside": "Jacksonville",
+  "Arlington and the east side": "Jacksonville",
+  "Southside and Mandarin": "Jacksonville"
+ },
+ "words": {
+  "title": "Public tennis courts in Jacksonville: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Jacksonville, FL: where they are, which have light poles, and what the city tennis centers cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks, and 28 of the parks have light poles at the courts.",
+  "sub": "The city runs four tennis centers. Southside and Fort Family charge $2.50 for an hour and a half."
+ },
+ "book": {
+  "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis",
+  "text": "City tennis page",
+  "more": [
+   [
+    "Southside",
+    "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/southside-tennis-complex"
+   ],
+   [
+    "Boone Park",
+    "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/boone-park-tennis-complex"
+   ],
+   [
+    "Fort Family",
+    "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/baymeadows-fort-family-tennis-complex"
+   ],
+   [
+    "Annual passes",
+    "https://fljacksonweb.myvscloud.com/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Tennis centers",
+   "The city has staff at four places: Southside, Boone Park, Fort Family and Clanzel T. Brown. Southside and Fort Family are open to the public around league play, and you can reserve or walk up."
+  ],
+  [
+   "Price",
+   "Southside and Fort Family charge $2.50 for an hour and a half. The Boone Park page doesn't give a daily price. An annual pass runs from October 1 to September 30 and costs $100 for an adult, $75 from age 60, $24 under 18 and $175 for a family. We found no price for the other parks on the city's site."
+  ],
+  [
+   "Reserving",
+   "At the tennis centers you can book two days before you play, for an hour and a half. At least two players have to be there, and the court is held for 15 minutes. You need tennis shoes on the clay courts."
+  ],
+  [
+   "Hours",
+   "Southside, Boone Park and Fort Family are open Monday to Friday from 9 a.m. to 9 p.m., with a break from noon to 3 p.m. for maintenance, and on weekends from 8 a.m. to 6 p.m. City parks are open from sunrise to sunset unless a sign says something else."
+  ],
+  [
+   "Lights",
+   "The city's pages only name lighted tennis courts at some parks. We marked a park when we saw light poles at the courts on aerial photos from 2026 or 2023. We can't tell from a photo if they work, so ask before you plan a late match."
+  ],
+  [
+   "Not counted here",
+   "Private clubs, most school courts, and courts in Jacksonville Beach, Atlantic Beach and Neptune Beach. We left out Whitehouse Park too. The city lists two courts there, but on aerial photos a batting cage stands on one and we couldn't see a net on the other."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis"
+  ],
+  [
+   "its park pages",
+   "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks"
+  ],
+  [
+   "Southside",
+   "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/southside-tennis-complex"
+  ],
+  [
+   "Boone Park",
+   "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/boone-park-tennis-complex"
+  ],
+  [
+   "Fort Family",
+   "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/baymeadows-fort-family-tennis-complex"
+  ],
+  [
+   "the court rules",
+   "https://www.jacksonville.gov/getmedia/cb13bf85-4a82-4371-9c73-9359af4432ee/TENNIS-COURT-REGULATIONS-2025-26-doc.pdf"
+  ],
+  [
+   "the park rules",
+   "https://www.jacksonville.gov/getContentAsset/2902e55d-e188-476b-82f7-7a408d0cd0e8/135b97c9-84fa-4e82-b956-0fbccec4aa1f/ALL-PARK-RULES.pdf?language=en"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from January to March 2026. At four parks the city gives another number: 9 at Clanzel T. Brown, 11 at Southside, 4 at Crystal Springs and 2 at Emmett Reed. The city says it has more than 150 public courts in all. We could only confirm the ones on this page.",
+ "labels": [
+  [
+   "Downtown",
+   30.3301,
+   -81.6591
+  ],
+  [
+   "Airport",
+   30.4938,
+   -81.693
+  ],
+  [
+   "Riverside",
+   30.3122,
+   -81.6843
+  ],
+  [
+   "Arlington",
+   30.3358,
+   -81.6029
+  ],
+  [
+   "Mandarin",
+   30.1508,
+   -81.6474
+  ],
+  [
+   "Baymeadows",
+   30.2157,
+   -81.5468
+  ],
+  [
+   "Oceanway",
+   30.4669,
+   -81.6323
+  ],
+  [
+   "Cecil Airport",
+   30.2174,
+   -81.8801
+  ],
+  [
+   "Ortega",
+   30.2705,
+   -81.7082
+  ],
+  [
+   "Dinsmore",
+   30.4061,
+   -81.7446
+  ],
+  [
+   "Black Hammock Island",
+   30.5022,
+   -81.4759
+  ],
+  [
+   "Argyle Forest",
+   30.1939,
+   -81.7548
+  ],
+  [
+   "Fort Caroline",
+   30.3869,
+   -81.5007
+  ],
+  [
+   "Regency",
+   30.3256,
+   -81.5523
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Clanzel T. Brown Park",
+   "area": "Northside",
+   "lat": 30.3686,
+   "lon": -81.68176,
+   "address": "4575 Moncrief Road",
+   "courts": 7,
+   "lit": 7,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/clanzel-t-brown-park",
+   "lights": true,
+   "note": "City tennis center. There are pickleball courts too",
+   "phone": "904-255-6837"
+  },
+  {
+   "name": "Emmett Reed Park",
+   "area": "Northside",
+   "lat": 30.34355,
+   "lon": -81.67051,
+   "address": "1093 West 6th Street",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/emmett-reed-park-and-community-center",
+   "lights": true
+  },
+  {
+   "name": "Henry J. Klutho Park",
+   "area": "Northside",
+   "lat": 30.34185,
+   "lon": -81.66099,
+   "address": "204 West 3rd Street",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/henry-j-klutho-park",
+   "lights": true
+  },
+  {
+   "name": "James Fields Park",
+   "area": "Northside",
+   "lat": 30.36249,
+   "lon": -81.74439,
+   "address": "3327 Lane Avenue",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/james-fields-park",
+   "lights": true
+  },
+  {
+   "name": "Dinsmore Playground",
+   "area": "Northside",
+   "lat": 30.42765,
+   "lon": -81.76713,
+   "address": "10632 Old Kings Road",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/dinsmore-playground",
+   "lights": true
+  },
+  {
+   "name": "Marion Park",
+   "area": "Northside",
+   "lat": 30.39681,
+   "lon": -81.67152,
+   "address": "840 Marion Cir",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/marion-park",
+   "note": "There is a pickleball court too"
+  },
+  {
+   "name": "Ray Greene Park",
+   "area": "Northside",
+   "lat": 30.43019,
+   "lon": -81.68043,
+   "address": "2149 Leonid Road",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/ray-greene-park",
+   "note": "The lines looked faded on a January 2026 photo"
+  },
+  {
+   "name": "San Mateo Elementary Park",
+   "area": "Northside",
+   "lat": 30.43812,
+   "lon": -81.62935,
+   "address": "600 Baisden Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/san-mateo-elementary-park",
+   "lights": true,
+   "pickleball": 1,
+   "note": "The city shares this park with the school, so check the sign for hours"
+  },
+  {
+   "name": "Black Hammock Island Park",
+   "area": "Northside",
+   "lat": 30.51921,
+   "lon": -81.48064,
+   "address": "15770 Sawpit Road",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/black-hammock-island-park",
+   "note": "Two smaller courts are beside it"
+  },
+  {
+   "name": "Yancey Park",
+   "area": "Northside",
+   "lat": 30.40523,
+   "lon": -81.70387,
+   "address": "9027 Wilton Ave.",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/yancey-park",
+   "lights": true
+  },
+  {
+   "name": "Catherine Hester McNair Park",
+   "area": "Northside",
+   "lat": 30.35833,
+   "lon": -81.66266,
+   "address": "561 W. 25th Street",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/catherine-hester-mcnair-park",
+   "lights": true
+  },
+  {
+   "name": "Charles Boobie Clark Park",
+   "area": "Northside",
+   "lat": 30.39908,
+   "lon": -81.72867,
+   "address": "8793 Sibbald Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/charles-boobie-clark-park-and-pool",
+   "lights": true
+  },
+  {
+   "name": "Home Gardens Park",
+   "area": "Northside",
+   "lat": 30.38998,
+   "lon": -81.74736,
+   "address": "6367 Mockingbird Road",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/home-gardens-park",
+   "note": "The city's park page doesn't mention these tennis courts. We saw them on aerial photos"
+  },
+  {
+   "name": "Oceanway Park",
+   "area": "Northside",
+   "lat": 30.45874,
+   "lon": -81.63162,
+   "address": "12215 Sago Avenue",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/oceanway-community-center,-park-and-pool",
+   "lights": true,
+   "note": "At the Oceanway Community Center"
+  },
+  {
+   "name": "Tallulah Park",
+   "area": "Northside",
+   "lat": 30.38668,
+   "lon": -81.65902,
+   "address": "382 Tallulah Ave.",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/tallulah-park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Singleton Park",
+   "area": "Northside",
+   "lat": 30.38164,
+   "lon": -81.72646,
+   "address": "7000 Richardson Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/singleton-park",
+   "lights": true
+  },
+  {
+   "name": "J. Gardner Nip Sams Memorial Park",
+   "area": "Northside",
+   "lat": 30.37959,
+   "lon": -81.73393,
+   "address": "6602 Richardson Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/j-gardner-nip-sams-memorial-park",
+   "lights": true
+  },
+  {
+   "name": "Boone Park",
+   "area": "Westside and Riverside",
+   "lat": 30.29831,
+   "lon": -81.71161,
+   "address": "3700 Park Street",
+   "courts": 15,
+   "lit": 15,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/boone-park-tennis-complex",
+   "lights": true,
+   "backboard": true,
+   "note": "City tennis center with 14 clay courts and 1 hard court. The hard court has singles lines only. There are pickleball courts too",
+   "phone": "904-255-6919"
+  },
+  {
+   "name": "Cecil Field/Lake Fretwell Park",
+   "area": "Westside and Riverside",
+   "lat": 30.22627,
+   "lon": -81.88683,
+   "address": "13531 Lake Newman Drive",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/cecil-field",
+   "lights": true,
+   "note": "The courts looked worn on the newest aerial photo"
+  },
+  {
+   "name": "Crystal Springs Road Park",
+   "area": "Westside and Riverside",
+   "lat": 30.30276,
+   "lon": -81.82635,
+   "address": "10151 Crystal Springs Road",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/crystal-springs-road-park-julian-barrs-community-center",
+   "lights": true,
+   "note": "There are pickleball courts too"
+  },
+  {
+   "name": "Argyle Forest Park",
+   "area": "Westside and Riverside",
+   "lat": 30.19149,
+   "lon": -81.75683,
+   "address": "8533 Acanthus Drive",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/argyle-forest-park",
+   "lights": true,
+   "note": "There are pickleball courts too"
+  },
+  {
+   "name": "John Stockton Elementary School Park",
+   "area": "Westside and Riverside",
+   "lat": 30.26134,
+   "lon": -81.70354,
+   "address": "4827 Carlisle Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/john-stockton-elementary-school-park",
+   "lights": true
+  },
+  {
+   "name": "Venetia Elementary School Park",
+   "area": "Westside and Riverside",
+   "lat": 30.24512,
+   "lon": -81.6951,
+   "address": "4300 Timuquana Road",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/venetia-elementary-school-park",
+   "note": "The city shares this park with the school, so check the sign for hours. The courts looked worn in March 2026"
+  },
+  {
+   "name": "Thomas Jefferson Park",
+   "area": "Westside and Riverside",
+   "lat": 30.32681,
+   "lon": -81.78941,
+   "address": "320 Jackson Avenue",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/thomas-jefferson-park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Wiley Road Playground",
+   "area": "Westside and Riverside",
+   "lat": 30.27904,
+   "lon": -81.75695,
+   "address": "2150 Lane Avenue",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/wiley-road-playground",
+   "lights": true,
+   "note": "The city's page only talks about pickleball here now. We saw two tennis courts on aerial photos"
+  },
+  {
+   "name": "Woodstock Park",
+   "area": "Westside and Riverside",
+   "lat": 30.33125,
+   "lon": -81.71532,
+   "address": "2839 West Beaver Street",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/woodstock-park-edith-b-ford-community-center",
+   "lights": true,
+   "note": "The city's park page doesn't mention these tennis courts. We saw them on aerial photos"
+  },
+  {
+   "name": "Westside Park",
+   "area": "Westside and Riverside",
+   "lat": 30.33908,
+   "lon": -81.69605,
+   "address": "1061 Line Street",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/westside-park",
+   "note": "The city's park page doesn't mention these tennis courts. We saw them on aerial photos"
+  },
+  {
+   "name": "J.S. Johnson Park",
+   "area": "Westside and Riverside",
+   "lat": 30.32528,
+   "lon": -81.67522,
+   "address": "1112 Jackson Street",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/j-s-johnson-park",
+   "note": "A smaller court is beside it"
+  },
+  {
+   "name": "Arlingwood Park",
+   "area": "Arlington and the east side",
+   "lat": 30.33838,
+   "lon": -81.56006,
+   "address": "1503 Mill Creek Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/arlingwood-park",
+   "lights": true
+  },
+  {
+   "name": "Bruce Park",
+   "area": "Arlington and the east side",
+   "lat": 30.33448,
+   "lon": -81.5908,
+   "address": "6549 Arlington Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/bruce-park",
+   "lights": true
+  },
+  {
+   "name": "Fort Caroline Club",
+   "area": "Arlington and the east side",
+   "lat": 30.37546,
+   "lon": -81.58612,
+   "address": "4131 Ferber Road",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/fort-caroline-club",
+   "note": "City-owned and open to the public"
+  },
+  {
+   "name": "Warrington Park",
+   "area": "Arlington and the east side",
+   "lat": 30.32212,
+   "lon": -81.57237,
+   "address": "325 N. Bowlan Street",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/warrington-park",
+   "note": "Closed at sundown. The city lists pickleball here too"
+  },
+  {
+   "name": "Blue Cypress Park",
+   "area": "Arlington and the east side",
+   "lat": 30.37696,
+   "lon": -81.60849,
+   "address": "4012 University Blvd. North",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/blue-cypress-park,-community-center-golf-course"
+  },
+  {
+   "name": "Victory Park",
+   "area": "Arlington and the east side",
+   "lat": 30.36725,
+   "lon": -81.59361,
+   "address": "3781 University Club Blvd.",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/victory-park",
+   "note": "The courts looked old and worn in January 2026, and we could only see a net on one"
+  },
+  {
+   "name": "Alimacani Elementary School Park",
+   "area": "Arlington and the east side",
+   "lat": 30.31309,
+   "lon": -81.44633,
+   "address": "2051 S. San Pablo Road",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/alimacani-elementary-school-park",
+   "note": "The city shares this park with the school, so check the sign for hours"
+  },
+  {
+   "name": "Huffman Boulevard Park",
+   "area": "Arlington and the east side",
+   "lat": 30.29726,
+   "lon": -81.50369,
+   "address": "2775 Huffman Blvd.",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/huffman-boulevard-park"
+  },
+  {
+   "name": "Isle of Palms Park",
+   "area": "Arlington and the east side",
+   "lat": 30.27792,
+   "lon": -81.43492,
+   "address": "3780 Eunice Road",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/isle-of-palms-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Leonard Abess Park",
+   "area": "Arlington and the east side",
+   "lat": 30.32245,
+   "lon": -81.47494,
+   "address": "12743 Leonard Abess Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/leonard-abess-park"
+  },
+  {
+   "name": "Southside Tennis Complex",
+   "area": "Southside and Mandarin",
+   "lat": 30.31,
+   "lon": -81.65396,
+   "address": "1539 Hendricks Ave.",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/southside-tennis-complex",
+   "lights": true,
+   "backboard": true,
+   "note": "City tennis center with 6 clay and 4 hard courts, and 8 pickleball courts. $2.50 for an hour and a half",
+   "phone": "904-255-6870"
+  },
+  {
+   "name": "Fort Family Regional Park",
+   "area": "Southside and Mandarin",
+   "lat": 30.22434,
+   "lon": -81.50688,
+   "address": "8000 Baymeadows Road East",
+   "courts": 7,
+   "lit": 7,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/athletics/tennis/baymeadows-fort-family-tennis-complex",
+   "lights": true,
+   "note": "City tennis center with 6 clay courts and 1 hard court, and 4 pickleball courts. $2.50 for an hour and a half",
+   "phone": "904-255-4214"
+  },
+  {
+   "name": "Burnett Park",
+   "area": "Southside and Mandarin",
+   "lat": 30.17659,
+   "lon": -81.61709,
+   "address": "3740 Burnett Park Road",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/burnett-park",
+   "lights": true
+  },
+  {
+   "name": "Glynlea Park",
+   "area": "Southside and Mandarin",
+   "lat": 30.3047,
+   "lon": -81.58605,
+   "address": "6801 Altama Road",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/glynlea-park",
+   "lights": true,
+   "note": "There are pickleball courts too"
+  },
+  {
+   "name": "Victoria Park",
+   "area": "Southside and Mandarin",
+   "lat": 30.27087,
+   "lon": -81.59836,
+   "address": "6335 Barnes Road South",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/victoria-park",
+   "pickleball": 1
+  },
+  {
+   "name": "Tommy Hazouri Sr. Park",
+   "area": "Southside and Mandarin",
+   "lat": 30.13864,
+   "lon": -81.63692,
+   "address": "14780 Mandarin Road",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/tommy-hazouri-sr-park",
+   "pickleball": 1,
+   "note": "Used to be called Mandarin Park"
+  },
+  {
+   "name": "Alberts Field",
+   "area": "Southside and Mandarin",
+   "lat": 30.15118,
+   "lon": -81.65396,
+   "address": "12073 Brady Road",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/alberts-field",
+   "lights": true,
+   "pickleball": 1,
+   "note": "The city's page only names pickleball here. We saw two tennis courts on aerial photos"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Whitehouse Park": "the city lists 2 lighted courts, but a batting cage stands on one and no net shows on the other",
+  "Johnnie Walker Park": "a center for rentals",
+  "Garden City Elementary Park": "school grounds, no tennis on the city's page",
+  "Panama Park": "the courts are gone",
+  "Garden City Park": "demolished",
+  "Florida C. Dwight, Henry T. Jones, Robert F. Kennedy": "no tennis court on the photos",
+  "Ringhaver Park": "pickleball only",
+  "Sunny Acres, Terrace": "basketball only"
+ }
+}
