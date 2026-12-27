@@ -1,0 +1,496 @@
+{
+ "city": "Albuquerque",
+ "state": "NM",
+ "gov": "City of Albuquerque",
+ "checked": "2026-12-27",
+ "parks_word": "city parks and tennis centers",
+ "words": {
+  "title": "Public tennis courts in Albuquerque, NM: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Albuquerque, New Mexico: where they are, which have lights, and what the two tennis centers cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "The city's two tennis centers have 28 courts for $3 to $4 a person, and you reserve by phone or in person up to two days ahead. The city lists lights at four places.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Lobo Tennis Club has 6 indoor courts. Non-members pay a guest court fee and can only book on the day of play."
+ },
+ "book": {
+  "url": "https://www.cabq.gov/parksandrecreation/recreation/tennis/tennis-court-fees-rentals",
+  "text": "Prices and how to reserve",
+  "more": [
+   [
+    "City tennis page",
+    "https://www.cabq.gov/parksandrecreation/recreation/tennis"
+   ],
+   [
+    "City court list",
+    "https://www.cabq.gov/parksandrecreation/recreation/tennis/tennis-court-locations"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Tennis centers",
+   "At Jerry Cline and Sierra Vista West you need a reservation, by phone or in person. The city takes them two days ahead, starting at 8 a.m. On Thursdays you can book both Saturday and Sunday."
+  ],
+  [
+   "Tennis center prices",
+   "$4 a person for adults, and $3 for ages 55 and over or 18 and under. That's the daily rate, for 2 hours a day. A month costs $40, $30 for seniors and $15 for juniors. A ball machine is $10 per court hour."
+  ],
+  [
+   "Tennis center hours",
+   "Jerry Cline is open Monday to Thursday 8 a.m. to 9 p.m., Friday 8 a.m. to 6 p.m., and weekends 8 a.m. to 5 p.m. Sierra Vista West is open Monday to Friday 8 a.m. to sunset, and weekends 8 a.m. to 5 p.m."
+  ],
+  [
+   "Drop-in tennis",
+   "Jerry Cline runs drop-in play for intermediate players and up, $5 a person with balls included. Sign in at 6 p.m. on Mondays and Wednesdays or 11 a.m. on Sundays. For Tuesday and Thursday mornings, call first."
+  ],
+  [
+   "Park courts",
+   "The other 29 places are city parks. The city's tennis pages don't say how to get a court there, or whether there is a charge. Parks are open 6 a.m. to midnight unless the park posts other hours."
+  ],
+  [
+   "Closed courts",
+   "Barelas Park's tennis courts are closed until further notice, and the city says the ones at Los Altos Park are not coming back. We don't count either."
+  ],
+  [
+   "New surfaces",
+   "In October 2025 the city said 13 of Jerry Cline's 18 courts had been resurfaced in the past year. Resurfacing of Sierra Vista West's 10 courts was due to start March 19, 2026."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis court list",
+   "https://www.cabq.gov/parksandrecreation/recreation/tennis/tennis-court-locations"
+  ],
+  [
+   "its fees page",
+   "https://www.cabq.gov/parksandrecreation/recreation/tennis/tennis-court-fees-rentals"
+  ],
+  [
+   "its Jerry Cline page",
+   "https://www.cabq.gov/parksandrecreation/recreation/tennis/jerry-cline-tennis-facility"
+  ],
+  [
+   "its Sierra Vista West page",
+   "https://www.cabq.gov/parksandrecreation/recreation/tennis/sierra-vista-tennis-facility"
+  ],
+  [
+   "its pickleball page",
+   "https://www.cabq.gov/parksandrecreation/recreation/pickleball"
+  ],
+  [
+   "its park hours",
+   "https://www.cabq.gov/parksandrecreation/resources-rules/city-of-albuquerque-park-ordinance"
+  ],
+  [
+   "its Jerry Cline news",
+   "https://www.cabq.gov/parksandrecreation/news/newly-resurfaced-courts-at-jerry-cline-ready-for-play"
+  ],
+  [
+   "its Sierra Vista news",
+   "https://www.cabq.gov/parksandrecreation/news/game-set-refresh-sierra-vista-courts-to-be-resurfaced"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from March 2024, so a court changed since then may differ.",
+ "sources_differ": [
+  "Alamosa Park: the city's pickleball page says its courts are lighted; the tennis court list doesn't, and we saw no light poles on the March 2024 photo",
+  "Ventana Ranch Park: the tennis court list gives 1000 Universe; the pickleball page gives 10000 Universe, which fits the map",
+  "Alamosa Park: the tennis court list spells the street Battan; the pickleball page and the map say Bataan",
+  "The pickleball page holds two lists with different counts of pickleball lines at Eagle Ranch, Montgomery and Ventana Ranch; Zuni is on one of them only, and we saw no such lines there in March 2024",
+  "Wilson Park: the tennis court list calls it Wilson School; a city news item says Wilson Park, beside Wilson Middle School"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   35.08737,
+   -106.65062
+  ],
+  [
+   "Old Town",
+   35.09505,
+   -106.67086
+  ],
+  [
+   "Nob Hill",
+   35.07792,
+   -106.60433
+  ],
+  [
+   "University of New Mexico",
+   35.08663,
+   -106.62021
+  ],
+  [
+   "Sunport (airport)",
+   35.04838,
+   -106.61677
+  ],
+  [
+   "Uptown",
+   35.10422,
+   -106.56885
+  ],
+  [
+   "Taylor Ranch",
+   35.15996,
+   -106.69879
+  ],
+  [
+   "Ventana Ranch",
+   35.19827,
+   -106.73278
+  ],
+  [
+   "Balloon Fiesta Park",
+   35.18963,
+   -106.5967
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Alamosa Park",
+   "lat": 35.07174,
+   "lon": -106.70741,
+   "address": "1100 Bataan Dr SW",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Altura Park",
+   "lat": 35.09827,
+   "lon": -106.59906,
+   "address": "4101 Aspen Ave NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Arroyo del Oso Park",
+   "lat": 35.13912,
+   "lon": -106.55174,
+   "address": "5301 Wyoming Blvd NE",
+   "courts": 9,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Avalon Park",
+   "lat": 35.0795,
+   "lon": -106.737,
+   "address": "9200 Starboard Rd NW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Aztec Park",
+   "lat": 35.12164,
+   "lon": -106.54131,
+   "address": "3400 Moon St NE",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Columbus Park",
+   "lat": 35.13897,
+   "lon": -106.65397,
+   "address": "5301 Guadalupe Trl NW",
+   "courts": 4,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Don Juan de Onate Park",
+   "lat": 35.10609,
+   "lon": -106.50566,
+   "address": "2104 Chelwood Park Blvd NE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Dorothy Jensen Blanchard-High Desert Park",
+   "lat": 35.15141,
+   "lon": -106.49073,
+   "address": "13100 Academy Rd NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Eagle Ranch Park",
+   "lat": 35.18879,
+   "lon": -106.66753,
+   "address": "3500 Congress Ave NW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Fox Memorial Park",
+   "lat": 35.0847,
+   "lon": -106.58131,
+   "address": "700 Alvarado Dr NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Glenwood Hills Park",
+   "lat": 35.13467,
+   "lon": -106.49047,
+   "address": "4901 Calle de Tierra NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Hoffman Park",
+   "lat": 35.11135,
+   "lon": -106.54728,
+   "address": "2480 Mesa Linda Dr NE",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Jerry Cline Tennis Center",
+   "lat": 35.09519,
+   "lon": -106.56752,
+   "address": "7205 Constitution Ave NE",
+   "courts": 18,
+   "lit": 13,
+   "reserve": 18,
+   "walkon": 0,
+   "phone": "505-224-6682",
+   "url": "https://www.cabq.gov/parksandrecreation/recreation/tennis/jerry-cline-tennis-facility",
+   "backboard": true,
+   "note": "$4 a person, $3 for juniors and seniors"
+  },
+  {
+   "name": "Lauren C. Bolles Park",
+   "lat": 35.07422,
+   "lon": -106.50033,
+   "address": "13121 Skyview Ave NE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Loma del Norte Park",
+   "lat": 35.16496,
+   "lon": -106.56406,
+   "address": "7511 Burke St NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Lynnewood Park",
+   "lat": 35.11373,
+   "lon": -106.5015,
+   "address": "2721 Marie Park Dr NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Montgomery Park",
+   "lat": 35.12643,
+   "lon": -106.58106,
+   "address": "5510 Ponderosa Ave NE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Mountain View Park",
+   "lat": 35.05652,
+   "lon": -106.7143,
+   "address": "1400 7 Falls Pl SW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "North Domingo Baca Park",
+   "lat": 35.1775,
+   "lon": -106.56383,
+   "address": "7521 Carmel Ave NE",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Paradise Skies Park",
+   "lat": 35.2096,
+   "lon": -106.71041,
+   "address": "6100 Sagittarius Ave NW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts are by Rockcliff Dr NW"
+  },
+  {
+   "name": "Pat Hurley Park",
+   "lat": 35.0886,
+   "lon": -106.6975,
+   "address": "3828 Rincon Rd NW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too, and 4 separate pickleball courts"
+  },
+  {
+   "name": "Quintessence Park",
+   "lat": 35.16267,
+   "lon": -106.53314,
+   "address": "9801 Quintessence Rd NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Rinconada Park",
+   "lat": 35.11831,
+   "lon": -106.72425,
+   "address": "3125 Painted Rock Dr NW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Sierra Vista West Tennis Center",
+   "lat": 35.15357,
+   "lon": -106.69567,
+   "address": "5001 Montano Rd NW",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 10,
+   "walkon": 0,
+   "phone": "505-767-5445",
+   "url": "https://www.cabq.gov/parksandrecreation/recreation/tennis/sierra-vista-tennis-facility",
+   "note": "$4 a person, $3 for juniors and seniors. Closes at sunset or earlier. Pickleball lines too, and 2 separate pickleball courts"
+  },
+  {
+   "name": "Sister Cities Park",
+   "lat": 35.15149,
+   "lon": -106.57923,
+   "address": "6407 McKinney Dr NE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Stardust Skies Park",
+   "lat": 35.12846,
+   "lon": -106.56131,
+   "address": "4301 Pennsylvania St NE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Sunrise Terrace Park",
+   "lat": 35.05953,
+   "lon": -106.74553,
+   "address": "850 102nd St SW",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The paint looked very worn in March 2024"
+  },
+  {
+   "name": "Ventana Ranch Park",
+   "lat": 35.19486,
+   "lon": -106.72353,
+   "address": "10000 Universe Blvd NW",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Wellesley Park",
+   "lat": 35.07703,
+   "lon": -106.60803,
+   "address": "304 Wellesley Dr SE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Wilson Park",
+   "lat": 35.06259,
+   "lon": -106.57939,
+   "address": "6188 Anderson Ave SE",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside Wilson Middle School. Also called the Becky Lee Memorial Tennis Courts"
+  },
+  {
+   "name": "Zuni Park",
+   "lat": 35.10767,
+   "lon": -106.56357,
+   "address": "2423 Mesilla St NE",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Barelas Park": "closed until further notice (city news item)",
+  "Los Altos Park": "the city's project page says the tennis courts will not be returning",
+  "Carlos Rey Park": "soccer goals on the old court in March 2024",
+  "South San Jose Park": "basketball and futsal courts, no tennis court on the photo"
+ }
+}
