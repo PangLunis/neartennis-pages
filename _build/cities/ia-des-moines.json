@@ -1,0 +1,299 @@
+{
+ "city": "Des Moines",
+ "state": "IA",
+ "gov": "City of Des Moines",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Des Moines, Iowa: map, lights and booking",
+  "desc": "{courts} public tennis courts at {parks} city parks in Des Moines, Iowa: where they are, which have lights, and how to book one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "You can walk on and play, first come, first served, unless someone has booked the court. Booking one costs $10 an hour, and 30 of the courts can be booked.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "A club in Ames, about 30 miles north of downtown, where anyone can book a court, and a membership club in Urbandale that may let you in with a day or guest pass."
+ },
+ "book": {
+  "url": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+  "text": "Book a court on the city's site",
+  "phone": "515-237-1386",
+  "more": [
+   [
+    "The city's rental guide",
+    "https://www.dsm.city/departments/parks_recreation/rentals_and_permits/rental_guide.php"
+   ],
+   [
+    "The city's list of parks",
+    "https://www.dsm.city/departments/parks_recreation/parks/directory.php"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city's policy, set out in a 2016 council paper, is that drop-in tennis is first come, first served at all its courts, and only an official booking comes before you. It says no more than half the courts at a neighborhood park can be booked at once. McCollum-Waveland and Birdland are the exceptions, for school play and big events."
+  ],
+  [
+   "Booking",
+   "On the city's booking site, choose Facility Rentals and then the park. The city's guide asks for bookings at least 7 days ahead. Drake, Sheridan, Woodlawn and the two school parks had no tennis courts to book there when we looked."
+  ],
+  [
+   "Hours",
+   "City parks are closed from 10 p.m. to 6 a.m."
+  ],
+  [
+   "The two school parks",
+   "At Brody, the school has the courts from 7:45 a.m. to 4 p.m. on school days, from mid-August to early June. The rest of the time they are open to the public from 6 a.m. to 10 p.m. We found no posted school hours for Hoover Meredith, so check the signs there."
+  ],
+  [
+   "Lights",
+   "Birdland Sports Park is the only place where the city lists lighted tennis courts. We saw light poles by the courts at Hoover Meredith on an aerial photo, but the city's pages don't say if they work."
+  ],
+  [
+   "Lessons",
+   "You need a permit from the city to give paid private lessons on its courts."
+  ],
+  [
+   "Courts that are gone",
+   "The city said in January 2026 that it would take out the worn courts at Ashby, Good and Union parks, and they were gone on April 2026 photos. The city turned the court at Burke Park into a multi-use court. Some of the city's lists still name tennis at these parks, and one names a court at Sayers Park that we couldn't find."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Des Moines: parks directory",
+   "https://www.dsm.city/departments/parks_recreation/parks/directory.php"
+  ],
+  [
+   "City of Des Moines: booking site",
+   "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog"
+  ],
+  [
+   "City of Des Moines: parks rental guide",
+   "https://www.dsm.city/departments/parks_recreation/rentals_and_permits/rental_guide.php"
+  ],
+  [
+   "City of Des Moines: council paper on drop-in play and court bookings, November 2016",
+   "https://councildocs.dsm.city/Resolutions/20161121/43.pdf"
+  ],
+  [
+   "City of Des Moines: park rules, January 2022",
+   "https://cms2.revize.com/revize/desmoines/document_center/Parks%20and%20Recreation/About%20Us/CityofDes%20MoinesPark_Rules.pdf"
+  ],
+  [
+   "City of Des Moines: park projects",
+   "https://www.dsm.city/departments/parks_recreation/about/planning/projects.php"
+  ],
+  [
+   "Beaverdale Neighborhood Association: courts to be removed, January 2026",
+   "https://beaverdale.org/news/city-to-remove-tennis-courts-from-ashby-park/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We counted courts on aerial photos from March and April 2026.",
+ "sources_differ": [
+  "Booking price: the city's booking site charges $10 an hour ($5 a half hour at McCollum-Waveland); the 2019 fee ordinance, the newest we found, still says $5 an hour.",
+  "The parks directory still lists tennis at Ashby, Burke, Good and Union; the booking site's park notes also name a court at Sayers. None had a tennis court on the April 2026 photos.",
+  "In January 2026 the city counted 34 courts after the removals. That matches this page without the two school parks (8 at Brody, 6 at Hoover Meredith)."
+ ],
+ "labels": [
+  [
+   "Drake University",
+   41.6031,
+   -93.6553
+  ],
+  [
+   "State Capitol",
+   41.591,
+   -93.6032
+  ],
+  [
+   "State Fairgrounds",
+   41.5954,
+   -93.5464
+  ],
+  [
+   "Des Moines Airport",
+   41.5345,
+   -93.6592
+  ],
+  [
+   "Easter Lake",
+   41.5394,
+   -93.5513
+  ]
+ ],
+ "indoor_miles": 31,
+ "parks": [
+  {
+   "name": "Birdland Sports Park",
+   "lat": 41.61507,
+   "lon": -93.6225,
+   "address": "2361 6th Ave",
+   "courts": 7,
+   "lit": 7,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball has its own 5 courts here",
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/Birdland_Sports_Park411.php"
+  },
+  {
+   "name": "McCollum-Waveland Tennis Complex",
+   "lat": 41.5948,
+   "lon": -93.683,
+   "address": "928 Polk Blvd",
+   "courts": 12,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 12,
+   "note": "The biggest group of courts in the city, with two hitting walls",
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/McCollum-Waveland_Tennis_Complex415.php"
+  },
+  {
+   "name": "Brody School Park",
+   "lat": 41.5577,
+   "lon": -93.6517,
+   "address": "2501 Park Ave",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to a middle school, which has the courts to itself from 7:45 a.m. to 4 p.m. on school days",
+   "url": "https://www.dsm.city/Brody_School_Park349.php"
+  },
+  {
+   "name": "Hoover Meredith School Park",
+   "lat": 41.6343,
+   "lon": -93.68412,
+   "address": "4827 Madison Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to a high school. The courts looked worn on an April 2026 photo, with some lines gone"
+  },
+  {
+   "name": "Columbus Park",
+   "lat": 41.57179,
+   "lon": -93.6141,
+   "address": "1921 SE 1st St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/Columbus_Park356.php"
+  },
+  {
+   "name": "Drake Park",
+   "lat": 41.59782,
+   "lon": -93.6491,
+   "address": "2300 Drake Park Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Street parking only",
+   "url": "https://www.dsm.city/Drake_Park359.php"
+  },
+  {
+   "name": "Grandview Park",
+   "lat": 41.61283,
+   "lon": -93.5522,
+   "address": "3230 Easton Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The paint looked worn on a March 2026 photo",
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/Grandview_Park377.php"
+  },
+  {
+   "name": "MacRae Park",
+   "lat": 41.56615,
+   "lon": -93.629,
+   "address": "1021 Davis Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "At the top of the hill, by the enclosed shelter",
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/MacRae_Park456.php"
+  },
+  {
+   "name": "Tower Park",
+   "lat": 41.61346,
+   "lon": -93.68495,
+   "address": "4900 Hickman Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/Tower_Park401.php"
+  },
+  {
+   "name": "Witmer Park",
+   "lat": 41.60718,
+   "lon": -93.6661,
+   "address": "1610 34th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "Very worn on an April 2026 photo, with faded lines, and we couldn't make out the nets",
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/Witmer_Park408.php"
+  },
+  {
+   "name": "Greenwood Park",
+   "lat": 41.57862,
+   "lon": -93.67931,
+   "address": "100 45th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://secure.rec1.com/IA/des-moines-parks-and-recreation/catalog",
+   "url": "https://www.dsm.city/Greenwood_Park378.php"
+  },
+  {
+   "name": "Sheridan Park",
+   "lat": 41.62324,
+   "lon": -93.5374,
+   "address": "4000 Hull Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dsm.city/Sheridan_Park398.php"
+  },
+  {
+   "name": "Woodlawn Park",
+   "lat": 41.63832,
+   "lon": -93.6613,
+   "address": "3126 Twana Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "url": "https://www.dsm.city/Woodlawn_Park410.php"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Ashby Park": "Courts removed; bare ground on the April 27, 2026 photo",
+  "Good Park": "Courts removed; bare ground on the April 27, 2026 photo",
+  "Union Park": "Court removed; bare ground on the April 27, 2026 photo",
+  "Burke Park": "Tennis court turned into a multi-use court",
+  "Sayers Park": "No tennis court on the April 10, 2026 photo"
+ }
+}
