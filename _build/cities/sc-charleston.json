@@ -1,0 +1,385 @@
+{
+ "city": "Charleston",
+ "state": "SC",
+ "gov": "City of Charleston",
+ "checked": "2026-12-28",
+ "parks_word": "parks and tennis centers",
+ "groups": [
+  "Tennis centers where you pay",
+  "Free city courts with lights",
+  "Free city courts without lights",
+  "Call before you go"
+ ],
+ "locality": {
+  "Tennis centers where you pay": "Charleston",
+  "Free city courts with lights": "Charleston",
+  "Free city courts without lights": "Charleston",
+  "Call before you go": "Charleston"
+ },
+ "words": {
+  "title": "Public tennis courts in Charleston, South Carolina: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} parks and tennis centers in Charleston, South Carolina: which are free, which have lights and what the tennis centers cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks and tennis centers in Charleston, South Carolina. Eleven of those places have lights.",
+  "sub": "Twelve city parks are free, first come, first served. The three tennis centers charge: LTP Daniel Island is $10 an hour on hard courts and $15 on clay if you aren't a member."
+ },
+ "book": {
+  "url": "https://www.charleston-sc.gov/2075/Tennis-Courts",
+  "text": "The city's court list",
+  "more": [
+   [
+    "LTP Daniel Island prices",
+    "https://ltpchs.com/tennis/"
+   ],
+   [
+    "Maybank memberships (PDF)",
+    "https://www.charleston-sc.gov/DocumentCenter/View/40833"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Free courts",
+   "The city says its public courts are free and first come, first served. That covers the twelve parks in the two free groups on this page."
+  ],
+  [
+   "Hours",
+   "Courts with lights are open from dawn to 10 p.m., and courts without lights from dawn to dusk. At Freedom Park the lights go out at 9 p.m."
+  ],
+  [
+   "Peggy Bohne and Maybank",
+   "You can rent a court by the hour at both. The city's pages don't give the hourly price, so ask when you call."
+  ],
+  [
+   "Maybank memberships",
+   "A year on the hard courts is $100 for city residents and $200 for everyone else. With the clay courts it's $240 or $480. Seniors pay less, and anyone 18 or under plays free on the hard courts."
+  ],
+  [
+   "LTP Daniel Island",
+   "Members can book 3 days ahead. Everyone else books the same day. The city's page says the center closes for the week of its pro tournament, and on some holidays."
+  ],
+  [
+   "Groups and lessons",
+   "Organized use of a city court needs a permit: $25 an hour for each court plus an application fee, and double for people who live outside the city."
+  ],
+  [
+   "Pickleball",
+   "The city lists pickleball lines on tennis courts at Lenevar Park, Mary Utsey Park and Corinne Jones. You play over the tennis nets there."
+  ],
+  [
+   "Closed: Forest Park",
+   "The two courts on Playground Road aren't counted. The park closed in July 2026 for a rebuild that was expected to take 18 months, and the plans include the tennis courts."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Charleston: tennis courts, hours and lights",
+   "https://www.charleston-sc.gov/2075/Tennis-Courts"
+  ],
+  [
+   "City of Charleston: tennis",
+   "https://www.charleston-sc.gov/1760/Tennis"
+  ],
+  [
+   "City of Charleston: pickleball",
+   "https://www.charleston-sc.gov/2584/Pickleball"
+  ],
+  [
+   "City of Charleston: Maybank memberships (PDF)",
+   "https://www.charleston-sc.gov/DocumentCenter/View/40833"
+  ],
+  [
+   "City of Charleston: park permit fees (PDF)",
+   "https://www.charleston-sc.gov/DocumentCenter/View/36612"
+  ],
+  [
+   "City of Charleston: Hazel Parker court bid",
+   "https://www.charleston-sc.gov/bids.aspx?bidID=892"
+  ],
+  [
+   "City of Charleston: Parkshore pickleball bid",
+   "https://www.charleston-sc.gov/bids.aspx?bidID=891"
+  ],
+  [
+   "City of Charleston: Recreation Committee minutes, February 19, 2026 (PDF)",
+   "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02192026-10694"
+  ],
+  [
+   "LTP Daniel Island: tennis",
+   "https://ltpchs.com/tennis/"
+  ],
+  [
+   "St. Andrew's Parks & Playground: tennis",
+   "https://www.standrewsparks.info/tennis"
+  ],
+  [
+   "Live 5 News: Forest Park rebuild, June 16, 2026",
+   "https://www.live5news.com/2026/06/16/charleston-rebuild-park-aquatic-center-with-38m-project/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We compared the counts with aerial photos from October 21 and November 6, 2025, and with satellite pictures through December 2026. Trees hid part of the courts at Bees Landing and Thomas Johnson. St. Andrew's doesn't give a count, so we counted its courts on the November photo. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "LTP Daniel Island: its own page says 14 clay and 6 hard courts; the city's list says 13 clay, 6 hard and 4 quick start courts. On the October 21, 2025 photo we could make out only three full-size hard courts beside the pickleball courts.",
+  "Peggy Bohne Tennis Center: the city's court list still uses the old name, Charleston Tennis Center.",
+  "Freedom Park: the city's court list says 2365 Daniel Island Drive; its park page says 985 Barfield Street.",
+  "Parkshore Park: the city writes 1 Windsor Place; the Census and OpenStreetMap call the street Windsor Drive.",
+  "Total: the city's tennis page says 87 courts, 74 with lights; its court list adds up to a different number."
+ ],
+ "labels": [
+  [
+   "Daniel Island",
+   32.8725,
+   -79.92
+  ],
+  [
+   "James Island",
+   32.7277,
+   -79.95
+  ],
+  [
+   "West Ashley",
+   32.815,
+   -80.048
+  ],
+  [
+   "Johns Island",
+   32.744,
+   -80.06
+  ],
+  [
+   "Cainhoy",
+   32.9302,
+   -79.8537
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Peggy Bohne Tennis Center",
+   "area": "Tennis centers where you pay",
+   "lat": 32.78188,
+   "lon": -79.99649,
+   "address": "19 Farmfield Ave",
+   "courts": 15,
+   "lit": 15,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Hard courts, open Monday to Thursday 8 a.m. to 10 p.m., Friday 8 a.m. to 7 p.m., Saturday 8 a.m. to 2 p.m. and Sunday 10 a.m. to 6 p.m. It used to be called the Charleston Tennis Center. The city's page says there is a nominal fee and recommends reserving",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Peggy-Bohne-Tennis-Center-38",
+   "phone": "843-769-8258"
+  },
+  {
+   "name": "Maybank Tennis Center",
+   "area": "Tennis centers where you pay",
+   "lat": 32.75265,
+   "lon": -79.98269,
+   "address": "1880 Houghton Dr",
+   "courts": 13,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "8 hard courts, the ones the city lists with lights, and 5 clay courts. You can rent by the hour or buy a yearly membership. It closes from noon to 2 p.m. Monday to Friday",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Maybank-Tennis-Center-70",
+   "phone": "843-406-8814"
+  },
+  {
+   "name": "LTP Daniel Island",
+   "area": "Tennis centers where you pay",
+   "lat": 32.86187,
+   "lon": -79.90183,
+   "address": "161 Seven Farms Dr",
+   "courts": 20,
+   "lit": 20,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "City-owned and run by LTP, which lists 14 clay and 6 hard courts. Without a membership, hard courts are $10 an hour and clay courts $15, booked the same day",
+   "url": "https://ltpchs.com/tennis/",
+   "phone": "843-849-5300"
+  },
+  {
+   "name": "Moultrie Playground",
+   "area": "Free city courts with lights",
+   "lat": 32.77604,
+   "lon": -79.94201,
+   "address": "41 Ashley Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 6,
+   "lights": true,
+   "note": "Pickleball has its own courts here",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Moultrie-Playground-20"
+  },
+  {
+   "name": "Jack Adams Tennis Center",
+   "area": "Free city courts with lights",
+   "lat": 32.79465,
+   "lon": -79.95575,
+   "address": "209 Congress St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 6,
+   "lights": true,
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Jack-Adams-Tennis-Center-74"
+  },
+  {
+   "name": "Bees Landing Recreation Center",
+   "area": "Free city courts with lights",
+   "lat": 32.83129,
+   "lon": -80.09505,
+   "address": "1580 Ashley Gardens Blvd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 6,
+   "lights": true,
+   "note": "The city's list calls these the Arthur B. Schirmer Jr. Tennis Center",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Bees-Landing-Recreation-Center-5"
+  },
+  {
+   "name": "Alan Fleming Tennis Complex",
+   "area": "Free city courts with lights",
+   "lat": 32.72552,
+   "lon": -80.08423,
+   "address": "1727 Bozo Ln",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 6,
+   "lights": true,
+   "note": "In Johns Island Park. The courts had cracks early in 2026, and the city had them on its list to be updated",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Johns-Island-Park-66",
+   "town": "Johns Island"
+  },
+  {
+   "name": "Mary Utsey Park",
+   "area": "Free city courts with lights",
+   "lat": 32.81815,
+   "lon": -79.99874,
+   "address": "1350 Orange Grove Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "lights": true,
+   "note": "Also called Orange Grove Playground. The city lists pickleball lines here",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Mary-UtseyOrange-Grove-Playground-72"
+  },
+  {
+   "name": "Parkshore Park",
+   "area": "Free city courts with lights",
+   "lat": 32.82421,
+   "lon": -79.98861,
+   "address": "1 Windsor Pl",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "lights": true,
+   "note": "In August 2026 the city asked for bids to build four pickleball courts in this park",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Parkshore-Park-23"
+  },
+  {
+   "name": "Harborview / Fort Johnson Park",
+   "area": "Free city courts with lights",
+   "lat": 32.74089,
+   "lon": -79.91647,
+   "address": "625 Harborview Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "lights": true,
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/HarborviewFt-Johnson-Park-77"
+  },
+  {
+   "name": "Freedom Park",
+   "area": "Free city courts with lights",
+   "lat": 32.84991,
+   "lon": -79.91151,
+   "address": "985 Barfield St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "lights": true,
+   "note": "On Daniel Island. The lights go out at 9 p.m. here",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Freedom-Park-52"
+  },
+  {
+   "name": "Lenevar Park",
+   "area": "Free city courts without lights",
+   "lat": 32.80439,
+   "lon": -80.0029,
+   "address": "1309 S Lenevar Dr",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 4,
+   "pickleball": 2,
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Lenevar-Park-75"
+  },
+  {
+   "name": "Corinne Jones Playground",
+   "area": "Free city courts without lights",
+   "lat": 32.80853,
+   "lon": -79.95864,
+   "address": "131 Peachtree St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Also called Hester Park. The city lists pickleball lines here",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Corinne-Jones-Playground-Hester-Park-39"
+  },
+  {
+   "name": "Hazel Parker Playground",
+   "area": "Free city courts without lights",
+   "lat": 32.77416,
+   "lon": -79.92692,
+   "address": "70 E Bay St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "note": "In August 2026 the city asked for bids to rebuild this court, so it may be closed for a while. Check before you go",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Hazel-Parker-Playground-1"
+  },
+  {
+   "name": "Thomas Johnson Playground",
+   "area": "Free city courts without lights",
+   "lat": 32.71368,
+   "lon": -79.95835,
+   "address": "1443 Secessionville Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "note": "Also called Westchester. Trees hide most of this court on aerial photos, so we couldn't check its condition",
+   "url": "https://www.charleston-sc.gov/Facilities/Facility/Details/Thomas-Johnson-Playground-Westchester-58"
+  },
+  {
+   "name": "St. Andrew's Parks & Playground",
+   "area": "Call before you go",
+   "lat": 32.79718,
+   "lon": -80.00256,
+   "address": "1095 Playground Rd",
+   "courts": 11,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Run by a separate park district, not the city. Its website posts court hours but no price and no rule on walking on, so ask first. Courts are open Monday to Thursday 7 a.m. to 10 p.m., and until 8 p.m. the other days",
+   "url": "https://www.standrewsparks.info/tennis",
+   "phone": "843-763-4360"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Forest Park": "Closed since July 2026 for a rebuild; bare earth on satellite pictures from October and November 2026",
+  "School and college courts": "Not on the city's list of public courts",
+  "Neighborhood and club courts": "Private"
+ }
+}
