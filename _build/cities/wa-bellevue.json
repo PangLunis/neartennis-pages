@@ -1,0 +1,324 @@
+{
+ "city": "Bellevue",
+ "state": "WA",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "indoor_miles": 11,
+ "words": {
+  "title": "Public tennis courts in Bellevue, WA: map, lights, prices",
+  "desc": "{courts} public outdoor tennis courts at {parks} city parks in Bellevue, Washington: where they are, which have lights, what a Robinswood court costs, and indoor tennis nearby. Checked {date}.",
+  "sub": "Robinswood Tennis Center takes reservations by phone, but it's closed for now after a power outage. The city's pages don't list a way to reserve its neighborhood courts.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "Places in and around Bellevue where non-members can play, a few only as a member's guest. Robinswood is closed for now after a power outage, so call before you go.",
+  "indoor_head": "Indoor tennis nearby"
+ },
+ "book": {
+  "url": "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center",
+  "text": "Robinswood Tennis Center",
+  "phone": "425-452-7690",
+  "more": [
+   [
+    "City tennis list",
+    "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/outdoor-tennis-courts"
+   ],
+   [
+    "City pickleball list",
+    "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/pickleball-courts"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Neighborhood courts",
+   "The city's tennis and park pages don't mention a price or a way to reserve these. Questions go to the parks department at 425-452-6885."
+  ],
+  [
+   "Closed for now",
+   "The city closed Robinswood Tennis Center after a power outage in December 2026. On December 28 its page still said \"until further notice\"."
+  ],
+  [
+   "Robinswood reservations",
+   "When it's open, call 425-452-7690 from 8:30 a.m., up to six days ahead. It's one reservation per call, for 60, 75 or 90 minutes, and you don't need a membership."
+  ],
+  [
+   "Robinswood outdoor prices",
+   "Singles is $18 a court for 60 minutes, $20 for 75 or $22 for 90. Doubles is $29, $31 or $34. Cancel at least 24 hours ahead or you owe the full price."
+  ],
+  [
+   "Lights",
+   "The city names lights for tennis at two places, Robinswood and Hidden Valley."
+  ],
+  [
+   "Hours",
+   "City parks are open from dawn to dusk."
+  ],
+  [
+   "Now pickleball only",
+   "The city said Eastgate Park's two courts would lose their tennis nets on September 1, 2026, and that it had no plans to convert any other shared courts."
+  ]
+ ],
+ "sources": [
+  [
+   "Outdoor tennis courts",
+   "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/outdoor-tennis-courts"
+  ],
+  [
+   "Robinswood Tennis Center",
+   "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center"
+  ],
+  [
+   "Pickleball courts",
+   "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/pickleball-courts"
+  ],
+  [
+   "City parks",
+   "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks"
+  ],
+  [
+   "Eastgate Park news",
+   "https://bellevuewa.gov/city-news/eastgate-park-pickleball"
+  ]
+ ],
+ "source_note": "We checked the number of courts on aerial photos from January and April 2025. A court changed since then may differ.",
+ "sources_differ": [
+  "Crossroads: the city lists 3 tennis courts. The January 2025 and federal photos show 2 tennis courts beside 2 basketball courts.",
+  "Robinswood: the city's outdoor list says 8 courts. Its own page says four indoor and four outdoor, so 4 are counted here.",
+  "Hillaire: the tennis list gives 15731 NE 6th St, the park's page 15803. The second is nearer the courts.",
+  "Hidden Valley: 1901 112th Ave NE on the tennis list, 1903 on the park's page.",
+  "Sunset Park's own page doesn't mention tennis; the city's tennis list and its August 2026 news do."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   47.61247,
+   -122.20456
+  ],
+  [
+   "Factoria",
+   47.57724,
+   -122.16843
+  ],
+  [
+   "Somerset",
+   47.56538,
+   -122.15697
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Robinswood Tennis Center",
+   "lat": 47.58853,
+   "lon": -122.1378,
+   "address": "2400 151st Pl SE, 98007",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 4,
+   "walkon": 0,
+   "note": "Closed for now after a power outage, the city's page said on December 28, 2026. Two of the four are under an air structure in winter. The center has 4 indoor courts too",
+   "url": "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center",
+   "phone": "425-452-7690"
+  },
+  {
+   "name": "Hidden Valley Park",
+   "lat": 47.6306,
+   "lon": -122.19368,
+   "address": "1901 112th Ave NE, 98004",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/hidden-valley-park",
+   "pickleball": 1,
+   "note": "At the north end of the park"
+  },
+  {
+   "name": "Cherry Crest Park",
+   "lat": 47.6408,
+   "lon": -122.17205,
+   "address": "12404 NE 32nd St, 98005",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/cherry-crest-park"
+  },
+  {
+   "name": "Cherry Crest Mini Park",
+   "lat": 47.63302,
+   "lon": -122.1697,
+   "address": "2532 127th Ave NE, 98005",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/cherry-crest-mini-park",
+   "pickleball": 1,
+   "note": "The lines looked worn in April 2025"
+  },
+  {
+   "name": "Crossroads Park",
+   "lat": 47.62014,
+   "lon": -122.12811,
+   "address": "16000 NE 10th St, 98008",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/crossroads-park",
+   "pickleball": 2,
+   "note": "The city lists 3 courts. We found 2, beside two basketball courts"
+  },
+  {
+   "name": "Enatai Neighborhood Park",
+   "lat": 47.58776,
+   "lon": -122.19692,
+   "address": "10661 SE 25th St, 98004",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/enatai-neighborhood-park",
+   "note": "Pickleball has its own courts here"
+  },
+  {
+   "name": "Highland Park",
+   "lat": 47.62524,
+   "lon": -122.15112,
+   "address": "14224 Bel-Red Rd, 98007",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/highland-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Hillaire Park",
+   "lat": 47.61449,
+   "lon": -122.12925,
+   "address": "15803 NE 6th St, 98008",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/hillaire-park",
+   "pickleball": 1,
+   "note": "There's a separate pickleball court too"
+  },
+  {
+   "name": "Killarney Glen Park",
+   "lat": 47.5939,
+   "lon": -122.20227,
+   "address": "1933 104th Ave SE, 98004",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/killarney-glen-park"
+  },
+  {
+   "name": "Lakemont Community Park",
+   "lat": 47.55661,
+   "lon": -122.11358,
+   "address": "5170 Village Park Dr SE, 98006",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/lakemont-community-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Lakemont Highlands Park",
+   "lat": 47.54708,
+   "lon": -122.13032,
+   "address": "15800 SE 63rd St, 98006",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/lakemont-highlands-neighborhood-park"
+  },
+  {
+   "name": "Norwood Village Park",
+   "lat": 47.58975,
+   "lon": -122.17377,
+   "address": "12309 SE 23rd Pl, 98005",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/norwood-village-neighborhood-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Silverleaf Park",
+   "lat": 47.55858,
+   "lon": -122.12198,
+   "address": "4900 164th Ave SE, 98006",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/silverleaf-park",
+   "note": "The surface looked worn in January 2025"
+  },
+  {
+   "name": "Spiritridge Park",
+   "lat": 47.58081,
+   "lon": -122.12711,
+   "address": "16100 SE 33rd Pl, 98008",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/spiritridge-park",
+   "pickleball": 1
+  },
+  {
+   "name": "Sunset Park",
+   "lat": 47.58693,
+   "lon": -122.15568,
+   "address": "2837 139th Ave SE, 98005",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/sunset-park"
+  },
+  {
+   "name": "Westwood Highlands Park",
+   "lat": 47.55324,
+   "lon": -122.15869,
+   "address": "5501 136th Pl SE, 98006",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/westwood-highlands-neighborhood-park",
+   "note": "The city says there's no parking"
+  },
+  {
+   "name": "Zumdieck Park",
+   "lat": 47.62449,
+   "lon": -122.19514,
+   "address": "1500 108th Ave NE, 98004",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/zumdieck-park",
+   "note": "Called Bovee Park until 2015"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Eastgate Park": "Pickleball only from September 1, 2026, the city said.",
+  "Tam O'Shanter Park": "The city names no tennis there. The four courts nearby are in a private neighborhood.",
+  "Goldsmith Neighborhood Park": "The city's page has a sports court, not tennis.",
+  "Ivanhoe Park": "Basketball only.",
+  "Lewis Creek Park": "Pickleball lines on a basketball court.",
+  "Schools": "The city's pages don't offer them for public play."
+ }
+}
