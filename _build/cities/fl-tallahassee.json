@@ -1,0 +1,233 @@
+{
+ "city": "Tallahassee",
+ "state": "FL",
+ "gov": "City of Tallahassee",
+ "checked": "2026-12-28",
+ "parks_word": "city parks and centers",
+ "words": {
+  "title": "Public tennis courts in Tallahassee, Florida: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and centers in Tallahassee, Florida: where they are, which have lights, when they are free and what it costs to reserve. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and centers. The city lists lights at six of them.",
+  "sub": "Six parks are free to walk on. Tom Brown and Winthrop charge only at set times. Forestmeadows, the one with clay courts, always charges.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts open sunrise to sunset"
+ },
+ "book": {
+  "url": "https://www.talgov.com/parks/tennis-reservations",
+  "text": "How to reserve a court",
+  "phone": "850-891-4940",
+  "more": [
+   [
+    "Courts and hours",
+    "https://www.talgov.com/parks/tennis-courts"
+   ],
+   [
+    "Prices at Forestmeadows",
+    "https://www.talgov.com/parks/tennis"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Free courts",
+   "The city lists six parks for free walk-in play: Walker-Ford, Myers Park, Jake Gaither, Fourth Avenue, Lafayette Park and Jack L. McLean Park. When the courts are full, keep it to an hour and a half."
+  ],
+  [
+   "Hours",
+   "Lighted courts at the walk-in parks are open from sunrise to 11 p.m. The others are open from sunrise to sunset."
+  ],
+  [
+   "Prices at Forestmeadows",
+   "Per person for an hour and a half: clay is $9.75 for singles or $7 for doubles, and hard courts are $5.75 or $4.25. Seniors pay less."
+  ],
+  [
+   "Prices at Tom Brown and Winthrop",
+   "At the paid times you sign in and pay at the monitor station before you play. The city's pickleball page lists $5.75 a person for singles or $4.25 for doubles. Its tennis pages give no price for these two parks, so ask when you reserve."
+  ],
+  [
+   "Reserving",
+   "Call 850-891-4940. For Tom Brown and Winthrop you can also reserve online, and you need a CourtReserve account either way. The staff can make one for you. You can reserve up to 6 days ahead, twice a week at each place."
+  ],
+  [
+   "Busy times at Winthrop",
+   "From September through April, a league uses 5 courts on Tuesdays and all 6 on Thursdays, 9 a.m. to noon. School teams use the courts 3:30 to 5 p.m. from January through April."
+  ],
+  [
+   "Pickleball at Tom Brown",
+   "Tennis courts 1 to 4 have pickleball lines too. Pickleball open play uses some of them Monday and Wednesday 8 a.m. to noon, and Sunday 8 a.m. to noon and 5 to 8:30 p.m."
+  ],
+  [
+   "Not counted",
+   "The city's rules still mention Hilaman Park, but its tennis courts were gone on a February 2024 photo. Leon County's parks outside the city aren't on this page."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis courts, hours and rules",
+   "https://www.talgov.com/parks/tennis-courts"
+  ],
+  [
+   "Tennis prices",
+   "https://www.talgov.com/parks/tennis"
+  ],
+  [
+   "Court reservations",
+   "https://www.talgov.com/parks/tennis-reservations"
+  ],
+  [
+   "Pickleball courts and schedules",
+   "https://www.talgov.com/parks/sports-pickleball"
+  ],
+  [
+   "Parks",
+   "https://www.talgov.com/parks/parks"
+  ],
+  [
+   "Map and chart of parks, January 2025 (PDF)",
+   "https://www.talgov.com/Uploads/Public/Documents/parks/parks/parkmap.pdf"
+  ]
+ ],
+ "source_from": "the City of Tallahassee",
+ "source_note": "We counted courts on aerial photos from February 1, 2024, and checked on satellite pictures through December 2026 that they are still there. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Hilaman Park: the city's court rules and its January 2025 park chart still name tennis there; the February 1, 2024 photo shows bare ground where the courts were.",
+  "Tom Brown Park's street: the city writes 501 Easterwood Avenue; the Census and OpenStreetMap call it Easterwood Drive.",
+  "Winthrop: the city lists 6 pickleball courts on the tennis courts; we saw no pickleball lines on the February 1, 2024 photo.",
+  "Jack L. McLean: the city lists 2 pickleball courts with painted lines; the February 1, 2024 photo, from before the resurfacing, shows none."
+ ],
+ "labels": [
+  [
+   "Killearn Estates",
+   30.51185,
+   -84.23586
+  ],
+  [
+   "Southwood",
+   30.40193,
+   -84.22195
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Forestmeadows Park & Athletic Center",
+   "lat": 30.53353,
+   "lon": -84.27932,
+   "address": "4750 N Meridian Rd",
+   "courts": 19,
+   "lit": 19,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "14 clay and 5 hard courts, plus backboards. Open Monday to Friday 7:30 a.m. to 10 p.m., weekends 7:30 a.m. to 6 p.m. No free play here",
+   "url": "https://www.talgov.com/parks/tennis",
+   "phone": "850-891-4979"
+  },
+  {
+   "name": "Tom Brown Park Tennis Center",
+   "lat": 30.4442,
+   "lon": -84.21548,
+   "address": "501 Easterwood Dr",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "You pay Monday to Thursday 5:30 to 8:30 p.m., and Tuesday, Thursday and Saturday 8:30 a.m. to 1 p.m. All other times are free, first come, first served",
+   "pickleball": 4,
+   "url": "https://www.talgov.com/parks/tennis-courts",
+   "phone": "850-509-4031"
+  },
+  {
+   "name": "Winthrop Park Tennis Center",
+   "lat": 30.46403,
+   "lon": -84.26748,
+   "address": "1601 Mitchell Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "You pay Monday to Thursday 5:30 to 8:30 p.m. and Saturday 8:30 a.m. to 1 p.m. All other times are first come, first served. Pickleball is played on these courts too",
+   "url": "https://www.talgov.com/parks/tennis-courts",
+   "phone": "850-363-0784"
+  },
+  {
+   "name": "Walker-Ford Tennis Courts",
+   "lat": 30.41768,
+   "lon": -84.29339,
+   "address": "2301 Pasco St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 3,
+   "pickleball": 3,
+   "url": "https://www.talgov.com/parks/tennis-courts"
+  },
+  {
+   "name": "Myers Park",
+   "lat": 30.43202,
+   "lon": -84.27225,
+   "address": "Myers Park Dr",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 3,
+   "url": "https://www.talgov.com/parks/tennis-courts"
+  },
+  {
+   "name": "Jake Gaither Tennis Courts",
+   "lat": 30.40451,
+   "lon": -84.29738,
+   "address": "801 Tanner Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 2,
+   "url": "https://www.talgov.com/parks/tennis-courts"
+  },
+  {
+   "name": "Fourth Avenue Tennis Courts",
+   "lat": 30.45392,
+   "lon": -84.28824,
+   "address": "450 W 4th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "At the LeVerne Payne Community Center. Pickleball open play uses the courts Tuesday, Thursday and Saturday 8 a.m. to noon, and 2 to 5 p.m. on Saturday",
+   "pickleball": 2,
+   "url": "https://www.talgov.com/parks/tennis-courts"
+  },
+  {
+   "name": "Lafayette Park",
+   "lat": 30.45227,
+   "lon": -84.27413,
+   "address": "403 Williams St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "By the Sue McCollum Community Center",
+   "pickleball": 2,
+   "url": "https://www.talgov.com/parks/tennis-courts"
+  },
+  {
+   "name": "Jack L. McLean Park",
+   "lat": 30.40704,
+   "lon": -84.27193,
+   "address": "700 Paul Russell Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "The city planned to have these courts resurfaced by December 5, 2025, and lists painted pickleball lines here",
+   "url": "https://www.talgov.com/parks/tennis-courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Hilaman Park": "Courts gone on the February 1, 2024 photo; bare ground on satellite pictures in 2025 and 2026",
+  "Macon Community Park": "Four worn courts on the February 1, 2024 photo, but the city's January 2025 chart ticks basketball there and not tennis; the slab was redone in another colour in 2025",
+  "Canopy Oaks Community Park": "Outside the city limits (Leon County)",
+  "Chaires": "Outside the city limits (Leon County)",
+  "Southwood Community Center": "Not on the city's list of public courts"
+ }
+}
