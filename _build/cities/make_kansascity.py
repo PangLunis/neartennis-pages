@@ -58,7 +58,7 @@ city = {"city": "Kansas City", "state": "MO", "gov": "City of Kansas City, Misso
     "desc": "{courts} public tennis courts at {parks} city parks in Kansas City, Missouri: where they are, which have lights and how to reserve. Checked {date}.",
     "lead": "{courts} public outdoor courts at {parks} city parks, and 5 of the parks have lights.", "sub": "Most are first come, first served. The biggest two are the Plaza Tennis Center, with 14, and Minor Park, with 12.",
     "lit_head": "Courts with lights", "day_head": "Courts without confirmed lights",
-    "indoor": "Clubs near Kansas City where non-members can play, at one of them only in some classes and leagues. Overland Park is on the Kansas side.", "indoor_head": "Indoor clubs nearby"},
+    "indoor": "Clubs near Kansas City where non-members can play, at one of them only in some classes and leagues and at another only as a member's guest. Overland Park and Westwood are on the Kansas side.", "indoor_head": "Indoor clubs nearby"},
   "book": {"url": BOOK, "text": "City booking site", "phone": "816-513-7500", "more": [["Court rules", RULES], ["Book at the Plaza", PLAZA + "/book-a-court"]]},
   "rules": [
     ["Walk-on play", "First come, first served, with no reservation needed. People who hold a court rental or a permit go first."],

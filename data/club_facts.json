@@ -1,6 +1,6 @@
 {
- "version": 2026122802,
- "generated": "2026-12-28T06:04:57",
+ "version": 2026122803,
+ "generated": "2026-12-28T08:09:48",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -34576,7 +34576,7 @@
     "factId": "robinswood-tennis-center-bellevue",
     "name": "Robinswood Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City of Bellevue center where anyone can reserve an indoor court by phone, no membership fee. Singles is $36 for 60 minutes, $38 for 75 or $40 for 90. Doubles is $52, $55 or $59 for the same lengths.",
+    "publicPlayNote": "Closed until further notice after a power outage, the city's page said on Dec 28, 2026. When open, anyone can reserve an indoor court by phone. Singles is $36 to $40 for 60 to 90 minutes, doubles $52 to $59.",
     "accessLabel": null,
     "nonMemberRate": "$36–$52/hr",
     "hours": "Mon-Fri 7:30am-10:15pm, Sat-Sun 9am-6pm (center hours; phone reservations from 8:30am)",
@@ -34588,7 +34588,7 @@
     "website": "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center",
     "bookingURL": null,
     "sourceURL": "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center",
-    "checked": "2026-12-16",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -65729,6 +65729,108 @@
     "website": "https://www.mobiletenniscenter.net/",
     "bookingURL": null,
     "sourceURL": "https://www.mobiletenniscenter.net/sites/",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "elite-tennis-and-wellness-overland-park",
+   "name": "Elite Tennis and Wellness",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.8664,
+   "lon": -94.6647,
+   "address": "14481 Metcalf Ave, Overland Park, KS 66223",
+   "facts": {
+    "factId": "elite-tennis-and-wellness-overland-park",
+    "name": "Elite Tennis and Wellness",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with nine indoor/outdoor courts. Its EliteStart beginner class for adults needs no membership: eight one-hour classes over four weeks for $99.",
+    "accessLabel": "Beginner class for non-members",
+    "nonMemberRate": null,
+    "hours": "Daily 7am-10pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 9,
+    "surfaces": null,
+    "phone": "+1 (913) 897-4444",
+    "website": "https://elitetennisandwellness.com/",
+    "bookingURL": null,
+    "sourceURL": "https://elitetennisandwellness.com/learn-tennis-now-2/",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$249",
+      "period": "month"
+     },
+     {
+      "plan": "Family (up to 5)",
+      "price": "$385",
+      "period": "month"
+     },
+     {
+      "plan": "Junior (4-18)",
+      "price": "$99",
+      "period": "month"
+     },
+     {
+      "plan": "Young professional (21-35)",
+      "price": "$163",
+      "period": "month"
+     },
+     {
+      "plan": "Senior (65+)",
+      "price": "$163",
+      "period": "month"
+     },
+     {
+      "plan": "Individual, a la carte",
+      "price": "$115",
+      "period": "month"
+     },
+     {
+      "plan": "Family, a la carte",
+      "price": "$135",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "A la carte members pay $28 to $44 an hour for indoor courts",
+    "duesURL": "https://elitetennisandwellness.com/membership/"
+   }
+  },
+  {
+   "id": "woodside-westwood",
+   "name": "Woodside",
+   "aliases": [
+    "Woodside Health Club",
+    "Woodside Tennis and Health Club"
+   ],
+   "lat": 39.04268,
+   "lon": -94.61017,
+   "address": "2000 W 47th Pl, Westwood, KS 66205",
+   "facts": {
+    "factId": "woodside-westwood",
+    "name": "Woodside",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor and outdoor courts. A member can bring an adult guest for $25, asked for online at least 24 hours ahead. A local guest can come 3 times a year.",
+    "accessLabel": "Guest pass with a member",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10pm, Sat-Sun 6am-8pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (913) 831-0034",
+    "website": "https://clubwoodside.com/",
+    "bookingURL": null,
+    "sourceURL": "https://clubwoodside.com/the-club/member-administration/guest-request/",
     "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
