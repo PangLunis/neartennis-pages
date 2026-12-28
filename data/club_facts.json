@@ -1,6 +1,6 @@
 {
- "version": 2026122712,
- "generated": "2026-12-27T20:56:01",
+ "version": 2026122713,
+ "generated": "2026-12-27T22:07:38",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -4358,24 +4358,50 @@
    "facts": {
     "factId": "colorado-springs-racquet-club-colorado-springs",
     "name": "Colorado Springs Racquet Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Group lessons and drills are open to non-members, with members first. Spots are limited: sign up ahead by phone or at the club. Court time is for members and their guests.",
+    "accessLabel": "Lessons and classes",
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
     "indoor": true,
-    "indoorCourts": null,
+    "indoorCourts": 4,
     "surfaces": null,
     "phone": "+1 (719) 596-2958",
-    "website": "http://www.cospringstennis.com",
+    "website": "https://www.cospringstennis.com/",
     "bookingURL": null,
-    "sourceURL": "http://www.cospringstennis.com",
-    "checked": "2026-12-05",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "sourceURL": "https://www.cospringstennis.com/Adult-Tennis.html",
+    "checked": "2026-12-27",
+    "dues": [
+     {
+      "plan": "Single tennis",
+      "price": "$88",
+      "period": "month"
+     },
+     {
+      "plan": "Family tennis",
+      "price": "$142",
+      "period": "month"
+     },
+     {
+      "plan": "Junior tennis",
+      "price": "$62",
+      "period": "month"
+     },
+     {
+      "plan": "Senior (65+)",
+      "price": "$77",
+      "period": "month"
+     },
+     {
+      "plan": "Senior couple",
+      "price": "$132",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$50–$100",
+    "duesNote": "Playing on the 4 indoor courts costs extra",
+    "duesURL": "https://www.cospringstennis.com/MEMBERSHIP.html"
    }
   },
   {
