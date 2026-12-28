@@ -1,0 +1,252 @@
+{
+ "city": "Little Rock",
+ "state": "AR",
+ "gov": "City of Little Rock",
+ "checked": "2026-12-28",
+ "parks_word": "city parks and centers",
+ "words": {
+  "title": "Public tennis courts in Little Rock, Arkansas: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and centers in Little Rock, Arkansas: where they are, which have lights, and what it costs to play. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and centers.",
+  "sub": "Rebsamen Tennis Center has 17 of them, all with lights. The park courts are in ones and twos, and some are worn, so read the notes before you go.",
+  "lit_head": "Courts with lights or light poles",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Across the river in North Little Rock, this city-run center has indoor courts you can reserve."
+ },
+ "book": {
+  "url": "https://littlerock.gov/parks-and-recreation/directory/rebsamen-tennis-center/",
+  "text": "Rebsamen Tennis Center: hours and prices",
+  "phone": "501-664-0736",
+  "more": [
+   [
+    "Renting a court at a city park",
+    "https://littlerock.gov/parks-and-recreation/facilities/field-court-rental/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Prices at Rebsamen",
+   "The city lists $14 for the first hour and a half, singles or doubles, from 5 to 9 p.m. Monday to Friday and all day Saturday and Sunday. It mentions a different rate for other times but doesn't list it, so ask when you call."
+  ],
+  [
+   "Season passes",
+   "Rebsamen sells season passes: $150 for an adult, $100 if you are over 62, $200 for a married couple and $150 for a married senior couple."
+  ],
+  [
+   "When Rebsamen may be closed",
+   "The city can close the center for maintenance, safety, special events or tournaments. Call before a long drive."
+  ],
+  [
+   "New surface at Rebsamen",
+   "In April 2026 the city approved resurfacing 14 of the courts. Satellite pictures show new color on courts there by the end of August."
+  ],
+  [
+   "Park courts",
+   "The city's park pages name no price for playing at the other courts. To rent one, call 501-371-6859 Monday to Friday, 9 a.m. to 4:30 p.m."
+  ],
+  [
+   "Condition of the park courts",
+   "The city's 2020 parks plan said that, apart from Rebsamen, the tennis courts in most parks were unplayable. On photos from February 2026 we could see nets at Dunbar, Jim Dailey, Allsopp, Meriwether, Reservoir and Centennial."
+  ],
+  [
+   "Park hours",
+   "The city says most of its parks are open daily from 6 a.m. to 10 p.m. unless a sign says otherwise."
+  ],
+  [
+   "Lights",
+   "The city says Rebsamen's courts are lighted, and its 2020 parks plan says the same of Dunbar's. At Jim Dailey we saw light poles around the courts on an aerial photo, but the city's page doesn't mention them."
+  ],
+  [
+   "Hindman Park",
+   "The city's page still lists a tennis court at Hindman Park. Its 2020 parks plan says that court had become a basketball court, and we saw no tennis court on a February 2026 photo, so it isn't counted."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Little Rock: Rebsamen Tennis Center",
+   "https://littlerock.gov/parks-and-recreation/directory/rebsamen-tennis-center/"
+  ],
+  [
+   "City of Little Rock: Jim Dailey Fitness and Aquatic Center",
+   "https://littlerock.gov/parks-and-recreation/directory/jim-dailey-fitness-aquatic-center/"
+  ],
+  [
+   "City of Little Rock: field and court rental",
+   "https://littlerock.gov/parks-and-recreation/facilities/field-court-rental/"
+  ],
+  [
+   "City of Little Rock: parks questions and answers",
+   "https://littlerock.gov/faqs-parks-and-recreation/"
+  ],
+  [
+   "Little Rock parks plan, 2020: park reviews (PDF)",
+   "https://www.littlerock.gov/media/20750/classifications-and-land-needs-assessment-part-2.pdf"
+  ],
+  [
+   "Little Rock Board of Directors, April 21, 2026: Rebsamen resurfacing (PDF)",
+   "https://littlerock.gov/wp-content/uploads/meeting-agenda/AGENDA%20-%20WEB%20-%204-21-2026/R-RebsamenTennisCenterCourtResurfacing.pdf"
+  ]
+ ],
+ "source_from": "the city",
+ "source_note": "We counted courts and looked for light poles on aerial photos from February and March 2026, and from January 2018 for Morehart Park. New color at Rebsamen: contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Rebsamen: the April 21, 2026 resolution covers 14 courts; its cover memo says all 17.",
+  "Hindman Park: the city's park page lists a tennis court; the 2020 plan says it was converted to basketball; none seen on the February 11, 2026 photo.",
+  "Benny Craig Park and East End Park: the 2020 plan lists tennis courts in poor condition; the city's park pages no longer name tennis.",
+  "Jim Dailey: the center's page says 'Tennis court for outdoor play'; the 2020 plan says 2; 2 on the February 23, 2026 photo."
+ ],
+ "labels": [
+  [
+   "Chenal Valley",
+   34.7968,
+   -92.4503
+  ],
+  [
+   "Airport",
+   34.7308,
+   -92.2238
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Rebsamen Tennis Center",
+   "lat": 34.73831,
+   "lon": -92.34683,
+   "address": "1501 Leisure Pl",
+   "courts": 17,
+   "lit": 17,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/directory/rebsamen-tennis-center/",
+   "note": "The city's public tennis center, listed as open 9 a.m. to 9 p.m. every day. $14 for the first hour and a half on weekday evenings and weekends. Players 16 and under play free, but paying players come first. It also has 3 lighted backboards",
+   "phone": "501-664-0736"
+  },
+  {
+   "name": "Dunbar Park",
+   "lat": 34.73412,
+   "lon": -92.28456,
+   "address": "1001 W 16th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/community-parks/dunbar-park/",
+   "note": "Next to the Dunbar Community Center"
+  },
+  {
+   "name": "Jim Dailey Fitness Center",
+   "lat": 34.74844,
+   "lon": -92.33007,
+   "address": "300 S Monroe St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/directory/jim-dailey-fitness-aquatic-center/",
+   "note": "Beside War Memorial Park. The city lists outdoor tennis here, but the center sells memberships and its page doesn't say if you need one for the tennis courts. Call first",
+   "phone": "501-918-3602"
+  },
+  {
+   "name": "Allsopp Park",
+   "lat": 34.76205,
+   "lon": -92.31427,
+   "address": "3700 Cedar Hill Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/community-parks/allsopp-park/",
+   "note": "The city's 2020 parks plan said these courts have no lights"
+  },
+  {
+   "name": "Meriwether Park",
+   "lat": 34.76476,
+   "lon": -92.35331,
+   "address": "1401 Florida St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/neighborhood-parks/meriwether/",
+   "note": "The city's 2020 parks plan said the lights here were rusting, and we couldn't confirm that they work"
+  },
+  {
+   "name": "Reservoir Park",
+   "lat": 34.7733,
+   "lon": -92.36823,
+   "address": "8321 Cantrell Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/regional-parks/reservoir/"
+  },
+  {
+   "name": "Morehart Park",
+   "lat": 34.6536,
+   "lon": -92.38145,
+   "address": "9300 Mabelvale Cut-off Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/community-parks/morehart/",
+   "note": "Under tall trees. They were too shaded to check on the 2026 photo, so we counted them on one from 2018"
+  },
+  {
+   "name": "Centennial Park",
+   "lat": 34.73636,
+   "lon": -92.29383,
+   "address": "1501 S Battery St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/neighborhood-parks/centennial/"
+  },
+  {
+   "name": "Butler Park",
+   "lat": 34.76314,
+   "lon": -92.38467,
+   "address": "9800 N Rodney Parham Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/neighborhood-parks/butler/",
+   "note": "The city's 2020 parks plan called it a shared tennis and basketball court. It looked worn on a February 2026 photo, and we couldn't make out a net"
+  },
+  {
+   "name": "Hanger Hill Park",
+   "lat": 34.73627,
+   "lon": -92.25697,
+   "address": "1201 Hanger St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/neighborhood-parks/hanger-hill/",
+   "note": "Worn on a March 2026 photo, and we couldn't make out a net"
+  },
+  {
+   "name": "Ottenheimer Park",
+   "lat": 34.67361,
+   "lon": -92.35651,
+   "address": "7201 Dahlia Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://littlerock.gov/parks-and-recreation/parks-classifications/neighborhood-parks/ottenheimer/",
+   "note": "Faint lines on a February 2026 photo, and we couldn't be sure of a net"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Hindman Park": "The city's 2020 parks plan says its tennis court became a basketball court, and none was seen on the February 11, 2026 photo",
+  "Benny Craig Park": "The city's park page doesn't name tennis, and the slab had no clear lines on the February 23, 2026 photo",
+  "East End Park": "The city's park page doesn't name tennis. One court was left, with no net seen, on the March 25, 2026 photo"
+ }
+}
