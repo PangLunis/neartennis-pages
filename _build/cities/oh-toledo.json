@@ -1,0 +1,347 @@
+{
+ "city": "Toledo",
+ "state": "OH",
+ "gov": "City of Toledo",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "groups": [
+  "Parks with four or more courts",
+  "Parks with one or two courts",
+  "Worn courts: call before you go"
+ ],
+ "locality": {
+  "Parks with four or more courts": "Toledo",
+  "Parks with one or two courts": "Toledo",
+  "Worn courts: call before you go": "Toledo"
+ },
+ "words": {
+  "title": "Public tennis courts in Toledo, Ohio: map, lights and how to reserve",
+  "desc": "{courts} public tennis courts at {parks} city parks in Toledo, Ohio: where they are, which are new, which look worn, how to reserve one, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Toledo, Ohio. The six at Jermain Park have lights, and the six at Asbury, Cass Ryan Eastgate and Sleepy Hollow looked worn enough to call about first.",
+  "sub": "The city calls Ottawa Park's courts \"always free\". We found no fee for walking on at the other parks. Reserving ahead was $25 for 3 hours at the two parks where we could see a price.",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "Launchpad Tennis, in the city, rents indoor courts to non-members. Perrysburg Tennis Center, south of the city, takes non-members with a weekday walk-on pass or at its adult mixers."
+ },
+ "indoor_miles": 12,
+ "book": {
+  "url": "https://secure.rec1.com/OH/toledo-oh/catalog",
+  "text": "City's booking site",
+  "phone": "419-936-2875",
+  "more": [
+   [
+    "City's tennis list",
+    "https://toledo.oh.gov/residents/parks/recreation"
+   ],
+   [
+    "Ottawa and Jermain parks",
+    "https://toledo.oh.gov/residents/parks/ottawa-park"
+   ],
+   [
+    "Map of city parks",
+    "https://experience.arcgis.com/experience/1d19053d6de84002b9cef22ae32a8737"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving a court",
+   "Open the city's booking site and pick the Tennis Courts tab. On December 28, 2026 it showed a day rate of $25 for 3 hours at Jermain and Copland parks. We couldn't see a price for every park. You need an account to book."
+  ],
+  [
+   "Lights",
+   "Lamp poles stand all around Jermain Park's courts, and the city's parks map calls them lighted. We don't know what hours they're on. We didn't see light poles at Ottawa or Navarre."
+  ],
+  [
+   "Worn courts",
+   "Asbury, Cass Ryan Eastgate and Sleepy Hollow are listed by the city, but their courts looked badly worn or cracked on photos from March 2026. Call 419-936-2875 before you drive over."
+  ],
+  [
+   "On the city's list but not counted",
+   "Bennett Park: a cracked slab with no lines or nets in March 2026. DeLucia Park: we saw woods and no court. Call first if you want to try either one."
+  ],
+  [
+   "Waiting for a rebuild",
+   "Grove Patterson Park: the lines were nearly gone in March 2026. The city held a meeting in May 2025 on renovating the courts and planned to ask for grant money. We found no start date."
+  ],
+  [
+   "Now for pickleball",
+   "Fort Meigs Sertoma Park: the city's 2026 project list has new pickleball courts here, so we don't count its old tennis courts."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis courts and other recreation places",
+   "https://toledo.oh.gov/residents/parks/recreation"
+  ],
+  [
+   "Booking site for courts and shelters",
+   "https://secure.rec1.com/OH/toledo-oh/catalog"
+  ],
+  [
+   "Ottawa and Jermain parks",
+   "https://toledo.oh.gov/residents/parks/ottawa-park"
+  ],
+  [
+   "Map of city parks",
+   "https://experience.arcgis.com/experience/1d19053d6de84002b9cef22ae32a8737"
+  ],
+  [
+   "Parks projects for 2026",
+   "https://toledo.oh.gov/news/2026/05/11/city-highlights-2026-parks-and-stream-restoration-projects-at-summer-kickoff-press-conference"
+  ],
+  [
+   "Grove Patterson tennis courts meeting",
+   "https://toledo.oh.gov/events/grove-patterson-tennis-courts-public-meeting"
+  ]
+ ],
+ "source_from": "the City of Toledo",
+ "source_note": "We counted courts on aerial photos from March 26, 2026, and checked for later changes on satellite pictures through October 2026. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Jermain Park: the city's tennis list says 10 courts; its booking site says 6 tennis and 4 pickleball, and the March 26, 2026 photo shows the same.",
+  "Navarre Park: the city's tennis list says 4 courts; its booking site lets you reserve 2 tennis and 4 pickleball courts, and the March 26, 2026 photo shows the same.",
+  "Navarre Park's lights: the city's parks map says lighted; no light poles seen at the rebuilt courts on the March 26, 2026 photo.",
+  "Ottawa Park: the city's park page says 4 courts; its tennis list says 6, and the March 26, 2026 photo shows 6.",
+  "Harry Kessler Park: the city's tennis list says 1 court; the March 26, 2026 photo shows 2."
+ ],
+ "labels": [
+  [
+   "Point Place",
+   41.71894,
+   -83.47938
+  ],
+  [
+   "Westgate",
+   41.67744,
+   -83.62273
+  ],
+  [
+   "Downtown",
+   41.65238,
+   -83.53885
+  ],
+  [
+   "Beverly",
+   41.60464,
+   -83.60035
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Jermain Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.67193,
+   "lon": -83.588,
+   "address": "1720 S Cove Blvd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "New courts, with four pickleball courts beside them. The city's tennis list says ten, which matches the two added together",
+   "url": "https://toledo.oh.gov/residents/parks/ottawa-park"
+  },
+  {
+   "name": "Ottawa Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.66425,
+   "lon": -83.59296,
+   "address": "2204 W Bancroft St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city calls these courts \"always free\". Its park page says four courts, its tennis list says six, and we saw six",
+   "url": "https://toledo.oh.gov/residents/parks/ottawa-park"
+  },
+  {
+   "name": "Willys Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.68408,
+   "lon": -83.57415,
+   "address": "1375 Hillcrest Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn surface, but the lines were clear and the nets were up. We didn't find these courts on the booking site"
+  },
+  {
+   "name": "Navarre Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.63611,
+   "lon": -83.50745,
+   "address": "907 White St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2025 with four pickleball courts beside them. The city's tennis list still says four. Its parks map says lighted, but we saw no light poles at the new courts"
+  },
+  {
+   "name": "Highland Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.63108,
+   "lon": -83.58533,
+   "address": "1865 Finch St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "New courts, with two pickleball courts beside them. On the city's parks map, not its tennis list"
+  },
+  {
+   "name": "Wilson Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.68222,
+   "lon": -83.52894,
+   "address": "3235 Otto St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Painted in June 2025. On the city's parks map, not its tennis list"
+  },
+  {
+   "name": "Smith Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.65407,
+   "lon": -83.56684,
+   "address": "910 Dorr St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Joe E. Brown Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.68401,
+   "lon": -83.54927,
+   "address": "3304 Blanchard St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "White lines on plain concrete. On the city's parks map, not its tennis list"
+  },
+  {
+   "name": "Winterfeld Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.63741,
+   "lon": -83.64963,
+   "address": "4551 Hill Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn, with nets up"
+  },
+  {
+   "name": "Copland Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.59137,
+   "lon": -83.62304,
+   "address": "4714 Copland Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some cracks",
+   "pickleball": 2
+  },
+  {
+   "name": "Foxglove Meadow Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.69835,
+   "lon": -83.62897,
+   "address": "4427 Willis Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Many filled cracks",
+   "pickleball": 2
+  },
+  {
+   "name": "Harry Kessler Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.71138,
+   "lon": -83.48694,
+   "address": "4857 290th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's tennis list says one court. We saw two, with some cracks",
+   "pickleball": 2
+  },
+  {
+   "name": "Pine Glen Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.69713,
+   "lon": -83.62082,
+   "address": "4256 Wynnewood Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Trilby Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.71466,
+   "lon": -83.61969,
+   "address": "3125 Shawnee Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A new court, with two pickleball courts beside it"
+  },
+  {
+   "name": "Asbury Park",
+   "area": "Worn courts: call before you go",
+   "lat": 41.69748,
+   "lon": -83.56303,
+   "address": "4300 Asbury Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Badly cracked, with faint lines and no nets that we could see"
+  },
+  {
+   "name": "Cass Ryan Eastgate Park",
+   "area": "Worn courts: call before you go",
+   "lat": 41.59824,
+   "lon": -83.65077,
+   "address": "2260 Eastgate Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Very worn, with lines only partly visible. On the city's parks map, not its tennis list",
+   "pickleball": 2
+  },
+  {
+   "name": "Sleepy Hollow Park",
+   "area": "Worn courts: call before you go",
+   "lat": 41.65118,
+   "lon": -83.6384,
+   "address": "4100 Overlook Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Cracked, though the nets were up"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bennett Park": "On the city's tennis list; cracked slab without lines or nets on the March 26, 2026 photo",
+  "DeLucia Park": "On the city's tennis list; no court seen at the park or its address on photos from June 2025 and March 2026",
+  "Grove Patterson Park": "Lines nearly gone on the March 26, 2026 photo; renovation proposed in 2025",
+  "Fort Meigs Sertoma Park": "Becoming pickleball courts (city project list, May 2026)"
+ }
+}
