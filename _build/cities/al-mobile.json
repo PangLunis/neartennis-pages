@@ -1,0 +1,226 @@
+{
+ "city": "Mobile",
+ "state": "AL",
+ "gov": "City of Mobile",
+ "checked": "2026-12-28",
+ "parks_word": "city parks and tennis centers",
+ "words": {
+  "title": "Public tennis courts in Mobile, Alabama: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Mobile, Alabama: where they are, which have lights, and what it costs to play. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "Three city tennis centers have 75 of the courts. The city lists $4 a day and $5 at night to play at them.",
+  "lit_head": "Courts with lights or light poles",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://www.mobiletenniscenter.net/court-reserve/",
+  "text": "How to book at the tennis centers",
+  "phone": "251-208-5181",
+  "more": [
+   [
+    "Hours and prices at the three centers",
+    "https://www.mobiletenniscenter.net/sites/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Prices",
+   "The city's 2026 activity guides list $4 a day and $5 at night at all three tennis centers. The Mobile Tennis Center's own site lists $5, or $3 for seniors and students. Ask which applies when you go. Pay before you walk onto the court."
+  ],
+  [
+   "Punch cards",
+   "The Mobile Tennis Center sells 10 visits for $35, or $25 if you are 55 or older, good at all three centers. Cards can't be refunded."
+  ],
+  [
+   "Getting a court at the centers",
+   "The Mobile Tennis Center asks players to sign up for a free membership, which lets you book courts online. Its 2021 rules, still on its site, say play is first come, first served, and when others are waiting, singles is limited to an hour and a half and doubles to two hours."
+  ],
+  [
+   "Big tournaments",
+   "The Mobile Tennis Center hosts large tournaments, and its courts may not be open to the public then. Call before a long drive."
+  ],
+  [
+   "Neighborhood parks",
+   "For the courts outside the three centers, the city's pages list no price and no way to book."
+  ],
+  [
+   "Lights",
+   "The city says the Mobile Tennis Center is lighted, and it lists a night price at all three centers. At Crawford-Murphy, Joe Bailey and James Seals we saw light poles on aerial photos, but the city's pages don't say if the lights work."
+  ],
+  [
+   "Stotts Park",
+   "The city lists tennis at Stotts Park, but we saw only pickleball courts there on a February 2026 photo, so it isn't counted."
+  ]
+ ],
+ "sources": [
+  [
+   "Mobile Parks and Recreation: tennis",
+   "https://www.cityofmobile.gov/parks-rec/tennis/"
+  ],
+  [
+   "Mobile Parks and Recreation: parks",
+   "https://www.cityofmobile.gov/parks-rec/parks/"
+  ],
+  [
+   "Fall and winter 2026 activity guide",
+   "https://www.cityofmobile.gov/parks-rec/uploads/MPRDActivityGuide-FallWinter2026.pdf"
+  ],
+  [
+   "Mobile Tennis Center",
+   "https://www.mobiletenniscenter.net/"
+  ],
+  [
+   "Mobile Tennis Center: hours and prices",
+   "https://www.mobiletenniscenter.net/sites/"
+  ],
+  [
+   "Mobile Tennis Center: punch cards",
+   "https://www.mobiletenniscenter.net/recreational-play/"
+  ],
+  [
+   "Mobile Tennis Center: rules (PDF)",
+   "https://www.mobiletenniscenter.net/uploads/2021MTCRulesandRegulations.pdf"
+  ]
+ ],
+ "source_from": "the city and the Mobile Tennis Center",
+ "source_note": "We counted courts and looked for light poles on aerial photos from January 31 and February 2, 2026.",
+ "sources_differ": [
+  "Prices: city guides $4 day / $5 night; mobiletenniscenter.net $5 regular, $3 senior, $3 student.",
+  "Cottage Hill hours: the center's site and the 2026 guides differ, so none are printed.",
+  "Lyons Park phone: both 2026 guides give 251-208-1142; the center's site shows an older number.",
+  "James Seals Park: 2 tennis courts and 4 pickleball courts on the February 2, 2026 photo."
+ ],
+ "labels": [
+  [
+   "Midtown",
+   30.6844,
+   -88.0892
+  ],
+  [
+   "Spring Hill",
+   30.6985,
+   -88.1389
+  ],
+  [
+   "Dog River",
+   30.6138,
+   -88.1
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Mobile Tennis Center",
+   "lat": 30.70826,
+   "lon": -88.16426,
+   "address": "851 Gaillard Dr",
+   "courts": 60,
+   "lit": 60,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/mobile-tennis-center/",
+   "note": "In Langan Park, also called the Copeland-Cox Tennis Center. Open 8 a.m. to 9 p.m. Monday to Thursday, 8 a.m. to 5 p.m. Friday and Saturday, 9 a.m. to 5 p.m. Sunday. Courts may be closed to the public during big tournaments",
+   "phone": "251-208-5181"
+  },
+  {
+   "name": "Cottage Hill Tennis Center",
+   "lat": 30.65531,
+   "lon": -88.18444,
+   "address": "1711 Hillcrest Rd",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/medal-of-honor-park/",
+   "note": "In Medal of Honor Park. The city and the tennis center post different hours for it, so call first",
+   "phone": "251-666-9539"
+  },
+  {
+   "name": "Lyons Park Tennis Center",
+   "lat": 30.6943,
+   "lon": -88.07363,
+   "address": "180 Lyons Park Ave",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/lyons-park/",
+   "note": "Open 3 to 9 p.m. Monday to Thursday and 8 a.m. to 1 p.m. Saturday. On Sunday the building is closed but the courts are open until dark",
+   "phone": "251-208-1142"
+  },
+  {
+   "name": "Crawford-Murphy Park",
+   "lat": 30.67674,
+   "lon": -88.06566,
+   "address": "351 S Ann St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/crawford-murphy-park/",
+   "note": "Pickleball has its own 4 courts next door"
+  },
+  {
+   "name": "Joe Bailey Park",
+   "lat": 30.66523,
+   "lon": -88.11186,
+   "address": "712 Magnolia Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/bailey-joe-a-park/"
+  },
+  {
+   "name": "James Seals Park",
+   "lat": 30.67922,
+   "lon": -88.0462,
+   "address": "540 Texas St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/james-seals-community-center-park/",
+   "note": "Pickleball has its own 4 courts in the same fence"
+  },
+  {
+   "name": "Crestview Park",
+   "lat": 30.62645,
+   "lon": -88.14204,
+   "address": "1600 Roland Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/crestview-park/"
+  },
+  {
+   "name": "Hillsdale Park",
+   "lat": 30.70201,
+   "lon": -88.2003,
+   "address": "558 E Felhorn Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/hillsdale-community-center-park/",
+   "note": "Very worn, with faint lines, on a January 2026 photo, and we couldn't make out nets. Pickleball has its own 3 courts nearby"
+  },
+  {
+   "name": "Michael A. Figures Park",
+   "lat": 30.71369,
+   "lon": -88.08613,
+   "address": "658 Donald St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofmobile.gov/parks-rec/michael-a-figures-community-center-park/",
+   "note": "The paint looked worn on a February 2026 photo"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Stotts Park": "Three pickleball courts and a basketball court on the February 2, 2026 photo, no tennis court"
+ }
+}
