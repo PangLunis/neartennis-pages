@@ -130,7 +130,9 @@ def city_page(c, land):
             rows += f'<li><b><a href="{esc(link)}" rel="noopener">{esc(r["name"])}</a></b> <span>{esc(town(r))}</span><p>{esc(B.money_words(f.get("publicPlayNote") or ""))}</p></li>'
         who = say.get("indoor") or f"Clubs in and around {city} where non-members can play, a few only as the guest of a member."
         near = " More are just over the line in " + " and ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in c["indoor_links"]) + "." if c.get("indoor_links") else ""
-        out += f'<section id="indoor"><h2>{mark("indoor")}{esc(say.get("indoor_head", "Indoor clubs nearby"))}</h2><p class="blurb">{esc(who)} Prices and hours are on the <a href="/indoor-tennis/{slug(NAMES[st])}/">{esc(NAMES[st])} indoor page</a>.{near}</p><ul class="outdoor">{rows}</ul></section>\n'
+        # "indoor_pages": the state pages that hold these clubs' prices, when most of them are across a state line
+        pages = " and ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in c["indoor_pages"]) + " indoor pages" if c.get("indoor_pages") else f'<a href="/indoor-tennis/{slug(NAMES[st])}/">{esc(NAMES[st])} indoor page</a>'
+        out += f'<section id="indoor"><h2>{mark("indoor")}{esc(say.get("indoor_head", "Indoor clubs nearby"))}</h2><p class="blurb">{esc(who)} Prices and hours are on the {pages}.{near}</p><ul class="outdoor">{rows}</ul></section>\n'
     src = ", ".join(f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' for n, u in c["sources"])
     foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], f'<p>Court facts come from {esc(c.get("source_from", "the city"))}: {src}. {esc(c["source_note"]) + " " if c.get("source_note") else ""}Checked {checked}. {esc(c.get("runs", "The city"))} can close or change a court at any time, so look at its page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", f"affiliated with {esc(c.get("gov", "the City of " + city))} or these clubs")
     return path, out + "</main>\n" + foot
