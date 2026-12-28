@@ -1,0 +1,439 @@
+{
+ "city": "Madison",
+ "state": "WI",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "indoor_miles": 11,
+ "words": {
+  "title": "Public tennis courts in Madison, WI: map, lights, reservations",
+  "desc": "{courts} public tennis courts at {parks} city parks in Madison, Wisconsin: where they are, which have lights, how to reserve one for $6 an hour, and indoor tennis nearby. Checked {date}.",
+  "sub": "Walk on when a court isn't reserved, or book one online for $6 an hour.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "Nielsen rents indoor courts to anyone. John Powless is mainly for members, but takes others in its drills and classes.",
+  "indoor_head": "Indoor tennis nearby"
+ },
+ "book": {
+  "url": "https://webtrac.cityofmadison.com/webtrac/web/search.html?Action=Start&blockstodisplay=24&keyword=reservable&type=tennis+courts&keywordoption=Match+One&display=Detail&search=yes&page=1&module=fr&frwebsearch_buttonsearch=yes&interfaceparameter=WebTracParks",
+  "text": "Reserve a court",
+  "phone": "608-266-4711",
+  "more": [
+   [
+    "City tennis page",
+    "https://www.cityofmadison.com/parks/find-a-park/athletics/courts/tennis"
+   ],
+   [
+    "Reservation rules",
+    "https://www.cityofmadison.com/parks/find-a-park/athletics"
+   ],
+   [
+    "Pickleball courts",
+    "https://www.cityofmadison.com/parks/find-a-park/athletics/courts/pickleball"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "Courts are first come, first served when nobody has reserved them. Court 1 at each park isn't on the city's online booking list, so that one stays walk-on. Nakoma and Warner have no courts on the list."
+  ],
+  [
+   "Reserve",
+   "Booking online costs $6 an hour per court, paid in full when you book. Leagues and lessons have to reserve. Booking for the public opens on the third Monday in February each year."
+  ],
+  [
+   "Change or cancel",
+   "Ask at least 11 days ahead to get part of your money back: 75% from 28 days out, 50% from 11 to 27 days. After that there's no refund, unless there's a weather warning or the courts are unsafe that day. For those, write to the city within 3 business days."
+  ],
+  [
+   "Lights",
+   "The city lists lights at Tenney (3 courts) and on 3 of the 6 at Rennebohm. For a reservation that runs past sunset the lights are required, and the city charges for them."
+  ],
+  [
+   "Hours",
+   "All these parks are open 4 AM to 10 PM."
+  ],
+  [
+   "Closed",
+   "The six courts at Vilas Park are closed. The city says they're beyond repair, and that money to replace them is several years away."
+  ],
+  [
+   "Pickleball",
+   "Most of these courts have pickleball lines too. Garner Park (6 courts) and Warner Park (8 courts) have courts only for pickleball. From spring 2027 the city plans portable pickleball nets at Elver, Reindahl and Walnut Grove, as at Olbrich now."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis page",
+   "https://www.cityofmadison.com/parks/find-a-park/athletics/courts/tennis"
+  ],
+  [
+   "Pickleball page",
+   "https://www.cityofmadison.com/parks/find-a-park/athletics/courts/pickleball"
+  ],
+  [
+   "Reservation rules",
+   "https://www.cityofmadison.com/parks/find-a-park/athletics"
+  ],
+  [
+   "Court booking list",
+   "https://webtrac.cityofmadison.com/webtrac/web/search.html?Action=Start&blockstodisplay=24&keyword=reservable&type=tennis+courts&keywordoption=Match+One&display=Detail&search=yes&page=1&module=fr&frwebsearch_buttonsearch=yes&interfaceparameter=WebTracParks"
+  ],
+  [
+   "Rennebohm Park",
+   "https://www.cityofmadison.com/parks/find-a-park/rennebohm"
+  ],
+  [
+   "Warner Park",
+   "https://www.cityofmadison.com/parks/find-a-park/warner"
+  ],
+  [
+   "Vilas Park project",
+   "https://www.cityofmadison.com/parks/projects/vilas-park-improvements"
+  ]
+ ],
+ "source_note": "We checked the courts on Dane County aerial photos from March and April 2026, so a court changed since then may differ.",
+ "sources_differ": [
+  "Warner Park: not on the city's tennis list, but the park's own page gives shelter directions by its tennis courts, and the 2026 photos show 3 full courts with nets.",
+  "The tennis page says 'nearly 100 tennis courts'. Its list adds up to 76, plus the 6 closed at Vilas.",
+  "Rennebohm: the tennis page doesn't mention lights, the park page says three of the six are lit. The photo shows poles round the west three."
+ ],
+ "labels": [
+  [
+   "Lake Mendota",
+   43.1146,
+   -89.416
+  ],
+  [
+   "Airport",
+   43.1421,
+   -89.3377
+  ],
+  [
+   "Middleton",
+   43.0963,
+   -89.512
+  ],
+  [
+   "Monona",
+   43.0622,
+   -89.334
+  ],
+  [
+   "Fitchburg",
+   43.0021,
+   -89.4238
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Rennebohm Park",
+   "lat": 43.07123,
+   "lon": -89.46282,
+   "address": "115 N Eau Claire Ave",
+   "courts": 6,
+   "lit": 3,
+   "reserve": 5,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/rennebohm",
+   "pickleball": 6,
+   "note": "The west three courts have the lights. They were rebuilt in 2025"
+  },
+  {
+   "name": "Tenney Park",
+   "lat": 43.09278,
+   "lon": -89.36773,
+   "address": "1414 E Johnson St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 2,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/tenney",
+   "pickleball": 3,
+   "backboard": true
+  },
+  {
+   "name": "Quann Park",
+   "lat": 43.04605,
+   "lon": -89.38639,
+   "address": "1802 Quann-Olin Pkwy",
+   "courts": 12,
+   "lit": 0,
+   "reserve": 11,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/quann",
+   "note": "Tennis only. The city says leagues use these courts heavily"
+  },
+  {
+   "name": "Door Creek Park",
+   "lat": 43.09739,
+   "lon": -89.25398,
+   "address": "7035 Littlemore Dr",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 7,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/door-creek",
+   "pickleball": 8
+  },
+  {
+   "name": "Reindahl (Amund) Park",
+   "lat": 43.12573,
+   "lon": -89.31704,
+   "address": "1818 Portage Rd",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 7,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/reindahl",
+   "pickleball": 4
+  },
+  {
+   "name": "Brittingham Park",
+   "lat": 43.06753,
+   "lon": -89.38632,
+   "address": "388 S Bassett St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/brittingham",
+   "pickleball": 4,
+   "backboard": true
+  },
+  {
+   "name": "Elver Park",
+   "lat": 43.03814,
+   "lon": -89.50148,
+   "address": "1250 McKenna Blvd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/elver",
+   "pickleball": 3,
+   "backboard": true
+  },
+  {
+   "name": "Odana Hills East Park",
+   "lat": 43.04865,
+   "lon": -89.45476,
+   "address": "4627 Odana Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/odana-hills-east-park",
+   "note": "Tennis only"
+  },
+  {
+   "name": "Warner Park",
+   "lat": 43.12797,
+   "lon": -89.36888,
+   "address": "2930 N Sherman Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 3,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/warner",
+   "pickleball": 3,
+   "note": "The city's tennis list leaves these out, but its Warner Park page mentions the tennis courts, and we saw three with nets in spring 2026. The surface looked worn"
+  },
+  {
+   "name": "Bordner Park",
+   "lat": 43.07198,
+   "lon": -89.47887,
+   "address": "5610 Elder Pl",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/bordner-park",
+   "pickleball": 2,
+   "backboard": true
+  },
+  {
+   "name": "Heritage Heights Park",
+   "lat": 43.08852,
+   "lon": -89.29464,
+   "address": "701 Meadowlark Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/heritage-heights",
+   "pickleball": 2
+  },
+  {
+   "name": "Huegel Park",
+   "lat": 43.02517,
+   "lon": -89.48432,
+   "address": "5902 Williamsburg Way",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/huegel-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Kennedy Park",
+   "lat": 43.09394,
+   "lon": -89.29461,
+   "address": "5202 Retana Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/kennedy",
+   "pickleball": 2
+  },
+  {
+   "name": "Norman Clayton Park",
+   "lat": 43.04332,
+   "lon": -89.49179,
+   "address": "6401 Shoreham Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/norman-clayton-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Northland Manor Park",
+   "lat": 43.14662,
+   "lon": -89.3823,
+   "address": "902 Northland Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/northland-manor-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Olbrich Park",
+   "lat": 43.08866,
+   "lon": -89.32933,
+   "address": "3527 Atwood Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/olbrich",
+   "pickleball": 2,
+   "backboard": true,
+   "note": "Shared with pickleball: the city says 4 pickleball courts with portable nets use the same space"
+  },
+  {
+   "name": "Reynolds Park",
+   "lat": 43.08267,
+   "lon": -89.3764,
+   "address": "810 E Mifflin St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/reynolds-park",
+   "pickleball": 2,
+   "surface": "Sport court tile"
+  },
+  {
+   "name": "Richmond Hill Park",
+   "lat": 43.07901,
+   "lon": -89.27299,
+   "address": "6117 Cottontail Trl",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/richmond-hill-park",
+   "pickleball": 2,
+   "note": "The surface looked worn in spring 2026"
+  },
+  {
+   "name": "Walnut Grove Park",
+   "lat": 43.07002,
+   "lon": -89.51074,
+   "address": "202 N Westfield Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/walnut-grove",
+   "pickleball": 2
+  },
+  {
+   "name": "Waunona Park",
+   "lat": 43.04793,
+   "lon": -89.35237,
+   "address": "5323 Raywood Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/waunona-park",
+   "pickleball": 2,
+   "backboard": true
+  },
+  {
+   "name": "Westhaven Trails Park",
+   "lat": 43.01935,
+   "lon": -89.50962,
+   "address": "3020 Cimarron Trl",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/westhaven-trails-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Westmorland Park",
+   "lat": 43.05523,
+   "lon": -89.44509,
+   "address": "4114 Tokay Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/westmorland",
+   "pickleball": 2,
+   "backboard": true,
+   "surface": "Sport court tile"
+  },
+  {
+   "name": "Wexford Park",
+   "lat": 43.08212,
+   "lon": -89.50796,
+   "address": "1201 N Westfield Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/wexford",
+   "pickleball": 2
+  },
+  {
+   "name": "Nakoma Park",
+   "lat": 43.04736,
+   "lon": -89.44027,
+   "address": "3801 Cherokee Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofmadison.com/parks/find-a-park/nakoma-park",
+   "pickleball": 1,
+   "note": "The surface looked worn in spring 2026"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Vilas Park": "Six courts closed by the city; no nets on the 2026 photos.",
+  "Elvehjem Park": "A skate park now stands on the two old courts.",
+  "Penn Park": "A small fenced soccer pitch, not tennis.",
+  "Garner Park": "Pickleball only."
+ }
+}
