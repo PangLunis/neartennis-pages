@@ -1,6 +1,6 @@
 {
- "version": 2026122807,
- "generated": "2026-12-28T16:23:58",
+ "version": 2026122808,
+ "generated": "2026-12-28T18:12:04",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -53059,7 +53059,7 @@
     "factId": "maybank-tennis-center-charleston",
     "name": "Maybank Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City center with 8 lighted hard and 5 clay courts; courts can be rented by the hour without a membership.",
+    "publicPlayNote": "City center with 8 lighted hard courts and 5 clay courts. Rent a court by the hour or buy a yearly membership. It closes from noon to 2pm Monday to Friday. Call for the hourly price.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Mon-Thu 8am-12pm & 2-10pm; Fri 8am-12pm & 2-7pm; Sat 8am-3pm; Sun 9:30-5:30pm",
@@ -53071,10 +53071,10 @@
      "clay"
     ],
     "phone": "+1 (843) 406-8814",
-    "website": "http://charleston-sc.gov/Facilities.aspx?Page=detail&RID=70",
+    "website": "https://www.charleston-sc.gov/Facilities/Facility/Details/Maybank-Tennis-Center-70",
     "bookingURL": null,
     "sourceURL": "https://charleston-sc.gov/2075/Tennis-Courts",
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -53393,18 +53393,18 @@
   },
   {
    "id": "charleston-tennis-center-charleston",
-   "name": "Charleston Tennis Center",
+   "name": "Peggy Bohne Tennis Center",
    "aliases": [
-    "Peggy Bohne Tennis Center"
+    "Charleston Tennis Center"
    ],
    "lat": 32.781768,
    "lon": -79.995924,
    "address": "19 Farmfield Ave, Charleston, SC 29407",
    "facts": {
     "factId": "charleston-tennis-center-charleston",
-    "name": "Charleston Tennis Center",
+    "name": "Peggy Bohne Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City center with 15 lighted hard courts; courts can be rented by the hour without a membership (reservations recommended).",
+    "publicPlayNote": "City center with 15 lighted hard courts, once called the Charleston Tennis Center. Anyone can rent a court by the hour for a small fee. The city recommends reserving, so call first and ask the price.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Mon-Thu 8am-10pm, Fri 8am-7pm, Sat 8am-2pm, Sun 10am-6pm (facility hours)",
@@ -53415,10 +53415,10 @@
      "hard"
     ],
     "phone": "+1 (843) 769-8258",
-    "website": "http://www.charleston-sc.gov/Facilities/Facility/Details/38",
+    "website": "https://www.charleston-sc.gov/Facilities/Facility/Details/Peggy-Bohne-Tennis-Center-38",
     "bookingURL": null,
     "sourceURL": "https://charleston-sc.gov/2075/Tennis-Courts",
-    "checked": "2026-12-16",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
