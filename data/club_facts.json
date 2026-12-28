@@ -1,6 +1,6 @@
 {
- "version": 2026122806,
- "generated": "2026-12-28T14:13:44",
+ "version": 2026122807,
+ "generated": "2026-12-28T16:23:58",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -15149,7 +15149,7 @@
     "factId": "cooper-tennis-complex-springfield",
     "name": "Cooper Tennis Complex",
     "publicPlay": "yes",
-    "publicPlayNote": "City park-board complex with 12 indoor courts. Non-members pay a $15 guest fee per person per day plus court time, $6 per person for singles or $3 for doubles.",
+    "publicPlayNote": "Park-board complex with 12 indoor courts and 17 lighted outdoor ones. Indoors, non-members pay a $15 guest fee per person per day, plus $6 each for singles or $3 for doubles. Outdoor courts are listed at $8 an hour, so ask when you call.",
     "accessLabel": null,
     "nonMemberRate": "$15 guest fee + court",
     "hours": "Mon-Fri 7 a.m.-10 p.m., Sat-Sun 8 a.m.-9 p.m.",
@@ -15161,7 +15161,7 @@
     "website": "https://www.parkboard.org/coopertennis",
     "bookingURL": null,
     "sourceURL": "https://www.parkboard.org/293/Membership-Fees",
-    "checked": "2026-12-05",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -15420,7 +15420,7 @@
    "aliases": [],
    "lat": 37.148567,
    "lon": -93.292026,
-   "address": "3635 S Jefferson Ave, Springfield, MO 65810",
+   "address": "3635 S Jefferson Ave, Springfield, MO 65807",
    "facts": {
     "factId": "gillenwaters-tennis-complex-springfield",
     "name": "Gillenwaters Tennis Complex",
@@ -66211,6 +66211,74 @@
     "initiationFee": null,
     "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
     "duesURL": "https://www.midtown.com/locations/atlanta/membership"
+   }
+  },
+  {
+   "id": "tom-brown-park-tennis-center-tallahassee",
+   "name": "Tom Brown Park Tennis Center",
+   "aliases": [
+    "Tom Brown Park"
+   ],
+   "lat": 30.4442,
+   "lon": -84.21548,
+   "address": "501 Easterwood Dr, Tallahassee, FL 32311",
+   "facts": {
+    "factId": "tom-brown-park-tennis-center-tallahassee",
+    "name": "Tom Brown Park Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City park with 12 lighted courts. You pay Mon-Thu 5:30-8:30pm and Tue, Thu and Sat 8:30am-1pm. All other times are free, first come, first served. Reserve online or at 850-891-4940, up to six days ahead.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (850) 509-4031",
+    "website": "https://www.talgov.com/parks/tennis-courts",
+    "bookingURL": "https://www.talgov.com/parks/tennis-reservations",
+    "sourceURL": "https://www.talgov.com/parks/tennis-courts",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "winthrop-park-tennis-center-tallahassee",
+   "name": "Winthrop Park Tennis Center",
+   "aliases": [
+    "Winthrop Park"
+   ],
+   "lat": 30.46403,
+   "lon": -84.26748,
+   "address": "1601 Mitchell Ave, Tallahassee, FL 32303",
+   "facts": {
+    "factId": "winthrop-park-tennis-center-tallahassee",
+    "name": "Winthrop Park Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City park with six lighted courts. You pay Mon-Thu 5:30-8:30pm and Sat 8:30am-1pm. All other times are first come, first served. Reserve online or at 850-891-4940, up to six days ahead.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (850) 363-0784",
+    "website": "https://www.talgov.com/parks/tennis-courts",
+    "bookingURL": "https://www.talgov.com/parks/tennis-reservations",
+    "sourceURL": "https://www.talgov.com/parks/tennis-courts",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
