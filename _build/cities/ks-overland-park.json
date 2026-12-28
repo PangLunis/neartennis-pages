@@ -1,0 +1,226 @@
+{
+ "city": "Overland Park",
+ "state": "KS",
+ "gov": "City of Overland Park",
+ "checked": "2026-12-28",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Overland Park, Kansas: map, lights and fees",
+  "desc": "{courts} public tennis courts at {parks} parks in Overland Park, Kansas: where they are, which have lights, and the two parks where you can reserve a court. Checked {date}.",
+  "sub": "Open play is free. At Indian Creek Recreation Center and Switzer Park you can also reserve a court for $8 an hour, plus a $10 permit fee.",
+  "day_head": "Courts without listed lights",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "Clubs where non-members can play in some way. At the two in Overland Park that means certain classes or leagues. At Woodside, in Westwood, you come as a member's guest."
+ },
+ "indoor_miles": 12,
+ "book": {
+  "url": "https://www.opkansas.gov/tennis-courts",
+  "text": "City's tennis court page",
+  "phone": "913-895-6390"
+ },
+ "rules": [
+  [
+   "Open play",
+   "The city's courts are first come, first served during park hours, and the city charges no fee for open play."
+  ],
+  [
+   "Reserving",
+   "Courts at Indian Creek Recreation Center and Switzer Park can be reserved for $8 per hour per court. There is also a $10 permit fee. Call 913-895-6390."
+  ],
+  [
+   "Hours",
+   "The city gives 5 a.m. to 10 p.m. as the hours for all 12 parks."
+  ],
+  [
+   "Lights",
+   "The city says the lights at Indian Creek Recreation Center, Roe Park and Switzer Park are on from 5 a.m. to sunrise and from sunset to 10 p.m."
+  ],
+  [
+   "New courts at Switzer Park",
+   "The city says new tennis and basketball courts are on their way there and expects to finish in 2026. Its page doesn't say how many. We counted the three courts seen from the air in January 2026."
+  ],
+  [
+   "Pickleball",
+   "The tennis courts at Indian Valley and Kensington parks have pickleball lines. Antioch Acres, Maple Hills, Switzer and Young's parks have separate pickleball courts."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Overland Park: tennis courts",
+   "https://www.opkansas.gov/tennis-courts"
+  ],
+  [
+   "City of Overland Park: pickleball courts",
+   "https://www.opkansas.gov/pickleball-courts"
+  ],
+  [
+   "City of Overland Park: park improvement projects",
+   "https://www.opkansas.gov/park-improvement-projects"
+  ]
+ ],
+ "source_note": "Hours and lights come from the city's page for each park. We counted the courts, and the ones with pickleball lines, on aerial photos from January 2026.",
+ "labels": [
+  [
+   "Prairiefire",
+   38.8819,
+   -94.65209
+  ],
+  [
+   "Stanley",
+   38.85464,
+   -94.66816
+  ],
+  [
+   "Arboretum",
+   38.7946,
+   -94.69098
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Indian Creek Recreation Center",
+   "lat": 38.94168,
+   "lon": -94.67219,
+   "address": "10308 Marty St",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.opkansas.gov/indian-creek-recreation-center",
+   "phone": "913-895-6390",
+   "note": "Reserve a court or walk on when one is free"
+  },
+  {
+   "name": "Switzer Park",
+   "lat": 38.88322,
+   "lon": -94.71111,
+   "address": null,
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.opkansas.gov/switzer-park",
+   "phone": "913-895-6390",
+   "note": "The courts are on the south side of W 135th Street. Reserve a court or walk on when one is free. Pickleball has its own courts beside these"
+  },
+  {
+   "name": "Roe Park",
+   "lat": 38.94066,
+   "lon": -94.64046,
+   "address": "10400 Roe Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/roe-park"
+  },
+  {
+   "name": "Antioch Acres Park",
+   "lat": 38.99645,
+   "lon": -94.6806,
+   "address": "8202 W 74th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/antioch-acres-park",
+   "note": "Pickleball has its own courts here"
+  },
+  {
+   "name": "Bluejacket Park",
+   "lat": 38.947,
+   "lon": -94.71665,
+   "address": "10101 Bond St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/bluejacket-park"
+  },
+  {
+   "name": "Brookridge Park",
+   "lat": 38.94589,
+   "lon": -94.67808,
+   "address": "10100 Lowell Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/brookridge-park"
+  },
+  {
+   "name": "Hickory Hills Park",
+   "lat": 39.031,
+   "lon": -94.68305,
+   "address": "8420 W 54th Terrace",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/hickory-hills-park"
+  },
+  {
+   "name": "Indian Valley Park",
+   "lat": 38.9179,
+   "lon": -94.70024,
+   "address": "11606 Knox St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/indian-valley-park",
+   "pickleball": 2
+  },
+  {
+   "name": "Kensington Park",
+   "lat": 38.9041,
+   "lon": -94.69438,
+   "address": "9543 W 123rd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/kensington-park",
+   "pickleball": 2
+  },
+  {
+   "name": "North Park",
+   "lat": 39.02878,
+   "lon": -94.67369,
+   "address": "7650 W 55th Terrace",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.opkansas.gov/north-park"
+  },
+  {
+   "name": "Strang Park",
+   "lat": 38.96852,
+   "lon": -94.69987,
+   "address": "9879 W 88th Terrace",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/strang-park"
+  },
+  {
+   "name": "Young's Park",
+   "lat": 38.98772,
+   "lon": -94.68326,
+   "address": "7701 Antioch Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.opkansas.gov/youngs-park",
+   "note": "Pickleball has its own courts here"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Antioch Park": "A county park in Merriam, outside the city",
+  "Maple Hills Park": "Pickleball only"
+ }
+}
