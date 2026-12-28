@@ -1,6 +1,6 @@
 {
- "version": 2026122710,
- "generated": "2026-12-27T18:53:04",
+ "version": 2026122711,
+ "generated": "2026-12-27T19:42:27",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -65486,6 +65486,36 @@
     "initiationFee": "$25",
     "duesNote": "Posted as an offer for new members.",
     "duesURL": "https://www.ymcabr.org/membership"
+   }
+  },
+  {
+   "id": "life-time-eagle-eagle",
+   "name": "Life Time Eagle",
+   "aliases": [],
+   "lat": 43.68641,
+   "lon": -116.33155,
+   "address": "1650 E Riverside Dr, Eagle, ID 83616",
+   "facts": {
+    "factId": "life-time-eagle-eagle",
+    "name": "Life Time Eagle",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (208) 563-9800",
+    "website": "https://www.lifetime.life/locations/id/eagle.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/id/eagle/sports/tennis.html",
+    "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
