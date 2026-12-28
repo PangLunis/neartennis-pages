@@ -1,0 +1,326 @@
+{
+ "city": "Colorado Springs",
+ "state": "CO",
+ "checked": "2026-12-27",
+ "parks_word": "city and county parks",
+ "indoor_miles": 11,
+ "words": {
+  "title": "Public tennis courts in Colorado Springs, CO: map, lights, free courts",
+  "desc": "{courts} public tennis courts at {parks} parks in Colorado Springs, Colorado: where they are, which have lights, court hours, and an indoor club nearby. Checked {date}.",
+  "sub": "City courts are free and first come, first served, unless a permit has them booked.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "This club is mainly for members, but its lessons take others too.",
+  "indoor_head": "Indoor club nearby"
+ },
+ "book": {
+  "url": "https://coloradosprings.gov/parks/page/tennis-and-pickleball",
+  "text": "City tennis page",
+  "phone": "719-385-6023",
+  "more": [
+   [
+    "Classes at Springs Tennis",
+    "https://www.springstennis.com/"
+   ],
+   [
+    "Bear Creek Regional Park (county)",
+    "https://parks.elpasoco.com/parks-and-recreation/bear-creek-regional-park/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "The city says all its courts are free to the public and first come, first served, unless a city permit has them booked."
+  ],
+  [
+   "Is it open today?",
+   "Weather, repairs or events can close courts. A green flag in the parking lot means open and a red flag means closed. The city also records an update by 10 AM each day at 719-385-2149."
+  ],
+  [
+   "Snow and ice",
+   "Staff decide when courts reopen. Clearing snow or ice yourself without permission isn't allowed."
+  ],
+  [
+   "Hours",
+   "City parks are open 5 AM to 9 PM from November through April, and 5 AM to 10 PM from May through October. Bear Creek, the county park, is open 5 AM to 9 PM. At Memorial Park the vehicle gates close at 7 PM on Sundays."
+  ],
+  [
+   "Lights",
+   "The city's own pages mention tennis lights only at Woodmen Valley and Monument Valley. For Memorial, John Venezia and Bear Creek we go by the light poles on the October 2025 aerial photos. The pages don't say when the lights go off."
+  ],
+  [
+   "Pickleball",
+   "The city lists pickleball at Monument Valley (15 courts, lit), John Venezia (8 courts, lit) and Mid Shooks Run (2 courts)."
+  ]
+ ],
+ "source_from": "the city and El Paso County",
+ "sources": [
+  [
+   "Tennis and pickleball page",
+   "https://coloradosprings.gov/parks/page/tennis-and-pickleball"
+  ],
+  [
+   "Neighborhood parks",
+   "https://coloradosprings.gov/parks/page/neighborhood-parks"
+  ],
+  [
+   "Park hours",
+   "https://coloradosprings.gov/parks/page/park-hours-and-rules"
+  ],
+  [
+   "Memorial Park",
+   "https://coloradosprings.gov/memorialpark"
+  ],
+  [
+   "Monument Valley Park",
+   "https://coloradosprings.gov/parks/page/monument-valley-park"
+  ],
+  [
+   "Bear Creek Regional Park (El Paso County)",
+   "https://parks.elpasoco.com/parks-and-recreation/bear-creek-regional-park/"
+  ]
+ ],
+ "source_note": "We checked the courts on aerial photos from October 2025, so a court changed since then may differ.",
+ "sources_differ": [
+  "Memorial: the city's tennis page says 15 courts, the park's own page 12. The October 2025 photo shows 15.",
+  "Portal: the tennis page says 2 courts, the neighborhood parks list 4. The photo shows 4 painted courts, nets only on the east pair. Counted as 2, with a note.",
+  "Monument Valley, Sandstone, Westmoor, Mary Kyer and Bott aren't on the tennis page, but the city's other park pages name tennis courts there and the photos show them.",
+  "Monument Valley: the park page says 'tennis/pickleball courts (lighted)'. No light poles seen at the two tennis courts, so not counted as lit."
+ ],
+ "labels": [
+  [
+   "Broadmoor",
+   38.7955,
+   -104.8414
+  ],
+  [
+   "Briargate",
+   38.9568,
+   -104.7643
+  ],
+  [
+   "Garden of the Gods",
+   38.8744,
+   -104.8824
+  ],
+  [
+   "Airport",
+   38.8004,
+   -104.7033
+  ],
+  [
+   "Air Force Academy",
+   38.9912,
+   -104.8588
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Memorial Park",
+   "lat": 38.83,
+   "lon": -104.80041,
+   "address": "1605 E Pikes Peak Ave",
+   "courts": 15,
+   "lit": 15,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The Tennis Center is here. The city's page doesn't mention lights, but we saw light poles around the courts"
+  },
+  {
+   "name": "John Venezia Community Park",
+   "lat": 38.96541,
+   "lon": -104.7585,
+   "address": "Briargate Pkwy and Union Blvd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's page doesn't mention tennis lights, but we saw light poles at the courts. 8 pickleball courts next to them"
+  },
+  {
+   "name": "Bear Creek Regional Park",
+   "lat": 38.81989,
+   "lon": -104.86036,
+   "address": null,
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "El Paso County runs this park. Courts are near S 21st St and Argus Blvd, with light poles between them. The county plans two new tennis courts here and will close the work area from early 2027 until about summer 2027"
+  },
+  {
+   "name": "Woodmen Valley Park",
+   "lat": 38.94652,
+   "lon": -104.86744,
+   "address": "2525 W Woodmen Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Bonforte Park",
+   "lat": 38.86563,
+   "lon": -104.81517,
+   "address": "2323 N Wahsatch Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball lines too"
+  },
+  {
+   "name": "Bott Park",
+   "lat": 38.84153,
+   "lon": -104.86872,
+   "address": "815 S 26th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Nearly bare surface, and we saw no nets in October 2025"
+  },
+  {
+   "name": "Boulder Park",
+   "lat": 38.83977,
+   "lon": -104.80067,
+   "address": "1210 E Boulder St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Broadmoor Glen Park",
+   "lat": 38.75854,
+   "lon": -104.81294,
+   "address": "4035 Danceglen Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cottonwood Creek Park",
+   "lat": 38.9276,
+   "lon": -104.75281,
+   "address": "7040 Rangewood Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Foothills Park",
+   "lat": 38.93014,
+   "lon": -104.84245,
+   "address": "853 Allegheny Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Mid Shooks Run Park",
+   "lat": 38.8409,
+   "lon": -104.81289,
+   "address": null,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside the Shooks Run Trail, near N El Paso St and E Saint Vrain St. Pickleball lines too"
+  },
+  {
+   "name": "Monument Valley Park",
+   "lat": 38.8507,
+   "lon": -104.82814,
+   "address": "170 W Cache La Poudre St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Paint was badly worn in October 2025. The city calls the park's tennis and pickleball courts lighted, but we saw no light poles at these two"
+  },
+  {
+   "name": "Portal Park",
+   "lat": 38.88446,
+   "lon": -104.80156,
+   "address": "3535 N Hancock Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Four courts are painted here. We count the two that had nets, as the city's tennis page does"
+  },
+  {
+   "name": "Sandstone Park",
+   "lat": 38.89879,
+   "lon": -104.69862,
+   "address": "4650 Pring Ranch Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Thorndale Park",
+   "lat": 38.84939,
+   "lon": -104.85608,
+   "address": "2310 W Uintah St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Westmoor Park",
+   "lat": 38.86333,
+   "lon": -104.87082,
+   "address": "3315 Water St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "We could make out a net on only one court in October 2025"
+  },
+  {
+   "name": "Wilson Ranch Park",
+   "lat": 38.93083,
+   "lon": -104.87155,
+   "address": "2335 Allegheny Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Grant Park",
+   "lat": 38.89423,
+   "lon": -104.77075,
+   "address": "2821 Shadowglen Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Mary Kyer Park",
+   "lat": 39.01065,
+   "lon": -104.80543,
+   "address": "1102 Middle Creek Pkwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Wildflower Park": "One court on the photo, but the city's pages don't mention tennis there.",
+  "Jackson Park": "Two bare or faded courts without nets on the photo; the city's pages don't mention tennis there.",
+  "Deerfield Hills Park": "Sand volleyball, not tennis."
+ }
+}
