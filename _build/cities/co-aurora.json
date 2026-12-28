@@ -1,0 +1,319 @@
+{
+ "city": "Aurora",
+ "state": "CO",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "indoor_miles": 15,
+ "words": {
+  "title": "Public tennis courts in Aurora, CO: map, lights, reservations",
+  "desc": "{courts} public tennis courts at {parks} city parks in Aurora, Colorado: where they are, which have lights, how to reserve one for $10 an hour, and indoor tennis nearby. Checked {date}.",
+  "sub": "Courts are first come, first served, or reserve one at eight of the parks online for $10 an hour.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "Denver Tennis Park rents courts to anyone. The other two are clubs: Parker Racquet Club takes non-members in its drills and clinics, and Life Time Centennial with a day or guest pass.",
+  "indoor_head": "Indoor tennis nearby"
+ },
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+  "text": "Reserve a court",
+  "phone": "303-739-7000",
+  "more": [
+   [
+    "City tennis page",
+    "https://www.auroragov.org/things_to_do/recreation___sports_programs/tennis__pickleball___racquet_sports"
+   ],
+   [
+    "How to reserve (PDF)",
+    "https://www.auroragov.org/UserFiles/Servers/Server_1881137/File/Things%20to%20Do/Sports/Tennis%20%20Pickleball%20Court%20Reservation%20Directions.pdf"
+   ],
+   [
+    "City park list",
+    "https://www.auroragov.org/things_to_do/parks__open_space___trails/park_listing"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "Courts are first come, first served unless someone has reserved them. If people are waiting, the city asks you to stop after an hour."
+  ],
+  [
+   "Reserve",
+   "Reserving costs $10 an hour, for up to two hours in a row. Book between 10 days and 24 hours ahead. You need an account on the city's booking site, with money on it before you book."
+  ],
+  [
+   "Which courts you can reserve",
+   "The booking site listed tennis at Aqua Vista, Expo, Horizon, La Parquita, Meadow Hills, Meadowood, Tollgate Crossing and Utah when we checked."
+  ],
+  [
+   "Lights",
+   "The city lists lights at Del Mar, Expo, La Parquita, Meadowood and Utah. Its pages don't say when they go off."
+  ],
+  [
+   "Hours",
+   "City parks are open 5 AM to 11 PM every day."
+  ],
+  [
+   "Lessons",
+   "Private paid lessons aren't allowed on city courts. The city runs its own tennis programs."
+  ],
+  [
+   "Not counted",
+   "Sidecreek Park is on the city's list with two courts, but we saw no lines or nets there in November 2025, and the city is still planning work on its sports courts. Fulton Park is on the list with one, but its resurfaced courts are for basketball and pickleball."
+  ],
+  [
+   "Pickleball",
+   "Tierra and Aqua Vista have pickleball lines that use the tennis nets. The booking site also lists pickleball courts at Crestridge, Highland Hollows and Fulton."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis page",
+   "https://www.auroragov.org/things_to_do/recreation___sports_programs/tennis__pickleball___racquet_sports"
+  ],
+  [
+   "Park list",
+   "https://www.auroragov.org/things_to_do/parks__open_space___trails/park_listing"
+  ],
+  [
+   "2022 court chart",
+   "https://www.auroragov.org/UserFiles/Servers/Server_1881137/Image/PROS/TennisLocation_2022%20(1).pdf"
+  ],
+  [
+   "Reservation directions",
+   "https://www.auroragov.org/UserFiles/Servers/Server_1881137/File/Things%20to%20Do/Sports/Tennis%20%20Pickleball%20Court%20Reservation%20Directions.pdf"
+  ],
+  [
+   "Court booking list",
+   "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28"
+  ],
+  [
+   "Park projects",
+   "https://www.arcgis.com/apps/dashboards/42d2a7f4048f43c2a37a17f5bd3fdd5d"
+  ],
+  [
+   "Fulton Park reopening",
+   "https://www.auroragov.org/news/whats_new/aurora_celebrates_reopening_of_fulton_park"
+  ]
+ ],
+ "source_note": "We checked the courts on aerial photos from June and November 2025, and the rebuilt ones on satellite images (contains modified Copernicus Sentinel data 2025), so a court changed since then may differ.",
+ "sources_differ": [
+  "La Parquita: the park list says 2 tennis courts. The 2022 chart, the booking list and the June 2025 photo say 1 tennis and 2 pickleball.",
+  "Sunrise: the park list says 3960 S Genoa Way, the 2022 chart 4050. Pheasant Run: 14971 E Pheasant Run Pkwy, or 14971 E Radcliff Dr on the chart. We use the park list.",
+  "Fulton: the park list and the 2022 chart still say one tennis court; the city's March 2024 news item and the November 2025 photo say basketball and pickleball.",
+  "Utah: the park list says 10 courts, the booking list shows 9. The photo shows 10."
+ ],
+ "labels": [
+  [
+   "Buckley Space Force Base",
+   39.7078,
+   -104.7583
+  ],
+  [
+   "Cherry Creek Reservoir",
+   39.631,
+   -104.862
+  ],
+  [
+   "Anschutz Medical Campus",
+   39.7446,
+   -104.8387
+  ],
+  [
+   "Southlands",
+   39.6037,
+   -104.708
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Utah Park",
+   "lat": 39.68372,
+   "lon": -104.84552,
+   "address": "1800 S Peoria St",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "backboard": true,
+   "note": "Nine of the ten courts are on the booking list. The city is designing a full redo of this tennis center and hasn't given dates"
+  },
+  {
+   "name": "Del Mar Park",
+   "lat": 39.72517,
+   "lon": -104.84992,
+   "address": "12000 E 6th Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Expo Park",
+   "lat": 39.70449,
+   "lon": -104.85846,
+   "address": "10955 E Exposition Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28"
+  },
+  {
+   "name": "Meadowood Park",
+   "lat": 39.66157,
+   "lon": -104.79822,
+   "address": "3054 S Laredo St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "backboard": true
+  },
+  {
+   "name": "La Parquita Park",
+   "lat": 39.64334,
+   "lon": -104.79705,
+   "address": "4040 S Mission Pkwy",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "note": "Two pickleball courts share the fence"
+  },
+  {
+   "name": "Meadow Hills Golf Course",
+   "lat": 39.65002,
+   "lon": -104.81907,
+   "address": "3609 S Dawson St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "note": "Shaded seating"
+  },
+  {
+   "name": "Aqua Vista Park",
+   "lat": 39.62974,
+   "lon": -104.76981,
+   "address": "18700 E Wagon Trail Cir",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "pickleball": 2
+  },
+  {
+   "name": "Havana Heights Park",
+   "lat": 39.67717,
+   "lon": -104.86041,
+   "address": "10901 E Warren Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Hilltop Park",
+   "lat": 39.65511,
+   "lon": -104.78623,
+   "address": "3242 S Richfield St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The court lines were very faded in June 2025"
+  },
+  {
+   "name": "Horizon Park",
+   "lat": 39.64475,
+   "lon": -104.77278,
+   "address": "3901 S Reservoir Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "note": "Rebuilt in 2025. We haven't seen a photo of the finished courts, so the count is the city's"
+  },
+  {
+   "name": "Pheasant Run Park",
+   "lat": 39.63667,
+   "lon": -104.81331,
+   "address": "14971 E Pheasant Run Pkwy",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Sunrise Park",
+   "lat": 39.64526,
+   "lon": -104.75887,
+   "address": "3960 S Genoa Way",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2025"
+  },
+  {
+   "name": "Tierra Park",
+   "lat": 39.68137,
+   "lon": -104.81492,
+   "address": "14777 E Asbury Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Village Green Park",
+   "lat": 39.69258,
+   "lon": -104.81429,
+   "address": "1300 S Chambers Cir",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2025. We haven't seen a photo of the finished courts, so the count is the city's"
+  },
+  {
+   "name": "Panorama Park",
+   "lat": 39.69328,
+   "lon": -104.78643,
+   "address": "17400 E Arizona Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2025. We haven't seen a photo of the finished court, so the count is the city's. The city lists pickleball here too"
+  },
+  {
+   "name": "Tollgate Crossing Neighborhood Park",
+   "lat": 39.6224,
+   "lon": -104.70163,
+   "address": "24600 E Belleview Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://anc.apm.activecommunities.com/auroracolorado/reservation/landing/search?eventTypeIds=28",
+   "note": "Two pickleball courts share the fence"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Sidecreek Park": "On the city's list with 2 courts. Bare worn pad on the November 8, 2025 photo, no lines or nets, and no change on satellite images through October 2, 2026. The city's court work there is still in design.",
+  "Fulton Park": "Now basketball and pickleball.",
+  "Nome Park": "Six worn courts beside a high school; the city's entry for the park doesn't list tennis.",
+  "Hoffman Park": "A futsal court, not tennis."
+ }
+}
