@@ -1,0 +1,289 @@
+{
+ "city": "Durham",
+ "state": "NC",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "indoor_miles": 12.5,
+ "words": {
+  "title": "Public tennis courts in Durham, NC: map, lights, reservations",
+  "desc": "{courts} public tennis courts at {parks} city parks in Durham, North Carolina: where they are, which have lights, how to book one, the 2027 prices, and indoor tennis nearby. Checked {date}.",
+  "sub": "Book a court online at eight parks, or just walk on at three. The eight courts at Rock Quarry Park are closed until early 2027.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "This club in Carrboro, about 12 miles from the middle of Durham, rents its indoor courts to non-members. Its indoor season starts in October.",
+  "indoor_head": "Indoor club nearby"
+ },
+ "book": {
+  "url": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42",
+  "text": "Reserve a court",
+  "phone": "919-560-4355",
+  "more": [
+   [
+    "City tennis page",
+    "https://www.dprplaymore.org/332/Tennis"
+   ],
+   [
+    "Court rentals",
+    "https://www.dprplaymore.org/612/Tennis-Court-Rentals-Online"
+   ],
+   [
+    "2027 court fees",
+    "https://www.dprplaymore.org/622/Athletic-Fields-and-Courts-Rental-Fees"
+   ],
+   [
+    "Bethesda court times",
+    "https://www.dprplaymore.org/450/Pickleball"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "The city says any court that isn't on its online list is first come, first served. That's Northgate, Oval Drive and W.D. Hill."
+  ],
+  [
+   "Free open play days",
+   "The city also sets some courts aside for free open play, first come, first served: Elmira Avenue 1 and 2, Garrett Road 1, Rock Quarry 1 and 2 (closed for now), Southern Boundaries 7 and 8, W.D. Hill 1, and Whippoorwill 1 and 2. Keep it to an hour when others are waiting. We couldn't find the days posted, so call 919-560-4355."
+  ],
+  [
+   "Reserve",
+   "From January 1, 2027 a court costs $5 an hour if you live in the city and $10 if you don't. The covered courts at Bethesda cost $10 or $20. The city's pages don't say whether you can walk on to one of these courts when nobody has booked it."
+  ],
+  [
+   "Lights",
+   "Lights add $5 an hour per court for city residents and $15 for everyone else when you book. For open play, the city says they run on a schedule or come on with a push button."
+  ],
+  [
+   "Hours",
+   "Each park's page says dawn to dusk. Tennis at Bethesda runs to 10 PM on Monday, Friday and Saturday."
+  ],
+  [
+   "Closed for now",
+   "Rock Quarry's eight courts closed in September and October 2026 for new lights. The city says they'll stay closed until early 2027. One of the two courts at Oval Drive is closed too, with no date for repairs."
+  ],
+  [
+   "Kids and pickleball",
+   "Forest Hills, Garrett Road, Rock Quarry, Southern Boundaries and Whippoorwill have lines for players 10 and under. Piney Wood Park has 12 lighted courts only for pickleball."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis page",
+   "https://www.dprplaymore.org/332/Tennis"
+  ],
+  [
+   "Court rentals page",
+   "https://www.dprplaymore.org/612/Tennis-Court-Rentals-Online"
+  ],
+  [
+   "Court fees",
+   "https://www.dprplaymore.org/622/Athletic-Fields-and-Courts-Rental-Fees"
+  ],
+  [
+   "Pickleball page",
+   "https://www.dprplaymore.org/450/Pickleball"
+  ],
+  [
+   "Park closings",
+   "https://www.dprplaymore.org/531/ParkPlayground-Updates"
+  ],
+  [
+   "Rock Quarry news",
+   "https://www.dprplaymore.org/m/newsflash/home/detail/619"
+  ],
+  [
+   "Court booking list",
+   "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42"
+  ]
+ ],
+ "source_note": "We checked the courts on aerial photos from February 2025, so a court changed since then may differ.",
+ "sources_differ": [
+  "Bethesda: the rental page says only court 1 can be booked; the booking list showed both on Dec 28, 2026.",
+  "Whippoorwill: 8 courts in the city's table and on the photo, 7 on the booking list (no court 7).",
+  "W.D. Hill: on the rental page's court table, missing from the tennis page's table.",
+  "Rock Quarry's own page doesn't mention the closing; the city's news of September 21, 2026 does.",
+  "Oval Drive: 2 courts in the table; the closings page says one is closed. Counted as 1."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   35.99621,
+   -78.89881
+  ],
+  [
+   "Southpoint",
+   35.90419,
+   -78.94371
+  ],
+  [
+   "Treyburn",
+   36.11776,
+   -78.86729
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Elmira Avenue Park",
+   "lat": 35.96374,
+   "lon": -78.90381,
+   "address": "540 Elmira Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Elmira-Avenue-Park-23",
+   "note": "Courts 1 and 2 are set aside for free open play days",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42",
+   "backboard": true
+  },
+  {
+   "name": "Southern Boundaries Park",
+   "lat": 35.95715,
+   "lon": -78.9276,
+   "address": "3400 Third Fork Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Southern-Boundaries-Park-68",
+   "note": "Courts 7 and 8 are set aside for free open play days",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42",
+   "backboard": true
+  },
+  {
+   "name": "Whippoorwill Park",
+   "lat": 36.0473,
+   "lon": -78.92264,
+   "address": "1632 Rowemont Dr",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Whippoorwill-Park-79",
+   "note": "Courts 1 and 2 are set aside for free open play days",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42"
+  },
+  {
+   "name": "Rock Quarry Park",
+   "lat": 36.03298,
+   "lon": -78.89906,
+   "address": "701 Stadium Dr",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Rock-Quarry-Park-60",
+   "note": "Closed until early 2027 while the city puts in new lights. After that, courts 1 and 2 are for free open play days"
+  },
+  {
+   "name": "Garrett Road Park",
+   "lat": 35.92192,
+   "lon": -78.95963,
+   "address": "6815 Garrett Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Garrett-Road-Park-28",
+   "note": "Court 1 is set aside for free open play days and has pickleball lines too. The restrooms are closed",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42",
+   "backboard": true
+  },
+  {
+   "name": "Morreene Road Park",
+   "lat": 36.00807,
+   "lon": -78.95561,
+   "address": "1102 Morreene Rd",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Morreene-Road-Park-46",
+   "note": "Pickleball lines too",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42",
+   "backboard": true
+  },
+  {
+   "name": "East End Park",
+   "lat": 35.99775,
+   "lon": -78.88493,
+   "address": "1200 N Alston Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/East-End-Park-20",
+   "note": "Parts of the park are fenced off because of lead in the soil. The city says the tennis courts stay open. Demolition work in the park runs from January to June 2027, so check before you go",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42"
+  },
+  {
+   "name": "Forest Hills Park",
+   "lat": 35.97952,
+   "lon": -78.91419,
+   "address": "1639 University Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Forest-Hills-Park-24",
+   "note": "Pickleball lines on court 4",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42",
+   "backboard": true
+  },
+  {
+   "name": "Bethesda Park",
+   "lat": 35.94432,
+   "lon": -78.84633,
+   "address": "1816 Stage Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Bethesda-Park-4",
+   "note": "Both courts are under a roof and shared with pickleball. Tennis has them Monday, Friday and Saturday 2:30 to 10 PM, and Tuesday, Thursday and Sunday 7 AM to 2:30 PM. No tennis on Wednesday",
+   "book": "https://anc.apm.activecommunities.com/dprplaymore/reservation/landing/search?locale=en-US&eventTypeIds=42"
+  },
+  {
+   "name": "W.D. Hill Recreation Center",
+   "lat": 35.98077,
+   "lon": -78.90116,
+   "address": "1308 Fayetteville St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/WD-Hill-Recreation-Center-90",
+   "note": "Behind the building. Court 1 is set aside for free open play days. The lines looked faded in February 2025"
+  },
+  {
+   "name": "Northgate Park",
+   "lat": 36.02308,
+   "lon": -78.89583,
+   "address": "300 W Club Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Northgate-Park-47",
+   "note": "Parts of the park are fenced off because of lead in the soil. The city's closings page doesn't list the tennis courts"
+  },
+  {
+   "name": "Oval Drive Park",
+   "lat": 36.01685,
+   "lon": -78.92801,
+   "address": "2200 W Club Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.dprplaymore.org/Facilities/Facility/Details/Oval-Drive-Park-54",
+   "note": "There are two courts, but the city closed one after a tree fell on it in 2024. Both looked worn in February 2025"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Cook Road Park": "One court, not on the city's tennis list, and the park's page doesn't mention tennis.",
+  "Audubon Park": "Two courts beside a neighborhood pool, not a city list.",
+  "Piney Wood Park": "Pickleball only."
+ }
+}
