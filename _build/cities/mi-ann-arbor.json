@@ -1,0 +1,295 @@
+{
+ "city": "Ann Arbor",
+ "state": "MI",
+ "gov": "City of Ann Arbor",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "groups": [
+  "Parks with two or three courts",
+  "Parks with one court",
+  "Call before you go"
+ ],
+ "locality": {
+  "Parks with two or three courts": "Ann Arbor",
+  "Parks with one court": "Ann Arbor",
+  "Call before you go": "Ann Arbor"
+ },
+ "words": {
+  "title": "Public tennis courts in Ann Arbor, Michigan: map and park list",
+  "desc": "{courts} public tennis courts at {parks} city parks in Ann Arbor, Michigan: where they are, which to call about first, and which are being rebuilt. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks. Call first about the three at Veterans Memorial Park, which a tornado damaged in April 2026.",
+  "sub": "You can't reserve one: the city says its parks office doesn't reserve game courts. We found no fee on the city's website.",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "Anyone can book a court at Huron Valley Tennis Club. The other two take non-members only for lessons and programs, or for one league."
+ },
+ "book": {
+  "url": "https://www.a2gov.org/parks-and-recreation/activities/tennis/",
+  "text": "City's list of tennis parks",
+  "phone": "734-794-6230"
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Just show up, except at Veterans Memorial Park, where you should call first. The city says it doesn't reserve game courts. Its tennis page doesn't mention a fee. Parks and Recreation is at 734-794-6230."
+  ],
+  [
+   "Veterans Memorial Park",
+   "A tornado hit the park on April 15, 2026. In June the city said some areas were still closed for repairs. We found nothing that says the tennis courts have reopened."
+  ],
+  [
+   "Being rebuilt",
+   "South Maple Park's two courts aren't in our count. The city is moving the tennis courts to the south end of the park and adding four pickleball courts. It expected to open them in fall 2026, but a satellite picture from December 12 still showed no painted courts there."
+  ],
+  [
+   "Hours",
+   "The city's parks with courts are open from 6 a.m. to midnight. Sylvan Park closes at 10 p.m."
+  ],
+  [
+   "Lights",
+   "The city's pages don't say which tennis courts have lights. In April 2026, before the tornado, tall light poles stood beside the courts at Veterans Memorial Park."
+  ],
+  [
+   "Nets",
+   "Every court we counted had a net up on aerial photos from April 7, 2026, eight days before the tornado."
+  ],
+  [
+   "Lessons",
+   "The city doesn't allow private tennis lessons on its courts."
+  ],
+  [
+   "No tennis court",
+   "The city's list also names Arbor Oaks Park. Its page for that park names only a basketball court, and that's all we saw there."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Ann Arbor: tennis",
+   "https://www.a2gov.org/parks-and-recreation/activities/tennis/"
+  ],
+  [
+   "City of Ann Arbor: pickleball",
+   "https://www.a2gov.org/parks-and-recreation/activities/pickleball/"
+  ],
+  [
+   "City of Ann Arbor: park rentals",
+   "https://www.a2gov.org/parks-and-recreation/park-rentals/"
+  ],
+  [
+   "City of Ann Arbor: June 2026 news on Veterans Memorial Park",
+   "https://www.a2gov.org/news/posts/ann-arbor-prepares-to-announce-veterans-memorial-park-pool-reopening-and-bicentennial-park-splash-pad-grand-opening/"
+  ],
+  [
+   "City of Ann Arbor: South Maple Park improvements",
+   "https://engage.a2gov.org/south-maple-park-improvements"
+  ]
+ ],
+ "source_note": "Hours and addresses come from the city's page for each park. We counted the courts and nets on aerial photos from April 7, 2026. Contains modified Copernicus Sentinel data 2026.",
+ "labels": [
+  [
+   "Downtown",
+   42.28045,
+   -83.7486
+  ],
+  [
+   "North Campus",
+   42.29039,
+   -83.7163
+  ],
+  [
+   "Nichols Arboretum",
+   42.27908,
+   -83.72238
+  ],
+  [
+   "Briarwood Mall",
+   42.24037,
+   -83.74669
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Buhr Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.24587,
+   "lon": -83.71164,
+   "address": "2751 Packard Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 3,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-park/",
+   "note": "The city's list says two courts, but we counted three in April 2026"
+  },
+  {
+   "name": "Burns Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.26528,
+   "lon": -83.72749,
+   "address": "1300 Baldwin Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 3,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/burns-park/",
+   "note": "Two pickleball courts are beside the tennis courts"
+  },
+  {
+   "name": "West Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.28247,
+   "lon": -83.75521,
+   "address": "215 Chapin St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 3,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/west-park/",
+   "note": "Five parking spaces are next to the courts, off Huron Street"
+  },
+  {
+   "name": "Clinton Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.24039,
+   "lon": -83.72031,
+   "address": "3300 Stone School Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/clinton-park/"
+  },
+  {
+   "name": "Sugarbush Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.31481,
+   "lon": -83.69763,
+   "address": "3050 Green Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/sugarbush-park/",
+   "note": "Reach the courts from Rumsey or Yellowstone, where there is street parking"
+  },
+  {
+   "name": "Windemere Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.29034,
+   "lon": -83.68673,
+   "address": "3725 Windemere Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/windemere-park/"
+  },
+  {
+   "name": "Woodbury Park",
+   "area": "Parks with two or three courts",
+   "lat": 42.25686,
+   "lon": -83.73076,
+   "address": "1400 Astor Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/woodbury-park/"
+  },
+  {
+   "name": "Allmendinger Park",
+   "area": "Parks with one court",
+   "lat": 42.26798,
+   "lon": -83.75499,
+   "address": "655 Pauline Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/allmendinger-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Cranbrook Park",
+   "area": "Parks with one court",
+   "lat": 42.24921,
+   "lon": -83.75367,
+   "address": "2700 S Main St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/cranbrook-park/",
+   "note": "The surface looked worn in April 2026"
+  },
+  {
+   "name": "Hunt Park",
+   "area": "Parks with one court",
+   "lat": 42.29101,
+   "lon": -83.7515,
+   "address": "1035 Daniel St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/hunt-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Leslie Park",
+   "area": "Parks with one court",
+   "lat": 42.30969,
+   "lon": -83.72608,
+   "address": "2900 Leslie Park Cir",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/leslie-park/",
+   "note": "The city's tennis list says two courts, but its page for the park says one, and we counted one. Six pickleball courts are at the park too"
+  },
+  {
+   "name": "Northside Park",
+   "area": "Parks with one court",
+   "lat": 42.29837,
+   "lon": -83.7348,
+   "address": "809 Taylor St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/northside-park-and-community-center/"
+  },
+  {
+   "name": "Sylvan Park",
+   "area": "Parks with one court",
+   "lat": 42.25211,
+   "lon": -83.68671,
+   "address": "3670 Margaret Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/sylvan-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Veterans Memorial Park",
+   "area": "Call before you go",
+   "lat": 42.28202,
+   "lon": -83.77677,
+   "address": "2150 Jackson Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/veterans-memorial-park/",
+   "pickleball": 1,
+   "note": "A tornado damaged this park on April 15, 2026. We couldn't confirm that the tennis courts are open again, so call 734-794-6230 first"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "South Maple Park": "Being rebuilt; no painted courts on the satellite picture from December 12, 2026",
+  "Arbor Oaks Park": "Basketball court only, on the city's page for the park and on the April 2026 photo"
+ }
+}
