@@ -1,6 +1,6 @@
 {
- "version": 2026122713,
- "generated": "2026-12-27T22:07:38",
+ "version": 2026122801,
+ "generated": "2026-12-28T01:37:07",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -45242,9 +45242,9 @@
     "factId": "lake-murray-tennis-club-san-diego",
     "name": "Lake Murray Tennis Club",
     "publicPlay": "yes",
-    "publicPlayNote": "Non-members can reserve a court by pre-paying the daily fee; guest fees are nominal, call to ask.",
+    "publicPlayNote": "Non-members can play for a daily fee of $10 a person. Pay it when you reserve or when you get your court.",
     "accessLabel": null,
-    "nonMemberRate": null,
+    "nonMemberRate": "$10 a person",
     "hours": null,
     "seasonal": null,
     "indoor": false,
@@ -45254,7 +45254,7 @@
     "website": "http://lakemurraytennisclub.com/",
     "bookingURL": null,
     "sourceURL": "https://www.lakemurraytennisclub.com/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-28",
     "dues": [
      {
       "plan": "Single",
@@ -45290,9 +45290,9 @@
     "factId": "mountain-view-sports-racquet-club-san-diego",
     "name": "Mountain View Sports & Racquet Club",
     "publicPlay": "yes",
-    "publicPlayNote": "Non-members can buy a one-day pass. Call for the price.",
+    "publicPlayNote": "Non-members can buy a one-day pass for $10.",
     "accessLabel": null,
-    "nonMemberRate": null,
+    "nonMemberRate": "$10 a day",
     "hours": "Mon - Fri: 9:00am - 12:30pm 3:00pm - 7:00pm Sat - Sun: 9:00am - 3:00pm",
     "seasonal": null,
     "indoor": false,
@@ -45302,7 +45302,7 @@
     "website": "https://www.mvsra.com",
     "bookingURL": null,
     "sourceURL": "https://www.mvsra.com/new-membership",
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -47843,9 +47843,9 @@
     "factId": "la-jolla-tennis-club-la-jolla",
     "name": "La Jolla Tennis Club",
     "publicPlay": "yes",
-    "publicPlayNote": "A public tennis club. Non-members can play with a day pass. Call or text the pro shop to reserve.",
+    "publicPlayNote": "A public tennis club. Non-members pay $10 a person. Call or text the pro shop to reserve, up to 3 days ahead.",
     "accessLabel": null,
-    "nonMemberRate": null,
+    "nonMemberRate": "$10 a person",
     "hours": "Mon-Fri 8am-9pm, Sat-Sun 9am-6pm, closed 12:30-2:30pm for 1 hour lunch (pro shop & court hours)",
     "seasonal": null,
     "indoor": false,
@@ -47856,8 +47856,8 @@
     "phone": "858-454-4434",
     "website": "https://www.ljtc.org",
     "bookingURL": null,
-    "sourceURL": "https://www.ljtc.org",
-    "checked": "2026-12-26",
+    "sourceURL": "https://www.ljtc.org/general-membership",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -65598,6 +65598,74 @@
     "bookingURL": null,
     "sourceURL": "https://eliteclubs.com/guest-waiver/",
     "checked": "2026-12-27",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "james-lewis-tennis-center-birmingham",
+   "name": "James Lewis Tennis Center",
+   "aliases": [
+    "Ensley Park"
+   ],
+   "lat": 33.5021,
+   "lon": -86.89603,
+   "address": "2800 Avenue K, Birmingham, AL 35218",
+   "facts": {
+    "factId": "james-lewis-tennis-center-birmingham",
+    "name": "James Lewis Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 10 lighted hard courts. You can buy a membership by the day, month or year. Its website doesn't list prices, so call first.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (205) 786-3711",
+    "website": "https://jletfi.com/tenniscenters/jltc/jltchome.asp",
+    "bookingURL": null,
+    "sourceURL": "https://jletfi.com/tenniscenters/jltc/jltc_membership.asp",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "george-ward-tennis-center-birmingham",
+   "name": "George Ward Tennis Center",
+   "aliases": [
+    "George Ward Park"
+   ],
+   "lat": 33.48952,
+   "lon": -86.82078,
+   "address": "331 16th Ave S, Birmingham, AL 35205",
+   "facts": {
+    "factId": "george-ward-tennis-center-birmingham",
+    "name": "George Ward Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 8 hard courts. You can buy a membership by the day, month or year. Its website doesn't list prices, so call first.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (205) 322-8745",
+    "website": "https://jletfi.com/tenniscenters/gwtc/gwtchome.asp",
+    "bookingURL": null,
+    "sourceURL": "https://jletfi.com/tenniscenters/gwtc/gwtc_membership.asp",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
