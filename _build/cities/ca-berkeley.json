@@ -1,0 +1,199 @@
+{
+ "city": "Berkeley",
+ "state": "CA",
+ "gov": "City of Berkeley",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Berkeley, California: map, lights and fees",
+  "desc": "{courts} public tennis courts at {parks} city parks in Berkeley, California: where they are, which have lights, where you can walk on, and what it costs to reserve. Checked {date}.",
+  "sub": "Six of the parks have walk-up courts. Reserving a court costs Berkeley residents $8 an hour by day and everyone else $10.",
+  "day_head": "Courts without listed lights"
+ },
+ "book": {
+  "url": "https://ca-berkeley.civicrec.com/CA/berkeley-ca/catalog/index/50900cc08e08223966673cbdc0c1b7e3?filter=c2VhcmNoPVRlbm5pcyUyMGNvdXJ0JnJlbnRhbCU1QmZyb20lNUQ9JnJlbnRhbCU1QnRvJTVEPQ==",
+  "text": "Reserve a court",
+  "phone": "510-981-5150",
+  "more": [
+   [
+    "City courts page",
+    "https://berkeleyca.gov/community-recreation/parks-recreation/facilities/sports-fields-and-courts"
+   ],
+   [
+    "Paper reservation form (PDF)",
+    "https://berkeleyca.gov/sites/default/files/2022-02/Tennis-Court-Permit.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "The city's courts page lists 9 walk-up courts, but its booking site also takes reservations for 7 of them. The walk-up courts at Berkeley Rose Garden and Grove Park are the two that can't be booked there. The city's fees are for reservations, and its page names no charge for walking on."
+  ],
+  [
+   "Fees",
+   "In the city's 2026 fee schedule, adults who live in Berkeley pay $8 an hour by day and $12 at night on a lighted court. Other adults pay $10 and $14."
+  ],
+  [
+   "Lower fees",
+   "Youth, seniors and people with disabilities pay $6 by day and $10 at night if they live in Berkeley, or $7 and $12 if they don't. The city says to call about these discounts."
+  ],
+  [
+   "Reserving",
+   "You need an account on the city's booking site. It offers courts from 7 a.m. to 10 p.m. You can also hand in or mail a paper form to the Recreation Office at 1720 8th St. The city doesn't give court permits to anyone under 18."
+  ],
+  [
+   "How long",
+   "The paper form books by the hour, two hours at most. It dates from 2021 and still shows lower prices."
+  ],
+  [
+   "Park hours",
+   "The city lists all 8 parks as open 6 a.m. to 10 p.m. unless otherwise indicated."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Berkeley: sports fields and courts",
+   "https://berkeleyca.gov/community-recreation/parks-recreation/facilities/sports-fields-and-courts"
+  ],
+  [
+   "City of Berkeley: tennis court booking site",
+   "https://ca-berkeley.civicrec.com/CA/berkeley-ca/catalog/index/50900cc08e08223966673cbdc0c1b7e3?filter=c2VhcmNoPVRlbm5pcyUyMGNvdXJ0JnJlbnRhbCU1QmZyb20lNUQ9JnJlbnRhbCU1QnRvJTVEPQ=="
+  ],
+  [
+   "City of Berkeley: recreation fee schedule in the May 19, 2026 council paper (PDF)",
+   "https://berkeleyca.gov/sites/default/files/2026-05/2026-05-19%20Item%2026%20Changes%20to%20Selected%20Recreation.pdf"
+  ],
+  [
+   "City of Berkeley: court permit rules (PDF)",
+   "https://berkeleyca.gov/sites/default/files/2022-02/Tennis-Court-Rules.pdf"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from March 24, 2026.",
+ "sources_differ": [
+  "Courts to reserve: the city's courts page says 12, its booking site offers 19. The page's numbers are used in the rows, and the difference is named.",
+  "Fees: the paper form from April 2021 says $7/$8 by day and $10/$12 at night. The 2026 fee schedule is used.",
+  "Berkeley Rose Garden: the park's page gives 1201 Euclid Avenue, the courts page 1200. The first is used."
+ ],
+ "labels": [
+  [
+   "UC Berkeley",
+   37.87207,
+   -122.25785
+  ],
+  [
+   "Berkeley Marina",
+   37.86787,
+   -122.31305
+  ]
+ ],
+ "parks": [
+  {
+   "name": "San Pablo Park",
+   "lat": 37.85488,
+   "lon": -122.2843,
+   "address": "2800 Park St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 2,
+   "walkon": 4,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/san-pablo-park",
+   "backboard": true,
+   "note": "The booking site takes reservations for all six courts"
+  },
+  {
+   "name": "Grove Park",
+   "lat": 37.85677,
+   "lon": -122.27178,
+   "address": "1730 Oregon St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 2,
+   "walkon": 1,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/grove-park"
+  },
+  {
+   "name": "James Kenney Park",
+   "lat": 37.87247,
+   "lon": -122.29715,
+   "address": "1720 8th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/james-kenney-park",
+   "backboard": true,
+   "note": "The booking site takes reservations for both courts. The city also lists one walk-up pickleball court here"
+  },
+  {
+   "name": "Live Oak Park",
+   "lat": 37.8836,
+   "lon": -122.26878,
+   "address": "1301 Shattuck Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/live-oak-park",
+   "backboard": true,
+   "note": "The booking site takes reservations for both courts"
+  },
+  {
+   "name": "Willard Park",
+   "lat": 37.86111,
+   "lon": -122.25712,
+   "address": "2730 Hillegass Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 2,
+   "walkon": 0,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/willard-park",
+   "backboard": true,
+   "pickleball": 1,
+   "note": "Court 2 is for pickleball from 8 a.m. to noon, then for tennis until closing"
+  },
+  {
+   "name": "Strawberry Creek Park",
+   "lat": 37.86578,
+   "lon": -122.2861,
+   "address": "1260 Allston Way",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 1,
+   "walkon": 0,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/strawberry-creek-park",
+   "note": "Press the button next to the court to turn on the lights. They stay on for 60 minutes"
+  },
+  {
+   "name": "Berkeley Rose Garden",
+   "lat": 37.88575,
+   "lon": -122.26346,
+   "address": "1201 Euclid Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 2,
+   "walkon": 1,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/berkeley-rose-garden-park",
+   "backboard": true,
+   "note": "The practice wall is on a half court beside the three full courts"
+  },
+  {
+   "name": "Cedar Rose Park",
+   "lat": 37.87747,
+   "lon": -122.28817,
+   "address": "1300 Rose St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 1,
+   "walkon": 1,
+   "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/cedar-rose-park",
+   "note": "The booking site takes reservations for both courts. Pickleball has its own courts next to them. Some maps call these the Roy E. Oakes Tennis Courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Martin Luther King Jr. Middle School": "School courts, not on the city's list",
+  "University of California courts": "University courts, not on the city's list",
+  "The Berkeley Tennis Club": "Private club"
+ }
+}
