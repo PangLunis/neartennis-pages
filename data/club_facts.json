@@ -1,6 +1,6 @@
 {
- "version": 2026122804,
- "generated": "2026-12-28T09:38:48",
+ "version": 2026122805,
+ "generated": "2026-12-28T11:14:43",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -63020,11 +63020,11 @@
    "facts": {
     "factId": "midtown-athletic-club-bannockburn-bannockburn",
     "name": "Midtown Athletic Club Bannockburn",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with eight indoor courts and ten outdoor clay courts. Guests come with a member, on a guest pass or for a guest fee, and the same guest can come up to three times a year.",
+    "accessLabel": "Guest of a member only",
     "nonMemberRate": null,
-    "hours": null,
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-9pm, Sat-Sun 6am-8pm (club hours)",
     "seasonal": null,
     "indoor": true,
     "indoorCourts": 8,
@@ -63032,12 +63032,33 @@
     "phone": "+1 (847) 945-1818",
     "website": "https://www.midtown.com/locations/bannockburn",
     "bookingURL": null,
-    "sourceURL": "https://www.midtown.com/locations/bannockburn/racquets/adult-tennis",
-    "checked": "2026-12-26",
-    "dues": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$339",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$599",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$599",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$749",
+      "period": "month"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/bannockburn/membership"
    }
   },
   {
@@ -65869,6 +65890,329 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "midtown-athletic-club-rochester-rochester",
+   "name": "Midtown Athletic Club Rochester",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 43.1409,
+   "lon": -77.5505,
+   "address": "200 E Highland Dr, Rochester, NY 14610",
+   "facts": {
+    "factId": "midtown-athletic-club-rochester-rochester",
+    "name": "Midtown Athletic Club Rochester",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with eight indoor courts and nine outdoor clay courts. Guests come with a member, on a guest pass or for a guest fee, and the same guest can come up to three times a year.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-9pm, Sat 6am-8pm, Sun 7am-8pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 8,
+    "surfaces": null,
+    "phone": "+1 (585) 461-2300",
+    "website": "https://www.midtown.com/locations/rochester",
+    "bookingURL": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$289",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$499",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$499",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$579",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/rochester/membership"
+   }
+  },
+  {
+   "id": "midtown-athletic-club-chicago-chicago",
+   "name": "Midtown Athletic Club Chicago",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 41.92542,
+   "lon": -87.67921,
+   "address": "2444 N Elston Ave, Chicago, IL 60647",
+   "facts": {
+    "factId": "midtown-athletic-club-chicago-chicago",
+    "name": "Midtown Athletic Club Chicago",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with 16 indoor courts. Guests come with a member, the same guest up to three times a year. No guests on summer Fridays to Sundays, and a $35 guest fee on weekends the rest of the year (age 21 and up).",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-11pm, Fri 5am-10pm, Sat-Sun 6am-9pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 16,
+    "surfaces": null,
+    "phone": "+1 (773) 235-2300",
+    "website": "https://www.midtown.com/locations/chicago",
+    "bookingURL": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$369",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$669",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$669",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$899",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$400 to $1,000",
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/chicago/membership"
+   }
+  },
+  {
+   "id": "midtown-athletic-club-palatine-palatine",
+   "name": "Midtown Athletic Club Palatine",
+   "aliases": [],
+   "lat": 42.1442,
+   "lon": -88.037,
+   "address": "1760 N Hicks Rd, Palatine, IL 60074",
+   "facts": {
+    "factId": "midtown-athletic-club-palatine-palatine",
+    "name": "Midtown Athletic Club Palatine",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with six indoor and seven outdoor courts. Guests come with a member, on a guest pass or for a guest fee, and the same guest can come up to three times a year.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10pm, Sat-Sun 7am-7pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (847) 991-4646",
+    "website": "https://www.midtown.com/locations/palatine",
+    "bookingURL": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$249",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$429",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$429",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$529",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/palatine/membership"
+   }
+  },
+  {
+   "id": "midtown-athletic-club-willowbrook-willowbrook",
+   "name": "Midtown Athletic Club Willowbrook",
+   "aliases": [],
+   "lat": 41.7735,
+   "lon": -87.9534,
+   "address": "215 W 63rd St, Willowbrook, IL 60527",
+   "facts": {
+    "factId": "midtown-athletic-club-willowbrook-willowbrook",
+    "name": "Midtown Athletic Club Willowbrook",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with four indoor courts. Guests come with a member, on a guest pass or for a guest fee, and the same guest can come up to three times a year.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-9pm, Sat-Sun 6am-7pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (630) 325-8888",
+    "website": "https://www.midtown.com/locations/willowbrook",
+    "bookingURL": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$219",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$359",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$359",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$449",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/willowbrook/membership"
+   }
+  },
+  {
+   "id": "midtown-athletic-club-weston-weston",
+   "name": "Midtown Athletic Club Weston",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 26.0911,
+   "lon": -80.3807,
+   "address": "2300 Royal Palm Blvd, Weston, FL 33326",
+   "facts": {
+    "factId": "midtown-athletic-club-weston-weston",
+    "name": "Midtown Athletic Club Weston",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with 25 outdoor courts: 20 Har-Tru clay, three hard and two red clay. Guests come with a member, on a guest pass or for a guest fee, and the same guest can come up to three times a year.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-9pm, Sat 7am-7pm, Sun 7am-6pm (club hours)",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "Har-Tru clay",
+     "hard",
+     "red clay"
+    ],
+    "phone": "+1 (954) 384-2582",
+    "website": "https://www.midtown.com/locations/weston",
+    "bookingURL": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$319",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$569",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$549",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$699",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/weston/membership"
+   }
+  },
+  {
+   "id": "windy-hill-athletic-club-atlanta",
+   "name": "Windy Hill Athletic Club",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts",
+    "Midtown Athletic Club at Windy Hill"
+   ],
+   "lat": 33.90278,
+   "lon": -84.46619,
+   "address": "135 Interstate North Pkwy, Atlanta, GA 30339",
+   "facts": {
+    "factId": "windy-hill-athletic-club-atlanta",
+    "name": "Windy Hill Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club run by Midtown, with four indoor and five outdoor courts. Guests come with a member, on a guest pass or for a guest fee, and the same guest can come up to three times a year.",
+    "accessLabel": "Guest of a member only",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10pm, Sat 7am-8pm, Sun 8am-8pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (770) 953-1100",
+    "website": "https://www.midtown.com/locations/atlanta",
+    "bookingURL": null,
+    "sourceURL": "https://help.midtown.com/what-is-the-midtown-guest-policy",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$229",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$369",
+      "period": "month"
+     },
+     {
+      "plan": "Parent with child",
+      "price": "$369",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$469",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Court time is included only in some seasons. Lessons cost extra, and the first term is 12 months.",
+    "duesURL": "https://www.midtown.com/locations/atlanta/membership"
    }
   }
  ]

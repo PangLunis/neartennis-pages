@@ -167,7 +167,7 @@ city = {"city": "Chicago", "state": "IL", "gov": "the Chicago Park District or t
   "words": {"title": "Public tennis courts in Chicago: map, clay courts, what it costs",
     "desc": "{courts} public tennis courts at {parks} Chicago parks, counted from the air: where they are, which look worn, and how to book clay at Diversey. Checked {date}.",
     "lead": "{courts} public outdoor courts at {parks} city parks, grouped by part of town.", "sub": "Walk on when a court is free. The clay courts on Diversey take bookings, $28 an hour.",
-    "indoor": "Clubs in and around Chicago where non-members can rent a court or take a class."},
+    "indoor": "Clubs in and around Chicago where non-members can play. At four of them you can rent a court or take a class. The two Midtown clubs take non-members only as a member's guest."},
   "book": {"url": "https://www.diverseytenniscenter.com/book-court", "text": "Book clay at Diversey", "more": [["Park District tennis page", "https://www.chicagoparkdistrict.com/facilities/tennis-courts"]]},
   "rules": [
     ["Walk on", "Park courts are open to everyone, first come, first served, when no class, city event or permit has them."],

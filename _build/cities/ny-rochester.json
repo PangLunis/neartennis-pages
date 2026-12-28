@@ -10,8 +10,8 @@
   "lead": "{courts} public outdoor courts at {parks} city parks and recreation centers. The eight at Genesee Valley Park have lights.",
   "sub": "The city says its courts are free to use, first come, first served. You can also ask to reserve one of 18 courts, at $40 for 4 hours.",
   "day_head": "Courts without listed lights",
-  "indoor_head": "Indoor club nearby",
-  "indoor": "A club in Pittsford, southeast of the city, where non-members can book a court by phone."
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "At the club in Pittsford, southeast of the city, non-members can book a court by phone. The Midtown club in Rochester takes non-members only as a member's guest."
  },
  "indoor_miles": 12,
  "book": {
