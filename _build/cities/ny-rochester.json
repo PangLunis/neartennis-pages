@@ -1,0 +1,259 @@
+{
+ "city": "Rochester",
+ "state": "NY",
+ "gov": "City of Rochester",
+ "checked": "2026-12-28",
+ "parks_word": "parks and centers",
+ "words": {
+  "title": "Public tennis courts in Rochester, New York: map, lights and fees",
+  "desc": "{courts} public tennis courts at {parks} city parks and recreation centers in Rochester, New York: where they are, which have lights, and which you can reserve. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and recreation centers. The eight at Genesee Valley Park have lights.",
+  "sub": "The city says its courts are free to use, first come, first served. You can also ask to reserve one of 18 courts, at $40 for 4 hours.",
+  "day_head": "Courts without listed lights",
+  "indoor_head": "Indoor club nearby",
+  "indoor": "A club in Pittsford, southeast of the city, where non-members can book a court by phone."
+ },
+ "indoor_miles": 12,
+ "book": {
+  "url": "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/tennis-and-pickleball-courts",
+  "text": "City's tennis court page",
+  "phone": "585-428-6755",
+  "more": [
+   [
+    "Reserve a court on R-Central",
+    "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city says its courts are open to the public and free to use, first come, first served."
+  ],
+  [
+   "Reserving",
+   "The city's R-Central site takes requests for 18 courts: all of them at Genesee Valley, Cobb's Hill and Maplewood parks and at the Humboldt and Thomas P. Ryan centers. It lists $40 for 4 hours, with hours from 9 a.m. to 9 p.m. The city has to approve each request."
+  ],
+  [
+   "Before you pay",
+   "The city's reservation page asks for requests 14 days ahead and full payment when you book. It gives no refunds for bad weather."
+  ],
+  [
+   "Lights",
+   "The city's booking list marks all eight courts at Genesee Valley Park as having lights. It doesn't mention lights at the other places. We found no hours for the lights."
+  ],
+  [
+   "Listed by the city, but not counted",
+   "The city's tennis page also names Troup Street Park and JR Wilson Park. On November 2025 aerial photos we could see only a basketball court at each."
+  ],
+  [
+   "Pickleball",
+   "The city says the courts at Tryon Park West and at the Adams, Carter, Gantt, Humboldt and Ryan centers are lined for both tennis and pickleball. One of the eight at Genesee Valley Park is too. Maplewood and Farmington parks have separate pickleball courts."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Rochester: tennis and pickleball courts",
+   "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/tennis-and-pickleball-courts"
+  ],
+  [
+   "City of Rochester: R-Central court booking list",
+   "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c"
+  ],
+  [
+   "City of Rochester: reserving parks, fields and courts",
+   "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/reserving-city-shelters-lodges-parks-and"
+  ],
+  [
+   "City of Rochester: older chart of what each park has",
+   "https://www.cityofrochester.gov/departments/department-recreation-and-human-services/city-park-amenities-matrix"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from May and November 2025.",
+ "labels": [
+  [
+   "Charlotte",
+   43.25055,
+   -77.6127
+  ],
+  [
+   "ESL Ballpark",
+   43.1583,
+   -77.61977
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Genesee Valley Park",
+   "lat": 43.12336,
+   "lon": -77.6406,
+   "address": "131 Elmwood Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/genesee-valley-park",
+   "book": "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c",
+   "pickleball": 1,
+   "note": "Reserve a court or walk on when one is free"
+  },
+  {
+   "name": "Cobb's Hill Park",
+   "lat": 43.13823,
+   "lon": -77.57677,
+   "address": "80 Culver Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/cobbs-hill-park-and-washington-grove",
+   "book": "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c",
+   "note": "Reserve a court or walk on when one is free. Light poles stand by the courts on aerial photos, but the city's booking list doesn't mention lights here"
+  },
+  {
+   "name": "Maplewood Park",
+   "lat": 43.19015,
+   "lon": -77.62645,
+   "address": "89 Maplewood Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/maplewood-park-and-rose-garden",
+   "book": "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c",
+   "note": "Reserve a court or walk on when one is free. The city's booking list calls this Lower Maplewood Park. Six pickleball courts are next door"
+  },
+  {
+   "name": "Edgerton Park",
+   "lat": 43.17256,
+   "lon": -77.63262,
+   "address": "41 Backus St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/edgerton-r-center",
+   "note": "Not on the city's current tennis page, but on an older city chart of its parks. The chart says four courts. We saw two, with nets, on a November 2025 photo"
+  },
+  {
+   "name": "Baden Park",
+   "lat": 43.17011,
+   "lon": -77.60342,
+   "address": null,
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/departments/department-recreation-and-human-services/city-park-amenities-matrix",
+   "note": "Not on the city's current tennis page, but on an older city chart of its parks. The lines were faded and we couldn't make out nets on a May 2025 photo"
+  },
+  {
+   "name": "Farmington Park",
+   "lat": 43.16532,
+   "lon": -77.55558,
+   "address": "600 Merchants Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofrochester.gov/locations/farmington-park",
+   "note": "Freshly painted, with no lines or net yet, on a May 2025 photo. Pickleball has its own two courts here"
+  },
+  {
+   "name": "Tryon Park West",
+   "lat": 43.16228,
+   "lon": -77.5411,
+   "address": null,
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofrochester.gov/locations/tryon-park-west",
+   "pickleball": 1,
+   "note": "Off Winton Road North, beside the basketball court"
+  },
+  {
+   "name": "Humboldt R-Center",
+   "lat": 43.15645,
+   "lon": -77.55587,
+   "address": "1045 Atlantic Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/humboldt-r-center",
+   "book": "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c",
+   "pickleball": 1,
+   "note": "Reserve the court or walk on when it's free"
+  },
+  {
+   "name": "Thomas P. Ryan R-Center",
+   "lat": 43.17064,
+   "lon": -77.56949,
+   "address": "530 Webster Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/thomas-p-ryan-r-center",
+   "book": "https://cityofrochester.perfectmind.com/Clients/BookMe4FacilityList/List?calendarId=d58ab016-3013-4b3e-975f-9218a2a95f57&widgetId=c61c82eb-60f6-45ad-8b20-bafed56c7f9c",
+   "pickleball": 1,
+   "note": "Reserve the court or walk on when it's free. We couldn't make out a net on a May 2025 photo"
+  },
+  {
+   "name": "Adams Street R-Center",
+   "lat": 43.14763,
+   "lon": -77.61608,
+   "address": "85 Adams St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofrochester.gov/locations/adams-street-r-center",
+   "pickleball": 1
+  },
+  {
+   "name": "Carter Street R-Center",
+   "lat": 43.18587,
+   "lon": -77.59148,
+   "address": "500 Carter St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofrochester.gov/locations/carter-street-r-center",
+   "pickleball": 1
+  },
+  {
+   "name": "David F. Gantt R-Center",
+   "lat": 43.17116,
+   "lon": -77.59661,
+   "address": "700 North St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofrochester.gov/locations/david-f-gantt-r-center",
+   "pickleball": 1
+  },
+  {
+   "name": "Avenue D R-Center",
+   "lat": 43.18187,
+   "lon": -77.61882,
+   "address": "200 Avenue D",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofrochester.gov/locations/avenue-d-r-center",
+   "note": "Not on the city's current tennis page, but on an older city chart of its parks. We couldn't make out a net on a November 2025 photo"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Troup Street Park": "Named on the city's tennis page, but only a basketball court is seen on photos from 2023 and November 2025",
+  "JR Wilson Park": "Named on the city's tennis page, but only a basketball court is seen on a November 2025 photo",
+  "Norton Village": "The old court is grass on a May 2025 photo",
+  "Ontario Beach Park": "A county park with pickleball only"
+ }
+}
