@@ -1,0 +1,242 @@
+{
+ "city": "Grand Rapids",
+ "state": "MI",
+ "gov": "City of Grand Rapids",
+ "checked": "2026-12-28",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Grand Rapids, Michigan: map, nets and lights",
+  "desc": "{courts} public tennis courts at {parks} parks in Grand Rapids, Michigan: where they are, which had nets up, and which park has light poles. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks. Tall light poles stand between the six courts at Aberdeen Park.",
+  "sub": "We found no fee and no way to reserve a tennis court on the city's website. For anything else, call Parks and Recreation at 616-456-3696.",
+  "lit_head": "Courts with light poles",
+  "day_head": "Courts without listed lights",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "Two clubs just outside the city where non-members can play in some way: walk on when a court is free, or join a drop-in class."
+ },
+ "indoor_miles": 12,
+ "book": {
+  "url": "https://www.grandrapidsmi.gov/parks-and-facilities?activities=tennis",
+  "text": "City's list of tennis parks",
+  "phone": "616-456-3696"
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "The city's website lists these parks for tennis but doesn't say how to reserve a tennis court or what one costs. Parks and Recreation is at 616-456-3696."
+  ],
+  [
+   "Nets",
+   "On aerial photos from April 24, 2025, 11 of the 40 courts had no net: all five at Martin Luther King Park, both at Gerald R. Ford Academic Center, and one each at Alger, MacKay-Jaycees, Mulick and Wilcox parks. Some may have gone up since."
+  ],
+  [
+   "Hours",
+   "The city posts hours for four of the parks: 9 a.m. to 9 p.m. at Aberdeen, and 10 a.m. to 9 p.m. at Alger, Cherry and Gerald R. Ford Academic Center."
+  ],
+  [
+   "Lights",
+   "The city doesn't say which courts have lights. We saw tall light poles between the courts at Aberdeen Park."
+  ],
+  [
+   "Also open to the public",
+   "Union High School has eight courts, restored in 2024. WGVU News reported that they are open to the public. The city doesn't list them, so they aren't in our count."
+  ],
+  [
+   "No longer tennis",
+   "The city still lists Belknap, Fuller and Garfield parks for tennis. On the April 2025 photos, Belknap had only pickleball courts, Fuller had plain asphalt with basketball hoops, and the lines and nets at Garfield were gone."
+  ],
+  [
+   "Summer tennis for kids",
+   "West Michigan Community Tennis ran summer programs in 2026 at Aberdeen Park, Martin Luther King Park, Ottawa Hills and Union High School. It says to watch for summer 2027 registration."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Grand Rapids: parks and facilities",
+   "https://www.grandrapidsmi.gov/parks-and-facilities"
+  ],
+  [
+   "Grand Rapids Public Schools: Ottawa Hills courts",
+   "https://grps.org/pub/stories/print/1475"
+  ],
+  [
+   "WGVU News: Union High School courts",
+   "https://www.wgvunews.org/news/2024-06-24/grps-opens-restored-union-high-school-tennis-courts-to-community"
+  ],
+  [
+   "West Michigan Community Tennis: youth programs",
+   "https://wmctennis.com/courtconnections/njtl-programs/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "Hours come from the city's page for each park. We counted the courts, nets and light poles on aerial photos from April 2025.",
+ "labels": [
+  [
+   "Downtown",
+   42.96224,
+   -85.67159
+  ],
+  [
+   "John Ball Zoo",
+   42.96371,
+   -85.70467
+  ],
+  [
+   "Calvin University",
+   42.93176,
+   -85.58035
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Aberdeen Park",
+   "lat": 43.00469,
+   "lon": -85.6488,
+   "address": "2230 Eastern Ave NE",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-05302AEF-F877-4BD1-A34D-4E70838FD0ED",
+   "note": "Two sets of three courts with light poles between them. The city's page doesn't mention lights"
+  },
+  {
+   "name": "Ottawa Hills Park",
+   "lat": 42.9255,
+   "lon": -85.6297,
+   "address": "2060 Oakfield Ave SE",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-FD5D93B5-6D2C-49F2-8AF8-03A9C0794D55",
+   "note": "On the Ottawa Hills High School grounds. The school district restored these courts in 2024"
+  },
+  {
+   "name": "Martin Luther King Park",
+   "lat": 42.9465,
+   "lon": -85.6386,
+   "address": "1200 MLK Jr St SE",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-8259E79F-0EC9-4ABC-B808-4D597DAB7F40",
+   "note": "No nets were up in April 2025"
+  },
+  {
+   "name": "MacKay-Jaycees Park",
+   "lat": 42.91584,
+   "lon": -85.634,
+   "address": "2401 Kalamazoo Ave SE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-8EF20797-3BC2-40B8-A2CC-0037AB8E7206",
+   "note": "One court had no net in April 2025"
+  },
+  {
+   "name": "Wilcox Park",
+   "lat": 42.95975,
+   "lon": -85.63124,
+   "address": "1561 Robinson Rd SE",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-496D703F-75CC-414E-84FA-C0554B5E58B3",
+   "pickleball": 1,
+   "note": "Three courts together and a fourth just north, which had no net in April 2025"
+  },
+  {
+   "name": "Mulick Park",
+   "lat": 42.93301,
+   "lon": -85.6286,
+   "address": "1632 Sylvan Ave SE",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-CDCC5629-FEAA-46F9-B57A-64ED2A0AFDC5",
+   "note": "One court had no net in April 2025"
+  },
+  {
+   "name": "Plaster Creek Family Park",
+   "lat": 42.92212,
+   "lon": -85.67445,
+   "address": "2401 Buchanan Ave SW",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-1164A6E0-6945-4ECF-A449-7B401CBE5F90"
+  },
+  {
+   "name": "Richmond Park",
+   "lat": 42.99606,
+   "lon": -85.69433,
+   "address": "963 Richmond St NW",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-3D255D21-D465-4F3F-9A39-581E6BF37F05"
+  },
+  {
+   "name": "Alger Park",
+   "lat": 42.92101,
+   "lon": -85.6448,
+   "address": "921 Alger St SE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-A47C0B5A-14CC-4A6C-91B5-480C604DA018",
+   "note": "On the Alger Middle School grounds. One court had no net in April 2025"
+  },
+  {
+   "name": "Gerald R. Ford Academic Center",
+   "lat": 42.9478,
+   "lon": -85.66075,
+   "address": "851 Madison Ave SE",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-DB66BB9C-646F-4D5F-8041-A78FA464B11F",
+   "note": "A city park that shares its grounds with a school. No nets were up in April 2025"
+  },
+  {
+   "name": "Briggs Park",
+   "lat": 42.99772,
+   "lon": -85.66004,
+   "address": "350 Knapp St NE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-7ED40454-4CE6-4ACF-8A12-1EE9D13759CB"
+  },
+  {
+   "name": "Cherry Park",
+   "lat": 42.95985,
+   "lon": -85.65035,
+   "address": "725 Cherry St SE",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.grandrapidsmi.gov/parks-and-facilities/details/?facilityId=TNT-COG-00000345-52EAE3F9-D04A-4E8F-92EC-AE985A0603BE",
+   "pickleball": 1
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Belknap Park": "Pickleball courts only on the April 2025 photo",
+  "Fuller Park": "Plain asphalt with basketball hoops on the April 2025 photo",
+  "Garfield Park": "Lines and nets gone on the April 2025 photo; satellite pictures from July and September 2026 show no new paint",
+  "Sweet Street Park": "Three courts with nets on the April 2025 photo, but the city's page for the park names only basketball",
+  "Union High School": "School courts, not on the city's list; named in the rules"
+ }
+}
