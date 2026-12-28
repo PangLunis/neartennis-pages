@@ -1,0 +1,508 @@
+{
+ "city": "Boise",
+ "state": "ID",
+ "checked": "2026-12-27",
+ "parks_word": "city parks",
+ "groups": [
+  "Reserve or walk on",
+  "Drop-in courts",
+  "Shared with city programs"
+ ],
+ "locality": {
+  "Reserve or walk on": "Boise",
+  "Drop-in courts": "Boise",
+  "Shared with city programs": "Boise"
+ },
+ "words": {
+  "title": "Public tennis courts in Boise, ID: map and how to reserve",
+  "desc": "{courts} public tennis courts at {parks} city parks in Boise, Idaho: where they are, which ones you can reserve by phone, which are drop-in only and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks.",
+  "sub": "At 17 parks you just show up. At 11 bigger ones you can also reserve a court by phone.",
+  "indoor": "Both of these are membership clubs, with a way in for non-members.",
+  "indoor_head": "Indoor clubs nearby"
+ },
+ "book": {
+  "url": "https://www.cityofboise.org/departments/parks-and-recreation/tennis-court-rules-and-regulations/",
+  "text": "Court rules",
+  "phone": "(208) 608-7680",
+  "more": [
+   [
+    "All city parks",
+    "https://www.cityofboise.org/departments/parks-and-recreation/parks/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "Call Boise Parks and Recreation at (208) 608-7680. 11 parks take reservations, and one court at each has to stay open for everyone."
+  ],
+  [
+   "Drop-in",
+   "17 parks don't take reservations. The courts there are open to the public for drop-in play."
+  ],
+  [
+   "Price",
+   "The city's pages don't list a price for tennis courts, so ask when you call."
+  ],
+  [
+   "Time limit",
+   "One hour when other players are waiting. A reserved court is exempt."
+  ],
+  [
+   "School teams",
+   "Boise School District teams come first on weekdays until 5:30 pm, from February to May and from August to October."
+  ],
+  [
+   "Lights",
+   "The city's pages don't mention lights at any tennis court, and we didn't find any we could confirm on aerial photos. The parks are open from sunrise to sunset, except Julia Davis Park, which stays open until midnight."
+  ],
+  [
+   "Pickleball",
+   "13 parks have pickleball lines on the tennis courts. At six of them players bring their own net, and play is limited to an hour if a group is waiting."
+  ],
+  [
+   "Snow",
+   "Courts are closed when they're covered in snow, and the city doesn't allow shoveling them."
+  ],
+  [
+   "Closed",
+   "The city lists the tennis courts at Willow Lane Park as closed, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's park pages",
+   "https://www.cityofboise.org/departments/parks-and-recreation/parks/"
+  ],
+  [
+   "its tennis court rules",
+   "https://www.cityofboise.org/departments/parks-and-recreation/tennis-court-rules-and-regulations/"
+  ],
+  [
+   "its pickleball page",
+   "https://www.cityofboise.org/departments/parks-and-recreation/activities-classes-and-sports/adult-sports/adult-pickleball/"
+  ],
+  [
+   "its Owyhee Park plan",
+   "https://www.cityofboise.org/departments/parks-and-recreation/parks/owyhee-park/owyhee-park-master-plan-update-court-conversion-proposal/"
+  ],
+  [
+   "its park map data",
+   "https://services1.arcgis.com/WHM6qC35aMtyAAlN/arcgis/rest/services/BPR_Park_Amenities/FeatureServer/0"
+  ]
+ ],
+ "source_note": "We checked the courts on aerial photos from May 2026, so a court changed since then may differ.",
+ "sources_differ": [
+  "The city's Owyhee page says it maintains 75 tennis courts across 30 parks. Its park pages and our photo count give 83 at 29 parks. The page doesn't list the 75, so the reason isn't known.",
+  "Milwaukee Park: the city's page gives it six courts, next to Capital High School. There are none inside the park's own shape on the May 2026 photo. The only six are 190 m north of it, beyond the school's football field, so that these are the ones is our reading.",
+  "Hobble Creek Park: the park page says 5835 N Discovery Way, the pickleball page 6050 N Park Meadow Way. Both are real addresses beside the park.",
+  "Peppermint Park: the park page says 2030 S Sumpter Way, the map layer 11855 W Peppermint Dr. The pickleball page repeats Hobble Creek's street by mistake.",
+  "Owyhee Park: the park page says 3131 S Owyhee St, the map layer 3400 W Elder St.",
+  "Julia Davis Park: the park's address is about 650 m from the courts, so the note says where they are."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   43.61404,
+   -116.20556
+  ],
+  [
+   "North End",
+   43.63303,
+   -116.21167
+  ],
+  [
+   "Garden City",
+   43.62211,
+   -116.23818
+  ],
+  [
+   "Boise Airport",
+   43.56006,
+   -116.20807
+  ],
+  [
+   "Bown Crossing",
+   43.57443,
+   -116.15468
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Camel's Back Park",
+   "area": "Reserve or walk on",
+   "lat": 43.63403,
+   "lon": -116.20109,
+   "address": "1200 Heron St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/camels-back-park/"
+  },
+  {
+   "name": "Cassia Park",
+   "area": "Reserve or walk on",
+   "lat": 43.59594,
+   "lon": -116.23738,
+   "address": "4600 W Camas St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/cassia-park/"
+  },
+  {
+   "name": "Fairmont Park",
+   "area": "Reserve or walk on",
+   "lat": 43.62602,
+   "lon": -116.28012,
+   "address": "7925 W Northview St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/fairmont-park/",
+   "note": "Next to Morley Nelson Elementary School"
+  },
+  {
+   "name": "Fort Boise Park",
+   "area": "Reserve or walk on",
+   "lat": 43.61645,
+   "lon": -116.1892,
+   "address": "155 E Garrison Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 5,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/fort-boise-park/"
+  },
+  {
+   "name": "Ivywild Park",
+   "area": "Reserve or walk on",
+   "lat": 43.58216,
+   "lon": -116.18921,
+   "address": "416 W Ivywild St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/ivywild-park/"
+  },
+  {
+   "name": "Julia Davis Park",
+   "area": "Reserve or walk on",
+   "lat": 43.60677,
+   "lon": -116.19995,
+   "address": "670 Julia Davis Dr",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 5,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/julia-davis-park/",
+   "note": "In the middle of the park, near the Greenbelt river path"
+  },
+  {
+   "name": "Milwaukee Park",
+   "area": "Reserve or walk on",
+   "lat": 43.6432,
+   "lon": -116.28007,
+   "address": "3950 N Milwaukee St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 5,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/milwaukee-park/",
+   "note": "The courts are beside Capital High School, north of its football field"
+  },
+  {
+   "name": "Owyhee Park",
+   "area": "Reserve or walk on",
+   "lat": 43.57378,
+   "lon": -116.22431,
+   "address": "3131 S Owyhee St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/owyhee-park/",
+   "note": "The city plans to turn these into 12 pickleball courts. It hasn't set a date"
+  },
+  {
+   "name": "Sunset Park",
+   "area": "Reserve or walk on",
+   "lat": 43.64466,
+   "lon": -116.2296,
+   "address": "2625 N 32nd St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/sunset-park/"
+  },
+  {
+   "name": "Williams Park",
+   "area": "Reserve or walk on",
+   "lat": 43.58946,
+   "lon": -116.1828,
+   "address": "201 W Williams St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/williams-park/"
+  },
+  {
+   "name": "Winstead Park",
+   "area": "Reserve or walk on",
+   "lat": 43.62848,
+   "lon": -116.2559,
+   "address": "6150 W Northview St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 3,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/winstead-park/"
+  },
+  {
+   "name": "Ann Morrison Park",
+   "area": "Drop-in courts",
+   "lat": 43.60751,
+   "lon": -116.21952,
+   "address": "1000 S Americana Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/ann-morrison-park/",
+   "note": "4 small kids' courts too"
+  },
+  {
+   "name": "Baggley Park",
+   "area": "Drop-in courts",
+   "lat": 43.5825,
+   "lon": -116.16469,
+   "address": "1410 E Parkcenter Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/baggley-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Boise Hills Park",
+   "area": "Drop-in courts",
+   "lat": 43.63258,
+   "lon": -116.18023,
+   "address": "651 E Clubview Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/boise-hills-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Castle Hills Park",
+   "area": "Drop-in courts",
+   "lat": 43.66882,
+   "lon": -116.2615,
+   "address": "5350 Eugene St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/castle-hills-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Catalpa Park",
+   "area": "Drop-in courts",
+   "lat": 43.65628,
+   "lon": -116.24536,
+   "address": "4516 W Catalpa Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/catalpa-park/"
+  },
+  {
+   "name": "Cypress Park",
+   "area": "Drop-in courts",
+   "lat": 43.56317,
+   "lon": -116.16335,
+   "address": "4382 S Tableridge Way",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/cypress-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Eagle Rock Park",
+   "area": "Drop-in courts",
+   "lat": 43.6033,
+   "lon": -116.16735,
+   "address": "2150 Old Penitentiary Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/eagle-rock-park/",
+   "note": "2 separate pickleball courts"
+  },
+  {
+   "name": "Elm Grove Park",
+   "area": "Drop-in courts",
+   "lat": 43.63703,
+   "lon": -116.21789,
+   "address": "2200 W Irene St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/elm-grove-park/"
+  },
+  {
+   "name": "Fairview Park",
+   "area": "Drop-in courts",
+   "lat": 43.62302,
+   "lon": -116.21942,
+   "address": "2300 W Idaho St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/fairview-park/",
+   "pickleball": 2,
+   "note": "The lines on the east court looked very faded in May 2026"
+  },
+  {
+   "name": "Helen B. Lowder Park",
+   "area": "Drop-in courts",
+   "lat": 43.57112,
+   "lon": -116.16235,
+   "address": "3450 S Law Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/helen-b-lowder-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Hobble Creek Park",
+   "area": "Drop-in courts",
+   "lat": 43.65944,
+   "lon": -116.34317,
+   "address": "5835 N Discovery Way",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/hobble-creek-park/",
+   "pickleball": 2,
+   "note": "12 separate pickleball courts. Pickleball tournaments can use the tennis courts too"
+  },
+  {
+   "name": "Mountain View Park",
+   "area": "Drop-in courts",
+   "lat": 43.63537,
+   "lon": -116.2694,
+   "address": "7006 W Ustick Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/mountain-view-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Optimist Youth Sports Complex",
+   "area": "Drop-in courts",
+   "lat": 43.69006,
+   "lon": -116.3102,
+   "address": "9889 W Hill Rd Pkwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/optimist-youth-sports-complex/",
+   "pickleball": 1
+  },
+  {
+   "name": "Peppermint Park",
+   "area": "Drop-in courts",
+   "lat": 43.5834,
+   "lon": -116.33081,
+   "address": "2030 S Sumpter Way",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/peppermint-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Phillippi Park",
+   "area": "Drop-in courts",
+   "lat": 43.58201,
+   "lon": -116.25003,
+   "address": "2299 S Phillippi St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/phillippi-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Shoshone Park",
+   "area": "Drop-in courts",
+   "lat": 43.57783,
+   "lon": -116.21619,
+   "address": "2800 W Canal St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/shoshone-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Terry Day Park",
+   "area": "Drop-in courts",
+   "lat": 43.59272,
+   "lon": -116.20572,
+   "address": "1225 S Federal Way",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/terry-day-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Manitou Park",
+   "area": "Shared with city programs",
+   "lat": 43.58669,
+   "lon": -116.19968,
+   "address": "2001 S Manitou Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityofboise.org/departments/parks-and-recreation/parks/manitou-park/",
+   "note": "Tennis only. The city runs programs here and can lock the courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Willow Lane Park": "2 courts with nets on the May 2026 photo, but the city's page says \"The tennis courts are closed\"",
+  "School courts (Boise State, high schools, junior highs)": "not city park courts, and the city's pages don't say when the public may play tennis there"
+ }
+}
