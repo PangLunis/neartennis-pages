@@ -1,0 +1,281 @@
+{
+ "city": "Springfield",
+ "state": "MO",
+ "gov": "Springfield-Greene County Park Board",
+ "checked": "2026-12-28",
+ "parks_word": "city parks and centers",
+ "words": {
+  "title": "Public tennis courts in Springfield, Missouri: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} parks and centers in Springfield, Missouri: where they are, which have lights, and what it costs to play. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks and centers in Springfield, Missouri.",
+  "sub": "Three places have lights: Cooper Tennis Complex, Gillenwaters and Perry. Cooper charges people without a pass for its outdoor courts. We found no fee for the other parks.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Cooper Tennis Complex has 12 indoor courts that people without a pass can use for a fee."
+ },
+ "book": {
+  "url": "https://www.parkboard.org/293/Membership-Fees",
+  "text": "Prices at Cooper Tennis Complex",
+  "phone": "417-837-5800",
+  "more": [
+   [
+    "The park board's list of outdoor tennis courts",
+    "https://www.parkboard.org/545/Outdoor-Tennis-Facilities"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Outdoor courts at Cooper",
+   "The center's fee page says $8 an hour for a court if you don't have a pass, and free if you do. The park board's April 2026 fee list says $12, plus a $15 guest fee for each person. Ask which one applies when you call."
+  ],
+  [
+   "Passes at Cooper",
+   "A pass costs $473 for one person, $646 for a family, $394 for a senior and $263 for a young person."
+  ],
+  [
+   "Neighborhood parks",
+   "We found no fee, no court hours and no way to reserve a court on the park board's pages. Its reservation site lists only pavilions."
+  ],
+  [
+   "Lights",
+   "The park board says the courts at Cooper, Gillenwaters and Perry are lighted. We saw light poles by some of the other courts on aerial photos, but its pages don't say if they light the tennis courts."
+  ],
+  [
+   "Lafayette Park",
+   "It has one court that we left out of the count. The park board's plan for the park has a rebuilt tennis and pickleball court, with the work set for 2026 and 2027."
+  ],
+  [
+   "Courts that are gone",
+   "The park board's pages still list a tennis court at Ewing, Glenwood and Meador parks. On February 2026 photos the courts at Ewing and Glenwood were gone, and Meador has 12 pickleball courts."
+  ]
+ ],
+ "sources": [
+  [
+   "outdoor tennis courts",
+   "https://www.parkboard.org/545/Outdoor-Tennis-Facilities"
+  ],
+  [
+   "Cooper Tennis Complex",
+   "https://www.parkboard.org/292/Cooper-Tennis-Complex"
+  ],
+  [
+   "passes and court fees at Cooper",
+   "https://www.parkboard.org/293/Membership-Fees"
+  ],
+  [
+   "fee list from April 2026 (PDF)",
+   "https://www.parkboard.org/DocumentCenter/View/610"
+  ],
+  [
+   "Lafayette Park plan",
+   "https://www.parkboard.org/855/Lafayette-Park-Master-Plan"
+  ],
+  [
+   "parks and facilities",
+   "https://www.parkboard.org/Facilities"
+  ],
+  [
+   "online reservations",
+   "https://anc.apm.activecommunities.com/parkboardspringfieldmo/reservation/landing"
+  ]
+ ],
+ "runs": "The park board",
+ "source_from": "the Springfield-Greene County Park Board",
+ "source_note": "We counted courts on aerial photos from February 7, 2026. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Gillenwaters: the park board says 12 lighted courts; an older aerial photo and the February 7, 2026 one both show 8.",
+  "Cooper's outdoor price: $8 per court per hour on the fee page, which has the current pass prices; $12 (range $10 to $15) plus the guest fee in the fee list marked 'Proposed for FY2026-27', dated April 17, 2026.",
+  "Perry Tennis Courts: the facility page's street address is about somewhere else; its text and the tennis page both say National and Bennett, and that is where the six courts are."
+ ],
+ "labels": [
+  [
+   "Airport",
+   37.24298,
+   -93.38891
+  ],
+  [
+   "Bass Pro Shops",
+   37.1798,
+   -93.2971
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Cooper Tennis Complex",
+   "lat": 37.2197,
+   "lon": -93.2487,
+   "address": "2331 E Pythian St",
+   "courts": 17,
+   "lit": 17,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/292/Cooper-Tennis-Complex",
+   "note": "The count includes the 2,500-seat stadium court. There are 12 indoor courts too. Open 7 a.m. to 10 p.m. Monday to Friday, 8 a.m. to 9 p.m. Saturday and Sunday",
+   "phone": "417-837-5800"
+  },
+  {
+   "name": "Gillenwaters Tennis Complex",
+   "lat": 37.14802,
+   "lon": -93.29229,
+   "address": "3635 S Jefferson Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Gillenwaters-Tennis-Complex-42",
+   "note": "The park board's page says 12 courts. We counted 8 on a February 2026 photo"
+  },
+  {
+   "name": "Perry Tennis Courts",
+   "lat": 37.18859,
+   "lon": -93.27738,
+   "address": "S National Ave and E Bennett St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Perry-Tennis-Courts-119",
+   "note": "On the east side of Phelps Grove Park"
+  },
+  {
+   "name": "Doling Park",
+   "lat": 37.24627,
+   "lon": -93.28875,
+   "address": "301 E Talmage St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Doling-Park-32",
+   "note": "The paint looked faded on a February 2026 photo"
+  },
+  {
+   "name": "Grant Beach Park",
+   "lat": 37.2231,
+   "lon": -93.30095,
+   "address": "1401 N Grant Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Grant-Beach-Park-44",
+   "note": "Two pairs of courts"
+  },
+  {
+   "name": "Jenny Lincoln Park",
+   "lat": 37.2004,
+   "lon": -93.2915,
+   "address": "300 E Harrison St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Jenny-Lincoln-Park-49",
+   "note": "The net was up on a February 2026 photo, but we couldn't make out any lines"
+  },
+  {
+   "name": "Nichols Park",
+   "lat": 37.2171,
+   "lon": -93.31662,
+   "address": "1900 W Nichols St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Nichols-Park-69",
+   "pickleball": 1
+  },
+  {
+   "name": "Phelps Grove Park",
+   "lat": 37.19099,
+   "lon": -93.28382,
+   "address": "950 E Bennett St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Phelps-Grove-Park-77",
+   "note": "These two are on the west side of the park. The six Perry courts are on the east side"
+  },
+  {
+   "name": "Silver Springs Park",
+   "lat": 37.22067,
+   "lon": -93.27837,
+   "address": "1100 N Hampton Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Silver-Springs-Park-87",
+   "note": "The surface looked patched on a February 2026 photo"
+  },
+  {
+   "name": "Smith Park",
+   "lat": 37.22536,
+   "lon": -93.26752,
+   "address": "1536 E Division St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Smith-Park-88",
+   "note": "We could see cracks on a February 2026 photo"
+  },
+  {
+   "name": "Tom Watkins Park",
+   "lat": 37.239,
+   "lon": -93.32004,
+   "address": "2100 W High St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Tom-Watkins-Park-94"
+  },
+  {
+   "name": "Washington Park",
+   "lat": 37.22839,
+   "lon": -93.28287,
+   "address": "1600 N Summit Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Washington-Park-101"
+  },
+  {
+   "name": "Westport Park",
+   "lat": 37.20542,
+   "lon": -93.34241,
+   "address": "3157 W Mount Vernon St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Westport-Park-104",
+   "pickleball": 2
+  },
+  {
+   "name": "Zagonyi Park",
+   "lat": 37.20413,
+   "lon": -93.32097,
+   "address": "W Mount Vernon St and S Park Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.parkboard.org/Facilities/Facility/Details/Zagonyi-Park-109",
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Lafayette Park": "One court on the February 7, 2026 photo; not on the park board's tennis page; to be rebuilt 2026-2027",
+  "Ewing Sports Complex": "Court gone on the February 7, 2026 photo",
+  "Glenwood Park": "Court removed on the February 7, 2026 photo",
+  "Meador Park": "12 pickleball courts, no tennis court",
+  "Fassnight Park": "Handball wall courts, no tennis court"
+ }
+}
