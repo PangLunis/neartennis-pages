@@ -1,0 +1,343 @@
+{
+ "city": "Norfolk",
+ "state": "VA",
+ "gov": "City of Norfolk",
+ "checked": "2026-12-28",
+ "parks_word": "parks, centers and schools",
+ "groups": [
+  "City parks and centers",
+  "School courts on the city's list"
+ ],
+ "locality": {
+  "City parks and centers": "Norfolk",
+  "School courts on the city's list": "Norfolk"
+ },
+ "words": {
+  "title": "Public tennis courts in Norfolk, Virginia: map, lights and closed courts",
+  "desc": "{courts} public tennis courts at {parks} parks, centers and schools in Norfolk, Virginia: where they are, which look worn, which are closed or being rebuilt, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts in Norfolk, Virginia: 25 at seven city parks and centers, and 50 at ten schools on the city's own tennis list.",
+  "sub": "Several places have been rebuilt or closed since the city made its list, so we counted from newer photos. We found no fee and no way to reserve a court on the city's website.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Centers in and around Norfolk where non-members can play. The two in the city both let anyone book a court."
+ },
+ "indoor_miles": 15,
+ "book": {
+  "url": "https://www.norfolk.gov/6238/Tennis",
+  "text": "City's list of tennis courts",
+  "phone": "757-823-4291",
+  "more": [
+   [
+    "Pickleball courts",
+    "https://www.norfolk.gov/5925/Pickleball"
+   ],
+   [
+    "City parks",
+    "https://www.norfolk.gov/5423/Parks"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "The city's tennis page gives places and addresses, but no hours, price or way to reserve. For Tarrallton Park the city says it's first come, first served. The parks office is at 757-823-4291."
+  ],
+  [
+   "School courts",
+   "Norfolk Public Schools manages these. The city's capital plan calls the courts on school property public, but the city's tennis page gives no public hours. Don't count on them during school or team practice."
+  ],
+  [
+   "Lights",
+   "The city's project list said Lake Taylor High's rebuilt courts would get lights, and new poles were up in 2025. A city council member's news post says Lafayette Park's courts have lights. In June 2025 we also saw light poles at Northside Park, Granby High and Norview High. We don't know when any of them are on."
+  ],
+  [
+   "Closed or being rebuilt",
+   "Barraud Park: the city's list says closed for renovation. A reopening ceremony set for September 26, 2026 was postponed during flooding, and we couldn't confirm a new date. Maury High: courts removed for a new school, due in late 2028 with six new ones. Larchmont Elementary: satellite pictures from fall 2026 show the old courts torn up and new ones being built. Norfolk Fitness and Wellness Center: closed, with four tennis courts planned in a new building due in fall 2027."
+  ],
+  [
+   "On the city's list but not counted",
+   "Norview Middle's courts were rebuilt in 2025 on a shorter slab, and we haven't seen how many there are now. At Northside Middle and Rosemont Middle we saw no playable tennis courts in June 2025."
+  ],
+  [
+   "Next in line",
+   "The city's capital plan says Azalea Gardens Middle School and Tarrallton Park are the next courts due for improvements."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Norfolk: tennis courts",
+   "https://www.norfolk.gov/6238/Tennis"
+  ],
+  [
+   "City of Norfolk: pickleball courts",
+   "https://www.norfolk.gov/5925/Pickleball"
+  ],
+  [
+   "City of Norfolk: parks",
+   "https://www.norfolk.gov/5423/Parks"
+  ],
+  [
+   "City of Norfolk: capital improvement plan, 2027 to 2031 (PDF)",
+   "https://www.norfolk.gov/DocumentCenter/View/113999/14-Capital-Improvement-Plan"
+  ],
+  [
+   "City of Norfolk: new Maury High School",
+   "https://www.norfolk.gov/6623/Project-Overview"
+  ],
+  [
+   "City of Norfolk: new fitness and wellness center",
+   "https://www.norfolk.gov/6500/Enhanced-Norfolk-Fitness-Wellness-Center"
+  ],
+  [
+   "WHRO: Barraud Park's reopening, September 24, 2026",
+   "https://www.whro.org/local-government/2026-09-24/after-three-years-norfolks-historic-barraud-park-to-reopen-with-multi-million-dollar-renovation"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We counted courts on federal aerial photos from June 20, 2025. Lakewood Park was a building site that day, so its three courts come from a city council member's February 2025 news post on the plan and from satellite pictures through December 2026. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Lakewood Park: the city's tennis page lists 9 courts; they were torn out in 2025 and the plan was 3 tennis courts, 3 pickleball courts and 1 multi-use court.",
+  "Northside Park: the city's tennis page lists 6 courts; the June 20, 2025 photo shows 7.",
+  "Larrymore Elementary: the city's tennis page lists 4 courts; the June 20, 2025 photo shows 3 and a small practice space.",
+  "Maury High: the city's tennis page lists 8 courts; its project page says they were removed.",
+  "Norview Middle: the city's tennis page lists 6 courts; the slab was rebuilt about 17 metres shorter in 2025.",
+  "Lake Taylor High's lights: from the city's parks project list as archived in March 2025; that page is no longer online."
+ ],
+ "labels": [
+  [
+   "Naval Station Norfolk",
+   36.94167,
+   -76.29734
+  ],
+  [
+   "Ocean View",
+   36.95006,
+   -76.24652
+  ],
+  [
+   "Military Circle",
+   36.8552,
+   -76.20915
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Fergus Reid Tennis Courts",
+   "area": "City parks and centers",
+   "lat": 36.8683033,
+   "lon": -76.3085358,
+   "address": "911 Orapax St",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Three blue courts and five older, worn ones",
+   "pickleball": 2
+  },
+  {
+   "name": "Northside Park",
+   "area": "City parks and centers",
+   "lat": 36.928527,
+   "lon": -76.2536887,
+   "address": "8400 Tidewater Dr",
+   "courts": 7,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Six courts in pairs and one on its own. The city's list says six. Light poles stand beside the courts",
+   "url": "https://www.norfolk.gov/Facilities/Facility/Details/Northside-Park-38"
+  },
+  {
+   "name": "Lakewood Park",
+   "area": "City parks and centers",
+   "lat": 36.8902058,
+   "lon": -76.265354,
+   "address": "1612 Willow Wood Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2025. The city's list still shows the nine old courts",
+   "url": "https://www.norfolk.gov/Facilities/Facility/Details/Lakewood-Park-37"
+  },
+  {
+   "name": "Tarrallton Park",
+   "area": "City parks and centers",
+   "lat": 36.9265104,
+   "lon": -76.2219482,
+   "address": "2100 Tarrallton Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "First come, first served. Worn in June 2025, and satellite pictures show a new blue surface since fall 2026",
+   "url": "https://www.norfolk.gov/Facilities/Facility/Details/Tarrallton-Park-40"
+  },
+  {
+   "name": "Lafayette Park",
+   "area": "City parks and centers",
+   "lat": 36.8805773,
+   "lon": -76.2805479,
+   "address": "3500 Granby St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Park hours are dawn to dusk",
+   "pickleball": 2,
+   "url": "https://www.norfolk.gov/Facilities/Facility/Details/Lafayette-Park-36"
+  },
+  {
+   "name": "Berkley Park",
+   "area": "City parks and centers",
+   "lat": 36.8283413,
+   "lon": -76.2768779,
+   "address": "706 Walker Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Huntersville Community Center",
+   "area": "City parks and centers",
+   "lat": 36.8600852,
+   "lon": -76.2743707,
+   "address": "830 Goff St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Three pickleball courts sit beside it"
+  },
+  {
+   "name": "Lake Taylor High School",
+   "area": "School courts on the city's list",
+   "lat": 36.8699538,
+   "lon": -76.1968926,
+   "address": "1384 Kempsville Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Rebuilt in 2025, with two pickleball courts beside them. The courts are at the east end of the school grounds"
+  },
+  {
+   "name": "Booker T. Washington High School",
+   "area": "School courts on the city's list",
+   "lat": 36.8537634,
+   "lon": -76.2678023,
+   "address": "1111 Park Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Granby High School",
+   "area": "School courts on the city's list",
+   "lat": 36.9076416,
+   "lon": -76.2783055,
+   "address": "7101 Granby St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand along the courts"
+  },
+  {
+   "name": "Norview High School",
+   "area": "School courts on the city's list",
+   "lat": 36.898918,
+   "lon": -76.2405938,
+   "address": "6501 Chesapeake Blvd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand on both sides of the courts"
+  },
+  {
+   "name": "Academy for Discovery at Lakewood",
+   "area": "School courts on the city's list",
+   "lat": 36.882414,
+   "lon": -76.263717,
+   "address": "1701 Alsace Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Azalea Gardens Middle School",
+   "area": "School courts on the city's list",
+   "lat": 36.910716,
+   "lon": -76.2123821,
+   "address": "7721 Azalea Garden Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn, with lines that were hard to see in June 2025. The city plans to improve these courts"
+  },
+  {
+   "name": "William H. Ruffner Academy",
+   "area": "School courts on the city's list",
+   "lat": 36.8461717,
+   "lon": -76.2756897,
+   "address": "610 May Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Very worn in June 2025, with weeds on the courts"
+  },
+  {
+   "name": "James Blair Middle School",
+   "area": "School courts on the city's list",
+   "lat": 36.8696241,
+   "lon": -76.2956472,
+   "address": "730 Spotswood Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Larrymore Elementary School",
+   "area": "School courts on the city's list",
+   "lat": 36.9110301,
+   "lon": -76.2215754,
+   "address": "7600 Halprin Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's list says four. We saw three, plus a small fenced practice space"
+  },
+  {
+   "name": "Little Creek Elementary School",
+   "area": "School courts on the city's list",
+   "lat": 36.9177916,
+   "lon": -76.2089545,
+   "address": "7901 Nancy Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn in June 2025"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Barraud Park": "Closed for renovation on the city's tennis page; reopening not confirmed",
+  "Maury High School": "Courts removed for the new school",
+  "Larchmont Elementary School": "Being rebuilt; opening not confirmed",
+  "Norview Middle School": "Rebuilt in 2025; new number of courts not seen",
+  "Northside Middle School": "No tennis courts seen on the June 20, 2025 photo",
+  "Rosemont Middle School": "Broken slab without lines on the June 20, 2025 photo",
+  "Norfolk Fitness and Wellness Center": "Closed March 28, 2025 and torn down",
+  "Ocean View Elementary School": "Two worn courts on the photo, but not on the city's tennis list"
+ }
+}
