@@ -1,0 +1,178 @@
+{
+ "city": "Santa Monica",
+ "state": "CA",
+ "gov": "City of Santa Monica",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Santa Monica, California: map, lights and fees",
+  "desc": "{courts} public tennis courts at {parks} city parks in Santa Monica, California: where they are, which have lights, which are free, and how to reserve. Checked {date}.",
+  "sub": "Courts at five of the parks are free, with no booking. Reed Park and Ocean View Park charge a fee and take reservations.",
+  "day_head": "Courts without lights"
+ },
+ "book": {
+  "url": "https://www.santamonica.gov/process-explainers/how-to-reserve-a-tennis-court",
+  "text": "How to reserve a court",
+  "phone": "310-394-6011",
+  "more": [
+   [
+    "Fees, free courts and court rules",
+    "https://www.santamonica.gov/programs/tennis"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Free courts",
+   "Clover, Douglas, Los Amigos, Marine and Memorial parks are free and first come, first served. The city lists all but Los Amigos as open 8 a.m. to 10 p.m. every day."
+  ],
+  [
+   "Courts with a fee",
+   "At Reed Park and Ocean View Park the city lists a court fee of $4 for Santa Monica residents and $5 for everyone else. Its page doesn't say how long that covers."
+  ],
+  [
+   "Reserving",
+   "Residents can buy a reservation card for $14 a year and book up to three days ahead. Without the card, you can reserve only for the same day."
+  ],
+  [
+   "Canceling",
+   "Call or visit Reed Park at least six hours ahead, or the city charges $4 for each hour you reserved."
+  ],
+  [
+   "When others are waiting",
+   "Play one set, with a warm-up of five minutes at most, or rally for 30 minutes. One person can't hold a court when two or more people are waiting."
+  ],
+  [
+   "Santa Monica High School",
+   "The city says you need a permit to play on the high school's courts, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Santa Monica: tennis",
+   "https://www.santamonica.gov/programs/tennis"
+  ],
+  [
+   "City of Santa Monica: how to reserve a tennis court",
+   "https://www.santamonica.gov/process-explainers/how-to-reserve-a-tennis-court"
+  ],
+  [
+   "City of Santa Monica: pickleball",
+   "https://www.santamonica.gov/programs/pickleball"
+  ],
+  [
+   "City of Santa Monica: Reed Park",
+   "https://www.santamonica.gov/places/parks/reed-park"
+  ],
+  [
+   "City of Santa Monica: Ocean View Park",
+   "https://www.santamonica.gov/places/parks/ocean-view-park"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from April 9, 2026.",
+ "sources_differ": [
+  "Ocean View Park: the park's page gives 2701 Barnard Way, the reservation page 2600 Bernard Way. The first is used.",
+  "Santa Monica High School: the city says 7 courts, we count 6 on the April 9, 2026 photo. Not on the page.",
+  "Memorial Park's weekend pickleball ends at 2 p.m. in one place on the city's page and 2:15 p.m. in another."
+ ],
+ "labels": [
+  [
+   "Santa Monica Pier",
+   34.0089,
+   -118.4974
+  ],
+  [
+   "Montana Avenue",
+   34.02683,
+   -118.50178
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Reed Park",
+   "lat": 34.02221,
+   "lon": -118.49555,
+   "address": "1133 7th St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "There's a court fee. The city says the courts can be in high demand and suggests reserving",
+   "url": "https://www.santamonica.gov/places/parks/reed-park"
+  },
+  {
+   "name": "Memorial Park",
+   "lat": 34.02111,
+   "lon": -118.48156,
+   "address": "1401 Olympic Blvd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 4,
+   "note": "Free. The city also runs paid pickleball sessions on these courts, Monday to Thursday evenings and on weekends until early afternoon",
+   "pickleball": 4
+  },
+  {
+   "name": "Marine Park",
+   "lat": 34.00513,
+   "lon": -118.46636,
+   "address": "Marine St and 17th St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 3,
+   "note": "Free"
+  },
+  {
+   "name": "Clover Park",
+   "lat": 34.01532,
+   "lon": -118.45629,
+   "address": "Ocean Park Blvd and 25th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Free"
+  },
+  {
+   "name": "Douglas Park",
+   "lat": 34.03644,
+   "lon": -118.47984,
+   "address": "Wilshire Blvd and 25th St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Free. There's a court on each side of the playground"
+  },
+  {
+   "name": "Los Amigos Park",
+   "lat": 34.00671,
+   "lon": -118.48166,
+   "address": "6th St and Hollister Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "note": "Free, but school classes and programs come first. It's usually open after 6 p.m. on weekdays and all day on weekends"
+  },
+  {
+   "name": "Ocean View Park",
+   "lat": 33.99968,
+   "lon": -118.48404,
+   "address": "2701 Barnard Way",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near the beach. There's a court fee. You can reserve for Saturdays and Sundays only",
+   "url": "https://www.santamonica.gov/places/parks/ocean-view-park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Santa Monica High School": "School courts, permit needed",
+  "John Adams Middle School": "School courts, with set pickleball hours on weekends",
+  "Colorado Center Park": "Private land"
+ }
+}
