@@ -1,0 +1,188 @@
+{
+ "city": "Jersey City",
+ "state": "NJ",
+ "gov": "City of Jersey City, Hudson County",
+ "runs": "The city or the county",
+ "checked": "2026-12-28",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Jersey City, New Jersey: map and lights",
+  "desc": "{courts} public tennis courts at {parks} parks in Jersey City, New Jersey: where they are, which have lights, and how to reserve one at Lincoln Park. Checked {date}.",
+  "sub": "Lincoln Park has 21 of them. Hudson County takes reservations there by phone, up to two days ahead.",
+  "day_head": "Courts without listed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Places where non-members can play. Edgewater is in New Jersey and the rest are in New York City. A few only offer classes or lessons."
+ },
+ "indoor_miles": 9,
+ "indoor_pages": [
+  [
+   "New York",
+   "/indoor-tennis/new-york/"
+  ],
+  [
+   "New Jersey",
+   "/indoor-tennis/new-jersey/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.hcnj.us/wp-content/uploads/2025/05/Licoln-Park-Tennis.pdf",
+  "text": "Lincoln Park tennis rules (PDF)",
+  "phone": "201-362-8483",
+  "more": [
+   [
+    "City's list of tennis courts",
+    "https://jcrec.recdesk.com/Community/Facility?type=8"
+   ],
+   [
+    "Lincoln Park page",
+    "https://www.hcnj.us/parks/lincoln-park/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Lincoln Park hours",
+   "The county says the courts are open 8 a.m. to 9 p.m. every day, and that hours can change. You need a reservation from 1 to 9 p.m. Monday to Friday, and from 8 a.m. to 9 p.m. on Saturday and Sunday."
+  ],
+  [
+   "Reserving there",
+   "Reservations are by phone only, no more than two days ahead. Call 201-362-8483 between 9 a.m. and 5 p.m."
+  ],
+  [
+   "On the day",
+   "Bring photo ID and arrive ten minutes early. You get one hour. You can ask for more time if a court is free. Only players with a court are allowed inside the tennis area."
+  ],
+  [
+   "Fees",
+   "The county's tennis sheet and park pages don't name a court fee, so ask when you call."
+  ],
+  [
+   "City parks",
+   "The city lists five parks with tennis courts, but its pages don't say how to get a court there. At Hamilton Park, the neighborhood association says both courts are first come, first served."
+  ],
+  [
+   "City park hours",
+   "The city's park rules open its parks from 6 a.m. to 10 p.m. Each park posts its own hours."
+  ],
+  [
+   "Just outside the city",
+   "Washington Park has more county tennis courts. They are over the line in Union City, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Jersey City: tennis courts on the recreation site",
+   "https://jcrec.recdesk.com/Community/Facility?type=8"
+  ],
+  [
+   "Hudson County: Lincoln Park",
+   "https://www.hcnj.us/parks/lincoln-park/"
+  ],
+  [
+   "Hudson County: Lincoln Park tennis reservations, May 2025 (PDF)",
+   "https://www.hcnj.us/wp-content/uploads/2025/05/Licoln-Park-Tennis.pdf"
+  ],
+  [
+   "Hudson County: parks questions and answers",
+   "https://www.hcnj.us/hcparks/parks-faqs/"
+  ],
+  [
+   "City of Jersey City: Recreation and Open Space Master Plan, 2008 (PDF)",
+   "https://data.jerseycitynj.gov/api/datasets/1.0/master-plans/attachments/13_jersey_city_recreation_master_plan_pdf"
+  ],
+  [
+   "Hamilton Park Neighborhood Association: tennis courts",
+   "https://hpnajc.org/City-Resources-&-Links"
+  ],
+  [
+   "City park rules, chapter 239 (PDF, neighborhood association's copy)",
+   "https://hpna.wildapricot.org/resources/Documents/239parkord.pdf"
+  ]
+ ],
+ "source_from": "the city and Hudson County",
+ "source_note": "We counted the courts on aerial photos from May 2025. Lights come from the city's 2008 parks plan, the neighborhood association and light poles on aerial photos.",
+ "sources_differ": [
+  "Bayside Park: the recreation site gives 1 Bayside Park Drive, the city's 2016 park list 480 Garfield Avenue. The first is used.",
+  "Audubon Park, Leonard Gordon Park and McGovern Park had tennis courts in the city's 2008 plan. They aren't on its list now, and May 2025 photos show no tennis court there."
+ ],
+ "labels": [],
+ "parks": [
+  {
+   "name": "Lincoln Park",
+   "lat": 40.72438,
+   "lon": -74.08627,
+   "address": null,
+   "courts": 21,
+   "lit": 21,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.hcnj.us/parks/lincoln-park/",
+   "phone": "201-362-8483",
+   "note": "County park. You need a reservation from 1 to 9 p.m. on weekdays and all day on weekends. Pickleball has its own courts beside these"
+  },
+  {
+   "name": "Pershing Field",
+   "lat": 40.74315,
+   "lon": -74.05382,
+   "address": "201 Central Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=109"
+  },
+  {
+   "name": "Bayside Park",
+   "lat": 40.69848,
+   "lon": -74.08026,
+   "address": "1 Bayside Park Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=77"
+  },
+  {
+   "name": "Hamilton Park",
+   "lat": 40.72783,
+   "lon": -74.04439,
+   "address": "25 West Hamilton Pl",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=86",
+   "note": "The two courts are in separate pens. The neighborhood association says to use the sign-up sheet on each gate"
+  },
+  {
+   "name": "Terrace Avenue Park",
+   "lat": 40.75259,
+   "lon": -74.05659,
+   "address": "Terrace Ave & Thorne St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=197",
+   "note": "Also called Edward Crincoli Park. The lines looked faded on a May 2025 aerial photo"
+  },
+  {
+   "name": "Berry Lane Park",
+   "lat": 40.71112,
+   "lon": -74.06925,
+   "address": "1000 Garfield Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=143"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Washington Park": "The county's courts there are in Union City",
+  "McGovern Park": "A painted slab with no lines or net on photos from 2020 and May 2025, and not on the city's list",
+  "Leonard Gordon Park": "No tennis court on the May 2025 photo, and not on the city's list",
+  "Audubon Park": "Now a soccer court and basketball, and not on the city's list"
+ }
+}
