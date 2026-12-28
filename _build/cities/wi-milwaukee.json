@@ -1,0 +1,339 @@
+{
+ "city": "Milwaukee",
+ "state": "WI",
+ "gov": "Milwaukee County",
+ "checked": "2026-12-27",
+ "parks_word": "county parks",
+ "indoor_miles": 16,
+ "words": {
+  "title": "Public tennis courts in Milwaukee, WI: map, lights, reservations",
+  "desc": "{courts} public tennis courts at {parks} county parks in and around Milwaukee, Wisconsin: where they are, which have lights, how to reserve, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} county parks in Milwaukee and the suburbs around it.",
+  "sub": "Courts are free when nobody has reserved them, except at Dineen and Sherman, which are by reservation only. Reserving costs a fee.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "Paley Tennis Center rents courts to non-members. At the Elite clubs you can play as a member's guest.",
+  "indoor_head": "Indoor clubs nearby"
+ },
+ "book": {
+  "url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?display=detail&module=FR&sort=Facility&Type=TennisCourt",
+  "text": "Reserve a county court",
+  "phone": "414-257-8030",
+  "more": [
+   [
+    "County tennis page",
+    "https://county.milwaukee.gov/EN/Parks/Experience/Sports/Tennis"
+   ],
+   [
+    "Milwaukee Recreation",
+    "https://www.milwaukeerecreation.net/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walk on",
+   "The county says you may use a court at no cost if it isn't reserved. Dineen and Sherman are by reservation only."
+  ],
+  [
+   "Reserve",
+   "Book online for a fee. The county's tennis page doesn't say how much it is. For questions, call its Organized Sports Office at 414-257-8030."
+  ],
+  [
+   "Season",
+   "Reservations run from April 1 to November 1, weather permitting. The county says courts stay open as long as the weather allows before winter, and reopen in spring."
+  ],
+  [
+   "Hours and lights",
+   "Seven parks are lit for night play. At Jackson and Kosciuszko the lights need a reservation. The county lists court hours as dawn to dusk and gives no closing time for the lit courts."
+  ],
+  [
+   "Pickleball",
+   "The county lists pickleball courts at Jackson, Froemming and West Milwaukee parks."
+  ],
+  [
+   "City playfields",
+   "Milwaukee's playfields have tennis courts too, including Wick, Vincent, Juneau, Lincoln and Sijan. Milwaukee Recreation runs them, and they aren't in our count."
+  ]
+ ],
+ "source_from": "the county",
+ "runs": "The county",
+ "sources": [
+  [
+   "Tennis page",
+   "https://county.milwaukee.gov/EN/Parks/Experience/Sports/Tennis"
+  ],
+  [
+   "Sports page",
+   "https://county.milwaukee.gov/EN/Parks/Experience/Sports-Rec"
+  ],
+  [
+   "Pickleball page",
+   "https://county.milwaukee.gov/EN/Parks/Experience/Sports/Pickleball"
+  ],
+  [
+   "Court addresses (June 2025)",
+   "https://mkecoparks.helpscoutdocs.com/article/258-where-can-i-play-tennis-in-the-parks"
+  ]
+ ],
+ "source_note": "We checked the courts on the county's aerial photos from spring 2026, so a court changed since then may differ.",
+ "sources_differ": [
+  "Dineen: the county lists 4 lighted courts; the spring 2026 photo shows 5, with light poles only around the north pair. Counted as 5 with 2 lit, with a note.",
+  "Sherman and Noyes: the county's June 2025 help article lists 4 and 3 lighted courts; its current tennis page lists only daylight courts. The current page is used.",
+  "Jackson: 3 painted courts on the photo, two of them now with pickleball courts. The county lists 1 for tennis.",
+  "Sherman and Kosciuszko: the county's two lists give different street addresses. The one closer to the courts is used."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   43.0341,
+   -87.9173
+  ],
+  [
+   "Bay View",
+   42.9959,
+   -87.8968
+  ],
+  [
+   "Airport",
+   42.9465,
+   -87.8973
+  ],
+  [
+   "Wauwatosa",
+   43.0494,
+   -88.0079
+  ],
+  [
+   "West Allis",
+   43.0167,
+   -88.007
+  ],
+  [
+   "Oak Creek",
+   42.8987,
+   -87.9178
+  ],
+  [
+   "Glendale",
+   43.125,
+   -87.9286
+  ],
+  [
+   "Franklin",
+   42.8886,
+   -88.0384
+  ]
+ ],
+ "parks": [
+  {
+   "name": "McKinley Park",
+   "lat": 43.05396,
+   "lon": -87.88551,
+   "address": "1750 N Lincoln Memorial Dr",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Lake Park",
+   "lat": 43.07245,
+   "lon": -87.87053,
+   "address": "3233 E Kenwood Blvd",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Kosciuszko Park",
+   "lat": 43.0061,
+   "lon": -87.92248,
+   "address": "712 W Becher St",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lights only with a reservation"
+  },
+  {
+   "name": "Humboldt Park",
+   "lat": 42.99191,
+   "lon": -87.9,
+   "address": "3000 S Howell Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court has patches in its surface"
+  },
+  {
+   "name": "Dineen Park",
+   "lat": 43.08462,
+   "lon": -87.99815,
+   "address": "6901 W Vienna Ave",
+   "courts": 5,
+   "lit": 2,
+   "reserve": 5,
+   "walkon": 0,
+   "note": "The county lists 4 lighted courts. We count 5, with light poles only around the north pair"
+  },
+  {
+   "name": "Sheridan Park",
+   "lat": 42.95686,
+   "lon": -87.8497,
+   "address": "4800 S Lake Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "Cudahy"
+  },
+  {
+   "name": "Jackson Park",
+   "lat": 42.99714,
+   "lon": -87.96156,
+   "address": "3500 W Forest Home Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Lights only with a reservation. Pickleball courts next to it"
+  },
+  {
+   "name": "Sherman Park",
+   "lat": 43.07473,
+   "lon": -87.96503,
+   "address": "3001 N 41st St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 6,
+   "walkon": 0,
+   "note": "Light poles stand by the north four, but the county now lists all 6 as daylight courts"
+  },
+  {
+   "name": "Grant Park",
+   "lat": 42.91907,
+   "lon": -87.85047,
+   "address": null,
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "South Milwaukee",
+   "note": "Courts are off S Lake Dr near Pine St"
+  },
+  {
+   "name": "Zablocki Park",
+   "lat": 42.97324,
+   "lon": -87.96098,
+   "address": "3717 W Howard Ave",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "Greenfield"
+  },
+  {
+   "name": "Madison Park",
+   "lat": 43.10196,
+   "lon": -88.0334,
+   "address": "9800 W Glendale Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "Wauwatosa",
+   "note": "Paint was very worn in spring 2026"
+  },
+  {
+   "name": "Greene Park",
+   "lat": 42.9682,
+   "lon": -87.86616,
+   "address": "4235 S Lipton Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "St. Francis"
+  },
+  {
+   "name": "LaFollette Park",
+   "lat": 43.01991,
+   "lon": -88.029,
+   "address": "9418 W Washington St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "West Allis",
+   "note": "Paint was worn in spring 2026"
+  },
+  {
+   "name": "Noyes Park",
+   "lat": 43.14706,
+   "lon": -88.01243,
+   "address": "8235 W Good Hope Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Very worn, with moss at the edges, in spring 2026"
+  },
+  {
+   "name": "Rainbow Park",
+   "lat": 43.02323,
+   "lon": -88.05952,
+   "address": "700 S 119th St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "West Allis",
+   "backboard": true
+  },
+  {
+   "name": "Wilson Recreation Center",
+   "lat": 42.97156,
+   "lon": -87.94426,
+   "address": "4001 S 20th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Hales Corners Park",
+   "lat": 42.93887,
+   "lon": -88.0595,
+   "address": "5765 S New Berlin Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "town": "Hales Corners"
+  },
+  {
+   "name": "Kern Park",
+   "lat": 43.08239,
+   "lon": -87.89374,
+   "address": "3614 N Humboldt Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "McGovern Park": "One worn court on the photo. In the county's 2025 help article, not on its current tennis page.",
+  "Brown Deer Park": "Not on the county's list; the old court pads are a storage yard on the spring 2026 photo.",
+  "McCarty Park": "Not on the county's tennis list; worn courts with mixed lines on the photo.",
+  "West Milwaukee Park": "The county lists it for pickleball only.",
+  "City playfields": "Run by Milwaukee Recreation. Named in the rules, not counted."
+ }
+}
