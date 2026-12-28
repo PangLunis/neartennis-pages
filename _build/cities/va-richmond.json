@@ -1,0 +1,285 @@
+{
+ "city": "Richmond",
+ "state": "VA",
+ "checked": "2026-12-28",
+ "parks_word": "city parks and centers",
+ "indoor_miles": 16,
+ "words": {
+  "title": "Public tennis courts in Richmond, VA: map, lights, reservations",
+  "desc": "{courts} public tennis courts at {parks} city parks and centers in Richmond, Virginia: where they are, which have lights, how to reserve one for $5 an hour, and an indoor court nearby. Checked {date}.",
+  "sub": "To reserve a court, call the city's scheduling office. The city lists $5 a court an hour.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daylight courts",
+  "indoor": "The closest indoor court we know of that anyone can book. It's one court, about 16 miles northwest of downtown.",
+  "indoor_head": "Indoor club nearby"
+ },
+ "book": {
+  "url": "https://www.rva.gov/parks-recreation/scheduling-events-and-fees",
+  "text": "Fees and scheduling",
+  "phone": "804-646-0761",
+  "more": [
+   [
+    "City tennis list",
+    "https://www.rva.gov/parks-recreation/athletics-division"
+   ],
+   [
+    "All park facilities",
+    "https://www.rva.gov/parks-recreation/about-department"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserve",
+   "Call the scheduling office at 804-646-0761. The city lists $5 a court an hour, in prices that took effect July 1, 2024. People who live outside Richmond pay 30% more."
+  ],
+  [
+   "Permit fee",
+   "The same price list has a $25 permit processing fee for using public grounds, and you don't get it back. Ask whether it applies to your booking."
+  ],
+  [
+   "Walk on",
+   "The city's pages don't say how walk-on play works or whether anything is charged for it."
+  ],
+  [
+   "Lights",
+   "The city names lights for tennis at Byrd and Battery, both for \"anytime play\"."
+  ],
+  [
+   "Hours",
+   "City parks are open from sunrise to sunset. The city says Byrd Park's tennis courts are the exception there."
+  ],
+  [
+   "Listed, but no court found",
+   "The city's tennis lists also name Abner Clay Park, Gillies Creek Park, Greene Playground, Lucks Field, and the Blackwell, Broad Rock, Thomas B. Smith, Thompson and Whitcomb Court community centers. We saw no tennis court at any of them on the February 2025 photos."
+  ]
+ ],
+ "sources": [
+  [
+   "Athletics and tennis list",
+   "https://www.rva.gov/parks-recreation/athletics-division"
+  ],
+  [
+   "Park facilities list",
+   "https://www.rva.gov/parks-recreation/about-department"
+  ],
+  [
+   "Scheduling and fees",
+   "https://www.rva.gov/parks-recreation/scheduling-events-and-fees"
+  ],
+  [
+   "Byrd Park",
+   "https://www.rva.gov/parks-recreation/byrd-park"
+  ],
+  [
+   "Battery Park",
+   "https://www.rva.gov/parks-recreation/battery-park"
+  ],
+  [
+   "Forest Hill Park",
+   "https://www.rva.gov/parks-recreation/forest-hill-park"
+  ],
+  [
+   "Park projects",
+   "https://www.rva.gov/node/11896"
+  ]
+ ],
+ "source_note": "The city doesn't say how many courts each park has, so we counted them on aerial photos from February 2025. A court changed since then may differ.",
+ "sources_differ": [
+  "The city says it maintains 'more than 140' tennis courts, and its inventory says 136. We found 50 at the 24 places it lists.",
+  "Byrd Park: the city still writes 600 South Boulevard. The street is now S Arthur Ashe Blvd.",
+  "Fees: an older city page (scheduling-events-and-fees-0) has $35 and $50 a court and a $15 permit fee, with the office's former address. We use the page dated July 1, 2024.",
+  "Forest Hill, Bill Robinson, Bryan, Powhatan, Broad Rock Sports Complex and Hotchkiss are on the city's pickleball list too. Westover's pickleball pen isn't."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   37.53882,
+   -77.43356
+  ],
+  [
+   "Scott's Addition",
+   37.56959,
+   -77.47122
+  ],
+  [
+   "Belle Isle",
+   37.5292,
+   -77.45284
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Byrd Park",
+   "lat": 37.54742,
+   "lon": -77.47932,
+   "address": "600 S Arthur Ashe Blvd",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.rva.gov/parks-recreation/byrd-park",
+   "note": "The tennis courts stay open after sunset, when the rest of the park closes"
+  },
+  {
+   "name": "Battery Park",
+   "lat": 37.56685,
+   "lon": -77.43982,
+   "address": "2803 Dupont Cir",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.rva.gov/parks-recreation/battery-park",
+   "note": "Push-button lights. The courts are by Hawthorne Ave and Overbrook Rd. Arthur Ashe learned to play here"
+  },
+  {
+   "name": "Westover Community Center",
+   "lat": 37.52017,
+   "lon": -77.49014,
+   "address": "1301 Jahnke Rd",
+   "courts": 7,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The narrow pen at the north end is pickleball"
+  },
+  {
+   "name": "Mary Munford Playground",
+   "lat": 37.56298,
+   "lon": -77.50026,
+   "address": "211 Westmoreland St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked worn in February 2025"
+  },
+  {
+   "name": "Reid Community Center",
+   "lat": 37.48755,
+   "lon": -77.5079,
+   "address": "1301 Whitehead Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Fisher Community Center",
+   "lat": 37.54692,
+   "lon": -77.58244,
+   "address": "3701 Garden Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Fonticello Park",
+   "lat": 37.51639,
+   "lon": -77.46179,
+   "address": "2813 Bainbridge St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also called Carter Jones Park. Shorter youth lines are painted inside the courts"
+  },
+  {
+   "name": "Forest Hill Park",
+   "lat": 37.51895,
+   "lon": -77.47473,
+   "address": "4021 Forest Hill Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.rva.gov/parks-recreation/forest-hill-park",
+   "note": "Pickleball courts next door"
+  },
+  {
+   "name": "Ann Hardy Plaza",
+   "lat": 37.5749,
+   "lon": -77.41652,
+   "address": "3300 1st Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Bill Robinson Playground",
+   "lat": 37.52963,
+   "lon": -77.4054,
+   "address": "721 N 35th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand by the court, but the city doesn't say whether they're for tennis. Pickleball courts next door"
+  },
+  {
+   "name": "Broad Rock Sports Complex",
+   "lat": 37.4841,
+   "lon": -77.48185,
+   "address": "4825 Old Warwick Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to six pickleball courts"
+  },
+  {
+   "name": "Bryan Park",
+   "lat": 37.59419,
+   "lon": -77.4705,
+   "address": "4308 Hermitage Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball courts next door"
+  },
+  {
+   "name": "Chimborazo Playground",
+   "lat": 37.52782,
+   "lon": -77.41446,
+   "address": "2900 E Grace St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shorter youth lines are painted inside the court"
+  },
+  {
+   "name": "Hotchkiss Field Community Center",
+   "lat": 37.56941,
+   "lon": -77.42223,
+   "address": "701 E Brookland Park Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand by the court, but the city doesn't say whether they're for tennis. Next to six pickleball courts"
+  },
+  {
+   "name": "Powhatan Community Center",
+   "lat": 37.51578,
+   "lon": -77.40535,
+   "address": "5051 Northampton St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Light poles stand by the court, but the city doesn't say whether they're for tennis. Pickleball courts next door"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Petronius S. Jones Park": "One tennis court beside two pickleball courts on the February 14, 2025 photo, but the city lists the park only for pickleball.",
+  "J.L. Francis Community Center": "Two worn courts with faded lines and no nets on the February 14, 2025 photo. Not on the city's tennis lists.",
+  "Oak Grove Playground": "A futsal court, not tennis.",
+  "Nine listed places": "Abner Clay (basketball only), Blackwell (basketball), Broad Rock Community Center (new school building), Gillies Creek (ball fields), Greene (school building), Lucks Field and Thomas B. Smith (building sites), Thompson (ball fields), Whitcomb Court (bare pad without lines)."
+ }
+}
