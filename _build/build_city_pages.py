@@ -63,7 +63,7 @@ def how(r):
 def court_row(r):
     bits = []
     if 0 < r.get("lit", 0) < r["courts"]: bits.append(f'Lights on {r["lit"]} of {r["courts"]}')
-    if r.get("lights"): bits.append("Lights")
+    if r.get("lights") and not 0 < r["lit"] < r["courts"]: bits.append("Lights")
     bits.append(how(r))
     if r.get("backboard"): bits.append("Backboard")
     if r.get("surface"): bits.append(r["surface"])
