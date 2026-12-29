@@ -24,7 +24,7 @@ CENTERS, PARKS = "City tennis centers", "Courts at city parks"
 ROWS = {
   CENTERS: [
     ("H-E-B Tennis Center", 27.7652582, -97.4129993, "1520 Shely St", 22, 22, 0, "Open Monday to Friday 9 a.m. to 10 p.m. and weekends 9 a.m. to 6 p.m. Hours can change with the weather and on holidays. The covered courts here are for pickleball and aren't counted", HEB, "361-826-1710", HEBBOOK),
-    ("Al Kruse Tennis Center", 27.7871164, -97.4000698, "502 King St", 7, 7, 0, "One of the seven is a narrow singles court. Pickleball has its own ten courts here. Call for the day's hours", KRUSE, "361-885-6972", KRUSEBOOK),
+    ("Al Kruse Tennis Center", 27.7871164, -97.4000698, "502 King St", 7, 7, 0, "One of the seven is a narrow singles court. Open Monday to Friday 9 a.m. to 10 p.m. and weekends 9 a.m. to 6 p.m. Pickleball has its own ten courts here", KRUSE, "361-885-6972", KRUSEBOOK),
   ],
   PARKS: [
     ("Commodore Park", 27.62148, -97.22658, "14202 Commodores Dr", 2, 0, 0, "New courts on North Padre Island, opened in November 2026, with four pickleball courts beside them. The city says the park has evening lighting, but not whether it covers the courts", COMMODORE, None, None),
@@ -74,6 +74,7 @@ city = {
     ["City of Corpus Christi: 2024 tennis center lease with the fee list (PDF)", LEASE],
     ["City of Corpus Christi: council memo on the proposed fees, March 2026 (Word file)", MEMO],
     ["H-E-B Tennis Center: hours", HEB],
+    ["Al Kruse Tennis Center: hours", KRUSE],
     ["H-E-B Tennis Center: how to book", HEBBOOK],
     ["Al Kruse Tennis Center: how to book", KRUSEBOOK],
   ],
