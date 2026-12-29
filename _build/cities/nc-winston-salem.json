@@ -1,0 +1,403 @@
+{
+ "city": "Winston-Salem",
+ "state": "NC",
+ "gov": "City of Winston-Salem",
+ "checked": "2026-12-29",
+ "parks_word": "parks",
+ "indoor_miles": 30,
+ "groups": [
+  "Parks with lights",
+  "More city courts"
+ ],
+ "locality": {
+  "Parks with lights": "Winston-Salem",
+  "More city courts": "Winston-Salem"
+ },
+ "words": {
+  "title": "Public tennis courts in Winston-Salem, NC: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} parks in Winston-Salem, North Carolina: which have lights, which are free, how to book the clay courts at Hanes Park. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Winston-Salem, North Carolina. Twelve of those parks have lights.",
+  "sub": "The city says its courts are free and first come, first served, except at the Joe White Tennis Center in Hanes Park.",
+  "indoor_head": "Nearest indoor tennis",
+  "indoor": "The closest indoor center we know of that isn't only for members is in Greensboro, about 28 miles east. Taylor Tennis Center in Clemmons has six indoor courts, but its site doesn't say if non-members can play, so call first: 336-766-9195."
+ },
+ "book": {
+  "url": "https://servefirstracquetsports.com/",
+  "text": "Joe White Tennis Center: courts and booking",
+  "phone": "336-727-2137",
+  "more": [
+   [
+    "Joe White membership prices",
+    "https://servefirstracquetsports.com/membership/"
+   ],
+   [
+    "Union Cross Park court fees",
+    "https://www.forsyth.cc/parks/UnionCross/fees.aspx"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "City courts",
+   "The city says all its tennis courts are free and first come, first served, except the ones at Joe White Tennis Center. The center can reserve other city courts for its tennis programs."
+  ],
+  [
+   "Joe White Tennis Center",
+   "Serve First Racquet Sports runs the center for the city. Its site has yearly memberships that cover court booking: $250 for an adult, $200 for ages 5 to 17 or 55 and over, and $500 for a family. We found no price for a single visit, so call and ask."
+  ],
+  [
+   "Union Cross Park",
+   "Forsyth County runs this one. Two of its three courts have lights, and all three are for tennis and pickleball. The county's parks are open sunrise to sunset unless a sign says otherwise."
+  ],
+  [
+   "City park hours",
+   "The city says all its parks are open from 7 a.m. to 10:30 p.m."
+  ],
+  [
+   "Lights",
+   "The city's court map says which of its parks have lights. The city doesn't say when they go on and off."
+  ],
+  [
+   "Just outside the city",
+   "Tanglewood Park in Clemmons, a county park, has tennis courts too. Call 336-778-6260 to reserve one, and ask the price. The park charges $2 to drive in."
+  ],
+  [
+   "Where the lists differ",
+   "The city's tennis page says it has 112 courts and its parks page says 80. We counted 76 at 19 city parks: 73 on the city's court map, plus three at Polo Park. The city's park list also names six parks where we saw no court ready for tennis in October 2025. Little Creek, Old Town and Sedge Garden have pickleball courts now, Weston has a faded court with no net, and we saw no tennis court at Happy Hill or Hathaway. The court map marks the Hanes Park courts as closed, but the tennis center lists open hours."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Winston-Salem: tennis",
+   "https://www.cityofws.org/1960/Tennis"
+  ],
+  [
+   "City of Winston-Salem: parks and what each one has",
+   "https://www.cityofws.org/932/Parks"
+  ],
+  [
+   "City of Winston-Salem: court map",
+   "https://experience.arcgis.com/experience/2455f9178c214697be6acbe045240161"
+  ],
+  [
+   "City of Winston-Salem: pickleball courts",
+   "https://www.cityofws.org/3448/Court-Locations"
+  ],
+  [
+   "Joe White Tennis Center: hours and booking",
+   "https://servefirstracquetsports.com/"
+  ],
+  [
+   "Joe White Tennis Center: memberships",
+   "https://servefirstracquetsports.com/membership/"
+  ],
+  [
+   "Forsyth County: Union Cross Park courts",
+   "https://www.forsyth.cc/parks/UnionCross/facilities.aspx"
+  ],
+  [
+   "Forsyth County: Union Cross Park fees",
+   "https://www.forsyth.cc/parks/UnionCross/fees.aspx"
+  ],
+  [
+   "Forsyth County: Union Cross Park rules",
+   "https://www.forsyth.cc/parks/UnionCross/rules.aspx"
+  ],
+  [
+   "Forsyth County: Tanglewood tennis",
+   "https://www.forsyth.cc/parks/Tanglewood/tennis.aspx"
+  ],
+  [
+   "Forsyth County: Tanglewood Park",
+   "https://www.forsyth.cc/parks/Tanglewood/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We compared the counts with aerial photos from October 2025, and with satellite pictures from 2025 and 2026. Contains modified Copernicus Sentinel data 2026.",
+ "labels": [
+  [
+   "Waughtown",
+   36.066,
+   -80.208
+  ],
+  [
+   "Wake Forest University",
+   36.137,
+   -80.27
+  ],
+  [
+   "Salem Lake",
+   36.1019,
+   -80.1683
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Hanes Park (Joe White Tennis Center)",
+   "lat": 36.09891,
+   "lon": -80.2635,
+   "address": "625 W End Blvd",
+   "courts": 20,
+   "lit": 20,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "note": "Fourteen clay courts and six hard. Book online with a free account, or call. Open 8 a.m. to 8 p.m. Monday to Thursday, 9 a.m. to 3 p.m. Saturday and noon to 6 p.m. Sunday. Closed Friday",
+   "url": "https://servefirstracquetsports.com/",
+   "phone": "336-727-2137",
+   "lights": true
+  },
+  {
+   "name": "Bolton Park",
+   "lat": 36.06831,
+   "lon": -80.29281,
+   "address": "1590 Bolton St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Central Park",
+   "lat": 36.08189,
+   "lon": -80.24008,
+   "address": "801 E Salem Ave",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Fourteenth Street Park",
+   "lat": 36.11139,
+   "lon": -80.22205,
+   "address": "2020 E 14th St",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Granville Park",
+   "lat": 36.08389,
+   "lon": -80.25129,
+   "address": "700 Granville Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "lights": true
+  },
+  {
+   "name": "Leinbach Park",
+   "lat": 36.11911,
+   "lon": -80.32095,
+   "address": "3511 Sally Kirk Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "lights": true
+  },
+  {
+   "name": "Miller Park",
+   "lat": 36.08541,
+   "lon": -80.28214,
+   "address": "400 Leisure Ln",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "lights": true
+  },
+  {
+   "name": "Parkland Park",
+   "lat": 36.05331,
+   "lon": -80.25442,
+   "address": "1660 Brewer Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "lights": true
+  },
+  {
+   "name": "Piney Grove Park",
+   "lat": 36.15664,
+   "lon": -80.27005,
+   "address": "4725 Indiana Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Reynolds Park",
+   "lat": 36.08716,
+   "lon": -80.20387,
+   "address": "2450 Reynolds Park Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "South Fork Park",
+   "lat": 36.08502,
+   "lon": -80.32577,
+   "address": "4403 Country Club Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "backboard": true,
+   "lights": true
+  },
+  {
+   "name": "Union Cross Park",
+   "lat": 36.04436,
+   "lon": -80.13545,
+   "address": "1935 Union Cross Rd",
+   "courts": 3,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 3,
+   "note": "A Forsyth County park. $5 an hour, or $8 an hour for lessons or teams. Call to reserve",
+   "url": "https://www.forsyth.cc/parks/UnionCross/facilities.aspx",
+   "phone": "336-703-2500",
+   "lights": true
+  },
+  {
+   "name": "Ardmore Park",
+   "lat": 36.0791,
+   "lon": -80.27495,
+   "address": "1021 Melrose St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts"
+  },
+  {
+   "name": "Griffith Park",
+   "lat": 36.04044,
+   "lon": -80.26759,
+   "address": "1471 W Clemmonsville Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts"
+  },
+  {
+   "name": "Helen Nichols Park",
+   "lat": 36.13352,
+   "lon": -80.20759,
+   "address": "3521 Carver School Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "backboard": true
+  },
+  {
+   "name": "Jerry King Park",
+   "lat": 36.15798,
+   "lon": -80.23334,
+   "address": "976 Motor Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts"
+  },
+  {
+   "name": "Kimberley Park",
+   "lat": 36.1177,
+   "lon": -80.25389,
+   "address": "2001 Pittsburgh Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Some cracks on an October 2025 aerial photo"
+  },
+  {
+   "name": "Oak Summit Park",
+   "lat": 36.17155,
+   "lon": -80.25353,
+   "address": "406 Oak Summit Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Six pickleball courts beside it"
+  },
+  {
+   "name": "Polo Park",
+   "lat": 36.1286,
+   "lon": -80.29812,
+   "address": "1850 Polo Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "These courts aren't on the city's court map, so we don't know if they have lights. We saw none on an October 2025 aerial photo"
+  },
+  {
+   "name": "Shaffner Park",
+   "lat": 36.10432,
+   "lon": -80.30572,
+   "address": "900 Yorkshire Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "backboard": true,
+   "note": "Six pickleball courts beside them"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Little Creek Park": "On the city's tennis list; pickleball courts only, October 2025 photo and the city's pickleball page",
+  "Old Town Park": "On the city's tennis list; pickleball courts only, October 2025 photo and the city's pickleball page",
+  "Sedge Garden Park": "On the city's tennis list; pickleball courts only, October 2025 photo and the city's pickleball page",
+  "Weston Park": "Half a worn slab with faded tennis lines and no net, October 2025 photo",
+  "Happy Hill Park": "On the city's tennis list; no tennis court on an October 2025 photo",
+  "Hathaway Park": "On the city's tennis list; no tennis court on an October 2025 photo",
+  "Tanglewood Park": "In Clemmons, outside the city",
+  "School, university, club, apartment and homeowners' courts": "Not city or county parks"
+ },
+ "sources_differ": [
+  "Tennis page 112 courts, parks page 80, court map 73; we count 76 city courts and 3 county courts"
+ ]
+}
