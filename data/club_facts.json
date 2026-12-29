@@ -1,6 +1,6 @@
 {
- "version": 2026122906,
- "generated": "2026-12-29T10:05:19",
+ "version": 2026122907,
+ "generated": "2026-12-29T11:00:19",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -67046,6 +67046,69 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "the-courts-cape-coral",
+   "name": "The Courts Cape Coral",
+   "aliases": [],
+   "lat": 26.64212,
+   "lon": -81.98045,
+   "address": "420 SW 2nd Ave, Cape Coral, FL 33991",
+   "facts": {
+    "factId": "the-courts-cape-coral",
+    "name": "The Courts Cape Coral",
+    "publicPlay": "yes",
+    "publicPlayNote": "City center with 12 lit hard courts for tennis, plus pickleball. Without a membership you pay $10 a person per day, and you need to create a non-member account before you play.",
+    "accessLabel": null,
+    "nonMemberRate": "$10 a person",
+    "hours": "Mon-Sat 7am-9pm, Sun 8am-8pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (239) 574-0808",
+    "website": "https://playthecourtscapecoral.com/",
+    "bookingURL": "https://playthecourtscapecoral.com/memberships/",
+    "sourceURL": "https://playthecourtscapecoral.com/memberships/",
+    "checked": "2026-12-29",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$250",
+      "period": "year"
+     },
+     {
+      "plan": "Individual, monthly",
+      "price": "$35",
+      "period": "month"
+     },
+     {
+      "plan": "Individual, quarterly",
+      "price": "$90",
+      "period": "3 months"
+     },
+     {
+      "plan": "Couple",
+      "price": "$350",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$500",
+      "period": "year"
+     },
+     {
+      "plan": "Junior (under 18)",
+      "price": "$100",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "People who live outside Cape Coral pay $25 more on annual memberships.",
+    "duesURL": "https://playthecourtscapecoral.com/memberships/"
    }
   }
  ]
