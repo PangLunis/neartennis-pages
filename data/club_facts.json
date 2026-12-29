@@ -1,6 +1,6 @@
 {
- "version": 2026122810,
- "generated": "2026-12-28T19:32:02",
+ "version": 2026122811,
+ "generated": "2026-12-28T20:43:44",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -58555,9 +58555,9 @@
     "factId": "reno-tennis-center-reno",
     "name": "Reno Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Open to everyone. $6 a person booked online one day ahead, or $5 two days ahead with a free guest account.",
+    "publicPlayNote": "Open to everyone. $6 to book online one day ahead without an account, or $5 a person two days ahead with a free guest account.",
     "accessLabel": null,
-    "nonMemberRate": "$5–$6 a person",
+    "nonMemberRate": "$5–$6 to book",
     "hours": null,
     "seasonal": null,
     "indoor": false,
@@ -58568,8 +58568,8 @@
     "phone": "+1 (775) 689-2975",
     "website": "https://www.tennisnation.com/facility/",
     "bookingURL": null,
-    "sourceURL": "https://www.tennisnation.com/facility/",
-    "checked": "2026-12-26",
+    "sourceURL": "https://www.tennisnation.com/membership/",
+    "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -66584,6 +66584,38 @@
     ],
     "initiationFee": null,
     "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "caughlin-athletic-club-reno",
+   "name": "Caughlin Athletic Club",
+   "aliases": [],
+   "lat": 39.49555,
+   "lon": -119.8665,
+   "address": "4100 Caughlin Pkwy, Reno, NV 89519",
+   "facts": {
+    "factId": "caughlin-athletic-club-reno",
+    "name": "Caughlin Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Non-members can join Cardio Tennis and Live Ball for $20 a class. A guest fee covers other play: $20 for adults, $10 under 21.",
+    "accessLabel": "Classes, or guest fee",
+    "nonMemberRate": "$20 a class",
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (775) 747-6006",
+    "website": "https://www.caughlinclub.com/tennis/",
+    "bookingURL": null,
+    "sourceURL": "https://www.caughlinclub.com/tennis/leagues-drop-in/",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
     "duesURL": null
    }
   }
