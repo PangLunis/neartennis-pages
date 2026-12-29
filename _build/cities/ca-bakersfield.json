@@ -1,0 +1,360 @@
+{
+ "city": "Bakersfield",
+ "state": "CA",
+ "gov": "City of Bakersfield",
+ "checked": "2026-12-29",
+ "parks_word": "parks",
+ "indoor_miles": 11,
+ "groups": [
+  "City parks with lights",
+  "Other city parks",
+  "North of the River district parks"
+ ],
+ "locality": {
+  "City parks with lights": "Bakersfield",
+  "Other city parks": "Bakersfield",
+  "North of the River district parks": "Bakersfield"
+ },
+ "words": {
+  "title": "Public tennis courts in Bakersfield, California: map and lights",
+  "desc": "{courts} public tennis courts at {parks} parks in and around Bakersfield, California: which have lights, park hours and what the city charges. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in and around Bakersfield, California. Fifteen of those parks have lights.",
+  "sub": "We found no hourly price and no booking rule for tennis on the city's pages, only a day fee for tournaments."
+ },
+ "book": {
+  "url": "https://www.bakersfieldcity.us/parks-facilities",
+  "text": "City parks and rental information",
+  "phone": "661-326-3866",
+  "more": [
+   [
+    "North of the River park hours",
+    "https://www.norfun.org/nor-park-hours"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Turning up to play",
+   "The city's parks page doesn't mention booking a tennis court. When Jastro Park's new courts opened in June 2024, KBAK reported that people could use them without a reservation."
+  ],
+  [
+   "Price",
+   "The city's proposed 2025-26 fee list has tennis courts only under tournaments, at $62 a day. The $15 an hour in the city's pickleball guide is for pickleball."
+  ],
+  [
+   "Renting a park",
+   "The city takes park reservations in person, up to 120 days ahead and no later than 1 p.m. two business days before."
+  ],
+  [
+   "Hours",
+   "The city's pickleball guide gives park hours of 5 a.m. to 10 p.m. North of the River parks are open 6 a.m. to 10 p.m. every day."
+  ],
+  [
+   "Lights",
+   "The city and the district don't list lights park by park. We marked the parks where an aerial photo from January 31, 2026 shows lamps at the courts, so we can't say whether they all work. At Belcourt and City in the Hills we saw no lamps."
+  ],
+  [
+   "Where the lists differ",
+   "The city's 2026 amenities chart also marks tennis at Bridle Creek Park, but the January 2026 photo shows no court there, so we left it out. The city's parks plan counts 25 tennis courts. We count 21 in its parks."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Bakersfield: parks and facilities",
+   "https://www.bakersfieldcity.us/parks-facilities"
+  ],
+  [
+   "City of Bakersfield: park amenities chart, 2026 (PDF)",
+   "https://www.bakersfieldcity.us/asset/3b19aacd-76a1-46c9-85d9-0e59b9d95e79"
+  ],
+  [
+   "City of Bakersfield: park addresses (PDF)",
+   "https://www.bakersfieldcity.us/asset/c8dc7089-f48d-403d-9270-f0be7b9f83f3"
+  ],
+  [
+   "City of Bakersfield: proposed fee list 2025-26 (PDF)",
+   "https://content.civicplus.com/api/assets/ca-bakersfield/8c9a8e76-09e9-42c1-8e1a-7244438b276c?cache=1800"
+  ],
+  [
+   "City of Bakersfield: Recreation and Parks Master Plan (PDF)",
+   "https://content.civicplus.com/api/assets/ca-bakersfield/fc263e0a-13ee-48a2-948b-89157d1630ab?cache=1800"
+  ],
+  [
+   "North of the River Recreation and Park District: park hours",
+   "https://www.norfun.org/nor-park-hours"
+  ],
+  [
+   "KBAK: Centennial Park's courts reopen, July 2025",
+   "https://bakersfieldnow.com/news/local/tennis-courts-at-centennial-park-reopen-after-major-upgrades-led-lighjts-measure-n-fund-project-bakersfield-california"
+  ],
+  [
+   "KBAK: Jastro Park's new courts, June 2024",
+   "https://bakersfieldnow.com/news/local/bakersfield-welcomes-newly-renovated-pickleball-tennis-courts-to-jastro-park"
+  ],
+  [
+   "KBAK: new courts planned for Wilson Park, February 2026",
+   "https://bakersfieldnow.com/news/local/new-pickleball-tennis-and-basketball-courts-planned-for-wilson-park-public-safety-vital-services-measure-bakersfield-kern-county-california"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We compared the counts with aerial photos from January 31, 2026, and with satellite pictures through December 2026. Contains modified Copernicus Sentinel data 2026.",
+ "labels": [
+  [
+   "Downtown",
+   35.385,
+   -119.006
+  ],
+  [
+   "Rosedale",
+   35.406,
+   -119.158
+  ],
+  [
+   "Oildale",
+   35.42,
+   -119.02
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Beale Park",
+   "lat": 35.3615966,
+   "lon": -119.0250839,
+   "address": "500 Oleander Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "Six pickleball courts beside it",
+   "lights": true
+  },
+  {
+   "name": "Campus Park South",
+   "lat": 35.3147668,
+   "lon": -119.099169,
+   "address": "8800 District Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "Three pickleball courts beside it",
+   "lights": true
+  },
+  {
+   "name": "Centennial Park",
+   "lat": 35.360808,
+   "lon": -119.052892,
+   "address": "400 Montclair St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "New LED lights since 2025: push a button to turn them on",
+   "lights": true
+  },
+  {
+   "name": "Dr. Martin Luther King Jr. Park",
+   "lat": 35.366414,
+   "lon": -118.9912284,
+   "address": "1000 S Owens St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "One of the two nets was missing on a January 2026 aerial photo",
+   "lights": true
+  },
+  {
+   "name": "Haggin Oaks Park",
+   "lat": 35.3321616,
+   "lon": -119.1041116,
+   "address": "9200 McInnes Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "Three pickleball courts beside it",
+   "lights": true
+  },
+  {
+   "name": "Jastro Park",
+   "lat": 35.373723,
+   "lon": -119.0354235,
+   "address": "2900 Truxtun Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "Redone in 2024, with twelve pickleball courts beside it",
+   "lights": true
+  },
+  {
+   "name": "Siemon Park",
+   "lat": 35.4010315,
+   "lon": -118.9571816,
+   "address": "3300 Redlands Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Silver Creek Park",
+   "lat": 35.3028267,
+   "lon": -119.0809957,
+   "address": "7011 Harris Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Wayside Park",
+   "lat": 35.3408132,
+   "lon": -119.0154065,
+   "address": "1200 Ming Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City parks with lights",
+   "note": "Badly cracked and without nets on a January 2026 aerial photo",
+   "lights": true
+  },
+  {
+   "name": "Belcourt Park",
+   "lat": 35.3192998,
+   "lon": -119.1368246,
+   "address": "3801 Windermere St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Other city parks"
+  },
+  {
+   "name": "City in the Hills Park",
+   "lat": 35.4037,
+   "lon": -118.89145,
+   "address": "10000 City Hills Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Other city parks"
+  },
+  {
+   "name": "Wilson Park",
+   "lat": 35.3326007,
+   "lon": -119.0288183,
+   "address": "2400 Wilson Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Other city parks",
+   "note": "Rebuilt in 2026. The city planned one tennis court and two pickleball courts here. We couldn't confirm that they're open yet, or that they have lights"
+  },
+  {
+   "name": "Fruitvale Norris Park",
+   "lat": 35.4181,
+   "lon": -119.07356,
+   "address": "6221 Norris Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "North of the River district parks",
+   "note": "Just outside the city limits",
+   "url": "https://www.norfun.org/fruitvale-norris-park",
+   "lights": true
+  },
+  {
+   "name": "Madison Grove Park",
+   "lat": 35.4200714,
+   "lon": -119.1163527,
+   "address": "10115 Norris Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "North of the River district parks",
+   "url": "https://www.norfun.org/madison-grove-park",
+   "lights": true
+  },
+  {
+   "name": "North Rosedale Park",
+   "lat": 35.39334,
+   "lon": -119.12839,
+   "address": "3635 Jewetta Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "North of the River district parks",
+   "note": "No net on a January 2026 aerial photo",
+   "url": "https://www.norfun.org/north-rosedale-park",
+   "lights": true
+  },
+  {
+   "name": "Silver Oak Park",
+   "lat": 35.37353,
+   "lon": -119.17821,
+   "address": "15855 Opus One Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "North of the River district parks",
+   "note": "Just outside the city limits",
+   "url": "https://www.norfun.org/silver-oak-park",
+   "lights": true
+  },
+  {
+   "name": "Stockdale River Ranch Community Park",
+   "lat": 35.35067,
+   "lon": -119.18398,
+   "address": null,
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "North of the River district parks",
+   "note": "Off South Heath Road, south of Stockdale Highway. Four pickleball courts beside it",
+   "url": "https://www.norfun.org/stockdale-river-ranch-community-park",
+   "lights": true
+  },
+  {
+   "name": "Westdale Park",
+   "lat": 35.3695655,
+   "lon": -119.1607016,
+   "address": "15200 Westdale Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "North of the River district parks",
+   "url": "https://www.norfun.org/westdale-park",
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bridle Creek Park": "The city's chart marks tennis, but aerial photos from January 2026 and satellite pictures through December 2026 show no court",
+  "Greenacres Community Center": "Its tennis courts are now eight pickleball courts",
+  "Jefferson Park": "Basketball only, and no tennis mark on the city's chart",
+  "Bakersfield Sports Village": "The city's plan has tennis courts here later; none seen yet",
+  "Kern County parks": "No tennis court seen from the air at the county parks in and near the city",
+  "Club, apartment, school and mobile-home community courts": "Private, or not on the city's or the district's lists"
+ }
+}
