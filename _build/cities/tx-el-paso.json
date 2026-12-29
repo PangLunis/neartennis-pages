@@ -1,0 +1,362 @@
+{
+ "city": "El Paso",
+ "state": "TX",
+ "gov": "City of El Paso",
+ "checked": "2026-12-29",
+ "parks_word": "parks",
+ "groups": [
+  "Parks with lights",
+  "More courts"
+ ],
+ "locality": {
+  "Parks with lights": "El Paso",
+  "More courts": "El Paso"
+ },
+ "words": {
+  "title": "Public tennis courts in El Paso, TX: map, lights and park hours",
+  "desc": "{courts} public tennis courts at {parks} parks in El Paso, Texas: which have lights, which have pickleball lines, when the parks close. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in El Paso, Texas. Sixteen of those parks have lights.",
+  "sub": "We found no court fee and no way to book a tennis court on the city's site. To ask, call the city's parks office."
+ },
+ "book": {
+  "url": "https://gis.elpasotexas.gov/parksfinder/",
+  "text": "The city's map of parks",
+  "phone": "915-212-0092",
+  "more": [
+   [
+    "City park rentals and permits (PDF)",
+    "https://www.elpasotexas.gov/assets/Documents/CoEP/Parks/Rentals/Rental-and-Permits-updated.pdf"
+   ],
+   [
+    "Ascarate Park",
+    "https://www.epcountyparks.com/ascaratepark"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Fees and booking",
+   "The city's June 2026 list of park rentals and permits covers shelters, pavilions and park grounds. It has no tennis courts on it. A gathering of 50 or more people in a city park needs a $65 permit."
+  ],
+  [
+   "City park hours",
+   "City parks close at 10 p.m. from October through April, and at 11 p.m. from May through September. They open again at 6 a.m."
+  ],
+  [
+   "Parks office",
+   "Open Monday to Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to noon. To report a problem in a city park, call 311."
+  ],
+  [
+   "Ascarate Park",
+   "El Paso County runs this one. It's open 5:30 a.m. to 11 p.m. from March through September, and 6 a.m. to 10 p.m. from October to March. The county says there's no gate fee on normal days. Parking costs $5 on Easter, Memorial Day, Independence Day and Labor Day weekends, and $5 to $10 during special events."
+  ],
+  [
+   "Lights",
+   "The city's park map says how many courts have lights at each park. The city doesn't say when they go on and off."
+  ],
+  [
+   "Pickleball lines",
+   "The city doesn't list these. We saw them on aerial photos from September 2025, at 13 of the 18 parks."
+  ],
+  [
+   "Where the lists differ",
+   "The city's park map also shows four tennis courts at MacArthur Park. On a September 2025 aerial photo we saw no nets, posts or clear lines there, so we didn't count them. Skyline Optimist Youth Park has pickleball courts now instead of tennis."
+  ],
+  [
+   "School courts",
+   "The city's map also shows tennis courts at Austin, Coronado, El Paso and Montwood high schools. It doesn't say when the public can use them, so they aren't on this page."
+  ]
+ ],
+ "sources": [
+  [
+   "City of El Paso: map of parks",
+   "https://gis.elpasotexas.gov/parksfinder/"
+  ],
+  [
+   "City of El Paso: parks questions and answers",
+   "https://www.elpasotexas.gov/parks/faqs"
+  ],
+  [
+   "City of El Paso: park rentals and permits, June 2026 (PDF)",
+   "https://www.elpasotexas.gov/assets/Documents/CoEP/Parks/Rentals/Rental-and-Permits-updated.pdf"
+  ],
+  [
+   "City of El Paso: park rules (PDF)",
+   "https://www.elpasotexas.gov/assets/Documents/CoEP/Parks/ParkRules-updated.pdf"
+  ],
+  [
+   "City of El Paso: list of parks with tennis courts, 2015 (PDF)",
+   "https://www.elpasotexas.gov/assets/Documents/CoEP/Parks/Parks/Resources/Tennis-Courts.pdf"
+  ],
+  [
+   "City of El Paso: new pickleball courts at Skyline Optimist Youth Park, April 2025 (PDF)",
+   "https://www.elpasotexas.gov/assets/Press-Releases/2025.04.02-MEDIA-ADVISORY-_Skyline-Optimist-Youth-Park.pdf"
+  ],
+  [
+   "El Paso County: Ascarate Park and its map",
+   "https://www.epcountyparks.com/ascaratepark"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We compared the counts with aerial photos from September 2025, and with satellite pictures from 2025 and 2026. Contains modified Copernicus Sentinel data 2026.",
+ "labels": [
+  [
+   "Downtown",
+   31.7603,
+   -106.489
+  ],
+  [
+   "Airport",
+   31.804,
+   -106.372
+  ],
+  [
+   "Ysleta",
+   31.6904,
+   -106.3277
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Arlington Park",
+   "lat": 31.911,
+   "lon": -106.43421,
+   "address": "10350 Pasadena Cir",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 1,
+   "lights": true
+  },
+  {
+   "name": "Cielo Vista Park",
+   "lat": 31.78401,
+   "lon": -106.36584,
+   "address": "9030 Cosmos Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Dolphin Park",
+   "lat": 31.89021,
+   "lon": -106.40163,
+   "address": "5900 Marlin Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Eastwood Park (Album Park)",
+   "lat": 31.78219,
+   "lon": -106.3436,
+   "address": "3110 Parkwood St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Franklin Park",
+   "lat": 31.90258,
+   "lon": -106.3969,
+   "address": "6050 Quail Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Grandview Park",
+   "lat": 31.81065,
+   "lon": -106.45905,
+   "address": "3100 Jefferson Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "J. P. Shawver Park",
+   "lat": 31.71153,
+   "lon": -106.36635,
+   "address": "8100 Independence Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Liz Morayma Gonzalez Park",
+   "lat": 31.78101,
+   "lon": -106.43708,
+   "address": "4500 E Yandell Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 1,
+   "lights": true
+  },
+  {
+   "name": "Lomaland Park",
+   "lat": 31.72847,
+   "lon": -106.33462,
+   "address": "715 Lomita Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Madeline Park",
+   "lat": 31.78332,
+   "lon": -106.49766,
+   "address": "900 E Baltimore Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 1,
+   "lights": true
+  },
+  {
+   "name": "Marian Manor Park",
+   "lat": 31.71567,
+   "lon": -106.33975,
+   "address": "8343 Clifford Ct",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Memorial Park",
+   "lat": 31.7908,
+   "lon": -106.45584,
+   "address": "1701 Copia St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Milagro Park",
+   "lat": 31.89709,
+   "lon": -106.41761,
+   "address": "5310 Annette Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Paul Harvey Park",
+   "lat": 31.82662,
+   "lon": -106.54326,
+   "address": "6220 Belton Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Sal Berroteran Park",
+   "lat": 31.77062,
+   "lon": -106.25525,
+   "address": "2171 Sun Country Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "lights": true
+  },
+  {
+   "name": "Sunrise Park",
+   "lat": 31.86023,
+   "lon": -106.44757,
+   "address": "3800 Sunrise Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Parks with lights",
+   "pickleball": 2,
+   "lights": true
+  },
+  {
+   "name": "Ascarate Park",
+   "lat": 31.75779,
+   "lon": -106.40039,
+   "address": "6900 Delta Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More courts",
+   "pickleball": 1,
+   "note": "An El Paso County park. Four pickleball courts beside it. The county doesn't say if the tennis court has lights",
+   "url": "https://www.epcountyparks.com/ascaratepark"
+  },
+  {
+   "name": "Mission Hills Park",
+   "lat": 31.7909,
+   "lon": -106.50185,
+   "address": "3800 O'Keefe Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More courts",
+   "pickleball": 1,
+   "note": "The city's park map shows no lights here, but its 2015 list said there were some"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "MacArthur Park": "Four worn slabs, no nets, posts or clear lines on a September 2025 photo; the city's map says 4 tennis courts",
+  "Skyline Optimist Youth Park": "Six pickleball courts since April 2025",
+  "Thomas Manor Park": "On the city's 2015 list, not on its current map; two bare pads on a September 2025 photo",
+  "High school courts": "The city's map says joint use, but not when the public can play",
+  "University, college, club, apartment and army post courts": "Not city or county parks, no public rule found"
+ },
+ "sources_differ": [
+  "City map 39 courts at 18 city parks, 34 lit; the city's 2015 list 39 courts at 20 parks; we count 35 city courts and 1 county court"
+ ]
+}
