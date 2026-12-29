@@ -1,0 +1,452 @@
+{
+ "city": "Stockton",
+ "state": "CA",
+ "gov": "City of Stockton",
+ "checked": "2026-12-28",
+ "parks_word": "city parks",
+ "groups": [
+  "Tennis center with lights",
+  "Parks with two or more courts",
+  "Parks with one court"
+ ],
+ "locality": {
+  "Tennis center with lights": "Stockton",
+  "Parks with two or more courts": "Stockton",
+  "Parks with one court": "Stockton"
+ },
+ "words": {
+  "title": "Public tennis courts in Stockton, California: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Stockton, California: where they are, how many courts each park has, and what Oak Park Tennis Center costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Stockton, California. For tennis under lights, go to Oak Park Tennis Center.",
+  "sub": "Oak Park Tennis Center lists $6 a court by day and $10 at night, for up to 5 players and an hour and a half. We found no fee for the courts at the other 26 parks."
+ },
+ "book": {
+  "url": "https://www.stocktonca.gov/community/recreation/parks/park_locations___facilities.php",
+  "text": "The city's park list",
+  "more": [
+   [
+    "Oak Park Tennis Center prices",
+    "https://oakparktenniscenter.com/pro-shop"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Oak Park Tennis Center",
+   "The city owns it and it's open to the public. A 10-play card is $45 and a 20-play card is $84. The ball machine is $15 an hour. The website doesn't give clear hours, so call first."
+  ],
+  [
+   "Park courts",
+   "The city's 2026-27 fee list names no charge for these courts, and its reservations page is about picnic areas and doesn't mention tennis. For park questions the city gives 209-937-8206."
+  ],
+  [
+   "Hours",
+   "City parks are open from one hour before sunrise to one hour after sunset."
+  ],
+  [
+   "Lights",
+   "Oak Park is the only place where we could confirm lights for tennis. The city's 2026 building plan says the tennis lights at Harrell Park and Van Buskirk Park don't work. Repairs are penciled in for 2029, with no money set aside yet."
+  ],
+  [
+   "Pickleball",
+   "The city lists pickleball lines on the tennis courts at eleven parks: Atherton, Cruz, Harrell, Louis, Nelson, Panella, Sherwood, Sousa, Swenson, Valverde and Van Buskirk."
+  ],
+  [
+   "No longer tennis",
+   "Grupe Park's tennis courts were replaced with ten pickleball courts, which opened in October 2026. At Weberstown-E Park the old tennis slab is now two basketball courts, though the city's list still names tennis there."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Stockton: park locations and facilities",
+   "https://www.stocktonca.gov/community/recreation/parks/park_locations___facilities.php"
+  ],
+  [
+   "City of Stockton: park reservations",
+   "https://www.stocktonca.gov/community/recreation/parks/reservations.php"
+  ],
+  [
+   "City of Stockton: Swenson Park, with the hours for all parks",
+   "https://www.stocktonca.gov/business_detail_T26_R505.php"
+  ],
+  [
+   "City of Stockton: recreation facilities",
+   "https://www.stocktonca.gov/community/recreation/recreation_facilities.php"
+  ],
+  [
+   "City of Stockton: Grupe Park pickleball courts",
+   "https://www.stocktonca.gov/services/public_works/projects___studies/grupe_park_pickleball_courts.php"
+  ],
+  [
+   "City of Stockton: parks chart, August 2021 (PDF)",
+   "https://www.stocktonca.gov/Documents/Community/Recreation/Parks/CityofStocktonParks.pdf"
+  ],
+  [
+   "City of Stockton: 2026-31 building plan (PDF)",
+   "https://www.stocktonca.gov/Documents/Government/Budget%20And%20Financial%20Reports/2026-31_Adopted_CIP_%20FINAL.pdf"
+  ],
+  [
+   "City of Stockton: fee schedules",
+   "https://www.stocktonca.gov/government/budget___financial_reports/fee_schedule.php"
+  ],
+  [
+   "Oak Park Tennis Center: court prices",
+   "https://oakparktenniscenter.com/pro-shop"
+  ],
+  [
+   "Stocktonia: Grupe Park's pickleball courts open, October 28, 2026",
+   "https://stocktonia.org/news/community/2026/10/28/stockton-pickleball-courts-fritz-grupe-park/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "The city's only list of court counts is from 2021, so we counted the courts ourselves on aerial photos from September 13, 2025, and looked for changes on satellite pictures through December 2026. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Sandman Park: the city's 2021 chart says 3 courts; the September 2025 photo shows 2 for tennis.",
+  "Dentoni Park and Weston Park: the chart says 2 each; the photo shows 1 for tennis at each.",
+  "Loch Lomond Park: the chart says 1 court; the photo shows 2.",
+  "Weberstown-E Park: the chart says 2 courts and the city's list names tennis; the photo shows two basketball courts."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   37.954,
+   -121.285
+  ],
+  [
+   "Stockton Airport",
+   37.8944,
+   -121.2427
+  ],
+  [
+   "Brookside",
+   37.976,
+   -121.356
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Oak Park Tennis Center",
+   "area": "Tennis center with lights",
+   "lat": 37.98297,
+   "lon": -121.2956,
+   "address": "3514 N Sutter St",
+   "courts": 11,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "The center lists ten lighted courts and one pro court. A court is $6 by day or $10 at night with lights, for up to 5 players and an hour and a half. That price page has no date, so call to check",
+   "url": "https://oakparktenniscenter.com/",
+   "phone": "209-547-1522"
+  },
+  {
+   "name": "Louis Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.95736,
+   "lon": -121.34201,
+   "address": "3121 Monte Diablo Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Atherton Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.99566,
+   "lon": -121.33377,
+   "address": "1978 Quail Lakes Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Cortez Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.02596,
+   "lon": -121.30132,
+   "address": "817 Erie Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cruz Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.01864,
+   "lon": -121.31176,
+   "address": "110 Segovia Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Equinoa Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.03659,
+   "lon": -121.27344,
+   "address": "9499 Glacier Point Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Faklis Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.04771,
+   "lon": -121.37906,
+   "address": "5250 Cosumnes Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Harrell Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.92721,
+   "lon": -121.28935,
+   "address": "2244 S Lincoln St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's 2026 building plan says the tennis lights here don't work",
+   "pickleball": 1
+  },
+  {
+   "name": "Laughlin Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.04142,
+   "lon": -121.35052,
+   "address": "2733 Estate Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Loch Lomond Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.02761,
+   "lon": -121.31813,
+   "address": "8477 N El Dorado St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Nelson Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.98665,
+   "lon": -121.35923,
+   "address": "3535 Brookview Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city lists pickleball lines here, but we couldn't see any on the September 2025 photo"
+  },
+  {
+   "name": "Panella Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.01169,
+   "lon": -121.28219,
+   "address": "5758 Lorraine Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Sandman Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.02882,
+   "lon": -121.34691,
+   "address": "8801 Don Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's 2021 chart marks the courts here as lighted, but we couldn't confirm the lights work. The third court now has lines for other sports"
+  },
+  {
+   "name": "Sherwood Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.00075,
+   "lon": -121.30962,
+   "address": "100 W Robinhood Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Sousa Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.95841,
+   "lon": -121.24923,
+   "address": "2829 Yellowstone Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Swenson Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.01111,
+   "lon": -121.3404,
+   "address": "6803 Alexandria Pl",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near the Swenson golf course",
+   "pickleball": 1
+  },
+  {
+   "name": "Valverde Park",
+   "area": "Parks with two or more courts",
+   "lat": 38.02972,
+   "lon": -121.28362,
+   "address": "2418 Arden Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Van Buskirk Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.91944,
+   "lon": -121.29581,
+   "address": "734 Houston Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's 2026 building plan says the tennis lights here don't work. The city lists pickleball lines here, but we couldn't see any on the September 2025 photo"
+  },
+  {
+   "name": "Victory Park",
+   "area": "Parks with two or more courts",
+   "lat": 37.95977,
+   "lon": -121.31287,
+   "address": "1001 N Pershing Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Baxter Park",
+   "area": "Parks with one court",
+   "lat": 38.04867,
+   "lon": -121.34473,
+   "address": "10410 Muir Woods Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Dentoni Park",
+   "area": "Parks with one court",
+   "lat": 38.03575,
+   "lon": -121.33122,
+   "address": "1430 Royal Oaks Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "There used to be two. The second court now has lines for other sports"
+  },
+  {
+   "name": "Iloilo Sister City Park",
+   "area": "Parks with one court",
+   "lat": 38.05416,
+   "lon": -121.38833,
+   "address": "5920 Scott Creek Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Long Park",
+   "area": "Parks with one court",
+   "lat": 37.90234,
+   "lon": -121.29559,
+   "address": "4535 Woodchase Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Parma Sister City Park",
+   "area": "Parks with one court",
+   "lat": 38.03304,
+   "lon": -121.26198,
+   "address": "9127 Chianti Cir",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Shropshire Park",
+   "area": "Parks with one court",
+   "lat": 37.91517,
+   "lon": -121.23882,
+   "address": "4120 Pock Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Unity Park",
+   "area": "Parks with one court",
+   "lat": 38.00994,
+   "lon": -121.27518,
+   "address": "5525 Rayanna Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Weston Park",
+   "area": "Parks with one court",
+   "lat": 37.90742,
+   "lon": -121.30513,
+   "address": "3603 EWS Woods Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "There used to be two. The city's 2021 chart marks the courts here as lighted, but we couldn't confirm the lights work"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Grupe Park": "Tennis courts replaced with ten pickleball courts in 2026",
+  "Weberstown-E Park": "Two basketball courts on the old tennis slab on the September 2025 photo",
+  "School and college courts": "Not on the city's park list",
+  "Club, apartment and neighborhood pool courts": "Private"
+ }
+}
