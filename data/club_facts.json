@@ -1,6 +1,6 @@
 {
- "version": 2026122809,
- "generated": "2026-12-28T19:11:55",
+ "version": 2026122810,
+ "generated": "2026-12-28T19:32:02",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -62907,9 +62907,9 @@
    "facts": {
     "factId": "in-shape-vallejo-lincoln-vallejo",
     "name": "In-Shape Vallejo Lincoln",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
@@ -62919,8 +62919,8 @@
     "phone": "+1 (707) 244-8060",
     "website": "https://www.inshape.com/gyms/vallejo-lincoln-road-california-94591",
     "bookingURL": null,
-    "sourceURL": "https://www.inshape.com/gyms/vallejo-lincoln-road-california-94591",
-    "checked": "2026-12-26",
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
     "dues": [
      {
       "plan": "12-month agreement",
@@ -62946,9 +62946,9 @@
    "facts": {
     "factId": "in-shape-el-dorado-shingle-springs",
     "name": "In-Shape El Dorado",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
@@ -62958,8 +62958,8 @@
     "phone": "+1 (530) 460-6437",
     "website": "https://www.inshape.com/gyms/el-dorado-california-95682",
     "bookingURL": null,
-    "sourceURL": "https://www.inshape.com/gyms/el-dorado-california-95682",
-    "checked": "2026-12-26",
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
     "dues": [
      {
       "plan": "12-month agreement",
@@ -66278,6 +66278,312 @@
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-elk-grove-elk-grove",
+   "name": "In-Shape Elk Grove",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.42571,
+   "lon": -121.38617,
+   "address": "8569 Bond Road, Elk Grove, CA 95624",
+   "facts": {
+    "factId": "in-shape-elk-grove-elk-grove",
+    "name": "In-Shape Elk Grove",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (916) 685-5555",
+    "website": "https://www.inshape.com/gyms/elk-grove",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $74.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-fairfield-dover-fairfield",
+   "name": "In-Shape Fairfield Dover",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.28512,
+   "lon": -122.0258,
+   "address": "3001 Dover Ave, Fairfield, CA 94533",
+   "facts": {
+    "factId": "in-shape-fairfield-dover-fairfield",
+    "name": "In-Shape Fairfield Dover",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (707) 402-6980",
+    "website": "https://www.inshape.com/gyms/fairfield-dover-california-94533",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $62.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-fairfield-rancho-solano-fairfield",
+   "name": "In-Shape Fairfield Rancho Solano",
+   "aliases": [],
+   "lat": 38.29212,
+   "lon": -122.07203,
+   "address": "3254 Rancho Solano Pkwy, Fairfield, CA 94534",
+   "facts": {
+    "factId": "in-shape-fairfield-rancho-solano-fairfield",
+    "name": "In-Shape Fairfield Rancho Solano",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (707) 402-9521",
+    "website": "https://www.inshape.com/gyms/fairfield-rancho-solano-california-94534",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $150.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-merced-yosemite-ave-merced",
+   "name": "In-Shape Merced Yosemite Ave",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 37.3314,
+   "lon": -120.4654,
+   "address": "350 E Yosemite Ave, Merced, CA 95340",
+   "facts": {
+    "factId": "in-shape-merced-yosemite-ave-merced",
+    "name": "In-Shape Merced Yosemite Ave",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (209) 375-4136",
+    "website": "https://www.inshape.com/gyms/merced-yosemite-ave-california-95340",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $39.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-stockton-west-lane-stockton",
+   "name": "In-Shape Stockton West Lane",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 37.99506,
+   "lon": -121.29089,
+   "address": "1074 E Bianchi Road, Stockton, CA 95210",
+   "facts": {
+    "factId": "in-shape-stockton-west-lane-stockton",
+    "name": "In-Shape Stockton West Lane",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (209) 689-2008",
+    "website": "https://www.inshape.com/gyms/stockton-west-lane-california-95210",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $44.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-tracy-tracy",
+   "name": "In-Shape Tracy",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 37.73153,
+   "lon": -121.43598,
+   "address": "101 S Tracy Blvd, Tracy, CA 95376",
+   "facts": {
+    "factId": "in-shape-tracy-tracy",
+    "name": "In-Shape Tracy",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (209) 219-2171",
+    "website": "https://www.inshape.com/gyms/tracy-blvd-california-95376",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $74.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-vacaville-browns-valley-vacaville",
+   "name": "In-Shape Vacaville Browns Valley",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.38817,
+   "lon": -121.97894,
+   "address": "3446 Browns Valley Rd, Vacaville, CA 95688",
+   "facts": {
+    "factId": "in-shape-vacaville-browns-valley-vacaville",
+    "name": "In-Shape Vacaville Browns Valley",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (707) 306-8722",
+    "website": "https://www.inshape.com/gyms/vacaville-browns-valley-california-95688",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $70.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
+    "duesURL": null
+   }
+  },
+  {
+   "id": "in-shape-visalia-demaree-visalia",
+   "name": "In-Shape Visalia Demaree",
+   "aliases": [],
+   "lat": 36.3372,
+   "lon": -119.3334,
+   "address": "909 N Demaree Street, Visalia, CA 93291",
+   "facts": {
+    "factId": "in-shape-visalia-demaree-visalia",
+    "name": "In-Shape Visalia Demaree",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. If you live within 20 miles, you can get a free 3-day pass after a tour, courts included. From farther away, you can buy a 1-day pass. Call for the price and court times.",
+    "accessLabel": "Free 3-day pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (559) 272-9966",
+    "website": "https://www.inshape.com/gyms/visalia-demaree-california-93291",
+    "bookingURL": null,
+    "sourceURL": "https://www.inshape.com/membership/rules-regulations",
+    "checked": "2026-12-28",
+    "dues": [
+     {
+      "plan": "12-month agreement",
+      "price": "from $43.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Plus a yearly fee of $49.99.",
     "duesURL": null
    }
   }
