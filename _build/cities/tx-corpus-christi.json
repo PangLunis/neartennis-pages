@@ -1,0 +1,218 @@
+{
+ "city": "Corpus Christi",
+ "state": "TX",
+ "gov": "City of Corpus Christi",
+ "checked": "2026-12-29",
+ "parks_word": "places",
+ "groups": [
+  "City tennis centers",
+  "Courts at city parks"
+ ],
+ "locality": {
+  "City tennis centers": "Corpus Christi",
+  "Courts at city parks": "Corpus Christi"
+ },
+ "words": {
+  "title": "Public tennis courts in Corpus Christi, Texas: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} places in Corpus Christi, Texas: which have lights, what the two city tennis centers charge and how to book. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Corpus Christi, Texas. Five of those places have lights.",
+  "sub": "The city's fee list for its two tennis centers is $3 per player for an hour and a half. You can't reserve the courts at the city parks."
+ },
+ "book": {
+  "url": "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/tennis-centers/",
+  "text": "The city's tennis page",
+  "more": [
+   [
+    "Book at H-E-B Tennis Center",
+    "https://www.hebtenniscentercc.com/court-reserve"
+   ],
+   [
+    "Book at Al Kruse Tennis Center",
+    "https://www.alkrusetenniscenter.com/general-4"
+   ],
+   [
+    "City fee list (PDF, last pages)",
+    "https://legistar.granicus.com/CorpusChristi/attachments/e32cf81f-cbe6-4963-a41e-36feb0cd9211.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Booking at the tennis centers",
+   "Both centers take bookings online. Make an account, choose \"Non Permit Holder\", which is free, then pick a court and a time. You pay at the center."
+  ],
+  [
+   "Prices",
+   "The fee list in the city's 2024 lease for the centers is $3 per player for an hour and a half on an outdoor court. An adult annual pass is $300. A raise to $4 was proposed in early 2026, and we found no council vote on it through mid-December. The centers' own sites don't show a court price, so ask when you book."
+  ],
+  [
+   "City parks",
+   "The city says its open-play courts can't be reserved. City parks are open 6 a.m. to 10 p.m. every day. For questions, call 361-826-7529 (826-PLAY)."
+  ],
+  [
+   "Pickleball",
+   "The city lists pickleball courts at both tennis centers and at four neighborhood parks: Aquarius, Billish, Parker and St. Andrews. Aquarius and Billish have no tennis court."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Corpus Christi: tennis centers and courts",
+   "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/tennis-centers/"
+  ],
+  [
+   "City of Corpus Christi: pickleball courts",
+   "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/pickleball-courts/"
+  ],
+  [
+   "City of Corpus Christi: park rules and hours",
+   "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/find-a-park/park-rules/"
+  ],
+  [
+   "City of Corpus Christi: Commodore Park improvements, November 2026",
+   "https://www.corpuschristitx.gov/news/posts/city-of-corpus-christi-announces-completion-of-major-improvements-at-commodore-park/"
+  ],
+  [
+   "City of Corpus Christi: H-E-B Tennis Center parking lot, March 2025",
+   "https://www.corpuschristitx.gov/news/posts/council-approves-contract-for-heb-park-and-heb-tennis-center-parking-lot-improvements/"
+  ],
+  [
+   "City of Corpus Christi: 2024 tennis center lease with the fee list (PDF)",
+   "https://legistar.granicus.com/CorpusChristi/attachments/e32cf81f-cbe6-4963-a41e-36feb0cd9211.pdf"
+  ],
+  [
+   "City of Corpus Christi: council memo on the proposed fees, March 2026 (Word file)",
+   "https://legistar.granicus.com/CorpusChristi/attachments/9c397014-a99e-4176-8d4e-7ddb1d190ba8.docx"
+  ],
+  [
+   "H-E-B Tennis Center: hours",
+   "https://www.hebtenniscentercc.com/"
+  ],
+  [
+   "H-E-B Tennis Center: how to book",
+   "https://www.hebtenniscentercc.com/court-reserve"
+  ],
+  [
+   "Al Kruse Tennis Center: how to book",
+   "https://www.alkrusetenniscenter.com/general-4"
+  ]
+ ],
+ "source_from": "the city and its two tennis centers",
+ "source_note": "We compared the counts with aerial photos from March 2025 to April 2026, and with satellite pictures through December 2026. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Parker Park: the city's page says three tennis courts with lights. On a photo from March 2025 we see two tennis courts, and pickleball courts where a third would be, so we count two. The courts were due to be resurfaced after that photo.",
+  "Commodore Park: the city's November 2026 news says two tennis courts. Its tennis page doesn't list the park yet."
+ ],
+ "labels": [
+  [
+   "Calallen",
+   27.86,
+   -97.625
+  ],
+  [
+   "Southside",
+   27.67,
+   -97.365
+  ],
+  [
+   "Padre Island",
+   27.6,
+   -97.22
+  ]
+ ],
+ "parks": [
+  {
+   "name": "H-E-B Tennis Center",
+   "lat": 27.7652582,
+   "lon": -97.4129993,
+   "address": "1520 Shely St",
+   "courts": 22,
+   "lit": 22,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City tennis centers",
+   "note": "Open Monday to Friday 9 a.m. to 10 p.m. and weekends 9 a.m. to 6 p.m. Hours can change with the weather and on holidays. The covered courts here are for pickleball and aren't counted",
+   "url": "https://www.hebtenniscentercc.com/",
+   "lights": true,
+   "phone": "361-826-1710",
+   "book": "https://www.hebtenniscentercc.com/court-reserve"
+  },
+  {
+   "name": "Al Kruse Tennis Center",
+   "lat": 27.7871164,
+   "lon": -97.4000698,
+   "address": "502 King St",
+   "courts": 7,
+   "lit": 7,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "City tennis centers",
+   "note": "One of the seven is a narrow singles court. Pickleball has its own ten courts here. Call for the day's hours",
+   "url": "https://www.alkrusetenniscenter.com/",
+   "lights": true,
+   "phone": "361-885-6972",
+   "book": "https://www.alkrusetenniscenter.com/general-4"
+  },
+  {
+   "name": "Commodore Park",
+   "lat": 27.62148,
+   "lon": -97.22658,
+   "address": "14202 Commodores Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Courts at city parks",
+   "note": "New courts on North Padre Island, opened in November 2026, with four pickleball courts beside them. The city says the park has evening lighting, but not whether it covers the courts",
+   "url": "https://www.corpuschristitx.gov/news/posts/city-of-corpus-christi-announces-completion-of-major-improvements-at-commodore-park/"
+  },
+  {
+   "name": "Parker Park",
+   "lat": 27.6633043,
+   "lon": -97.2862867,
+   "address": "654 Graham Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "area": "Courts at city parks",
+   "note": "The city planned to close the courts for resurfacing from September 28 to October 19, 2026. We found no notice that they're open again, so call 361-826-7529 first",
+   "url": "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/tennis-centers/",
+   "lights": true
+  },
+  {
+   "name": "St. Andrews Park",
+   "lat": 27.6982993,
+   "lon": -97.3856974,
+   "address": "5902 St Andrews Dr",
+   "courts": 2,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 2,
+   "area": "Courts at city parks",
+   "note": "The courts are at the west end of the park, right on St. Andrews Drive. The city says the concrete handball court beside them is often used as a practice wall",
+   "url": "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/tennis-centers/",
+   "lights": true
+  },
+  {
+   "name": "Pebble Park",
+   "lat": 27.7179724,
+   "lon": -97.4239403,
+   "address": "5922 Hill Crest Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 1,
+   "area": "Courts at city parks",
+   "note": "The court is on the Crest Pebble Drive side of the park. The paint was worn on a photo from February 2026",
+   "url": "https://www.corpuschristitx.gov/department-directory/parks-and-recreation/parks-and-facilities/tennis-centers/",
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Aquarius Park": "Pickleball only; no tennis court on photos from 2024 and 2025",
+  "Billish Park": "Pickleball only; no tennis court on photos from 2024 and 2025",
+  "School and college courts": "Not on the city's list of public courts",
+  "Club, resort and apartment courts": "Private"
+ }
+}
