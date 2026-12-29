@@ -1,0 +1,280 @@
+{
+ "city": "Reno",
+ "state": "NV",
+ "gov": "City of Reno",
+ "checked": "2026-12-28",
+ "parks_word": "places",
+ "groups": [
+  "Tennis center with lights",
+  "Two or more courts",
+  "One court"
+ ],
+ "locality": {
+  "Tennis center with lights": "Reno",
+  "Two or more courts": "Reno",
+  "One court": "Reno"
+ },
+ "words": {
+  "title": "Public tennis courts in Reno, Nevada: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} places in Reno, Nevada: where they are, how many courts each has, and what Reno Tennis Center costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Reno, Nevada. For tennis under lights, go to Reno Tennis Center.",
+  "sub": "Reno Tennis Center costs $5 or $6, depending on how you book. We found no fee for walking on at the other 11 places."
+ },
+ "book": {
+  "url": "https://www.tennisnation.com/facility/tennis-courts/",
+  "text": "Book at Reno Tennis Center",
+  "more": [
+   [
+    "Reno Tennis Center prices",
+    "https://www.tennisnation.com/membership/"
+   ],
+   [
+    "The city's tennis page",
+    "https://www.reno.gov/parks-and-recreation/recreation/athletics/tennis.php"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reno Tennis Center",
+   "Anyone can play, with no membership. Book online, or check in at the front desk for a court that's open right away. Tennis Nation runs the center for the city."
+  ],
+  [
+   "Neighborhood courts",
+   "The city's tennis page lists these courts and doesn't mention reservations for them. The city's 2026-27 fee list has a $50 daily permit for an outdoor court, without naming tennis."
+  ],
+  [
+   "Hours",
+   "City parks are open 6 am to 7 pm from October 1 to March 31. We didn't find the summer hours."
+  ],
+  [
+   "Lights",
+   "Reno Tennis Center has lights on six of its ten tennis courts. We found no word of lights at the other places."
+  ],
+  [
+   "Another place to play",
+   "Washoe Tennis Club has six outdoor courts and sells non-members a 1-day pass online for $5 a person."
+  ],
+  [
+   "On the city's list but not counted",
+   "Northwest Park: the two old courts by the middle school had no lines or nets on the April 2026 photo. Wilkinson Park: the courts there are now for basketball and pickleball."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Reno: tennis",
+   "https://www.reno.gov/parks-and-recreation/recreation/athletics/tennis.php"
+  ],
+  [
+   "City of Reno: parks and facilities, with winter hours",
+   "https://www.reno.gov/parks-and-recreation/parks-facilities/index.php"
+  ],
+  [
+   "City of Reno: 2026-27 fee schedule (PDF)",
+   "https://www.reno.gov/Documents/Government/Departments/Finance/City%20Budget/FY26-27%20FinalFeeSchedule.pdf"
+  ],
+  [
+   "Tennis Nation: Reno Tennis Center",
+   "https://www.tennisnation.com/facility/"
+  ],
+  [
+   "Tennis Nation: tennis courts and booking",
+   "https://www.tennisnation.com/facility/tennis-courts/"
+  ],
+  [
+   "Tennis Nation: guest accounts and memberships",
+   "https://www.tennisnation.com/membership/"
+  ],
+  [
+   "KOLO: Reno Tennis Center community day, April 15, 2026",
+   "https://www.kolotv.com/2026/04/15/public-invited-to-reno-tennis-center-community-day/"
+  ],
+  [
+   "Caughlin Ranch homeowners: 2026 board minutes, on the Village Green courts",
+   "https://caughlinhoa.com/meeting-minutes-2/"
+  ],
+  [
+   "Washoe Tennis Club: 1-day pass",
+   "https://washoetennis.org/1-day-pass/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We counted the courts ourselves on aerial photos from April and May 2026, and looked for changes on satellite pictures through December 2026. Contains modified Copernicus Sentinel data 2026.",
+ "sources_differ": [
+  "Mira Loma Park: the city's tennis page says 4 courts; the May 2026 photo shows 2 for tennis and 6 for pickleball.",
+  "Cyan Park: the page says 4; the photo shows 1 for tennis and 4 for pickleball.",
+  "Dick Taylor Memorial Park: the page says 2; the photo shows 1 for tennis and 4 for pickleball.",
+  "Northwest Park and Wilkinson Park: the page says 2 each; the photos show none ready for tennis."
+ ],
+ "labels": [
+  [
+   "Stead",
+   39.648,
+   -119.879
+  ],
+  [
+   "Damonte Ranch",
+   39.4197,
+   -119.7536
+  ],
+  [
+   "Somersett",
+   39.5352,
+   -119.9315
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Reno Tennis Center",
+   "area": "Tennis center with lights",
+   "lat": 39.499292,
+   "lon": -119.813371,
+   "address": "2601 Plumas St",
+   "courts": 10,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "The city's tennis center, open all year. $6 to book a day ahead without an account, or $5 a person two days ahead with a free guest account. There are also 24 pickleball courts and a hitting wall",
+   "url": "https://www.tennisnation.com/facility/",
+   "phone": "775-689-2975"
+  },
+  {
+   "name": "Barbara Bennett Park",
+   "area": "Two or more courts",
+   "lat": 39.523201,
+   "lon": -119.818022,
+   "address": "400 Island Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Close to downtown"
+  },
+  {
+   "name": "Pine Middle School",
+   "area": "Two or more courts",
+   "lat": 39.478919,
+   "lon": -119.780828,
+   "address": "4800 Neil Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "School courts that the city lists with its neighborhood courts. Two look newer and two look worn. We found no public hours, so plan on times when school is out"
+  },
+  {
+   "name": "Crystal Lake Park",
+   "area": "Two or more courts",
+   "lat": 39.455549,
+   "lon": -119.789258,
+   "address": "1190 Country Estates Cir",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Huffaker Park",
+   "area": "Two or more courts",
+   "lat": 39.455256,
+   "lon": -119.768449,
+   "address": "1160 E Huffaker Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Manzanita Park",
+   "area": "Two or more courts",
+   "lat": 39.483372,
+   "lon": -119.802941,
+   "address": "630 Manzanita Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Mira Loma Park",
+   "area": "Two or more courts",
+   "lat": 39.490881,
+   "lon": -119.747141,
+   "address": "3000 S McCarran Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to six pickleball courts"
+  },
+  {
+   "name": "Village Green Park",
+   "area": "Two or more courts",
+   "lat": 39.482247,
+   "lon": -119.855043,
+   "address": "4785 Caughlin Pkwy",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Both courts were resurfaced in fall 2026. The park belongs to the Caughlin Ranch homeowners, and the city lists its courts with the neighborhood courts"
+  },
+  {
+   "name": "Whitaker Park",
+   "area": "Two or more courts",
+   "lat": 39.533526,
+   "lon": -119.823394,
+   "address": "550 University Ter",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cyan Park",
+   "area": "One court",
+   "lat": 39.444881,
+   "lon": -119.728782,
+   "address": "2121 Long Meadow Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to four pickleball courts"
+  },
+  {
+   "name": "Dick Taylor Memorial Park",
+   "area": "One court",
+   "lat": 39.542504,
+   "lon": -119.810316,
+   "address": "1140 Beech St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to four pickleball courts"
+  },
+  {
+   "name": "Pickett Park",
+   "area": "One court",
+   "lat": 39.524442,
+   "lon": -119.798079,
+   "address": "250 Kirman Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside a basketball court"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Northwest Park": "Two worn courts with no lines or nets on the April 2026 photo",
+  "Wilkinson Park": "Basketball and pickleball courts on the April 2026 photo",
+  "High schools": "Not on the city's tennis page",
+  "Club and apartment courts": "Private"
+ }
+}
