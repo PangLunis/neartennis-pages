@@ -1,6 +1,6 @@
 {
- "version": 2026122813,
- "generated": "2026-12-28T23:52:22",
+ "version": 2026122901,
+ "generated": "2026-12-29T00:57:26",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -48518,10 +48518,10 @@
     "factId": "al-kruse-tennis-center-corpus-christi",
     "name": "Al Kruse Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Anyone can create a free CourtReserve account as a non-permit holder and book a hard court; payment is at the facility.",
+    "publicPlayNote": "City tennis center with 7 lighted courts. Make a free account as a non-permit holder, book a hard court online and pay at the center. The city's fee list is $3 per player for an hour and a half.",
     "accessLabel": null,
-    "nonMemberRate": null,
-    "hours": "Mon-Fri 9:00 AM - 10:00 PM; Sat-Sun 9:00 AM - 6:00 PM",
+    "nonMemberRate": "$3 a player",
+    "hours": "Mon-Fri 9am-10pm, Sat-Sun 9am-6pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -48532,7 +48532,7 @@
     "website": "https://www.alkrusetenniscenter.com",
     "bookingURL": "https://www.alkrusetenniscenter.com/general-4",
     "sourceURL": "https://www.alkrusetenniscenter.com/general-4",
-    "checked": "2026-12-13",
+    "checked": "2026-12-29",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -66832,6 +66832,41 @@
     "bookingURL": "https://app.amilia.com/store/en/city-of-boulder/shop/facilitybookings",
     "sourceURL": "https://bouldercolorado.gov/racket-sports-faqs",
     "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "h-e-b-tennis-center-corpus-christi",
+   "name": "H-E-B Tennis Center",
+   "aliases": [
+    "H E Butt Park",
+    "HEB Tennis Center"
+   ],
+   "lat": 27.7652582,
+   "lon": -97.4129993,
+   "address": "1520 Shely St, Corpus Christi, TX 78404",
+   "facts": {
+    "factId": "h-e-b-tennis-center-corpus-christi",
+    "name": "H-E-B Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 22 lighted outdoor courts. Make a free account as a non-permit holder, book a court online and pay at the center. The city's fee list is $3 per player for an hour and a half.",
+    "accessLabel": null,
+    "nonMemberRate": "$3 a player",
+    "hours": "Mon-Fri 9am-10pm, Sat-Sun 9am-6pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (361) 826-1710",
+    "website": "https://www.hebtenniscentercc.com/",
+    "bookingURL": "https://www.hebtenniscentercc.com/court-reserve",
+    "sourceURL": "https://www.hebtenniscentercc.com/court-reserve",
+    "checked": "2026-12-29",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
