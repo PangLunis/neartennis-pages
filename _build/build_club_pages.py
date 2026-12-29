@@ -259,8 +259,12 @@ def city_line(st):
         if c.get("state") != st: continue
         url = c.get("path") or f"/tennis-courts/{path_of(st).strip('/').split('/')[-1]}/{re.sub(r'[^a-z0-9]+', '-', c['city'].lower()).strip('-')}/"
         assert (ROOT / url.strip("/") / "index.html").exists(), url
-        links.append(f'<a href="{url}" style="color:inherit">public courts in {esc(c["city"])}</a>')
-    return f'<p class="sub">Playing outside? See the {" and the ".join(links)}.</p>' if links else ""
+        links.append((url, esc(c["city"])))
+    if not links: return ""
+    if len(links) == 1:
+        return f'<p class="sub">Playing outside? See the <a href="{links[0][0]}" style="color:inherit">public courts in {links[0][1]}</a>.</p>'
+    names = [f'<a href="{u}" style="color:inherit">{n}</a>' for u, n in links]
+    return f'<p class="sub">Playing outside? See the public courts in {", ".join(names[:-1])} and {names[-1]}.</p>'
 def state_page(st):
     name = NAMES[st]; clubs = indoor[st]; by = collections.defaultdict(list)
     for r in clubs: by[facts(r)["publicPlay"]].append(r)
