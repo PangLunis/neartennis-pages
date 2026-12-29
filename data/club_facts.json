@@ -1,6 +1,6 @@
 {
- "version": 2026122905,
- "generated": "2026-12-29T07:43:30",
+ "version": 2026122906,
+ "generated": "2026-12-29T10:05:19",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -52041,10 +52041,10 @@
     "factId": "newman-tennis-center-augusta",
     "name": "Newman Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Municipal center open to the public by paying hourly court fees (outdoor hard courts).",
+    "publicPlayNote": "City center with 18 hard courts, 14 of them with lights. No membership needed: pay $4.50 a person, or $5.25 on a lighted court. Courts are reserved for an hour and a half at a time.",
     "accessLabel": null,
-    "nonMemberRate": null,
-    "hours": null,
+    "nonMemberRate": "$4.50 a person",
+    "hours": "Mon-Thu 8:30am-9pm, Fri 8:30am-7pm, Sat 8:30am-5pm, Sun 12:30pm-8pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -52052,14 +52052,55 @@
      "hard"
     ],
     "phone": "+1 (706) 821-1600",
-    "website": null,
+    "website": "https://www.augustaga.gov/3472/Newman-Tennis-Center",
     "bookingURL": null,
-    "sourceURL": "https://augustasportscouncil.org/facilities/newman-tennis-center",
-    "checked": "2026-12-13",
-    "dues": null,
+    "sourceURL": "https://www.augustaga.gov/3472/Newman-Tennis-Center",
+    "checked": "2026-12-29",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$90",
+      "period": "quarter"
+     },
+     {
+      "plan": "Individual",
+      "price": "$330",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$105",
+      "period": "quarter"
+     },
+     {
+      "plan": "Family",
+      "price": "$385",
+      "period": "year"
+     },
+     {
+      "plan": "Senior (62+)",
+      "price": "$60",
+      "period": "quarter"
+     },
+     {
+      "plan": "Senior (62+)",
+      "price": "$220",
+      "period": "year"
+     },
+     {
+      "plan": "Student",
+      "price": "$45",
+      "period": "quarter"
+     },
+     {
+      "plan": "Student",
+      "price": "$165",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
     "duesNote": null,
-    "duesURL": null
+    "duesURL": "https://www.augustaga.gov/3472/Newman-Tennis-Center"
    }
   },
   {
