@@ -1,6 +1,6 @@
 {
- "version": 2026122904,
- "generated": "2026-12-29T06:20:27",
+ "version": 2026122905,
+ "generated": "2026-12-29T07:43:30",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -41589,10 +41589,10 @@
     "factId": "joe-white-tennis-center-winston-salem",
     "name": "Joe White Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City-owned center with outdoor clay and hard courts, open to the public. Call for fees and booking.",
+    "publicPlayNote": "City-owned center with outdoor clay and hard courts, open to the public. Book online with a free account, or call. Its site lists yearly memberships but no price for a single visit, so ask.",
     "accessLabel": null,
     "nonMemberRate": null,
-    "hours": null,
+    "hours": "Mon-Thu 8am-8pm, Sat 9am-3pm, Sun noon-6pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -41601,14 +41601,30 @@
      "hard"
     ],
     "phone": "+1 (336) 727-2137",
-    "website": null,
+    "website": "https://servefirstracquetsports.com/",
     "bookingURL": null,
-    "sourceURL": "https://wstennis.com/post/facility-feature-hanes-park",
-    "checked": "2026-12-13",
-    "dues": null,
+    "sourceURL": "https://servefirstracquetsports.com/",
+    "checked": "2026-12-29",
+    "dues": [
+     {
+      "plan": "Adult membership, court booking only (18-54)",
+      "price": "$250",
+      "period": "year"
+     },
+     {
+      "plan": "Youth (5-17) or senior (55+), court booking only",
+      "price": "$200",
+      "period": "year"
+     },
+     {
+      "plan": "Family membership, court booking only",
+      "price": "$500",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
     "duesNote": null,
-    "duesURL": null
+    "duesURL": "https://servefirstracquetsports.com/membership/"
    }
   },
   {
@@ -66957,6 +66973,38 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": "https://www.cincinnati-oh.gov/crc/about/fees-and-charges1/"
+   }
+  },
+  {
+   "id": "tanglewood-park-tennis-clemmons",
+   "name": "Tanglewood Park Tennis Courts",
+   "aliases": [
+    "Tanglewood Park"
+   ],
+   "lat": 36.0004421,
+   "lon": -80.4071743,
+   "address": "4061 Clemmons Rd, Clemmons, NC 27012",
+   "facts": {
+    "factId": "tanglewood-park-tennis-clemmons",
+    "name": "Tanglewood Park Tennis Courts",
+    "publicPlay": "yes",
+    "publicPlayNote": "Forsyth County park courts. Call to reserve one and ask the price. The park also charges $2 per car to get in.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (336) 778-6260",
+    "website": "https://www.forsyth.cc/parks/Tanglewood/tennis.aspx",
+    "bookingURL": null,
+    "sourceURL": "https://www.forsyth.cc/parks/Tanglewood/tennis.aspx",
+    "checked": "2026-12-29",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
