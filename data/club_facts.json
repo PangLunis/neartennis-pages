@@ -1,6 +1,6 @@
 {
- "version": 2026122811,
- "generated": "2026-12-28T20:43:44",
+ "version": 2026122812,
+ "generated": "2026-12-28T22:37:45",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -66612,6 +66612,103 @@
     "website": "https://www.caughlinclub.com/tennis/",
     "bookingURL": null,
     "sourceURL": "https://www.caughlinclub.com/tennis/leagues-drop-in/",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bacon-park-tennis-complex-savannah",
+   "name": "Bacon Park Tennis Complex",
+   "aliases": [
+    "Bacon Park Tennis Court"
+   ],
+   "lat": 32.0093831,
+   "lon": -81.0776638,
+   "address": "6262 Skidaway Rd, Savannah, GA 31406",
+   "facts": {
+    "factId": "bacon-park-tennis-complex-savannah",
+    "name": "Bacon Park Tennis Complex",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 16 lighted courts. The city's fee list says $10 an hour for residents and $15 for everyone else. The city highly recommends reserving, so call first.",
+    "accessLabel": null,
+    "nonMemberRate": "$10–$15/hr",
+    "hours": "Mon-Thu 8am-9pm, Fri 8am-4pm, Sat 8am-3pm, Sun noon-6pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (912) 351-3850",
+    "website": "https://www.savannahga.gov/813/Tennis-Program",
+    "bookingURL": null,
+    "sourceURL": "https://www.savannahga.gov/DocumentCenter/View/37555/2026_Revenue_Ordinance_Amended_FINAL",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "daffin-park-tennis-complex-savannah",
+   "name": "Daffin Park Tennis Complex",
+   "aliases": [
+    "Daffin Park"
+   ],
+   "lat": 32.0464754,
+   "lon": -81.0820447,
+   "address": "1001 E Victory Dr, Savannah, GA 31405",
+   "facts": {
+    "factId": "daffin-park-tennis-complex-savannah",
+    "name": "Daffin Park Tennis Complex",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 6 clay courts and 3 lighted hard courts. The city's fee list says $10 an hour for residents and $15 for everyone else. The city highly recommends reserving, so call first.",
+    "accessLabel": null,
+    "nonMemberRate": "$10–$15/hr",
+    "hours": "Mon-Thu 8am-8pm (6pm in winter), Fri-Sat 8am-4pm, Sun noon-6pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (912) 351-3851",
+    "website": "https://www.savannahga.gov/813/Tennis-Program",
+    "bookingURL": null,
+    "sourceURL": "https://www.savannahga.gov/DocumentCenter/View/37555/2026_Revenue_Ordinance_Amended_FINAL",
+    "checked": "2026-12-28",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "l-scott-stell-community-park-savannah",
+   "name": "L. Scott Stell Community Park",
+   "aliases": [],
+   "lat": 32.0404,
+   "lon": -81.2859,
+   "address": "195 Scott Stell Rd, Savannah, GA 31419",
+   "facts": {
+    "factId": "l-scott-stell-community-park-savannah",
+    "name": "L. Scott Stell Community Park",
+    "publicPlay": "yes",
+    "publicPlayNote": "County park with four tennis courts under a roof, with lights and fans. To reserve, call the county on weekdays, 8am to 5pm. The county's park page doesn't give a price.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Daily 8am-9pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (912) 652-6780",
+    "website": "https://parks.chathamcountyga.gov/parks/park/l-scott-stell",
+    "bookingURL": null,
+    "sourceURL": "https://parks.chathamcountyga.gov/parks/park/l-scott-stell",
     "checked": "2026-12-28",
     "dues": null,
     "initiationFee": null,
