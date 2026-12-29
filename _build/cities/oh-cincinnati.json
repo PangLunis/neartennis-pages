@@ -1,0 +1,369 @@
+{
+ "city": "Cincinnati",
+ "state": "OH",
+ "gov": "City of Cincinnati",
+ "checked": "2026-12-29",
+ "parks_word": "city parks",
+ "indoor_miles": 11,
+ "groups": [
+  "Courts with lights",
+  "More city courts"
+ ],
+ "locality": {
+  "Courts with lights": "Cincinnati",
+  "More city courts": "Cincinnati"
+ },
+ "words": {
+  "title": "Public tennis courts in Cincinnati, Ohio: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Cincinnati, Ohio: which have lights, what a court costs, how to reserve one and indoor clubs nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and recreation areas in Cincinnati, Ohio. Three of those places have lights.",
+  "sub": "Lunken Playfield is the big one, with eight hard courts, eight clay courts and prices per player.",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "At these clubs the courts are mostly for members, but each has something for non-members: a trial pass at Western, match play at Eastern Hills, and adult classes at Eastern Hills, Camargo and Queen City."
+ },
+ "book": {
+  "url": "https://www.cincinnati-oh.gov/crc/programs/athletics/",
+  "text": "City athletics office: court permits",
+  "phone": "513-961-1584",
+  "more": [
+   [
+    "2026 fees and charges (PDF)",
+    "https://www.cincinnati-oh.gov/crc/about/fees-and-charges1/"
+   ],
+   [
+    "Lunken's tennis center",
+    "https://lindnertenniscenter.com/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Turning up to play",
+   "We found no city rule about playing without a permit. The city's 2025 permit rules say its recreation property is open to the public, and that a permit holder has to show the permit at the court if asked."
+  ],
+  [
+   "Reserving a court",
+   "The city's athletics office gives out court permits. Its rules say you can ask in person at 617 Clinton Springs Ave, or by fax, email or mail. The 2026 price is $8 an hour per court for adults, and $5 for junior and senior high schools."
+  ],
+  [
+   "Lunken prices",
+   "Per player in 2026: hard courts $10 for singles or $5 for doubles, clay $15 for singles or $10 for doubles. The city lists that for an hour and a half, and the center's own page gives doubles up to two hours. A season pass, May through October, is $240 for an adult, $140 for a junior and $340 for a family."
+  ],
+  [
+   "Lunken seasons",
+   "The tennis center says its clay courts usually open in late April and close in late October. The hard courts stay open all year, weather permitting."
+  ],
+  [
+   "Lights",
+   "The city doesn't list lights court by court. Cincinnati Parks says Sawyer Point has LED lights. At Lunken and Pleasant Ridge we saw court lights on March 2026 aerial photos, so we can't say whether they all work."
+  ],
+  [
+   "Where the lists differ",
+   "The city's tennis list also names Dunham Recreation Center, without a number of courts, and we saw no tennis court there on a March 2026 photo. LeBlond Recreation Center has an outdoor court for several sports with tennis lines, but it isn't on the city's tennis list."
+  ]
+ ],
+ "sources": [
+  [
+   "Cincinnati Recreation Commission: tennis courts",
+   "https://www.cincinnati-oh.gov/crc/find-a-facility/sports-field-or-court/tennis-court/"
+  ],
+  [
+   "Cincinnati Recreation Commission: 2026 fees and charges (PDF)",
+   "https://www.cincinnati-oh.gov/crc/about/fees-and-charges1/"
+  ],
+  [
+   "Cincinnati Recreation Commission: field and court permit rules, 2025 (Word file)",
+   "https://www.cincinnati-oh.gov/sites/crc/assets/PDFs/2025--Field-Permit-Rules-and-Regulations-updated-(2).docx"
+  ],
+  [
+   "Lindner Family Tennis Center at Lunken Playfield",
+   "https://lindnertenniscenter.com/"
+  ],
+  [
+   "Cincinnati Parks: Sawyer Point pickleball and tennis complex",
+   "https://www.cincinnati-oh.gov/cincyparks/news/sawyer-point-pickleball-tennis-complex-opens-with-a-slam/"
+  ],
+  [
+   "Pickleball at Sawyer Point: court hours",
+   "https://www.pbatsp.com/"
+  ],
+  [
+   "Cincinnati Open: courts resurfaced at Withrow, 2026",
+   "https://cincinnatiopen.com/news/cincinnati-open-and-great-american-insurance-group-refurbish-community-tennis-courts-at-withrow-high-school/"
+  ],
+  [
+   "LISC: the 2024 grant for the Mt. Airy courts",
+   "https://www.lisc.org/our-stories/story/the-dicks-sporting-goods-foundation-and-lisc-award-17-million-to-upgrade-under-resourced-community-sporting-spaces-in-20-cities-and-towns/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We compared the counts with aerial photos from March 2026, and with satellite pictures from 2025 and 2026. Contains modified Copernicus Sentinel data 2026.",
+ "labels": [
+  [
+   "Downtown",
+   39.108,
+   -84.518
+  ],
+  [
+   "Price Hill",
+   39.115,
+   -84.578
+  ],
+  [
+   "Hyde Park",
+   39.129,
+   -84.44
+  ],
+  [
+   "Northside",
+   39.164,
+   -84.537
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Lunken Playfield (Lindner Family Tennis Center)",
+   "lat": 39.1162039,
+   "lon": -84.4108571,
+   "address": "4750 Playfield Ln",
+   "courts": 16,
+   "lit": 16,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Courts with lights",
+   "note": "Eight hard courts and eight clay. Without a season pass, each player pays $5 to $15 a visit. Call ahead for a court. Clay is usually open late April to late October",
+   "url": "https://lindnertenniscenter.com/",
+   "phone": "513-321-1772",
+   "lights": true
+  },
+  {
+   "name": "Pleasant Ridge Recreation Center",
+   "lat": 39.1799192,
+   "lon": -84.429301,
+   "address": "5915 Ridge Ave",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Courts with lights",
+   "pickleball": 5,
+   "lights": true
+  },
+  {
+   "name": "Sawyer Point",
+   "lat": 39.1025623,
+   "lon": -84.4968633,
+   "address": "815 E Pete Rose Way",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "Courts with lights",
+   "note": "Beside 18 pickleball courts, with lines for six more on the tennis courts. The pickleball group that runs the complex says court access is free, 8 a.m. to 10 p.m. daily, March to November",
+   "url": "https://www.pbatsp.com/",
+   "lights": true
+  },
+  {
+   "name": "Avondale Recreation Area",
+   "lat": 39.141874,
+   "lon": -84.4885481,
+   "address": "870 Blair Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Two pickleball courts beside it"
+  },
+  {
+   "name": "Bond Hill Recreation Area",
+   "lat": 39.1747836,
+   "lon": -84.4701954,
+   "address": "1580 Yarmouth Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 3,
+   "note": "Two light poles stand between the courts and the parking lot. We couldn't tell if they light the courts"
+  },
+  {
+   "name": "College Hill Recreation Area",
+   "lat": 39.1938976,
+   "lon": -84.5500341,
+   "address": "5660 Belmont Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts"
+  },
+  {
+   "name": "East Hyde Park Commons",
+   "lat": 39.1409149,
+   "lon": -84.4216814,
+   "address": "3357 Erie Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts"
+  },
+  {
+   "name": "Losantiville Recreation Area",
+   "lat": 39.1286035,
+   "lon": -84.5007703,
+   "address": "2501 Reading Rd",
+   "courts": 7,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 3
+  },
+  {
+   "name": "Madisonville Recreation Center",
+   "lat": 39.1658161,
+   "lon": -84.3965007,
+   "address": "5320 Stewart Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 2
+  },
+  {
+   "name": "Mt. Airy Recreation Area",
+   "lat": 39.1985505,
+   "lon": -84.5755805,
+   "address": "2639 Kipling Ave",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Repaved and painted around September 2026, satellite pictures show. The grant plan included pickleball lines, so there may be some now"
+  },
+  {
+   "name": "Mt. Echo Recreation Area",
+   "lat": 39.0955922,
+   "lon": -84.56856,
+   "address": "383 Elberon Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 6
+  },
+  {
+   "name": "Mt. Washington Recreation Center",
+   "lat": 39.0854585,
+   "lon": -84.3843958,
+   "address": "1715 Beacon St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts"
+  },
+  {
+   "name": "North Avondale Recreation Center",
+   "lat": 39.1544343,
+   "lon": -84.4908992,
+   "address": "617 Clinton Springs Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 1,
+   "note": "Two pickleball courts beside it"
+  },
+  {
+   "name": "Oakley Recreation Center",
+   "lat": 39.14801,
+   "lon": -84.42535,
+   "address": "3900 Paxton Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 1,
+   "note": "Pickleball courts beside them"
+  },
+  {
+   "name": "Oskamp Recreation Area",
+   "lat": 39.1349107,
+   "lon": -84.6106459,
+   "address": "5652 Glenway Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Two pickleball courts beside them"
+  },
+  {
+   "name": "Ryan Sports Complex",
+   "lat": 39.1471124,
+   "lon": -84.5875381,
+   "address": "2856 Fischer Pl",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 5,
+   "note": "The courts are about 0.3 miles east of this address"
+  },
+  {
+   "name": "Spring Grove Village Recreation Area",
+   "lat": 39.1781242,
+   "lon": -84.5143363,
+   "address": "600 Hand Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Worn on a March 2026 aerial photo, with nets up"
+  },
+  {
+   "name": "Wayne Recreation Area",
+   "lat": 39.1544665,
+   "lon": -84.5507841,
+   "address": "3757 Beekman St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "pickleball": 2
+  },
+  {
+   "name": "Withrow Recreation Area",
+   "lat": 39.1445559,
+   "lon": -84.4515052,
+   "address": "2248 Madison Rd",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "area": "More city courts",
+   "note": "Six of the eight were resurfaced in 2026"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Dunham Recreation Center": "On the city's list without a number; no tennis court on a March 2026 photo",
+  "LeBlond Recreation Center": "One outdoor court for several sports, not on the city's tennis list",
+  "Hollister Recreation Area": "Ruined court, not on the city's list",
+  "Coy Park": "Two worn courts without nets, not on the city's list",
+  "Lang Recreation Area (Kennedy Heights)": "Closed after a sinkhole; WCPO reported plans for pickleball courts there",
+  "School, university, club and private courts": "Not on the city's list"
+ }
+}
