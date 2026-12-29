@@ -1,6 +1,6 @@
 {
- "version": 2026122902,
- "generated": "2026-12-29T03:55:05",
+ "version": 2026122903,
+ "generated": "2026-12-29T04:43:16",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -66866,6 +66866,39 @@
     "website": "https://www.hebtenniscentercc.com/",
     "bookingURL": "https://www.hebtenniscentercc.com/court-reserve",
     "sourceURL": "https://www.hebtenniscentercc.com/court-reserve",
+    "checked": "2026-12-29",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "andulka-park-tennis-center-riverside",
+   "name": "Andulka Park Tennis Center",
+   "aliases": [
+    "Andulka Park",
+    "iTennis Riverside"
+   ],
+   "lat": 33.95967,
+   "lon": -117.34932,
+   "address": "5201 Chicago Ave, Riverside, CA 92507",
+   "facts": {
+    "factId": "andulka-park-tennis-center-riverside",
+    "name": "Andulka Park Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with 9 lighted courts. Non-members can rent one for $20 an hour, weekdays 11am-3pm and weekends 1pm-5pm. Call the front desk, up to 2 hours ahead.",
+    "accessLabel": null,
+    "nonMemberRate": "$20/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (951) 683-0667",
+    "website": "https://riverside.i-tennis.com/",
+    "bookingURL": null,
+    "sourceURL": "https://riverside.i-tennis.com/",
     "checked": "2026-12-29",
     "dues": null,
     "initiationFee": null,
