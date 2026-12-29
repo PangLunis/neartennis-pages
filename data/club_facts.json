@@ -1,6 +1,6 @@
 {
- "version": 2026122903,
- "generated": "2026-12-29T04:43:16",
+ "version": 2026122904,
+ "generated": "2026-12-29T06:20:27",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -66904,6 +66904,59 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "lindner-family-tennis-center-cincinnati",
+   "name": "Lindner Family Tennis Center",
+   "aliases": [
+    "Lunken Playfield",
+    "Lunken Tennis Center",
+    "Lunken Airport Recreation Area"
+   ],
+   "lat": 39.1162039,
+   "lon": -84.4108571,
+   "address": "4750 Playfield Ln, Cincinnati, OH 45226",
+   "facts": {
+    "factId": "lindner-family-tennis-center-cincinnati",
+    "name": "Lindner Family Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center at Lunken Playfield. Without a season pass, you pay $5-$10 a player on hard courts and $10-$15 on clay. Singles get up to 1.5 hours. Call ahead for a court.",
+    "accessLabel": null,
+    "nonMemberRate": "$5–$15/player",
+    "hours": null,
+    "seasonal": "Clay courts late April to late October; hard courts all year, weather permitting",
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard",
+     "clay"
+    ],
+    "phone": "+1 (513) 321-1772",
+    "website": "https://lindnertenniscenter.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.cincinnati-oh.gov/crc/about/fees-and-charges1/",
+    "checked": "2026-12-29",
+    "dues": [
+     {
+      "plan": "Adult season pass (May through October)",
+      "price": "$240",
+      "period": "season"
+     },
+     {
+      "plan": "Junior season pass (17 and under)",
+      "price": "$140",
+      "period": "season"
+     },
+     {
+      "plan": "Family season pass (up to 6)",
+      "price": "$340",
+      "period": "season"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.cincinnati-oh.gov/crc/about/fees-and-charges1/"
    }
   }
  ]
