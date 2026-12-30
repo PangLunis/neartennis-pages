@@ -1,0 +1,162 @@
+{
+ "city": "Daytona Beach",
+ "state": "FL",
+ "gov": "the City of Daytona Beach",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "groups": [
+  "City parks",
+  "Clay courts to reserve"
+ ],
+ "locality": {
+  "City parks": "Daytona Beach",
+  "Clay courts to reserve": "Daytona Beach"
+ },
+ "words": {
+  "title": "Public tennis courts in Daytona Beach, Florida: map, lights and what they cost",
+  "desc": "{courts} public tennis courts at {parks} places in Daytona Beach, Florida: where they are, which have lights, how to reserve a clay court, and what a membership costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Daytona Beach, Florida. The Florida Tennis Center has 24 of them, all clay, to reserve by phone. Derbyshire has six and Schnebly has one, and we found no fee at either.",
+  "sub": "Florida Tennis Center: 386-671-8901. City of Daytona Beach: 386-671-8400."
+ },
+ "book": {
+  "url": "https://daytonatenniscenter.com/",
+  "text": "The Florida Tennis Center's site",
+  "phone": "386-671-8901",
+  "more": [
+   [
+    "Membership",
+    "https://daytonatenniscenter.com/membership/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We found no fee at Derbyshire or Schnebly. The Florida Tennis Center has a daily fee for anyone who isn't a member, but doesn't print the price, so ask when you call."
+  ],
+  [
+   "Reserving a clay court",
+   "Call the Florida Tennis Center at 386-671-8901 and choose option 2. Members get priority for courts, so call ahead."
+  ],
+  [
+   "Opening hours",
+   "The tennis center's home page gives new hours: 8 am to 9 pm Monday to Saturday, and 8 am to 5 pm on Sunday. Another box on the same site shows shorter ones, so check before an evening or late Sunday visit."
+  ],
+  [
+   "Membership",
+   "At the Florida Tennis Center it's $61 a month for one person, $93.50 for a family and $35 for a full-time student under 22, plus tax. Paying for a year at once takes 5% off."
+  ],
+  [
+   "Lights",
+   "Only the Florida Tennis Center has courts you can count on after dark: 20 of its 24. The other two places close at sunset."
+  ],
+  [
+   "City Island is gone",
+   "Some listings still show six courts at City Island, next to Jackie Robinson Ballpark. The city tore them down in 2025 to make room for a new building for the ballpark."
+  ],
+  [
+   "Lessons",
+   "The tennis center's beginner classes, Tennis 101 to 103, run in the evening. The city is lining up a new lesson company for 2027, so ask what's on."
+  ],
+  [
+   "Indoor courts",
+   "We don't know of any indoor tennis courts open to the public within 100 miles of Daytona Beach."
+  ]
+ ],
+ "sources": [
+  [
+   "Florida Tennis Center",
+   "https://daytonatenniscenter.com/"
+  ],
+  [
+   "Derbyshire Sports Complex",
+   "https://www.daytonabeach.gov/1192/Derbyshire-Sports-Complex"
+  ],
+  [
+   "Schnebly Recreation Center",
+   "https://www.daytonabeach.gov/1073/Schnebly-Recreation-Center"
+  ],
+  [
+   "Parks and Recreation brochure, 2026",
+   "https://publication.daytonabeach.gov/view/1003112570/41/"
+  ],
+  [
+   "City manager's update on City Island, February 2025",
+   "https://publication.daytonabeach.gov/view/356584538/3/"
+  ]
+ ],
+ "source_note": "The city's 2026 brochure says Derbyshire has seven tennis courts; we count six, because the seventh is painted as four pickleball courts. We checked every count on aerial photos from October 30 and 31, 2025.",
+ "sources_differ": [
+  "The brochure says the Florida Tennis Center has clay and hard courts; the center's own site says all 24 are clay."
+ ],
+ "labels": [
+  [
+   "Beachside",
+   29.233,
+   -81.0125
+  ],
+  [
+   "Downtown",
+   29.209,
+   -81.0235
+  ],
+  [
+   "Speedway",
+   29.1855,
+   -81.0705
+  ],
+  [
+   "LPGA",
+   29.222,
+   -81.105
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Derbyshire Sports Complex",
+   "area": "City parks",
+   "lat": 29.2209059,
+   "lon": -81.0577728,
+   "address": "849 Derbyshire Rd",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Six courts by the road, with restrooms, a playground and walking trails in the park. Open sunrise to sunset. Four pickleball courts are next to them",
+   "url": "https://www.daytonabeach.gov/1192/Derbyshire-Sports-Complex"
+  },
+  {
+   "name": "Schnebly Recreation Center",
+   "area": "City parks",
+   "lat": 29.2442097,
+   "lon": -81.0174078,
+   "address": "1101 N Atlantic Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court on the beach side, with pickleball lines painted on it too. Two pickleball courts are next to it. Outdoor courts are open sunrise to sunset: 386-671-3560",
+   "url": "https://www.daytonabeach.gov/1073/Schnebly-Recreation-Center"
+  },
+  {
+   "name": "Florida Tennis Center",
+   "area": "Clay courts to reserve",
+   "lat": 29.1897303,
+   "lon": -81.1210622,
+   "address": "1 Deuce Ct, Suite 200",
+   "courts": 24,
+   "lit": 20,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clay courts, with a pro shop and a ball machine to rent. Anyone can play for a daily fee. Call to reserve: 386-671-8901, option 2",
+   "url": "https://daytonatenniscenter.com/",
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "City Island Tennis Center": "Torn down in 2025",
+  "Embry-Riddle and Daytona State College": "Campus courts for their own people, or public play unknown",
+  "School, condo and club courts": "Private, or nothing official about public play"
+ }
+}
