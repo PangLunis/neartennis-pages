@@ -1,0 +1,181 @@
+{
+ "city": "Roswell",
+ "state": "GA",
+ "gov": "City of Roswell",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "indoor_miles": 16,
+ "words": {
+  "title": "Public tennis courts in Roswell, Georgia: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} places in Roswell, Georgia: where they are, which have lights, what an hour costs and how to book. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Roswell, Georgia, and 26 of them have lights.",
+  "sub": "An hour costs $6 if you live in Roswell and $9 if you don't. The city's tennis page says the two courts at Lake Charles have no fee.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights",
+  "indoor_head": "Nearest indoor tennis",
+  "indoor": "We don't know of any indoor courts in Roswell itself. These two are the closest that let in people who aren't members: one only as a member's guest, the other for same-day play."
+ },
+ "book": {
+  "url": "https://app.amilia.com/store/en/city-of-roswell/shop/facilitybookings",
+  "text": "Book a court on the city's site",
+  "phone": "770-641-3775",
+  "more": [
+   [
+    "The city's tennis page",
+    "https://www.roswellgov.com/government/departments-division/recreation-parks-historic-cultural-affairs/parks-facilities/tennis-courts/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "$6 an hour for people who live in Roswell and $9 for everyone else, at every city court except Lake Charles. A yearly pass is $120 for residents and $180 for others."
+  ],
+  [
+   "Booking",
+   "Book online for all the courts but Lake Charles. One person or group can have two courts at most, for up to three hours each. Bring your ID and the receipt."
+  ],
+  [
+   "Hours",
+   "The city's pages don't give hours for the courts. Look at the booking site before you go, or call 770-641-3775."
+  ],
+  [
+   "Work at East Roswell Park",
+   "In August 2026 the city council approved a $197,760 contract to replace four of the tennis courts there. We couldn't find out which weeks they'll be closed, so call first."
+  ],
+  [
+   "Crabapple Center has no tennis now",
+   "The two old courts at 10700 Crabapple Road became six pickleball courts in early 2026. In March the city council voted to keep them closed after neighbors complained about noise. City staff had suggested turning them back into tennis courts, and we found no decision on that yet."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Roswell: tennis courts and prices",
+   "https://www.roswellgov.com/government/departments-division/recreation-parks-historic-cultural-affairs/parks-facilities/tennis-courts/"
+  ],
+  [
+   "City of Roswell: Roswell Area Park Tennis Center",
+   "https://www.roswellgov.com/facilities/roswell-area-park/roswell-area-park-tennis-center/"
+  ],
+  [
+   "City of Roswell: East Roswell Park Tennis Center",
+   "https://www.roswellgov.com/facilities/east-roswell-park/east-roswell-park-tennis-center/"
+  ],
+  [
+   "City of Roswell: Hembree Park",
+   "https://www.roswellgov.com/facilities/hembree-park/"
+  ],
+  [
+   "City of Roswell: Grimes Bridge Pickleball & Tennis Center",
+   "https://www.roswellgov.com/facilities/grimes-bridge-pickleball-tennis-center/"
+  ],
+  [
+   "City of Roswell: Lake Charles tennis courts",
+   "https://www.roswellgov.com/facilities/lake-charles-tennis-courts/"
+  ],
+  [
+   "City of Roswell: court booking",
+   "https://app.amilia.com/store/en/city-of-roswell/shop/facilitybookings"
+  ],
+  [
+   "Roswell Connections: council meeting, August 10, 2026",
+   "https://roswellconnections.com/mayor-and-council-meeting-recap-aug-10-2026/"
+  ],
+  [
+   "Roswell Connections: Crabapple Center courts, 2026",
+   "https://roswellconnections.com/roswell-residents-share-input-during-crabapple-center-courts-listening-session/"
+  ],
+  [
+   "Appen Media: council vote on the Crabapple courts, March 2026",
+   "https://www.appenmedia.com/alpharetta_roswell/roswell-city-council-signs-off-on-9-million-for-transportation-work/article_bcee65ac-d5f0-4752-a662-a4ba96a47874.html"
+  ],
+  [
+   "Atlanta Journal-Constitution: Roswell's tennis courts, 2022",
+   "https://www.ajc.com/neighborhoods/north-fulton/roswell-to-rebuild-tennis-courts-at-roswell-area-park/AXQMCVHT6JFDPJRGF2CRAZS37M/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We checked the courts on aerial and satellite photos from October 2025.",
+ "sources_differ": [
+  "Roswell Area Park: the city's page says 12 courts and its booking site has 10; the photos show 12",
+  "Lake Charles: the city's tennis page says there's no fee; the page for those courts lists the usual prices, and the booking site doesn't have them"
+ ],
+ "labels": [
+  [
+   "Canton Street",
+   34.0267,
+   -84.3614
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Roswell Area Park Tennis Center",
+   "lat": 34.03645,
+   "lon": -84.36372,
+   "address": "10495 Woodstock Rd",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Restrooms and picnic tables. Ten of the 12 courts are on the city's booking site, all but 9 and 10, so call about those two",
+   "url": "https://www.roswellgov.com/facilities/roswell-area-park/roswell-area-park-tennis-center/"
+  },
+  {
+   "name": "East Roswell Park Tennis Center",
+   "lat": 34.00176,
+   "lon": -84.29862,
+   "address": "9000 Fouts Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Courts 7 and 8 are shared with pickleball. The city plans to replace four of the courts, so some may be closed for a while. Call before you go",
+   "url": "https://www.roswellgov.com/facilities/east-roswell-park/east-roswell-park-tennis-center/"
+  },
+  {
+   "name": "Hembree Park",
+   "lat": 34.06279,
+   "lon": -84.3348,
+   "address": "850 Hembree Rd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Restrooms at the courts",
+   "url": "https://www.roswellgov.com/facilities/hembree-park/"
+  },
+  {
+   "name": "Grimes Bridge Pickleball & Tennis Center",
+   "lat": 34.02123,
+   "lon": -84.34808,
+   "address": "830 Grimes Bridge Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Both courts have pickleball lines too, and four pickleball courts are next to them. We saw the lights on photos; the city's page doesn't mention them",
+   "url": "https://www.roswellgov.com/facilities/grimes-bridge-pickleball-tennis-center/"
+  },
+  {
+   "name": "Lake Charles Tennis Courts",
+   "lat": 34.04646,
+   "lon": -84.38328,
+   "address": "740 Jones Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's tennis page says there's no fee here, but the page for these courts lists the usual prices. You can't book them online. We saw no lights on the photos",
+   "url": "https://www.roswellgov.com/facilities/lake-charles-tennis-courts/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Crabapple Center": "Pickleball courts since early 2026, and closed",
+  "Waller Park": "No tennis on the city's page; the Grimes Bridge courts next to it are counted here",
+  "Roswell High School and other schools": "We found no page that says the public may play",
+  "Newtown Park": "In Johns Creek",
+  "Country Club of Roswell, Horseshoe Bend, Brookfield": "Private",
+  "Neighborhood courts": "For residents"
+ }
+}
