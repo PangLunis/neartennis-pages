@@ -1,0 +1,396 @@
+{
+ "city": "Indianapolis",
+ "state": "IN",
+ "gov": "Indy Parks",
+ "checked": "2026-12-30",
+ "parks_word": "city parks",
+ "groups": [
+  "Parks with six or more courts",
+  "Parks with two to four courts",
+  "Worn courts: call before you go"
+ ],
+ "locality": {
+  "Parks with six or more courts": "Indianapolis",
+  "Parks with two to four courts": "Indianapolis",
+  "Worn courts: call before you go": "Indianapolis"
+ },
+ "words": {
+  "title": "Public tennis courts in Indianapolis, Indiana: map, lights and indoor clubs",
+  "desc": "{courts} public tennis courts at {parks} city parks in Indianapolis, Indiana: where they are, which have lights, which look worn, how to rent one, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Indianapolis, Indiana. Riverside Park has the most, with twelve. The six at Ellenberger Park got new lights in 2026. Twenty courts at seven parks looked worn enough to call about first.",
+  "sub": "We found no fee for walking on, and several park pages say there's no entrance fee. To rent a court, call 317-327-7275.",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "Anyone can book at the USTA Midwest Tennis Center on the north side, and the University of Indianapolis Tennis Center sells court time by the day. The two Indianapolis Racquet Clubs take guests for an extra fee."
+ },
+ "indoor_miles": 12,
+ "book": {
+  "url": "https://parks.indy.gov/rentals-permits-parkrules/",
+  "text": "Rentals and park rules",
+  "phone": "317-327-7275",
+  "more": [
+   [
+    "City's tennis list",
+    "https://parks.indy.gov/parks/?_sport_experience=tennis"
+   ],
+   [
+    "Rec, the new booking system",
+    "https://parks.indy.gov/rec/"
+   ],
+   [
+    "Park projects",
+    "https://parks.indy.gov/about-us/park-projects-and-plans/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Renting a court",
+   "Indy Parks rents courts by phone, at a staffed park, or through the park center. It is moving to a new system called Rec for 2027. You need a new account there, and services move over one at a time. We didn't find tennis courts to book online yet."
+  ],
+  [
+   "Hours",
+   "City parks are open from dawn to dusk."
+  ],
+  [
+   "Lights",
+   "Ellenberger Park's courts got new lights in 2026, according to a city council member's newsletter. We don't know what hours they're on. We also saw light poles at Riverside's four north courts, Jake Greene, Oscar Charleston and Rhodius, but found nothing from the city that says they're switched on. Plan on daylight."
+  ],
+  [
+   "Closed for a rebuild",
+   "Robey Park, 2800 S Bridgeport Rd: work on its courts, shelter and trails began in fall 2026, so we don't count its three tennis courts."
+  ],
+  [
+   "No tennis now",
+   "The city's site still mentions tennis at Chapel Hill, Dubarry, Gardner, Sandorf, James Foster Gaines, Roselawn and Rev Mozel Sanders parks. On photos from spring 2026 we saw no tennis court at any of them, only basketball, pickleball or futsal."
+  ],
+  [
+   "More work ahead",
+   "Indy Parks planned to improve 60 basketball and tennis or pickleball courts at 26 parks in summer 2026, and 40 more in 2027. A court can close for a while, so call if you're driving far."
+  ],
+  [
+   "Dogs and alcohol",
+   "Dogs must be on a leash under 20 feet. Alcohol needs a permit."
+  ]
+ ],
+ "sources": [
+  [
+   "City parks with tennis",
+   "https://parks.indy.gov/parks/?_sport_experience=tennis"
+  ],
+  [
+   "Rentals, permits and park rules",
+   "https://parks.indy.gov/rentals-permits-parkrules/"
+  ],
+  [
+   "Rec, the new booking system",
+   "https://parks.indy.gov/rec/"
+  ],
+  [
+   "Park projects and plans",
+   "https://parks.indy.gov/about-us/park-projects-and-plans/"
+  ],
+  [
+   "Sahm Park reopening and courts for 2027",
+   "https://parks.indy.gov/mayor-hogsett-and-indy-parks-announce-the-reopening-of-sahm-park-and-upcoming-completion-of-remaining-lilly-endowment-grant-projects/"
+  ],
+  [
+   "Council member's newsletter, June 2026: Ellenberger's courts and lights",
+   "https://indyandynielsen.substack.com/p/eastside-round-up-june-2026"
+  ]
+ ],
+ "source_from": "Indy Parks",
+ "source_note": "We counted courts on the city's aerial photos from spring 2026 and checked them against photos from 2025.",
+ "sources_differ": [
+  "Riverside Park: twelve courts on the spring 2026 photo; the city's tennis list leaves the park out.",
+  "Grassy Creek Regional Park: four courts on the photo and rental prices on the park page; the city's tennis list leaves the park out.",
+  "Tarkington Park: the park page (September 2026) says the new courts are closed for repairs to lines and cracks; the projects page (December 2026) says they are open.",
+  "Tarkington Park: OpenStreetMap says lighted; only path lamps, no court lights, on the spring 2026 photo.",
+  "Garfield Park: the city's older parks map says lighted; no light poles seen on the spring 2026 photo.",
+  "Chapel Hill, Dubarry, Gardner, Sandorf and James Foster Gaines parks: the park pages mention tennis courts; none on the spring 2026 photo.",
+  "Roselawn and Rev Mozel Sanders parks: in the city's tennis list, but their pages don't mention tennis; none on the spring 2026 photo."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   39.7684,
+   -86.1581
+  ],
+  [
+   "Broad Ripple",
+   39.8685,
+   -86.1417
+  ],
+  [
+   "Irvington",
+   39.7703,
+   -86.0733
+  ],
+  [
+   "Castleton",
+   39.907,
+   -86.052
+  ],
+  [
+   "Southport",
+   39.665,
+   -86.1278
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Riverside Park",
+   "area": "Parks with six or more courts",
+   "lat": 39.80752,
+   "lon": -86.19448,
+   "address": "2420 Riverside E Dr",
+   "courts": 12,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In good shape, with nets up, in spring 2026. The city's tennis list leaves these courts out",
+   "url": "https://parks.indy.gov/parks/riverside-regional-park/"
+  },
+  {
+   "name": "Garfield Park",
+   "area": "Parks with six or more courts",
+   "lat": 39.73081,
+   "lon": -86.1403,
+   "address": "2345 Pagoda Dr",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In good shape. Two of the eight are narrow, singles-width courts with pickleball lines",
+   "url": "https://parks.indy.gov/parks/garfield-park/"
+  },
+  {
+   "name": "Ellenberger Park",
+   "area": "Parks with six or more courts",
+   "lat": 39.77622,
+   "lon": -86.07569,
+   "address": "5301 E St Clair St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "New lights and a new surface in 2026. Before that work, two of the six were singles-width and pickleball lines were painted on all of them",
+   "url": "https://parks.indy.gov/parks/ellenberger-park/",
+   "lights": true
+  },
+  {
+   "name": "Broad Ripple Park",
+   "area": "Parks with six or more courts",
+   "lat": 39.87302,
+   "lon": -86.12864,
+   "address": "1500 Broad Ripple Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clear lines and nets up. Four have extra lines for pickleball or youth tennis",
+   "url": "https://parks.indy.gov/parks/broad-ripple-park/"
+  },
+  {
+   "name": "Tarkington Park",
+   "area": "Parks with six or more courts",
+   "lat": 39.828,
+   "lon": -86.15774,
+   "address": "45 W 40th St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "New courts, with four pickleball courts beside them. In December 2026 the city said they were open. The park's own page still says closed for repairs, so call first",
+   "url": "https://parks.indy.gov/parks/tarkington-park/"
+  },
+  {
+   "name": "Jake Greene Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.7909,
+   "lon": -86.0261,
+   "address": "1700 N Franklin Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clear lines and nets up",
+   "url": "https://parks.indy.gov/parks/jake-greene-park/"
+  },
+  {
+   "name": "Brookside Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.78993,
+   "lon": -86.11001,
+   "address": "3500 Brookside Pkwy S Dr",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Extra lines for pickleball or youth tennis",
+   "url": "https://parks.indy.gov/parks/brookside-park/"
+  },
+  {
+   "name": "Frederick Douglass Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.80462,
+   "lon": -86.13166,
+   "address": "1616 E 25th St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clear lines and nets up, beside the playground",
+   "url": "https://parks.indy.gov/parks/frederick-douglass-park/"
+  },
+  {
+   "name": "Krannert Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.75729,
+   "lon": -86.26582,
+   "address": "605 S High School Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clear lines and nets up. The park around them was being rebuilt in 2026",
+   "url": "https://parks.indy.gov/parks/krannert-park/"
+  },
+  {
+   "name": "Sahm Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.91573,
+   "lon": -86.05762,
+   "address": "6801 E 91st St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Some wear. The city says these courts will be improved in 2027, so they may close for a while",
+   "url": "https://parks.indy.gov/parks/sahm-park/"
+  },
+  {
+   "name": "Christian Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.7606,
+   "lon": -86.0965,
+   "address": "4125 English Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clear lines and nets up",
+   "url": "https://parks.indy.gov/parks/christian-park/"
+  },
+  {
+   "name": "Dan Wakefield Park",
+   "area": "Parks with two to four courts",
+   "lat": 39.86533,
+   "lon": -86.14736,
+   "address": "6051 N Broadway St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Extra lines for pickleball or youth tennis",
+   "url": "https://parks.indy.gov/parks/dan-wakefield-park/"
+  },
+  {
+   "name": "Perry Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.65115,
+   "lon": -86.15517,
+   "address": "451 E Stop 11 Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Nets up, but the lines were clear on only one court",
+   "url": "https://parks.indy.gov/parks/perry-park/"
+  },
+  {
+   "name": "Grassy Creek Regional Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.81341,
+   "lon": -85.98098,
+   "address": "10510 E 30th St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Badly cracked, with no nets that we could see. The park page lists these courts for rent by the hour: $7 for adult games, $5 for youth",
+   "url": "https://parks.indy.gov/parks/grassy-creek-regional-park/"
+  },
+  {
+   "name": "Oscar Charleston Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.80901,
+   "lon": -86.11538,
+   "address": "2800 E 30th St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn, with one net that we could see",
+   "url": "https://parks.indy.gov/parks/oscar-charleston-park/"
+  },
+  {
+   "name": "Rhodius Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.75474,
+   "lon": -86.19481,
+   "address": "1720 W Wilkins St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Faded lines, but the nets were up and people were playing",
+   "url": "https://parks.indy.gov/parks/rhodius-park/"
+  },
+  {
+   "name": "Lt Jr Grd Graham Edward Martin Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.78795,
+   "lon": -86.17214,
+   "address": "1302 Fall Creek Pkwy E Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Nets up, but no lines that we could see. Work on this park runs until late 2027",
+   "url": "https://parks.indy.gov/parks/lt-jr-grd-graham-edward-martin-park-2/"
+  },
+  {
+   "name": "Juan Solomon Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.86776,
+   "lon": -86.18768,
+   "address": "6100 Grandview Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Very faded lines, with nets up",
+   "url": "https://parks.indy.gov/parks/juan-solomon-park/"
+  },
+  {
+   "name": "Watkins Park",
+   "area": "Worn courts: call before you go",
+   "lat": 39.7998,
+   "lon": -86.17044,
+   "address": "2360 Dr M L King Jr St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Faded lines, with one net that we could see",
+   "url": "https://parks.indy.gov/parks/watkins-park/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Robey Park": "Three courts; rebuilding began in fall 2026",
+  "Raymond Park": "Five courts on school grounds; the city's page doesn't mention tennis",
+  "Gustafson Park": "Courts removed (spring 2026 photo)",
+  "The Riviera Club": "Six courts seen; member-owned club"
+ }
+}
