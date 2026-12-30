@@ -1,0 +1,262 @@
+{
+ "city": "Orem",
+ "state": "UT",
+ "gov": "the City of Orem",
+ "checked": "2026-12-30",
+ "parks_word": "city parks",
+ "groups": [
+  "North Orem",
+  "Central and south Orem"
+ ],
+ "locality": {
+  "North Orem": "Orem",
+  "Central and south Orem": "Orem"
+ },
+ "indoor_miles": 13,
+ "words": {
+  "title": "Public tennis courts in Orem, Utah: map, lights and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Orem, Utah: where they are, which have lights, what it costs to rent one, and indoor courts nearby for winter. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Orem, Utah. Community Park has nine, all with lights. The other parks have one to three each, and 19 of the {courts} courts are lit.",
+  "sub": "Questions: Orem Parks and Recreation, 801-229-7154.",
+  "indoor_head": "Indoor tennis near Orem",
+  "indoor": "We don't know of an indoor club in Orem that rents courts to everyone. These are the closest that take visitors."
+ },
+ "book": {
+  "url": "https://rec.orem.gov/rentals/",
+  "text": "Court rental, prices and request form",
+  "phone": "801-229-7154",
+  "more": [
+   [
+    "Tennis lessons and youth league",
+    "https://rec.orem.gov/youth-tennis/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We found no fee to walk on and play. If you want a court held for you, the city rents them at Community, Orchard, Windsor and Foothill parks for $20 an hour per court (the price since July 1, 2026)."
+  ],
+  [
+   "Renting a court",
+   "The city asks for insurance, a rental agreement, a $300 deposit and full payment up front, and it prefers three weeks' notice. That suits an event better than a regular game. Renting a pavilion doesn't hold the tennis courts."
+  ],
+  [
+   "Lights",
+   "Community, Windsor, Foothill, Cascade, Cherry Hill and Bonneville have lights. We found no posted hours for them. City parks are closed from 11 pm to 5 am."
+  ],
+  [
+   "Lessons",
+   "In 2026 the city ran three-week sessions from April to October for kids and adults, with two one-hour classes a week. Spring sessions cost $48. We haven't seen the 2027 dates yet."
+  ],
+  [
+   "When courts are busy",
+   "Lessons are at Windsor in spring and fall, and at Windsor, Cascade and Cherry Hill on summer mornings. The league for ages 8 to 14 starts at Community Park on June 1."
+  ],
+  [
+   "Winter play",
+   "Spanish Fork's city building, about 14 miles south, has four indoor courts for people with a yearly membership. If you live in Orem that's $150 for one person or $220 for a family. A member can also bring you for $5 an hour."
+  ],
+  [
+   "Dogs and smoking",
+   "Dogs must be on a leash. Smoking and alcohol aren't allowed in city parks."
+  ]
+ ],
+ "sources": [
+  [
+   "Orem parks and what's in them",
+   "https://rec.orem.gov/parks/"
+  ],
+  [
+   "Field and court rentals",
+   "https://rec.orem.gov/rentals/"
+  ],
+  [
+   "Youth tennis, with the city's list of courts",
+   "https://rec.orem.gov/youth-tennis/"
+  ],
+  [
+   "Parks master plan, 2021 (PDF)",
+   "https://orem.gov/wp-content/uploads/2024/12/21-1214-Orem-Parks-MP-Update-2021-1.pdf"
+  ],
+  [
+   "Daily Herald on Northridge Park, July 2025",
+   "https://www.heraldextra.com/news/2025/jul/07/new-pickleball-courts-open-at-orems-northridge-park/"
+  ],
+  [
+   "Spanish Fork Indoor Tennis Courts",
+   "https://www.spanishfork.gov/recreation-parks-and-culture/fairgrounds/indoor-tennis-courts/"
+  ]
+ ],
+ "source_from": "the cities and the Daily Herald",
+ "source_note": "The lights come from the city's 2021 parks plan and its park pages. The city's page for Northridge still says two tennis courts; one of them is now four pickleball courts, so we count one. We checked every count on aerial photos from May and June 2025.",
+ "sources_differ": [
+  "Northridge: the park page says two tennis courts, the Daily Herald (July 2025) and the photo show one."
+ ],
+ "labels": [
+  [
+   "City Center",
+   40.299,
+   -111.6954
+  ],
+  [
+   "Geneva",
+   40.308,
+   -111.729
+  ],
+  [
+   "University Place",
+   40.2745,
+   -111.68
+  ],
+  [
+   "Utah Valley University",
+   40.2785,
+   -111.7135
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Windsor Park",
+   "area": "North Orem",
+   "lat": 40.3204413,
+   "lon": -111.6996587,
+   "address": "200 W 1270 N",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Most of the city's tennis lessons are here",
+   "url": "https://rec.orem.gov/windsor-park/",
+   "lights": true
+  },
+  {
+   "name": "Orchard Park",
+   "area": "North Orem",
+   "lat": 40.3163351,
+   "lon": -111.6810223,
+   "address": "1000 N 750 E",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Shared with the school district, so the park is closed during school hours",
+   "url": "https://rec.orem.gov/orchard-park/"
+  },
+  {
+   "name": "Foothill Park",
+   "area": "North Orem",
+   "lat": 40.315811,
+   "lon": -111.666602,
+   "address": "1011 N 1240 E",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "On the east side, with a view of Mount Timpanogos",
+   "url": "https://rec.orem.gov/foothill/",
+   "lights": true
+  },
+  {
+   "name": "Palisade Park",
+   "area": "North Orem",
+   "lat": 40.3149444,
+   "lon": -111.6656534,
+   "address": "1313 E 800 N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In the same park as the Orem Splash Pad",
+   "url": "https://rec.orem.gov/palisade-park/"
+  },
+  {
+   "name": "Bonneville Park",
+   "area": "North Orem",
+   "lat": 40.3244087,
+   "lon": -111.7150019,
+   "address": "1450 N 800 W",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Four pickleball courts with lights are next to it",
+   "url": "https://rec.orem.gov/bonneville/",
+   "lights": true
+  },
+  {
+   "name": "Northridge Park",
+   "area": "North Orem",
+   "lat": 40.3289315,
+   "lon": -111.6920785,
+   "address": "1750 N 165 E",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Redone in 2025, when the park's other tennis court became four pickleball courts",
+   "url": "https://rec.orem.gov/northridge-park/"
+  },
+  {
+   "name": "Community Park",
+   "area": "Central and south Orem",
+   "lat": 40.2936459,
+   "lon": -111.7120441,
+   "address": "581 W 165 S",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The biggest group in the city, across from the Orem Fitness Center. The youth league plays here in summer",
+   "url": "https://rec.orem.gov/community-park/",
+   "lights": true
+  },
+  {
+   "name": "Cascade Park",
+   "area": "Central and south Orem",
+   "lat": 40.3003119,
+   "lon": -111.673818,
+   "address": "950 E 200 N",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "On the west side of the park. Summer lessons use these courts too",
+   "url": "https://rec.orem.gov/cascade/",
+   "lights": true
+  },
+  {
+   "name": "Cherry Hill Park",
+   "area": "Central and south Orem",
+   "lat": 40.2650087,
+   "lon": -111.6899508,
+   "address": "240 E 1800 S",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Summer lessons use these courts too",
+   "url": "https://rec.orem.gov/cherry-hill/",
+   "lights": true
+  },
+  {
+   "name": "Springwater Park",
+   "area": "Central and south Orem",
+   "lat": 40.2793103,
+   "lon": -111.7354758,
+   "address": "945 Artesia Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "On the west side of the city, with a basketball court and a walking path",
+   "url": "https://rec.orem.gov/springwater-park/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Utah Valley University": "Five courts; we found nothing official about public play",
+  "Orem High, Orem Junior High and Lakeridge Junior High": "School courts; nothing official about public play",
+  "Apartment and private courts": "Private"
+ }
+}
