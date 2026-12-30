@@ -1,0 +1,645 @@
+{
+ "city": "Beaverton",
+ "state": "OR",
+ "gov": "the Tualatin Hills Park & Recreation District",
+ "checked": "2026-12-30",
+ "parks_word": "parks and schools",
+ "groups": [
+  "Tennis center and Cedar Hills",
+  "North: Bethany to Cedar Mill",
+  "East: West Slope to Garden Home",
+  "South Beaverton",
+  "Aloha"
+ ],
+ "locality": {
+  "Tennis center and Cedar Hills": "Beaverton",
+  "North: Bethany to Cedar Mill": "Beaverton",
+  "East: West Slope to Garden Home": "Beaverton",
+  "South Beaverton": "Beaverton",
+  "Aloha": "Beaverton"
+ },
+ "words": {
+  "title": "Public tennis courts in Beaverton, Oregon: map, lights and prices",
+  "desc": "{courts} public outdoor tennis courts at {parks} places in and around Beaverton, Oregon: where they are, which have lights, which close for school and what the tennis center costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks, schools and other places in and around Beaverton, Oregon. Two of those places have lights: the Babette Horenstein Tennis Center and PCC Rock Creek.",
+  "sub": "Nearly all the courts are free, first come, first served. The tennis center is by reservation, and an outdoor court there is $13.50 an hour if you live in the park district or $17 if you don't.",
+  "indoor_head": "Indoor tennis",
+  "indoor": "Beaverton has its own public indoor courts at the Babette Horenstein Tennis Center. These are the places nearby where people who aren't members can play, some only as a member's guest."
+ },
+ "indoor_miles": 8.6,
+ "book": {
+  "url": "https://www.tualatinhillsparks.org/192/Court-Information",
+  "text": "How to reserve at the tennis center",
+  "phone": "503-629-6331",
+  "more": [
+   [
+    "The park district's court list",
+    "https://www.tualatinhillsparks.org/198/Outdoor-Tennis-Courts"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Turning up to play",
+   "Away from the tennis center, courts are free and first come, first served unless someone has a permit. When other people are waiting, the park district asks you to stop after 60 minutes."
+  ],
+  [
+   "The tennis center",
+   "Every court at the Babette Horenstein Tennis Center is by reservation. You need a free online account, and the staff has to approve it first. Courts open up at 7:30 am, a week ahead if you live in the district and six days ahead if you don't."
+  ],
+  [
+   "What the center costs",
+   "Outdoor courts are $13.50 an hour for people who live in the district and $17 for everyone else. Indoor courts are $27.75 or $34.50, and $20.50 or $26 on weekdays from 2 to 4 pm. The page doesn't say which price you pay while the outdoor courts are covered, so ask when you book."
+  ],
+  [
+   "If you can't make it",
+   "Cancel an indoor court at least 48 hours ahead and an outdoor court at least 4 hours ahead, online or by phone."
+  ],
+  [
+   "Center hours",
+   "Monday to Thursday 9 am to 10 pm, Friday 9 am to 9 pm, Saturday and Sunday 8 am to 7 pm. In the summer months it closes at 5 pm on weekends."
+  ],
+  [
+   "Reserving somewhere else",
+   "Two courts at PCC Rock Creek can be reserved from April through November, Monday to Thursday 5 to 9:30 pm and Sunday 10 am to 1 pm. Two courts at Camille Park can be reserved from June through September: Monday, Wednesday and Friday 5 to 8 pm, and Tuesday, Thursday and Saturday 10 am to 1 pm."
+  ],
+  [
+   "Courts at schools",
+   "They can be closed during the school day, and from 4 to 6:30 pm in the high school spring season. Parks are open from dawn to dusk."
+  ],
+  [
+   "What's changing",
+   "The tennis center's stadium court is closed. It's being turned into 12 pickleball courts that should open in fall 2027."
+  ]
+ ],
+ "sources": [
+  [
+   "Tualatin Hills Park & Recreation District: outdoor tennis courts",
+   "https://www.tualatinhillsparks.org/198/Outdoor-Tennis-Courts"
+  ],
+  [
+   "Babette Horenstein Tennis Center",
+   "https://www.tualatinhillsparks.org/191/Babette-Horenstein-Tennis-Center"
+  ],
+  [
+   "Reservations, prices and rules",
+   "https://www.tualatinhillsparks.org/192/Court-Information"
+  ],
+  [
+   "Pickleball courts",
+   "https://www.tualatinhillsparks.org/461/Pickleball"
+  ],
+  [
+   "The new pickleball courts",
+   "https://www.tualatinhillsparks.org/832/HMT-Pickleball-Facility"
+  ]
+ ],
+ "source_from": "the park district that runs these courts",
+ "runs": "The park district",
+ "source_note": "It covers Beaverton and the places next to it, so half of these 34 places are outside the city limits. Its page says there are 97 outdoor tennis courts, but its own list adds up to 90, and aerial photos from March 2026 match the list.",
+ "sources_differ": [
+  "97 courts in the district's text, 90 in its list; 15 courts at the center in its text, 14 now that the stadium court is closed",
+  "PCC Rock Creek reservations: April to November on the court page (used here), April to October on the list, May to September on the 2024 map",
+  "Time limit when busy: 60 minutes on the web pages (used here), 90 on the 2024 map",
+  "Sunset Park: pickleball lines on two of four courts on its page and the pickleball page (used here), on four in the list",
+  "Rock Creek Landing and Ridgewood View: two pickleball courts on one tennis court, per the pickleball page",
+  "Vista Brook Park: 6410 SW Scholls Ferry Rd in the list, 6697 SW 88th Ave on the map and its page (used here)",
+  "Mt. View Champions Park: 17500 SW Farmington Rd in the list, 5915 SW 170th Ave on the map and its page (used here)"
+ ],
+ "labels": [
+  [
+   "Bethany",
+   45.5565,
+   -122.838
+  ],
+  [
+   "Cedar Mill",
+   45.5255,
+   -122.802
+  ],
+  [
+   "Aloha",
+   45.4925,
+   -122.872
+  ],
+  [
+   "Downtown",
+   45.4865,
+   -122.805
+  ],
+  [
+   "Raleigh Hills",
+   45.4835,
+   -122.7655
+  ],
+  [
+   "Murrayhill",
+   45.4455,
+   -122.826
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Babette Horenstein Tennis Center",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.518594,
+   "lon": -122.837877,
+   "address": "15707 SW Walker Rd",
+   "town": "Beaverton",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 8,
+   "walkon": 0,
+   "note": "Pickleball is played on these courts too. The center also has six indoor courts",
+   "url": "https://www.tualatinhillsparks.org/191/Babette-Horenstein-Tennis-Center",
+   "lights": true,
+   "backboard": true,
+   "winter": "Covered by an air dome from about October through April"
+  },
+  {
+   "name": "Cedar Park Middle School",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.50666,
+   "lon": -122.79594,
+   "address": "11100 SW Park Way",
+   "town": "Portland",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beaverton High School gets to use them first. They also have the shorter lines for kids",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Cedar-Park-Tennis-Courts-35",
+   "backboard": true
+  },
+  {
+   "name": "Meadow Park Middle School",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.5163,
+   "lon": -122.82427,
+   "address": "14100 SW Downing St",
+   "town": "Beaverton",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Closed during the school day",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Meadow-Park-Middle-School-137"
+  },
+  {
+   "name": "Center Street Park",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.49596,
+   "lon": -122.79901,
+   "address": "11895 SW Center St",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Paths also come in from SW 121st Avenue and SW Mercer Terrace",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Center-Street-Park-42"
+  },
+  {
+   "name": "Forest Hills Park",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.51229,
+   "lon": -122.79195,
+   "address": "1070 SW Portola Ave",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Come in from SW Portola Avenue, off SW Butner Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Forest-Hills-Park-48",
+   "backboard": true
+  },
+  {
+   "name": "Ridgewood View Park",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.50497,
+   "lon": -122.78042,
+   "address": "10001 SW Ardenwood St",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Just east of Highway 217",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Ridgewood-View-Park-98",
+   "pickleball": 1
+  },
+  {
+   "name": "Roxbury Park",
+   "area": "Tennis center and Cedar Hills",
+   "lat": 45.50212,
+   "lon": -122.78808,
+   "address": "2385 SW Roxbury Ave",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "At the corner of SW Berkshire Street",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Roxbury-Park-92",
+   "backboard": true
+  },
+  {
+   "name": "PCC Rock Creek",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.56441,
+   "lon": -122.85691,
+   "address": "17705 NW Springville Rd",
+   "town": "Portland",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two of the courts can be reserved at set times from April through November",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/PCC-Rock-Creek-63",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Sunset Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.52643,
+   "lon": -122.81913,
+   "address": "13707 NW Science Park Dr",
+   "town": "Portland",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Can be closed during the school day and for high school tennis in spring",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Sunset-Park-78",
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Cedar Mill Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.52799,
+   "lon": -122.78413,
+   "address": "10385 NW Cornell Rd",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near NW 102nd Avenue",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Cedar-Mill-Park-19",
+   "backboard": true
+  },
+  {
+   "name": "Five Oaks Middle School",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.53133,
+   "lon": -122.84943,
+   "address": "1600 NW 173rd Ave",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Closed during the school day. Two more courts here are shut for good because of cracks. The way in is from NW 167th Avenue, off Cornell Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Five-Oaks-Middle-School-45"
+  },
+  {
+   "name": "Lost Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.53456,
+   "lon": -122.79002,
+   "address": "2120 NW 111th Ave",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "There isn't much parking on NW 111th Avenue. A path also comes in from NW La Cassel Crest Lane",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Lost-Park-142"
+  },
+  {
+   "name": "Rock Creek Landing Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.56081,
+   "lon": -122.89739,
+   "address": "21450 NW Rock Creek Blvd",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "At the corner of NW Cornelius Pass Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Rock-Creek-Landing-Park-96",
+   "pickleball": 1
+  },
+  {
+   "name": "Somerset Meadows Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.54537,
+   "lon": -122.85265,
+   "address": "3400 NW Parkview Dr",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts are on the north side of the park",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Somerset-Meadows-Park-90",
+   "backboard": true
+  },
+  {
+   "name": "Somerset West Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.54475,
+   "lon": -122.8655,
+   "address": "18300 NW Park View Blvd",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Park at the Somerset West Swim Center",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Somerset-West-Park-85"
+  },
+  {
+   "name": "Terra Linda Park",
+   "area": "North: Bethany to Cedar Mill",
+   "lat": 45.53461,
+   "lon": -122.8197,
+   "address": "13855 NW Pettygrove St",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to Terra Linda Elementary School. You can also come in from NW Burton Street",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Terra-Linda-Park-77"
+  },
+  {
+   "name": "Garden Home Park",
+   "area": "East: West Slope to Garden Home",
+   "lat": 45.46174,
+   "lon": -122.76101,
+   "address": "8020 SW 83rd Ave",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The way in is from SW 82nd Avenue, off Garden Home Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Garden-Home-Park-60",
+   "backboard": true
+  },
+  {
+   "name": "McMillan Park",
+   "area": "East: West Slope to Garden Home",
+   "lat": 45.48459,
+   "lon": -122.7775,
+   "address": "4900 SW Chestnut Pl",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Come in from SW Chestnut Place, north of SW Cypress Street",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/McMillan-Park-139"
+  },
+  {
+   "name": "Mitchell Park",
+   "area": "East: West Slope to Garden Home",
+   "lat": 45.52112,
+   "lon": -122.77418,
+   "address": "225 NW 93rd Pl",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A path also comes in from W Stark Street",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Mitchell-Park-134",
+   "backboard": true
+  },
+  {
+   "name": "Raleigh Park",
+   "area": "East: West Slope to Garden Home",
+   "lat": 45.49465,
+   "lon": -122.75594,
+   "address": "3500 SW 78th Ave",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park also has four courts just for pickleball",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Raleigh-Park-101",
+   "backboard": true
+  },
+  {
+   "name": "Vista Brook Park",
+   "area": "East: West Slope to Garden Home",
+   "lat": 45.47123,
+   "lon": -122.76756,
+   "address": "6697 SW 88th Ave",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Just off SW Scholls Ferry Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Vista-Brook-Park-75",
+   "backboard": true
+  },
+  {
+   "name": "West Sylvan Middle School",
+   "area": "East: West Slope to Garden Home",
+   "lat": 45.50388,
+   "lon": -122.76109,
+   "address": "8111 SW West Slope Dr",
+   "town": "Portland",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In the small park next to the school. Come in from SW West Slope Drive, off SW Canyon Lane",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/West-Sylvan-School-71"
+  },
+  {
+   "name": "Camille Park",
+   "area": "South Beaverton",
+   "lat": 45.4648,
+   "lon": -122.78372,
+   "address": "10299 SW Marjorie Ln",
+   "town": "Beaverton",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Southridge High School gets to use them first. Two of the courts can be reserved at set times from June through September",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Camille-Park-16"
+  },
+  {
+   "name": "Highland Park Middle School",
+   "area": "South Beaverton",
+   "lat": 45.47002,
+   "lon": -122.81632,
+   "address": "7000 SW Wilson Ave",
+   "town": "Beaverton",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Closed during the school day",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Highland-Park-Middle-School-144"
+  },
+  {
+   "name": "Conestoga Middle School",
+   "area": "South Beaverton",
+   "lat": 45.4465,
+   "lon": -122.80485,
+   "address": "12250 SW Conestoga Dr",
+   "town": "Beaverton",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Closed during the school day, and from 4 to 6:30 pm in the high school spring season",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Conestoga-Middle-School-44",
+   "backboard": true
+  },
+  {
+   "name": "Greenway Park",
+   "area": "South Beaverton",
+   "lat": 45.45505,
+   "lon": -122.80163,
+   "address": "9150 SW Downing Dr",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Behind Greenway Elementary School",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Greenway-Park-68",
+   "backboard": true
+  },
+  {
+   "name": "Hart Meadows Park",
+   "area": "South Beaverton",
+   "lat": 45.45974,
+   "lon": -122.84141,
+   "address": "16999 SW Rigert Rd",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts are south of SW Rigert Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Hart-Meadows-Park-81"
+  },
+  {
+   "name": "Murrayhill Park",
+   "area": "South Beaverton",
+   "lat": 45.43887,
+   "lon": -122.83316,
+   "address": "14845 SW Murray Scholls Dr",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "You can't drive up to these. Walk in from the parking lot west of 24-Hour Fitness at Murray Scholls Town Center",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Murrayhill-Park-106"
+  },
+  {
+   "name": "Ridgecrest Park",
+   "area": "South Beaverton",
+   "lat": 45.46504,
+   "lon": -122.80117,
+   "address": "7594 SW Cresmoor Dr",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "You can also come in from Green Lane, off Hall Boulevard",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Ridgecrest-Park-100"
+  },
+  {
+   "name": "Summercrest Park",
+   "area": "South Beaverton",
+   "lat": 45.46117,
+   "lon": -122.84492,
+   "address": "8138 SW 165th Ave",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Paths also come in from SW Rigert Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Summercrest-Park-83"
+  },
+  {
+   "name": "Mt. View Champions Park",
+   "area": "Aloha",
+   "lat": 45.47994,
+   "lon": -122.85457,
+   "address": "5915 SW 170th Ave",
+   "town": "Beaverton",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Closed during the school day. Next to Mountain View Middle School",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Mt-View-Champions-Park-130"
+  },
+  {
+   "name": "Hazeldale Park",
+   "area": "Aloha",
+   "lat": 45.47866,
+   "lon": -122.87752,
+   "address": "19500 SW Rosa Rd",
+   "town": "Beaverton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Come in from SW Rosa Road",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Hazeldale-Park-87"
+  },
+  {
+   "name": "Melilah Park",
+   "area": "Aloha",
+   "lat": 45.49846,
+   "lon": -122.86333,
+   "address": "2960 SW 182nd Ave",
+   "town": "Aloha",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The courts are on the west side, by the small parking lot on SW 182nd Avenue",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Melilah-Park-136"
+  },
+  {
+   "name": "Barsotti Park",
+   "area": "Aloha",
+   "lat": 45.48934,
+   "lon": -122.84741,
+   "address": "16610 SW Blanton St",
+   "town": "Beaverton",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "This is a 60-foot court made for kids, not a full-size one",
+   "url": "https://www.tualatinhillsparks.org/Facilities/Facility/Details/Barsotti-Park-34"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Cedar Hills Park": "Courts for pickleball, no tennis",
+  "High school courts": "Nothing official found about public play",
+  "HOA, apartment and club courts": "Private"
+ }
+}
