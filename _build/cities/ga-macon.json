@@ -1,0 +1,221 @@
+{
+ "city": "Macon",
+ "state": "GA",
+ "gov": "Macon-Bibb County",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Macon, Georgia: map, lights and hours",
+  "desc": "{courts} public tennis courts at {parks} places in Macon, Georgia: where they are, which have lights, and hours at the two tennis centers. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Macon, Georgia. The Randy Stephens and John Drew Smith tennis centers have 45 of them, all with lights.",
+  "sub": "Both centers are open every day. The last price we found from the county is from May 2020: $4 by day and $5 at night. Call to ask what it is now.",
+  "lit_head": "Courts with lights or light poles",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://www.maconbibb.us/recreation/tennis-pickleball/",
+  "text": "The county's tennis page and hours",
+  "phone": "478-309-2636",
+  "more": [
+   [
+    "The county's recreation centers",
+    "https://www.maconbibb.us/recreation/recreation-center/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours at the two tennis centers",
+   "Monday to Thursday 8:30 a.m. to 9 p.m., Friday 8:30 a.m. to 7:30 p.m., Saturday 8:30 a.m. to 2:30 p.m. and Sunday 1:30 to 6 p.m. They may close for bad weather and stay open later for big events."
+  ],
+  [
+   "What it costs",
+   "We didn't find a current price for tennis. When the centers reopened in May 2020, the county charged $4 by day and $5 at night. Call before you go: Randy Stephens is 478-309-2636 and John Drew Smith is 478-216-5939."
+  ],
+  [
+   "Tournaments",
+   "Both centers host tournaments, so call before a weekend trip."
+  ],
+  [
+   "For kids",
+   "Randy Stephens has eight small courts for ages 5 to 8, and six of its full-size courts have extra lines for ages 10 and under."
+  ],
+  [
+   "Recreation center hours",
+   "The recreation center buildings are open Monday to Friday 11 a.m. to 8 p.m. and Saturday 9 a.m. to 3 p.m., and closed on Sunday. In the school year L.H. Williams opens Monday to Friday from 4 to 8 p.m. We don't know if the outdoor courts keep the same hours."
+  ],
+  [
+   "Indoor tennis",
+   "We know of no indoor tennis courts in Macon. The closest ones on our list are at the Peachtree City Tennis Center, about 68 miles away. Ask them if the public can play."
+  ],
+  [
+   "Where the lists differ",
+   "Tattnall Square had tennis for years, but its courts are all for pickleball now. Sandy Beach Park at Lake Tobesofkee has pickleball courts only. At Cavalier Fields the old courts are bare ground on photos from 2025."
+  ]
+ ],
+ "sources": [
+  [
+   "Macon-Bibb County: tennis and pickleball",
+   "https://www.maconbibb.us/recreation/tennis-pickleball/"
+  ],
+  [
+   "Macon-Bibb County: recreation centers",
+   "https://www.maconbibb.us/recreation/recreation-center/"
+  ],
+  [
+   "Macon-Bibb County: parks",
+   "https://www.maconbibb.us/recreation/macon-bibb-county-parks/"
+  ],
+  [
+   "Macon-Bibb County: 2024 bid paper with the court counts (PDF)",
+   "https://www.maconbibb.us/wp-content/uploads/2024/05/24-029-LH-Attachment-B-Scope-of-Work-1.pdf"
+  ],
+  [
+   "Macon-Bibb County: Randy Stephens award, 2022",
+   "https://www.maconbibb.us/randystephens92322/"
+  ],
+  [
+   "Macon-Bibb County: Memorial Park opening, 2026",
+   "https://www.maconbibb.us/memorialparkribboncutting2026/"
+  ],
+  [
+   "Macon-Bibb County: Frank Johnson renovation, 2026",
+   "https://www.maconbibb.us/community-celebrates-renovations-at-frank-johnson-recreation-center/"
+  ],
+  [
+   "Macon-Bibb County: Frank Johnson plans, 2025",
+   "https://www.maconbibb.us/frankjohnsonrenovations5525/"
+  ],
+  [
+   "Macon-Bibb County: Henry Burns Park, 2018",
+   "https://www.maconbibb.us/henryburnspark2018/"
+  ],
+  [
+   "Macon-Bibb County: prices in May 2020",
+   "https://www.maconbibb.us/recreationupdate5120/"
+  ],
+  [
+   "Macon-Bibb County: pickleball at Tattnall Square, 2023",
+   "https://www.maconbibb.us/picklballstatetourney92223/"
+  ],
+  [
+   "Visit Macon: John Drew Smith Tennis Center",
+   "https://visitmacon.org/directory/john-drew-smith-tennis-center/"
+  ],
+  [
+   "Visit Macon: Randy Stephens Tennis Center",
+   "https://visitmacon.org/directory/randy-stephens-tennis-center/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We checked the courts on aerial photos from July and October 2025 and on satellite pictures from December 2025.",
+ "sources_differ": [
+  "John Drew Smith: Visit Macon says 24 courts; the county's 2024 bid paper says 22, and the photos agree",
+  "John Drew Smith: Visit Macon lists longer hours; we use the county's",
+  "L.H. Williams: no tennis on the county's page, two courts on the photos"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   32.837,
+   -83.628
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Randy Stephens Tennis Center",
+   "lat": 32.70897,
+   "lon": -83.69989,
+   "address": "7035 Houston Rd",
+   "courts": 23,
+   "lit": 23,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Hard courts with LED lights, all wheelchair accessible, and eight small courts for kids that we don't count. It's in the South Bibb Recreation Complex",
+   "url": "https://www.maconbibb.us/recreation/tennis-pickleball/",
+   "phone": "478-309-2636"
+  },
+  {
+   "name": "John Drew Smith Tennis Center",
+   "lat": 32.88834,
+   "lon": -83.67971,
+   "address": "3280 N Ingle Pl",
+   "courts": 22,
+   "lit": 22,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Hard courts, plus six pickleball courts and a court with a hitting wall",
+   "url": "https://www.maconbibb.us/recreation/tennis-pickleball/",
+   "phone": "478-216-5939"
+  },
+  {
+   "name": "Delores A. Brooks Recreation Center",
+   "lat": 32.83152,
+   "lon": -83.57256,
+   "address": "3326 Ocmulgee E Blvd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Blue courts that also have pickleball lines. We see light poles on the photos, but we don't know if they work",
+   "url": "https://www.maconbibb.us/recreation/recreation-center/"
+  },
+  {
+   "name": "L.H. Williams Recreation Center",
+   "lat": 32.84483,
+   "lon": -83.64788,
+   "address": "325 Pursley St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Across the street from the center. The county's page for it doesn't mention tennis, but the photos show two courts with light poles",
+   "url": "https://www.maconbibb.us/recreation/recreation-center/"
+  },
+  {
+   "name": "Henry Burns Park",
+   "lat": 32.8564,
+   "lon": -83.67761,
+   "address": "3298 Ridge Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court, with pickleball lines too. We don't see light poles on the photos",
+   "url": "https://www.maconbibb.us/recreation/macon-bibb-county-parks/"
+  },
+  {
+   "name": "Memorial Park Recreation Center",
+   "lat": 32.81577,
+   "lon": -83.64692,
+   "address": "2465 2nd St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A new court for tennis and pickleball. The rebuilt park opened in April 2026",
+   "url": "https://www.maconbibb.us/memorialparkribboncutting2026/"
+  },
+  {
+   "name": "Frank Johnson Recreation Center",
+   "lat": 32.82725,
+   "lon": -83.66355,
+   "address": "2227 Mercer University Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A new court for tennis and pickleball. The county finished the work in September 2026, and we haven't seen a photo of the finished court yet",
+   "url": "https://www.maconbibb.us/community-celebrates-renovations-at-frank-johnson-recreation-center/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Tattnall Square Pickleball Center": "All pickleball now",
+  "Sandy Beach Park": "Pickleball courts only",
+  "Cavalier Fields": "Bare ground where the courts were on the 2025 photos",
+  "Mercer University, Wesleyan College, Middle Georgia State University": "College courts",
+  "High school courts": "We found no page that says the public may play",
+  "Idle Hour Club, Healy Point Country Club": "Private"
+ }
+}
