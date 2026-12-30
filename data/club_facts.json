@@ -1,6 +1,6 @@
 {
- "version": 2026123005,
- "generated": "2026-12-30T12:47:31",
+ "version": 2026123006,
+ "generated": "2026-12-30T15:40:42",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -8212,9 +8212,9 @@
     "factId": "naperville-tennis-club-naperville",
     "name": "Naperville Tennis Club",
     "publicPlay": "limited",
-    "publicPlayNote": "Non-members can join Choose Your Date league play for an $8 guest fee built into the price, up to three times before joining.",
-    "accessLabel": "Choose Your Date play",
-    "nonMemberRate": null,
+    "publicPlayNote": "Membership club. Non-members can take adult lessons and drills, and can play in-house league sessions up to three times before joining.",
+    "accessLabel": "Lessons and league play",
+    "nonMemberRate": "$17-$41 per league session for non-members, $8 guest fee included",
     "hours": null,
     "seasonal": null,
     "indoor": true,
@@ -8224,7 +8224,7 @@
     "website": "http://www.napervilletennis.com",
     "bookingURL": null,
     "sourceURL": "https://www.napervilletennis.com/tennis/match-opportunities/adult-in-house-leagues/",
-    "checked": "2026-12-10",
+    "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -67459,6 +67459,46 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "wheaton-sport-center-wheaton",
+   "name": "Wheaton Sport Center",
+   "aliases": [
+    "Wheaton Oaks Sport Center",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 41.8761,
+   "lon": -88.1217,
+   "address": "1000 W Prairie Ave, Wheaton, IL 60187",
+   "facts": {
+    "factId": "wheaton-sport-center-wheaton",
+    "name": "Wheaton Sport Center",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Non-members can sign up for adult drills up to a day ahead, or play as a member's guest for $40.",
+    "accessLabel": "Drills and guest play",
+    "nonMemberRate": "Drills for guests: $37 for 1 hour, $53 for 1.5 hours",
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-9pm, Sat-Sun 6am-6pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 12,
+    "surfaces": null,
+    "phone": "+1 (630) 690-0887",
+    "website": "https://www.wheatonsportcenter.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.wheatonsportcenter.com/tennis/group-lessons-and-drills",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Tennis",
+      "price": "from $147",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.wheatonsportcenter.com/membership"
    }
   }
  ]
