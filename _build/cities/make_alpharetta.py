@@ -28,7 +28,7 @@ city = {
     "sub": "An hour costs $5 if you live in the city. If a court is empty and nobody has booked it, you can play until someone with a booking shows up.",
     "lit_head": "Courts with lights", "day_head": "Courts without lights",
     "indoor_head": "Nearest indoor tennis",
-    "indoor": "We don't know of any indoor courts in Alpharetta itself. These two are the closest that let in people who aren't members: one for same-day play, the other only as a member's guest.",
+    "indoor": "We don't know of any indoor courts in Alpharetta itself. These three are the closest that let in people who aren't members: Life Time with a day or guest pass, James Creek for same-day play, and Windy Hill only as a member's guest.",
   },
   "book": {
     "url": BOOK, "text": "Book a court on the city's site", "phone": PHONE,

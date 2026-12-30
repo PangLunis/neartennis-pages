@@ -37,7 +37,7 @@ city = {
     "sub": "An hour costs $6 if you live in Roswell and $9 if you don't. The city's tennis page says the two courts at Lake Charles have no fee.",
     "lit_head": "Courts with lights", "day_head": "Courts without lights",
     "indoor_head": "Nearest indoor tennis",
-    "indoor": "We don't know of any indoor courts in Roswell itself. These two are the closest that let in people who aren't members: one only as a member's guest, the other for same-day play.",
+    "indoor": "We don't know of any indoor courts in Roswell itself. These three are the closest that let in people who aren't members: Life Time with a day or guest pass, James Creek for same-day play, and Windy Hill only as a member's guest.",
   },
   "book": {
     "url": BOOK, "text": "Book a court on the city's site", "phone": PHONE,

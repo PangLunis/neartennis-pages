@@ -1,0 +1,194 @@
+{
+ "city": "Sandy Springs",
+ "state": "GA",
+ "gov": "the City of Sandy Springs",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "groups": [
+  "City racquet center",
+  "City parks"
+ ],
+ "locality": {
+  "City racquet center": "Sandy Springs",
+  "City parks": "Sandy Springs"
+ },
+ "words": {
+  "title": "Public tennis courts in Sandy Springs, Georgia: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} places in Sandy Springs, Georgia: where they are, which have lights, what an hour costs and which are free. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Sandy Springs, Georgia, and 22 of them have lights. The Sandy Springs Racquet Center has 20, for about $5 an hour per person. The courts at Hammond Park and Ridgeview Park are free.",
+  "sub": "Racquet center: 404-303-6182. City: 770-730-5600.",
+  "indoor_head": "Nearest indoor tennis",
+  "indoor": "We don't know of any indoor tennis in Sandy Springs itself. These two are the closest that let in people who aren't members: one with a day or guest pass, the other only as a member's guest."
+ },
+ "book": {
+  "url": "https://spr.gs/registration",
+  "text": "Reserve a free court on the city's site",
+  "phone": "404-303-6182",
+  "more": [
+   [
+    "Racquet center prices and booking",
+    "http://www.sandyspringstennis.com/court-fees.html"
+   ],
+   [
+    "How the free courts work",
+    "https://www.sandyspringsga.gov/renting-racquet-courts-and-sport-fields/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "At the racquet center, an hour is $4.50 a person on weekdays from 9 am to 6 pm, and $5 in the evening and all weekend. Hammond Park and Ridgeview Park are free."
+  ],
+  [
+   "Seniors",
+   "On weekdays before 6 pm, players 75 and up are free at the racquet center. Ages 65 to 74 are free from 1 to 4 pm and pay half the rest of the day until 6. Ask at the front desk and bring a photo ID, because the discount isn't given online."
+  ],
+  [
+   "Reserving at the racquet center",
+   "Call 404-303-6182 up to three days ahead, or book online up to 30 days ahead from the center's court fees page."
+  ],
+  [
+   "The free courts",
+   "Hammond Park and Ridgeview Park are first come, first served. You can also reserve one online for up to two hours. Team play, organized matches, drills and private lessons aren't allowed on a free reservation."
+  ],
+  [
+   "Racquet center hours",
+   "In winter, Monday to Friday 9 am to 9 pm, Saturday and Sunday 9 am to 6 pm. In summer, Monday to Thursday 9 am to 10 pm, Friday 9 am to 9 pm, Saturday and Sunday 9 am to 6:30 pm. Closed on New Year's Day, Thanksgiving and Christmas."
+  ],
+  [
+   "Ridgeview and the school year",
+   "The city opens these courts when school isn't in session. On school holidays they're open from 8 am to dusk. Summer hours start May 28, 2027."
+  ],
+  [
+   "Park hours",
+   "Hammond Park is open 7 am to 11 pm. Most other city parks are open 7 am to dusk."
+  ]
+ ],
+ "sources": [
+  [
+   "Sandy Springs Racquet Center: court fees",
+   "http://www.sandyspringstennis.com/court-fees.html"
+  ],
+  [
+   "Sandy Springs Racquet Center: hours",
+   "http://www.sandyspringstennis.com/about.html"
+  ],
+  [
+   "City of Sandy Springs: racquet center",
+   "https://www.sandyspringsga.gov/places/sandy-springs-racquet-center/"
+  ],
+  [
+   "City of Sandy Springs: renting courts and fields",
+   "https://www.sandyspringsga.gov/renting-racquet-courts-and-sport-fields/"
+  ],
+  [
+   "Hammond Park",
+   "https://www.sandyspringsga.gov/places/hammond-park/"
+  ],
+  [
+   "Ridgeview Park",
+   "https://www.sandyspringsga.gov/places/ridgeview-park/"
+  ],
+  [
+   "Ridgeview holiday hours",
+   "https://www.sandyspringsga.gov/ridgeview-tennis-and-pickleball-holiday-hours/"
+  ],
+  [
+   "The city's agreement on the school courts, 2021",
+   "https://www.sandyspringsga.gov/news/iga-approved-use-schools-racket-courts/"
+  ],
+  [
+   "Abernathy Park",
+   "https://www.sandyspringsga.gov/places/abernathy-park/"
+  ],
+  [
+   "City parks and hours",
+   "https://www.sandyspringsga.gov/city-parks/"
+  ]
+ ],
+ "source_from": "the city and its racquet center",
+ "source_note": "The city's page still says the racquet center has 24 tennis courts. The center's own home page says 20, plus 16 for pickleball, and aerial photos from October 2025 show the same. Ridgeview's page doesn't give a number, so we counted two on the same photos. We saw no lights there or at Abernathy Park.",
+ "sources_differ": [
+  "Racquet center: the city's page says 24 lighted courts (20 hard, 4 clay); the center's site says 20 tennis courts (16 hard, 4 clay) and 16 pickleball courts, as the photos show"
+ ],
+ "labels": [
+  [
+   "City Springs",
+   33.9243,
+   -84.379
+  ],
+  [
+   "North Springs",
+   33.965,
+   -84.366
+  ],
+  [
+   "Riverside",
+   33.918,
+   -84.412
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Sandy Springs Racquet Center",
+   "area": "City racquet center",
+   "lat": 33.9381741,
+   "lon": -84.3715411,
+   "address": "500 Abernathy Rd NE",
+   "courts": 20,
+   "lit": 20,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "16 hard courts and 4 clay, plus 16 pickleball courts. It has restrooms, locker rooms and a pro shop, and you can rent a ball machine",
+   "url": "http://www.sandyspringstennis.com/court-fees.html",
+   "lights": true
+  },
+  {
+   "name": "Hammond Park",
+   "area": "City parks",
+   "lat": 33.9171664,
+   "lon": -84.3621937,
+   "address": "6005 Glenridge Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Free. Next to six pickleball courts. Use the Glenridge Drive lot for the courts, the playgrounds and the restrooms",
+   "url": "https://www.sandyspringsga.gov/places/hammond-park/",
+   "lights": true
+  },
+  {
+   "name": "Ridgeview Park",
+   "area": "City parks",
+   "lat": 33.8971632,
+   "lon": -84.358234,
+   "address": "5200 S Trimble Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Free. The courts are shared with Ridgeview Charter Middle School, so you can play when school is out. Six pickleball courts are next to them",
+   "url": "https://www.sandyspringsga.gov/places/ridgeview-park/"
+  },
+  {
+   "name": "Abernathy Park",
+   "area": "City parks",
+   "lat": 33.9348768,
+   "lon": -84.3920895,
+   "address": "254 Johnson Ferry Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A small park with a playground and picnic tables. We found no fee and no booking for these courts",
+   "url": "https://www.sandyspringsga.gov/places/abernathy-park/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Riverwood, North Springs and other school courts": "Nothing official about public play; North Springs High's courts were gone on the October 2025 photo",
+  "Life Time Perimeter, The Riverside Club, Dunwoody Country Club": "For members and their guests",
+  "HOA, apartment and swim club courts": "Private or for members"
+ }
+}
