@@ -1,0 +1,254 @@
+{
+ "city": "Westminster",
+ "state": "CO",
+ "gov": "the City of Westminster",
+ "checked": "2026-12-30",
+ "parks_word": "city parks",
+ "groups": [
+  "West side, by Standley Lake",
+  "North and central Westminster",
+  "South Westminster"
+ ],
+ "locality": {
+  "West side, by Standley Lake": "Westminster",
+  "North and central Westminster": "Westminster",
+  "South Westminster": "Westminster"
+ },
+ "words": {
+  "title": "Public tennis courts in Westminster, Colorado: map, parks and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Westminster, Colorado: where they are, which are shared with pickleball, which park is being rebuilt, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Westminster, Colorado. Countryside Park has four, six parks have two each, and Westbrook and Carroll Butts have one. Bishop Square's two courts are being rebuilt.",
+  "sub": "We found no fee for walking on. Questions: Westminster City Hall, 303-658-2400.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Apex Tennis Center in Arvada is the closest, about six miles away, and rents its courts to anyone. Denver Tennis Park does too. The other two are clubs, with rules for guests."
+ },
+ "indoor_miles": 14.5,
+ "indoor_pages": [
+  [
+   "Colorado",
+   "/indoor-tennis/colorado/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.westminsterco.gov/431/Listing-of-Athletic-Fields",
+  "text": "The city's list of fields and courts to rent",
+  "phone": "303-658-2400",
+  "more": [
+   [
+    "Pickleball courts and leagues",
+    "https://www.westminsterco.gov/318/Adult-Pickleball"
+   ],
+   [
+    "Bishop Square rebuild",
+    "https://www.westminsterco.gov/1183/Bishop-Square-Park-Improvement-Project"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We found no fee for walking on to a court."
+  ],
+  [
+   "Hours",
+   "City parks are closed from 11 pm to sunrise, unless a park has other hours posted."
+  ],
+  [
+   "Lights",
+   "The city's pages don't say that any of these courts have lights, so plan on daylight."
+  ],
+  [
+   "Being rebuilt",
+   "Bishop Square Park, 8150 Hooker St, had two lighted courts. The city planned to take them out from late August 2026 and to build two new ones with LED lights, about nine months of work. We'll add them back when they open."
+  ],
+  [
+   "Pickleball",
+   "Pickleball leagues used the courts with pickleball lines at Countryside on Tuesday and Thursday evenings, 5:30 to 10 pm, from May 12 to September 24, 2026. For pickleball only, Municipal Park at 3025 W 76th Ave has six lighted courts, open 7 am to 10 pm."
+  ],
+  [
+   "Renting courts",
+   "Countryside's courts are on the city's list of fields to rent, by email to its Athletic Fields staff. We found no way to reserve the other courts."
+  ],
+  [
+   "Dogs and alcohol",
+   "Dogs must be on a leash of 15 feet or less. Alcohol needs a permit."
+  ]
+ ],
+ "sources": [
+  [
+   "City parks and facilities",
+   "https://www.westminsterco.gov/Facilities"
+  ],
+  [
+   "Fields and courts to rent",
+   "https://www.westminsterco.gov/431/Listing-of-Athletic-Fields"
+  ],
+  [
+   "Bishop Square rebuild",
+   "https://www.westminsterco.gov/1183/Bishop-Square-Park-Improvement-Project"
+  ],
+  [
+   "Park rules",
+   "https://www.westminsterco.gov/284/Rules-Regulations"
+  ]
+ ],
+ "source_from": "the City of Westminster",
+ "source_note": "We checked the counts on aerial photos from September to November 2025.",
+ "sources_differ": [
+  "Westfield Village Park: the city says two courts, Hyland Hills says one; two on the October 2025 photo.",
+  "Countryside: the fields list says one of the four courts is striped for pickleball; two have pickleball lines on the November 2025 photo."
+ ],
+ "labels": [
+  [
+   "Standley Lake",
+   39.8785,
+   -105.125
+  ],
+  [
+   "Historic Westminster",
+   39.829,
+   -105.033
+  ],
+  [
+   "City Center",
+   39.864,
+   -105.056
+  ],
+  [
+   "Legacy Ridge",
+   39.901,
+   -105.029
+  ],
+  [
+   "The Ranch",
+   39.913,
+   -105.013
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Countryside Park",
+   "area": "West side, by Standley Lake",
+   "lat": 39.88692,
+   "lon": -105.11821,
+   "address": "10470 Oak St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two courts with tennis lines only, and two that also have pickleball lines. Leagues use the pickleball ones on summer evenings",
+   "url": "https://www.westminsterco.gov/431/Listing-of-Athletic-Fields"
+  },
+  {
+   "name": "Kings Mill Park",
+   "area": "West side, by Standley Lake",
+   "lat": 39.85991,
+   "lon": -105.09728,
+   "address": "9018 Field St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Renovated, and open for play, the city says. Tennis lines only",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/30"
+  },
+  {
+   "name": "Westbrook Park",
+   "area": "West side, by Standley Lake",
+   "lat": 39.87193,
+   "lon": -105.10318,
+   "address": "9750 W 97th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court beside the inline hockey rink. The surface looked faded on the photo",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/63"
+  },
+  {
+   "name": "Sheridan Green Park",
+   "area": "North and central Westminster",
+   "lat": 39.89641,
+   "lon": -105.06264,
+   "address": "10951 Harlan St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Called Stratford Park until October 2025. The enlarged park had its grand opening in November 2026",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/55"
+  },
+  {
+   "name": "Westfield Village Park",
+   "area": "North and central Westminster",
+   "lat": 39.90453,
+   "lon": -105.04623,
+   "address": "11550 Wolff St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city set resurfacing for May 2024, and the surface looked fresh on the October 2025 photo. Tennis lines only",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/64"
+  },
+  {
+   "name": "Windsor Park",
+   "area": "North and central Westminster",
+   "lat": 39.89174,
+   "lon": -105.03309,
+   "address": "3545 W 107th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Clear tennis lines on the photo. Close to the Farmers' High Line Canal trail",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/69"
+  },
+  {
+   "name": "Carroll Butts Park",
+   "area": "North and central Westminster",
+   "lat": 39.87147,
+   "lon": -105.03879,
+   "address": "4201 W 94th Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court by the parking lot. The pickleball courts here are separate",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/12"
+  },
+  {
+   "name": "Westminster Hills Park",
+   "area": "South Westminster",
+   "lat": 39.84276,
+   "lon": -105.0411,
+   "address": "4105 W 80th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Bright blue courts with clear tennis lines on the photo",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/66"
+  },
+  {
+   "name": "Wolff Run Park",
+   "area": "South Westminster",
+   "lat": 39.83778,
+   "lon": -105.04849,
+   "address": "4705 W 76th Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn, with long cracks and extra pickleball lines on the October 2025 photo. Nets were up",
+   "url": "https://www.westminsterco.gov/Facilities/Facility/Details/70"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bishop Square Park": "Two courts being rebuilt from August 2026, about nine months. Look again around May or June 2027",
+  "Municipal Park": "Pickleball only",
+  "School courts": "Nothing official about public play",
+  "HOA and club courts": "Private"
+ }
+}
