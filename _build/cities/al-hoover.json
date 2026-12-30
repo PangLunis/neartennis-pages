@@ -1,0 +1,159 @@
+{
+ "city": "Hoover",
+ "state": "AL",
+ "gov": "the City of Hoover",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "groups": [
+  "City parks",
+  "Hoover Met tennis center"
+ ],
+ "locality": {
+  "City parks": "Hoover",
+  "Hoover Met tennis center": "Hoover"
+ },
+ "words": {
+  "title": "Public tennis courts in Hoover, Alabama: map, lights and what they cost",
+  "desc": "{courts} public tennis courts at {parks} places in Hoover, Alabama: where they are, which have lights, how to reserve at the Hoover Met, and what non-members pay. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Hoover, Alabama. The Hoover Met tennis center has 16 of them, to reserve by phone. Simmons and Sertoma Park have four each, and we found no fee at either one.",
+  "sub": "Hoover Met pro shop: 205-739-7042. City of Hoover: 205-444-7500."
+ },
+ "book": {
+  "url": "https://www.hooveralabama.gov/1413/Pickleball-Tennis-Facilities",
+  "text": "The city's tennis and pickleball page",
+  "phone": "205-739-7042",
+  "more": [
+   [
+    "Hoover Metropolitan Complex",
+    "https://www.hooveralabama.gov/450/Hoover-Metropolitan-Complex"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We found no fee at Simmons or Sertoma. At the Hoover Met, the tennis center's site lists a guest fee of $7 a person for anyone who isn't a member, paid by card, not cash. Ask when you call, since prices can change."
+  ],
+  [
+   "Reserving at the Hoover Met",
+   "Courts there are reserved ahead of time through the pro shop, 205-739-7042. Its web pages don't agree on the opening hours, so ask about those too."
+  ],
+  [
+   "Membership",
+   "The tennis center lists a year at $250 for one Hoover resident or $330 for a family, and $325 or $425 if you live outside the city. Members don't pay for court time."
+  ],
+  [
+   "Lights",
+   "Sertoma Park and the Hoover Met have them. There are light poles at Simmons on our photo, but we found nothing from the city about when they're on, so plan on daylight there."
+  ],
+  [
+   "Pickleball",
+   "Simmons has six pickleball courts and Veterans Park has eight, all outdoors. The Hoover Recreation Center has three indoors for its members."
+  ],
+  [
+   "Baseball week",
+   "The SEC Baseball Tournament comes to the Hoover Met each May. Call before you drive over that week."
+  ],
+  [
+   "Indoor courts",
+   "The closest indoor courts we know of that are open to everyone are at the Tuscaloosa Tennis Center, about 40 miles west."
+  ]
+ ],
+ "sources": [
+  [
+   "Pickleball and tennis facilities",
+   "https://www.hooveralabama.gov/1413/Pickleball-Tennis-Facilities"
+  ],
+  [
+   "Sertoma Park",
+   "https://www.hooveralabama.gov/670/Sertoma-Park"
+  ],
+  [
+   "Hoover Metropolitan Complex",
+   "https://www.hooveralabama.gov/450/Hoover-Metropolitan-Complex"
+  ],
+  [
+   "City parks plan, 2023",
+   "https://www.hooveralabama.gov/1430/Parks-and-Public-Spaces-Plan-2023"
+  ]
+ ],
+ "source_note": "The Hoover Met's fees, phone and address come from the tennis center's own site, as search results show it, so call to confirm them. We checked every count on aerial photos from October 31 to November 6, 2025.",
+ "sources_differ": [
+  "The city's park maintenance page says 16 tennis courts without naming them; we count 24."
+ ],
+ "labels": [
+  [
+   "Bluff Park",
+   33.403,
+   -86.856
+  ],
+  [
+   "Riverchase",
+   33.356,
+   -86.805
+  ],
+  [
+   "Trace Crossings",
+   33.338,
+   -86.86
+  ],
+  [
+   "Greystone",
+   33.425,
+   -86.65
+  ],
+  [
+   "Lake Cyrus",
+   33.344,
+   -86.893
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Simmons Tennis Courts",
+   "area": "City parks",
+   "lat": 33.386015,
+   "lon": -86.833379,
+   "address": "1575 Patton Chapel Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Behind the big parking lot at Simmons Middle School, whose students use them too. The city's 2023 plan found no sign from the road. Six pickleball courts are next to them"
+  },
+  {
+   "name": "Sertoma Park",
+   "area": "City parks",
+   "lat": 33.395386,
+   "lon": -86.810052,
+   "address": "3301 Thornton Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Behind Green Valley Elementary School, with a playground, picnic tables and restrooms. The city lists all four courts as lighted",
+   "url": "https://www.hooveralabama.gov/670/Sertoma-Park",
+   "lights": true
+  },
+  {
+   "name": "Hoover Met tennis center",
+   "area": "Hoover Met tennis center",
+   "lat": 33.332444,
+   "lon": -86.849848,
+   "address": "1060 RV Trace",
+   "courts": 16,
+   "lit": 16,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Hard courts in four rows of four, with lights at every court. Reserve ahead with the pro shop: 205-739-7042. Non-members pay $7 a person",
+   "url": "https://www.hooveralabama.gov/450/Hoover-Metropolitan-Complex",
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Birchtree Swim & Racquet Club": "Neighborhood club; the city's own page for it is gone",
+  "School courts": "Nothing official about public play",
+  "Riverchase, Greystone and Hoover country clubs": "Members' clubs, or public play unknown"
+ }
+}
