@@ -1,6 +1,6 @@
 {
- "version": 2026123003,
- "generated": "2026-12-30T11:48:08",
+ "version": 2026123004,
+ "generated": "2026-12-30T12:11:20",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -54967,7 +54967,7 @@
     "factId": "chandler-tennis-center-chandler",
     "name": "Chandler Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City tennis center where you can drop in for a daily fee or reserve a court by phone or online. Non-residents pay $4.50 a person before 5pm or $5.50 after 5pm.",
+    "publicPlayNote": "City tennis center with 18 lighted courts. Drop in, or reserve up to two days ahead by phone or online. Residents pay $3 a person before 5pm and $4 after; everyone else pays $4.50 and $5.50.",
     "accessLabel": null,
     "nonMemberRate": "$4.50–$5.50 a day",
     "hours": null,
@@ -54977,9 +54977,9 @@
     "surfaces": null,
     "phone": "480-782-2650",
     "website": "https://www.chandleraz.gov/explore/chandler-recreation/centers-and-facilities/chandler-tennis-center",
-    "bookingURL": null,
+    "bookingURL": "https://anc.apm.activecommunities.com/chandleraz/reservation/landing?locale=en-US",
     "sourceURL": "https://www.chandleraz.gov/explore/chandler-recreation/centers-and-facilities/chandler-tennis-center",
-    "checked": "2026-12-13",
+    "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -67211,6 +67211,131 @@
     "initiationFee": null,
     "duesNote": "If you live outside Spanish Fork, add $10 for one person or $20 for a family. Members can reserve two times a week.",
     "duesURL": "https://www.spanishfork.gov/recreation-parks-and-culture/fairgrounds/indoor-tennis-courts/"
+   }
+  },
+  {
+   "id": "life-time-ocotillo-gilbert",
+   "name": "Life Time Ocotillo",
+   "aliases": [],
+   "lat": 33.24706,
+   "lon": -111.75762,
+   "address": "1505 E Ocotillo Rd, Gilbert, AZ 85298",
+   "facts": {
+    "factId": "life-time-ocotillo-gilbert",
+    "name": "Life Time Ocotillo",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club that opened in May 2026, with six lighted outdoor courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (480) 237-5030",
+    "website": "https://www.lifetime.life/locations/az/ocotillo.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/az/ocotillo/sports/tennis.html",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $299",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-tempe-tempe",
+   "name": "Life Time Tempe",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.341572,
+   "lon": -111.965923,
+   "address": "1616 W Ruby Dr, Tempe, AZ 85284",
+   "facts": {
+    "factId": "life-time-tempe-tempe",
+    "name": "Life Time Tempe",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (480) 735-5230",
+    "website": "https://www.lifetime.life/locations/az/tempe.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/az/tempe/sports/tennis.html",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $179",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "ocotillo-village-health-club-chandler",
+   "name": "Ocotillo Village Health Club",
+   "aliases": [
+    "Village Health Clubs Ocotillo",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.245968,
+   "lon": -111.866738,
+   "address": "4200 S Alma School Rd, Chandler, AZ 85248",
+   "facts": {
+    "factId": "ocotillo-village-health-club-chandler",
+    "name": "Ocotillo Village Health Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Health club courts for members. Guests can come with a member, up to twice a month.",
+    "accessLabel": "Guest fee with a member",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10pm, Sat-Sun 6am-8pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (480) 656-0045",
+    "website": "https://villageclubs.com/locations/find-your-club/ocotillo/",
+    "bookingURL": null,
+    "sourceURL": "https://villageclubs.com/faqs/",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$248",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$369",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$436",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Prices are plus an enrollment fee, the amount isn't stated.",
+    "duesURL": "https://villageclubs.com/membership-options/"
    }
   }
  ]
