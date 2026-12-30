@@ -1,0 +1,435 @@
+{
+ "city": "Bloomington",
+ "state": "MN",
+ "gov": "the City of Bloomington",
+ "checked": "2026-12-30",
+ "parks_word": "city parks",
+ "groups": [
+  "Courts with lights",
+  "West Bloomington",
+  "Central Bloomington",
+  "East Bloomington"
+ ],
+ "locality": {
+  "Courts with lights": "Bloomington",
+  "West Bloomington": "Bloomington",
+  "Central Bloomington": "Bloomington",
+  "East Bloomington": "Bloomington"
+ },
+ "words": {
+  "title": "Public tennis courts in Bloomington, Minnesota: map, lights and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Bloomington, Minnesota: where they are, which have lights, which are new or worn, and indoor courts nearby for winter. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Bloomington, Minnesota. Valley View has six and Dred Scott has four, both with lights. The other parks have one or two each, and Smith Park's two are lit as well.",
+  "sub": "Questions: Bloomington Parks and Recreation, 952-563-8877.",
+  "indoor_head": "Indoor tennis near Bloomington",
+  "indoor": "We don't know of an indoor club in Bloomington that rents courts to everyone. These are the closest we know of."
+ },
+ "indoor_miles": 12.5,
+ "indoor_pages": [
+  [
+   "Minnesota",
+   "/indoor-tennis/minnesota/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.bloomingtonmn.gov/sites/default/files/66b_pickleball_tenniscourt_location_map.pdf",
+  "text": "The city's court map (PDF)",
+  "phone": "952-563-8877",
+  "more": [
+   [
+    "City leagues and adult lessons",
+    "https://www.bloomingtonmn.gov/pr/adult-sports-and-leagues"
+   ],
+   [
+    "City youth programs",
+    "https://www.bloomingtonmn.gov/pr/youth-programs"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We found no fee to walk on and play. We didn't find a current price for reserving a court, so ask Parks and Recreation if you need one held."
+  ],
+  [
+   "Lights",
+   "The city's map shows lights at Valley View, Dred Scott and Smith. We found no posted hours for them. Parks close at 10 pm unless a sign says otherwise."
+  ],
+  [
+   "Summer leagues",
+   "In 2026 the city's doubles leagues ran Mondays to Thursdays, June 1 to August 27. Men played at Dred Scott and women at Valley View and Jefferson High School. If you want a court on one of those days, try another park."
+  ],
+  [
+   "Lessons and camps",
+   "In summer 2026, Dred Scott had adult lessons on some evenings and kids' camps on some weekday mornings. Valley View had kids' lessons on Saturdays from 9 to 11 am. We haven't seen the 2027 dates yet."
+  ],
+  [
+   "Pickleball",
+   "The city's map has 13 of these parks sharing tennis courts with pickleball, and Smith Park has the lines too. Westwood has eight courts just for pickleball, and Dred Scott has six."
+  ],
+  [
+   "School courts",
+   "Jefferson and Kennedy high schools have seven courts each, and Indian Mounds Elementary has one. The city calls them private recreation facilities, owned by the school district, so we don't count them here."
+  ],
+  [
+   "Where the lists differ",
+   "The city's court map is from June 2020. Since then Dred Scott went from six tennis courts to four and Bryant from four to two, when they were rebuilt."
+  ],
+  [
+   "Dogs and glass",
+   "Dogs must be on a leash. Glass containers aren't allowed in the parks."
+  ]
+ ],
+ "sources": [
+  [
+   "City court map, June 2020 (PDF)",
+   "https://www.bloomingtonmn.gov/sites/default/files/66b_pickleball_tenniscourt_location_map.pdf"
+  ],
+  [
+   "Dred Scott Playfield",
+   "https://www.bloomingtonmn.gov/pr/parks/dred-scott-playfield"
+  ],
+  [
+   "Bryant Park",
+   "https://www.bloomingtonmn.gov/pr/parks/bryant-park"
+  ],
+  [
+   "Adult sports and leagues",
+   "https://www.bloomingtonmn.gov/pr/adult-sports-and-leagues"
+  ],
+  [
+   "Youth programs",
+   "https://www.bloomingtonmn.gov/pr/youth-programs"
+  ],
+  [
+   "Park rules (PDF)",
+   "https://www.bloomingtonmn.gov/sites/default/files/2021-06/2019_parkrulesupdated11_5.pdf"
+  ]
+ ],
+ "source_from": "the City of Bloomington",
+ "source_note": "We checked every count on aerial photos from April 20, 2026.",
+ "sources_differ": [
+  "City court map 2020: 72 tennis courts including 22 at four schools; Dred Scott 6 (now 4), Bryant 4 (now 2)."
+ ],
+ "labels": [
+  [
+   "Bush Lake",
+   44.841,
+   -93.379
+  ],
+  [
+   "Normandale Lake",
+   44.8545,
+   -93.357
+  ],
+  [
+   "Mall of America",
+   44.8575,
+   -93.24
+  ],
+  [
+   "Oxboro",
+   44.83,
+   -93.285
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Valley View Playfield",
+   "area": "Courts with lights",
+   "lat": 44.83977,
+   "lon": -93.2728623,
+   "address": "9000 Portland Ave S",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The Marcia Bach Tennis Courts, renamed in June 2026. Two rows of three. City leagues and Saturday kids' lessons used them in summer 2026",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/valley-view-playfield",
+   "lights": true
+  },
+  {
+   "name": "Dred Scott Playfield",
+   "area": "Courts with lights",
+   "lat": 44.8045453,
+   "lon": -93.3853429,
+   "address": "10820 Bloomington Ferry Rd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Four new courts in 2022, with six separate pickleball courts. City leagues, adult lessons and kids' camps used them in summer 2026",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/dred-scott-playfield",
+   "lights": true
+  },
+  {
+   "name": "Smith Park",
+   "area": "Courts with lights",
+   "lat": 44.8553987,
+   "lon": -93.2635396,
+   "address": "8155 Park Ave S",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also marked for pickleball. The city says to park on Park Ave just north of E 82nd St, or on E 82nd St at 10th Ave S",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/smith-park",
+   "lights": true
+  },
+  {
+   "name": "Sunrise Park",
+   "area": "West Bloomington",
+   "lat": 44.8328981,
+   "lon": -93.3926879,
+   "address": "9401 Bloomington Ferry Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/sunrise-park"
+  },
+  {
+   "name": "Reynolds Park",
+   "area": "West Bloomington",
+   "lat": 44.8514037,
+   "lon": -93.3766457,
+   "address": "7201 W 83rd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/reynolds-park"
+  },
+  {
+   "name": "Hyland Hills Tennis Courts",
+   "area": "West Bloomington",
+   "lat": 44.8253386,
+   "lon": -93.3634828,
+   "address": "9858 Edgewood Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A half-acre site with just the courts. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/hyland-hills-tennis-courts"
+  },
+  {
+   "name": "Ridgeview Park",
+   "area": "West Bloomington",
+   "lat": 44.8326631,
+   "lon": -93.360592,
+   "address": "6001 W 94th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Tennis only on the city's map",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/ridgeview-park"
+  },
+  {
+   "name": "Brye Park",
+   "area": "West Bloomington",
+   "lat": 44.8131815,
+   "lon": -93.3554008,
+   "address": "10500 Xavier Ave S",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Tennis only on the city's map",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/brye-park"
+  },
+  {
+   "name": "Northcrest Park",
+   "area": "Central Bloomington",
+   "lat": 44.8556763,
+   "lon": -93.3245217,
+   "address": "3500 W 81st St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked new on the April 2026 photo. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/northcrest-park"
+  },
+  {
+   "name": "Poplar Bridge Park",
+   "area": "Central Bloomington",
+   "lat": 44.84886,
+   "lon": -93.3401415,
+   "address": "4600 W 85th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's map lists a backboard for hitting on your own. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/poplar-bridge-park"
+  },
+  {
+   "name": "Brookside Park",
+   "area": "Central Bloomington",
+   "lat": 44.8229762,
+   "lon": -93.3206149,
+   "address": "10000 Xerxes Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's map lists a backboard for hitting on your own. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/brookside-park"
+  },
+  {
+   "name": "Haeg Park",
+   "area": "Central Bloomington",
+   "lat": 44.8542193,
+   "lon": -93.308242,
+   "address": "8301 Penn Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Tennis only on the city's map",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/haeg-park"
+  },
+  {
+   "name": "Southwood Park",
+   "area": "Central Bloomington",
+   "lat": 44.8001849,
+   "lon": -93.3400838,
+   "address": "4800 Terracewood Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/southwood-park"
+  },
+  {
+   "name": "Tarnhill Park",
+   "area": "Central Bloomington",
+   "lat": 44.8266271,
+   "lon": -93.3393448,
+   "address": "9650 Little Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court, with a backboard on the city's map. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/tarnhill-park"
+  },
+  {
+   "name": "Westwood Park",
+   "area": "Central Bloomington",
+   "lat": 44.8080467,
+   "lon": -93.3235447,
+   "address": "3490 W 109th St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One tennis court with pickleball lines too, next to eight courts just for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/westwood-park"
+  },
+  {
+   "name": "Southglen Park",
+   "area": "Central Bloomington",
+   "lat": 44.8100777,
+   "lon": -93.3440851,
+   "address": "10701 Rich Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court, badly cracked on the April 2026 photo. Try another park first",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/southglen-park"
+  },
+  {
+   "name": "Bryant Park",
+   "area": "East Bloomington",
+   "lat": 44.8486849,
+   "lon": -93.2916337,
+   "address": "1001 W 85th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "New courts, part of the park's 2025 rebuild. The city held adult lessons here in July and August 2026",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/bryant-park"
+  },
+  {
+   "name": "Vanderbie Park",
+   "area": "East Bloomington",
+   "lat": 44.8367479,
+   "lon": -93.2922596,
+   "address": "1001 W 92nd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/vanderbie-park"
+  },
+  {
+   "name": "Wright's Lake Park",
+   "area": "East Bloomington",
+   "lat": 44.8511831,
+   "lon": -93.2492402,
+   "address": "8501 17th Ave S",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "About half a mile from the Mall of America. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/wrights-lake-park"
+  },
+  {
+   "name": "River Ridge Playlot",
+   "area": "East Bloomington",
+   "lat": 44.8449294,
+   "lon": -93.2393226,
+   "address": "8715 River Ridge Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A small park with a playground. Also marked for pickleball",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/river-ridge-playlot"
+  },
+  {
+   "name": "Gene C. Kelly Youth Playfield",
+   "area": "East Bloomington",
+   "lat": 44.8177069,
+   "lon": -93.2755626,
+   "address": "185 E 102nd St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Badly cracked on the April 2026 photo. Try another park first",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/gene-c-kelly-youth-playfield"
+  },
+  {
+   "name": "Cedarcrest Park",
+   "area": "East Bloomington",
+   "lat": 44.8472253,
+   "lon": -93.2533446,
+   "address": "8700 Bloomington Ave S",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court, also marked for pickleball. The park has a free splash pad in summer",
+   "url": "https://www.bloomingtonmn.gov/pr/parks/cedarcrest-park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Jefferson High School": "Seven courts; the city calls it a private recreation facility, school district owned",
+  "Kennedy High School": "Seven courts; the city calls it a private recreation facility, school district owned",
+  "Indian Mounds Elementary": "One court; the city calls it a private recreation facility, school district owned, city maintained",
+  "Oak Grove and Olson middle schools": "Four courts each; nothing official about public play",
+  "Girard Park": "Old court with no net, not on the city's court map"
+ }
+}
