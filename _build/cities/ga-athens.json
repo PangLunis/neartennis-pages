@@ -1,0 +1,216 @@
+{
+ "city": "Athens",
+ "state": "GA",
+ "gov": "Athens-Clarke County",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Athens, Georgia: map, lights and hours",
+  "desc": "{courts} public tennis courts at {parks} parks in Athens, Georgia: where they are, which have lights, and hours at the county tennis center. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Athens, Georgia. The county tennis center has 12 of them and Bishop Park has nine, all with lights.",
+  "sub": "At the tennis center and Bishop Park it's first come, first served. The tennis center's courts open at 8 a.m. every day.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://www.accgov.com/5694/Tennis-Center",
+  "text": "The county's tennis center page and hours",
+  "phone": "706-613-3991",
+  "more": [
+   [
+    "All the county's tennis courts",
+    "https://www.accgov.com/531/Tennis-Courts"
+   ],
+   [
+    "Adult classes and leagues",
+    "https://www.accgov.com/2443/Adult-Sports"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours at the tennis center",
+   "The courts, gate and restrooms open at 8 a.m. every day. Staff are there Monday to Friday 8 a.m. to 9 p.m., Saturday 10 a.m. to 6 p.m. and Sunday 1 to 6 p.m. Weather can change the hours."
+  ],
+  [
+   "Hours at the parks",
+   "Bishop Park and Satterfield Park are open every day from 8 a.m. to sunset. The community centers at Lay Park and Heard Park are open Monday to Friday 8 a.m. to 9 p.m., Saturday 9 a.m. to 6 p.m. and Sunday 2 to 6 p.m. We don't know if the courts there keep the same hours."
+  ],
+  [
+   "What it costs",
+   "The county's tennis pages don't name a price for playing on these courts. Sandy Creek Park charges $2 per person to get in, and it's free under age 4 and from age 65."
+  ],
+  [
+   "Sandy Creek Park",
+   "It's closed on Mondays. At the end of December 2026 it was open from 8 a.m. to 5:30 p.m., and the entrance gate closes 30 minutes earlier. The hours change with the season."
+  ],
+  [
+   "Classes and leagues",
+   "The county has beginner classes, clinics and private lessons at the tennis center, and classes at Bishop Park too. The Clarke Oconee Tennis Association plays its leagues with the county."
+  ],
+  [
+   "Pickleball",
+   "Southeast Clarke Park has six pickleball courts, without lights. You can also play on the lined courts at Bishop Park and Satterfield Park when they aren't reserved for tennis."
+  ],
+  [
+   "Indoor tennis",
+   "We know of no indoor courts in Athens that say they're open to the public. Bishop Park has two courts under a roof, but the county says access is limited for now. The University of Georgia has indoor courts, and we found no page that says the public can play there. The closest indoor club on our list that takes the public is the Smithgall Tennis Center in Gainesville, Georgia, about 35 miles away."
+  ],
+  [
+   "Where the lists differ",
+   "The county's tennis page still names two tennis courts at Southeast Clarke Park, apart from the tennis center. On an aerial photo from August 2025 we see six pickleball courts there and no tennis courts, so we don't count them."
+  ]
+ ],
+ "sources": [
+  [
+   "Athens-Clarke County: tennis courts",
+   "https://www.accgov.com/531/Tennis-Courts"
+  ],
+  [
+   "Athens-Clarke County: tennis center",
+   "https://www.accgov.com/5694/Tennis-Center"
+  ],
+  [
+   "Athens-Clarke County: Bishop Park",
+   "https://www.accgov.com/2759/Bishop-Park"
+  ],
+  [
+   "Athens-Clarke County: Satterfield Park",
+   "https://www.accgov.com/2777/Satterfield-Park"
+  ],
+  [
+   "Athens-Clarke County: Lay Park",
+   "https://www.accgov.com/2766/Lay-Park"
+  ],
+  [
+   "Athens-Clarke County: Heard Park",
+   "https://www.accgov.com/2761/Heard-Park-previously-E-Athens-Community"
+  ],
+  [
+   "Athens-Clarke County: Sandy Creek Park",
+   "https://www.accgov.com/2776/Sandy-Creek-Park"
+  ],
+  [
+   "Athens-Clarke County: Sandy Creek Park prices",
+   "https://www.accgov.com/7837/Fees"
+  ],
+  [
+   "Athens-Clarke County: Southeast Clarke Park",
+   "https://www.accgov.com/2778/Southeast-Clarke-Park"
+  ],
+  [
+   "Athens-Clarke County: adult sports, with tennis and pickleball",
+   "https://www.accgov.com/2443/Adult-Sports"
+  ],
+  [
+   "Athens-Clarke County: courts redone in 2017",
+   "https://www.accgov.com/8796/Sub-Project-10-Tennis-Courts"
+  ]
+ ],
+ "source_from": "the county",
+ "source_note": "We checked the courts on aerial photos from August to October 2025.",
+ "sources_differ": [
+  "Southeast Clarke Park: the county's tennis page says two tennis courts; the August 2025 photo shows six pickleball courts",
+  "Sandy Creek Park: not on the county's tennis page; two courts on the photos and in the 2017 project"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   33.952,
+   -83.385
+  ],
+  [
+   "Winterville",
+   33.967,
+   -83.288
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Athens-Clarke County Tennis Center",
+   "lat": 33.92479,
+   "lon": -83.30299,
+   "address": "4460 Lexington Rd",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Hard courts, open to anyone, first come, first served. It has its own driveway off Lexington Road, past the main entrance to Southeast Clarke Park",
+   "url": "https://www.accgov.com/5694/Tennis-Center",
+   "phone": "706-613-3991"
+  },
+  {
+   "name": "Bishop Park",
+   "lat": 33.96501,
+   "lon": -83.41321,
+   "address": "705 Sunset Dr",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "First come, first served, unless a program has them. The three courts closest to Sunset Drive also have black pickleball lines",
+   "url": "https://www.accgov.com/2759/Bishop-Park",
+   "phone": "706-613-3589"
+  },
+  {
+   "name": "Satterfield Park",
+   "lat": 33.94169,
+   "lon": -83.32005,
+   "address": "2950 Cherokee Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "These courts have pickleball lines too. The county says improvement work has started at this park, so call before you go",
+   "url": "https://www.accgov.com/2777/Satterfield-Park",
+   "phone": "706-613-3991"
+  },
+  {
+   "name": "Lay Park",
+   "lat": 33.96456,
+   "lon": -83.37523,
+   "address": "297 Hoyt St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The closest park to downtown Athens",
+   "url": "https://www.accgov.com/2766/Lay-Park",
+   "phone": "706-613-3596"
+  },
+  {
+   "name": "Heard Park",
+   "lat": 33.96017,
+   "lon": -83.356,
+   "address": "400 McKinley Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "This was called the East Athens Community Center until 2021. The county's list doesn't mention lights here",
+   "url": "https://www.accgov.com/2761/Heard-Park-previously-E-Athens-Community",
+   "phone": "706-613-3593"
+  },
+  {
+   "name": "Sandy Creek Park",
+   "lat": 34.02867,
+   "lon": -83.38527,
+   "address": "400 Bob Holman Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The county redid these courts in 2017, but the lines look faint on a photo from October 2025 and its tennis page doesn't list them. Call before you pay to get in",
+   "url": "https://www.accgov.com/2776/Sandy-Creek-Park",
+   "phone": "706-613-3631"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Southeast Clarke Park": "The two old tennis courts are six pickleball courts now",
+  "University of Georgia courts": "No page that says the public may play",
+  "Clarke Central, Cedar Shoals and Athens Christian schools": "No page that says the public may play",
+  "Athens Country Club": "Members",
+  "Apartment and condo courts": "Residents"
+ }
+}
