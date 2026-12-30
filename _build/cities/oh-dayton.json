@@ -1,0 +1,263 @@
+{
+ "city": "Dayton",
+ "state": "OH",
+ "gov": "the City of Dayton",
+ "checked": "2026-12-30",
+ "parks_word": "city parks",
+ "groups": [
+  "Courts with lights",
+  "More courts in North Dayton",
+  "East and South Dayton"
+ ],
+ "locality": {
+  "Courts with lights": "Dayton",
+  "More courts in North Dayton": "Dayton",
+  "East and South Dayton": "Dayton"
+ },
+ "words": {
+  "title": "Public tennis courts in Dayton, Ohio: map, lights, clay courts and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Dayton, Ohio: where they are, which are free, what the clay courts cost, which have lights, and indoor tennis nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Dayton, Ohio. Jim Nichols Tennis Center has nine of them, with lights: three free hard courts and six clay courts to rent. The other parks have one to three each.",
+  "sub": "Questions: Jim Nichols Tennis Center, 937-333-3085, or the city's recreation office, 937-333-8400.",
+  "indoor_head": "Indoor tennis near Dayton",
+  "indoor": "None of these rents a court to just anyone, as far as we could find. Kettering Tennis Center and Quail Run take non-members in their beginner classes, and the Wright-Patterson club is for people with base access."
+ },
+ "indoor_miles": 11,
+ "indoor_pages": [
+  [
+   "Ohio",
+   "/indoor-tennis/ohio/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.daytonohio.gov/DocumentCenter/View/1434/Sports-Facility-Rental-Agreement-Form",
+  "text": "Rental form for the clay courts (PDF)",
+  "phone": "937-333-8400",
+  "more": [
+   [
+    "Winter program guide, 2026-27 (PDF)",
+    "https://www.daytonohio.gov/DocumentCenter/View/9513/Winter-2026-Program-Guide"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "The three hard courts at Jim Nichols are free. We found no fee at the other nine parks. A clay court is $20 an hour, and a ball machine is $8 for half an hour or $12 an hour. The form says prices can change without notice."
+  ],
+  [
+   "Clay season",
+   "The city's winter guide gives Jim Nichols' hours as weekdays 4 to 9 pm, June to October. Call 937-333-3085 before you go."
+  ],
+  [
+   "Lights",
+   "Jim Nichols has them, at $15 an hour for each set of three courts. We found nothing from the city about lights at the other parks, so plan on daylight there."
+  ],
+  [
+   "Being built",
+   "The city's plan for Kettering Field, 502 E Helena St, includes new tennis and pickleball courts. It expected to finish by November 2026, but we found no word that they're open, so they aren't counted here."
+  ],
+  [
+   "Pickleball",
+   "McKinley Park has two courts just for pickleball, and Jane Newcom Park has two new ones. The recreation centers also have drop-in pickleball indoors, with a pass."
+  ],
+  [
+   "Where the lists differ",
+   "The city's 2023 plan adds up to 28 courts. It counts two at Highview Hills Park, where we saw broken pavement and no nets in March 2026, and two at Jane Newcom, where there's now one."
+  ],
+  [
+   "Dogs",
+   "Dogs must be on a leash in all city parks."
+  ]
+ ],
+ "sources": [
+  [
+   "City parks plan, 2023 (PDF)",
+   "https://www.daytonohio.gov/DocumentCenter/View/16014/2023-Dayton-Recreation-5-Year-Strategic-Plan-and-Parks-Needs-Assessment"
+  ],
+  [
+   "Sports facility rental form (PDF)",
+   "https://www.daytonohio.gov/DocumentCenter/View/1434/Sports-Facility-Rental-Agreement-Form"
+  ],
+  [
+   "Winter program guide, 2026-27 (PDF)",
+   "https://www.daytonohio.gov/DocumentCenter/View/9513/Winter-2026-Program-Guide"
+  ],
+  [
+   "City facilities",
+   "https://www.daytonohio.gov/Facilities"
+  ],
+  [
+   "Kettering Field Sports Complex",
+   "https://www.daytonohio.gov/1312/Kettering-Field-Sports-Complex"
+  ],
+  [
+   "City accessibility plan, 2023 (PDF): park addresses",
+   "https://www.daytonohio.gov/DocumentCenter/View/13774"
+  ]
+ ],
+ "source_from": "the City of Dayton",
+ "source_note": "We counted the courts on aerial photos from March 24, 2026.",
+ "sources_differ": [
+  "City parks plan 2023: 28 courts at 11 parks. Highview Hills (2) is broken up; Jane Newcom has 1 now, not 2.",
+  "Claridge Park is a skatepark now; the tennis courts at Nordale Park were taken out."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   39.76,
+   -84.192
+  ],
+  [
+   "Old North Dayton",
+   39.7745,
+   -84.156
+  ],
+  [
+   "Belmont",
+   39.7245,
+   -84.144
+  ],
+  [
+   "Westwood",
+   39.753,
+   -84.238
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Jim Nichols Tennis Center",
+   "area": "Courts with lights",
+   "lat": 39.7854619,
+   "lon": -84.2019894,
+   "address": "2424 Ridge Ave",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Three hard courts, free and first come, first served, and six clay courts to rent at $20 an hour. The center's listed hours are weekdays 4 to 9 pm, June to October. The hard courts also have pickleball lines",
+   "lights": true
+  },
+  {
+   "name": "Princeton Park",
+   "area": "More courts in North Dayton",
+   "lat": 39.7712825,
+   "lon": -84.2294729,
+   "address": "1600 Princeton Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "By the Northwest Recreation Center. Tennis lines only"
+  },
+  {
+   "name": "McKinley Park",
+   "area": "More courts in North Dayton",
+   "lat": 39.7657217,
+   "lon": -84.1999273,
+   "address": "Forest Ave and Riverview Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near the Dayton Art Institute. The surface looked worn on the photo, and one court also has pickleball lines. Two more courts here are only for pickleball"
+  },
+  {
+   "name": "Sandalwood Park",
+   "area": "More courts in North Dayton",
+   "lat": 39.7935863,
+   "lon": -84.2185781,
+   "address": "Sandalwood Dr and Kurtz Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Faded, with no nets up on the March 2026 photo. The city rated these courts poor in 2023. Try another park first",
+   "url": "https://www.daytonohio.gov/Facilities/Facility/Details/32"
+  },
+  {
+   "name": "Stuart Patterson Park",
+   "area": "More courts in North Dayton",
+   "lat": 39.7809283,
+   "lon": -84.168633,
+   "address": "238 Baltimore St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court with a net. A second one is marked beside it, without a net on the photo"
+  },
+  {
+   "name": "Bomberger Park",
+   "area": "East and South Dayton",
+   "lat": 39.757068,
+   "lon": -84.1750885,
+   "address": "1306 E Fifth St",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Nets were up on the photo. Lines and goals for another sport cover part of two courts"
+  },
+  {
+   "name": "Walnut Hills Park",
+   "area": "East and South Dayton",
+   "lat": 39.740881,
+   "lon": -84.1606684,
+   "address": "2361 Wayne Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside three volleyball courts. One tennis court also has pickleball lines",
+   "url": "https://www.daytonohio.gov/Facilities/Facility/Details/33"
+  },
+  {
+   "name": "Belmont Park",
+   "area": "East and South Dayton",
+   "lat": 39.7322089,
+   "lon": -84.1378002,
+   "address": "957 Lynhurst Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Nets were up on the photo. Extra pickleball lines",
+   "url": "https://www.daytonohio.gov/Facilities/Facility/Details/12"
+  },
+  {
+   "name": "Burns-Jackson Park",
+   "area": "East and South Dayton",
+   "lat": 39.7522953,
+   "lon": -84.1811317,
+   "address": "552 Buckeye St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court, with its net up on the photo",
+   "url": "https://www.daytonohio.gov/Facilities/Facility/Details/16"
+  },
+  {
+   "name": "Jane Newcom Park",
+   "area": "East and South Dayton",
+   "lat": 39.716789,
+   "lon": -84.156716,
+   "address": "1198 Tudor Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt as one tennis court and two fenced pickleball courts. It had net posts but no lines yet on the March 2026 photo",
+   "url": "https://www.daytonohio.gov/Facilities/Facility/Details/24"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Highview Hills Park": "Broken pavement and no nets in March 2026; the 2023 plan counts two courts",
+  "Kettering Field Sports Complex": "New courts being built; look again in spring 2027",
+  "Claridge Park": "Skatepark now",
+  "Hickorydale Park": "Broken up, no net",
+  "School and university courts": "Nothing official about public play"
+ }
+}
