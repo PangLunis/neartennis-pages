@@ -1,6 +1,6 @@
 {
- "version": 2026123006,
- "generated": "2026-12-30T15:40:42",
+ "version": 2026123007,
+ "generated": "2026-12-30T16:56:58",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -31423,7 +31423,7 @@
     "website": "https://www.playthepointe.com",
     "bookingURL": null,
     "sourceURL": "https://www.playthepointe.com/overview",
-    "checked": "2026-12-16",
+    "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -67499,6 +67499,45 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": "https://www.wheatonsportcenter.com/membership"
+   }
+  },
+  {
+   "id": "greatlife-woodlake-athletic-club-sioux-falls",
+   "name": "GreatLIFE Woodlake Athletic Club",
+   "aliases": [
+    "Woodlake Athletic Club",
+    "GreatLIFE Woodlake"
+   ],
+   "lat": 43.50276,
+   "lon": -96.76805,
+   "address": "4600 S Tennis Ln, Sioux Falls, SD 57106",
+   "facts": {
+    "factId": "greatlife-woodlake-athletic-club-sioux-falls",
+    "name": "GreatLIFE Woodlake Athletic Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Fitness club. Non-members can rent a court if they also buy a day pass. The $24/hour court fee is split between the players.",
+    "accessLabel": "Court rental plus day pass",
+    "nonMemberRate": "$24/hr per court + $20 day pass",
+    "hours": "Mon-Fri 5am-10pm, Sat 7am-9pm, Sun 10am-9pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (605) 361-0445",
+    "website": "https://joingreatlife.com/woodlake-athletic-club/",
+    "bookingURL": null,
+    "sourceURL": "https://joingreatlife.com/tennis/",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "12-month fitness, single",
+      "price": "$59.99",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$50",
+    "duesNote": null,
+    "duesURL": "https://joingreatlife.com/memberships/"
    }
   }
  ]
