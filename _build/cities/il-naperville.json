@@ -1,0 +1,200 @@
+{
+ "city": "Naperville",
+ "state": "IL",
+ "gov": "the Naperville Park District",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "groups": [
+  "Courts with lights",
+  "Daytime courts"
+ ],
+ "locality": {
+  "Courts with lights": "Naperville",
+  "Daytime courts": "Naperville"
+ },
+ "words": {
+  "title": "Public tennis courts in Naperville, Illinois: map, lights and rules",
+  "desc": "{courts} public tennis courts at {parks} parks in Naperville, Illinois: where they are, which have lights, which are shared with pickleball, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Naperville, Illinois. Four of those parks have lights. Knoch Park has the most courts, with 12.",
+  "sub": "The Naperville Park District runs all of them and leaves the nets up all year. Its own lessons and programs, and the school district's, get the courts first.",
+  "indoor_head": "Indoor tennis in and near Naperville",
+  "indoor": "Vaughan Tennis Center and Eola Tennis Academy, both in Aurora, rent courts to people who aren't members. The other three are membership clubs that let other people in for things like drills, lessons or league play."
+ },
+ "book": {
+  "url": "https://napervilleparks.org/tennis",
+  "text": "Lessons from the park district",
+  "phone": "630-848-5000",
+  "more": [
+   [
+    "Courts at each park, in the program guide",
+    "https://online.flippingbook.com/view/623544756/115/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Turning up to play",
+   "We found no way to reserve a tennis court on the park district's website, and no fee for playing. Lessons and programs run by the park district and the school district have priority on the courts."
+  ],
+  [
+   "Hours",
+   "The parks are open from sunrise until an hour after sunset. A court with lights stays open until the lights go off."
+  ],
+  [
+   "Lights",
+   "The park district says its sports lights can be on until 10 or 11 pm, depending on the park. It doesn't give a time just for tennis."
+  ],
+  [
+   "Winter",
+   "The tennis nets stay up all year. Fenced courts may be closed while there's snow or ice on them."
+  ],
+  [
+   "Pickleball",
+   "Every park here except Knoch has pickleball lines on its tennis courts. At Ashbury, and on the west side at Ranchview, pickleball is played over the tennis nets."
+  ],
+  [
+   "Private lessons",
+   "The park district's own lessons are $69 an hour with a staff instructor or $79 with a certified pro, for one to three people. Call 630-848-5000 to sign up. Anyone else needs a permit from the park district to teach in its parks."
+  ],
+  [
+   "Questions",
+   "The park district is at 630-848-5000."
+  ]
+ ],
+ "sources": [
+  [
+   "Naperville Park District: tennis lessons and prices",
+   "https://napervilleparks.org/tennis"
+  ],
+  [
+   "Naperville Park District: 2027 Winter Program Guide, page 115, courts at each park",
+   "https://online.flippingbook.com/view/623544756/115/"
+  ],
+  [
+   "Naperville Park District: common questions, with nets and lights",
+   "https://napervilleparks.org/parksfaqs"
+  ],
+  [
+   "Naperville Park District: Ordinance 641, park hours and permits",
+   "https://online.flippingbook.com/view/697119873/37/"
+  ]
+ ],
+ "source_from": "the park district",
+ "source_note": "The number of courts comes from the park district's program guide, and we checked it on aerial photos from March 2026. Its web page for Wolf's Crossing says four tennis courts, but the guide and the photo both show two.",
+ "sources_differ": [
+  "Wolf's Crossing Community Park: the park's page says 4 lit tennis courts lined for pickleball; the 2027 guide says 2 lit courts and the March 2026 photo shows 2"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   41.7726,
+   -88.1474
+  ],
+  [
+   "Cress Creek",
+   41.7885,
+   -88.1625
+  ],
+  [
+   "White Eagle",
+   41.7225,
+   -88.209
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Knoch Park",
+   "area": "Courts with lights",
+   "lat": 41.7655453,
+   "lon": -88.1574988,
+   "address": "724 S West St",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The biggest group of public courts in Naperville, in two rows of six. It has separate pickleball courts",
+   "url": "https://napervilleparks.org/location/knochpark",
+   "lights": true
+  },
+  {
+   "name": "Nike Sports Complex",
+   "area": "Courts with lights",
+   "lat": 41.7986323,
+   "lon": -88.1532834,
+   "address": "288 W Diehl Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball players bring their own nets, and there are four courts just for pickleball. Building work on other parts of the park is planned through 2028",
+   "url": "https://napervilleparks.org/location/nikesportscomplex",
+   "lights": true,
+   "pickleball": 8
+  },
+  {
+   "name": "DuPage River Sports Complex",
+   "area": "Courts with lights",
+   "lat": 41.7134218,
+   "lon": -88.129688,
+   "address": "2807 S Washington St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Pickleball players bring their own nets",
+   "url": "https://napervilleparks.org/location/dupageriversportscomplex",
+   "lights": true,
+   "pickleball": 4
+  },
+  {
+   "name": "Wolf's Crossing Community Park",
+   "area": "Courts with lights",
+   "lat": 41.7040536,
+   "lon": -88.2309519,
+   "address": "3252 Wolf's Crossing Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "It also has four courts just for pickleball",
+   "url": "https://napervilleparks.org/location/wolfscrossingcommunitypark",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Ranchview Park",
+   "area": "Daytime courts",
+   "lat": 41.7404493,
+   "lon": -88.0970291,
+   "address": "1727 Ranchview Dr",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Built on the roof of a concrete reservoir, with a plastic tile surface instead of painted asphalt",
+   "url": "https://napervilleparks.org/location/ranchviewpark",
+   "pickleball": 6
+  },
+  {
+   "name": "Ashbury Park",
+   "area": "Daytime courts",
+   "lat": 41.7046693,
+   "lon": -88.1837502,
+   "address": "1740 Conan Doyle Rd",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "These have a cushioned surface over the asphalt",
+   "url": "https://napervilleparks.org/location/ashburypark",
+   "pickleball": 4
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Neuqua Valley, Naperville North and Naperville Central high schools": "Nothing official found about public play",
+  "Swim and racquet clubs, HOA and apartment courts": "Members or residents only",
+  "Cress Creek Country Club": "Members only",
+  "Frontier Sports Complex, Fort Hill": "Pickleball only"
+ }
+}
