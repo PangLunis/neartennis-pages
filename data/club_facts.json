@@ -1,6 +1,6 @@
 {
- "version": 2026123001,
- "generated": "2026-12-30T10:09:07",
+ "version": 2026123002,
+ "generated": "2026-12-30T11:22:23",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -37042,22 +37042,20 @@
    "facts": {
     "factId": "city-island-tennis-center-daytona-beach",
     "name": "City Island Tennis Center",
-    "publicPlay": "yes",
-    "publicPlayNote": "City courts open for public play, free.",
-    "accessLabel": null,
-    "nonMemberRate": "Free",
-    "hours": "8:00 a.m. to sunset (lighted)",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Closed for good. The city tore the courts down in 2025 for the ballpark next door. The nearest city courts are at Schnebly Recreation Center and Derbyshire Sports Complex.",
+    "accessLabel": "Closed for good",
+    "nonMemberRate": null,
+    "hours": null,
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
-    "surfaces": [
-     "hard"
-    ],
-    "phone": "386-671-8337",
-    "website": "https://www.sportsvolusia.com/facilities/daytona-beach/cityisland.stml",
+    "surfaces": null,
+    "phone": null,
+    "website": "https://www.daytonabeach.gov/1189/City-Island-Park",
     "bookingURL": null,
-    "sourceURL": "https://www.sportsvolusia.com/facilities/daytona-beach/cityisland.stml",
-    "checked": "2026-12-13",
+    "sourceURL": "https://publication.daytonabeach.gov/view/356584538/3/",
+    "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -38295,23 +38293,41 @@
     "factId": "florida-tennis-center-daytona-beach",
     "name": "Florida Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Daily fee play is offered, and court time is reserved by phone.",
+    "publicPlayNote": "The city's tennis center: 24 clay courts, 20 with lights, open to everyone for a daily fee. Call 386-671-8901 to reserve and to ask the day's price.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Monday – Saturday 8:00 am – 9:00 pm Sunday – 8:00 am – 5:00 pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
-    "surfaces": null,
-    "phone": "+1 (386) 671-8900",
+    "surfaces": [
+     "clay"
+    ],
+    "phone": "+1 (386) 671-8901",
     "website": "https://daytonatenniscenter.com/",
     "bookingURL": null,
-    "sourceURL": "https://daytonatenniscenter.com/adult-tennis/",
-    "checked": "2026-12-13",
-    "dues": null,
+    "sourceURL": "https://daytonatenniscenter.com/",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$61",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$93.50",
+      "period": "month"
+     },
+     {
+      "plan": "Student (under 22)",
+      "price": "$35",
+      "period": "month"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "Before tax. A year costs $732 single or $1,122 family, 5% less if you pay it all at once.",
+    "duesURL": "https://daytonatenniscenter.com/membership/"
    }
   },
   {
