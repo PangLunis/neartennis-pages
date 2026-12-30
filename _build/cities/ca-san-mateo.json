@@ -1,0 +1,204 @@
+{
+ "city": "San Mateo",
+ "state": "CA",
+ "gov": "the City of San Mateo",
+ "checked": "2026-12-30",
+ "parks_word": "city parks",
+ "groups": [
+  "Courts with lights",
+  "Daytime courts"
+ ],
+ "locality": {
+  "Courts with lights": "San Mateo",
+  "Daytime courts": "San Mateo"
+ },
+ "words": {
+  "title": "Public tennis courts in San Mateo, California: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in San Mateo, California: where they are, which have lights, which are shared with pickleball and how to reserve one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in San Mateo, California. Four of those parks have lights. Central Park has the most courts, with six.",
+  "sub": "Only Beresford Park takes tennis reservations, in the morning and for San Mateo residents. The city's price is $10 an hour from January 1, 2027.",
+  "indoor_head": "Nearest indoor tennis",
+  "indoor": "We don't know of any indoor tennis in San Mateo itself. The closest is a club in Burlingame, where people who aren't members can only play as a member's guest."
+ },
+ "book": {
+  "url": "https://www.cityofsanmateo.org/3616/Tennis",
+  "text": "How to reserve at Beresford Park",
+  "phone": "650-522-7430",
+  "more": [
+   [
+    "Courts shared with pickleball: hours and lights",
+    "https://www.cityofsanmateo.org/4831/Pickleball"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving a court",
+   "Courts 2, 3 and 4 at Beresford Park can be reserved for the morning on the city's website. For now that's only for San Mateo residents."
+  ],
+  [
+   "What it costs",
+   "The city's fee list has a tennis court reservation at $9.50 an hour through December 31, 2026, and $10 from January 1, 2027. Organizations pay $13 an hour from that date."
+  ],
+  [
+   "Turning up to play",
+   "Outside the reservation hours, Beresford's courts are first come, first served. It's the only park where the city mentions tennis reservations, and we found no fee for playing at the others."
+  ],
+  [
+   "Hours",
+   "The city lists the shared courts at Central, Beresford, Los Prados and Shoreview as open 8 am to 10 pm, and Joinville from 8 am to sunset. Those hours are on its pickleball page. We found none just for tennis."
+  ],
+  [
+   "Pickleball",
+   "The city lists pickleball at every park here except East Hillsdale, so you may have to share or wait."
+  ],
+  [
+   "College of San Mateo",
+   "The college's tennis courts are closed while beach volleyball courts are built there. Its page expected that to last through October 2026, and on December 30 it still said they were closed."
+  ],
+  [
+   "Questions",
+   "The city's Athletic Office is at 650-522-7430."
+  ]
+ ],
+ "sources": [
+  [
+   "City of San Mateo: tennis",
+   "https://www.cityofsanmateo.org/3616/Tennis"
+  ],
+  [
+   "City of San Mateo: parks, with what each one has",
+   "https://www.cityofsanmateo.org/3318/Parks-and-Picnic-Areas"
+  ],
+  [
+   "City of San Mateo: pickleball courts, hours and lights",
+   "https://www.cityofsanmateo.org/4831/Pickleball"
+  ],
+  [
+   "City of San Mateo: fees, July 2026 to June 2027 (PDF)",
+   "https://www.cityofsanmateo.org/DocumentCenter/View/105420"
+  ],
+  [
+   "City of San Mateo: East Hillsdale Park project",
+   "https://www.cityofsanmateo.org/4569/East-Hillsdale-Park-Development-Project"
+  ],
+  [
+   "College of San Mateo: athletic facilities",
+   "https://collegeofsanmateo.edu/facilitiesrental/athleticfacilities.php"
+  ]
+ ],
+ "source_from": "the city",
+ "source_note": "The city doesn't say how many tennis courts each park has, so we counted them on aerial photos from March 2026. Its page for Shoreview Park says courts, but the photos show one. East Hillsdale Park isn't marked for tennis in the city's park list. The court is on the city's building plan for the park, and the photos show it with a net.",
+ "sources_differ": [
+  "Shoreview Park: the city's page says tennis courts; the March 2026 photo shows one tennis court with pickleball lines on it",
+  "Beresford Park: four slabs with tennis lines, but the city calls Court 1's three pickleball courts permanent"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   37.5695,
+   -122.3262
+  ],
+  [
+   "Bay Meadows",
+   37.5445,
+   -122.2985
+  ],
+  [
+   "Hillsdale",
+   37.5285,
+   -122.3125
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Central Park",
+   "area": "Courts with lights",
+   "lat": 37.5622666,
+   "lon": -122.3224134,
+   "address": "50 E 5th Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In the same park as the Japanese Garden. The city lists six pickleball courts here too, and some of their lines are on the tennis courts",
+   "url": "https://www.cityofsanmateo.org/facilities/facility/details/Central-Park-3",
+   "lights": true
+  },
+  {
+   "name": "Beresford Park",
+   "area": "Courts with lights",
+   "lat": 37.5376378,
+   "lon": -122.3140523,
+   "address": "2720 Alameda de las Pulgas",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Tennis is on Courts 2, 3 and 4. San Mateo residents can reserve them for the morning. Court 1 is now three pickleball courts",
+   "url": "https://www.cityofsanmateo.org/3336/Beresford-Park",
+   "lights": true
+  },
+  {
+   "name": "Los Prados Park",
+   "area": "Courts with lights",
+   "lat": 37.5432451,
+   "lon": -122.2816185,
+   "address": "1837 Bahia St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Both courts are shared with pickleball",
+   "url": "https://www.cityofsanmateo.org/3339/Los-Prados-Park",
+   "lights": true
+  },
+  {
+   "name": "Shoreview Park",
+   "area": "Courts with lights",
+   "lat": 37.5685668,
+   "lon": -122.3030209,
+   "address": "950 Ocean View Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "It has pickleball lines too. Pickleball players bring their own net",
+   "url": "https://www.cityofsanmateo.org/3341/Shoreview-Park-Recreation-Center",
+   "lights": true
+  },
+  {
+   "name": "Joinville Park",
+   "area": "Daytime courts",
+   "lat": 37.5664843,
+   "lon": -122.2931632,
+   "address": "2111 Kehoe Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also called Bayside/Joinville Park. Both courts are shared with pickleball",
+   "url": "https://www.cityofsanmateo.org/3335/BaysideJoinville-Park"
+  },
+  {
+   "name": "East Hillsdale Park",
+   "area": "Daytime courts",
+   "lat": 37.5354363,
+   "lon": -122.3031769,
+   "address": "123 31st Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park reopened in October 2026 with a new playground. We found nothing from the city about hours or lights for this court",
+   "url": "https://www.cityofsanmateo.org/4569/East-Hillsdale-Park-Development-Project"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "College of San Mateo": "Closed for building work",
+  "High school courts": "Nothing official found about public play",
+  "Peninsula Tennis Club, San Mateo Elks Lodge": "For members and their guests",
+  "Apartment and HOA courts": "Private"
+ }
+}
