@@ -1,6 +1,6 @@
 {
- "version": 2026123004,
- "generated": "2026-12-30T12:11:20",
+ "version": 2026123005,
+ "generated": "2026-12-30T12:47:31",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -59395,10 +59395,10 @@
     "factId": "sandy-springs-racquet-center-sandy-springs",
     "name": "Sandy Springs Racquet Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City courts. Anyone can reserve one online for up to two hours.",
+    "publicPlayNote": "City tennis center with 20 lighted courts, 16 hard and 4 clay. Anyone can play. Reserve up to 3 days ahead by phone or 30 days ahead online.",
     "accessLabel": null,
-    "nonMemberRate": null,
-    "hours": null,
+    "nonMemberRate": "$4.50 per person per hour weekdays until 6pm, $5 evenings and weekends",
+    "hours": "Winter: Mon-Fri 9am-9pm, Sat-Sun 9am-6pm. Summer: Mon-Thu 9am-10pm, Fri 9am-9pm, Sat-Sun 9am-6:30pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -59406,11 +59406,11 @@
      "hard",
      "clay"
     ],
-    "phone": null,
-    "website": "https://www.sandyspringsga.gov/places/sandy-springs-racquet-center/",
-    "bookingURL": "https://spr.gs/registration",
-    "sourceURL": "https://www.sandyspringsga.gov/renting-racquet-courts-and-sport-fields/",
-    "checked": "2026-12-26",
+    "phone": "+1 (404) 303-6182",
+    "website": "http://www.sandyspringstennis.com/",
+    "bookingURL": "http://www.sandyspringstennis.com/court-fees.html",
+    "sourceURL": "http://www.sandyspringstennis.com/court-fees.html",
+    "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -67336,6 +67336,129 @@
     "initiationFee": null,
     "duesNote": "Prices are plus an enrollment fee, the amount isn't stated.",
     "duesURL": "https://villageclubs.com/membership-options/"
+   }
+  },
+  {
+   "id": "life-time-perimeter-sandy-springs",
+   "name": "Life Time Perimeter",
+   "aliases": [
+    "Concourse Athletic Club",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.9169087,
+   "lon": -84.3564107,
+   "address": "8 Concourse Pkwy, Atlanta, GA 30328",
+   "facts": {
+    "factId": "life-time-perimeter-sandy-springs",
+    "name": "Life Time Perimeter",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with five outdoor courts, four clay and one hard. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "clay",
+     "hard"
+    ],
+    "phone": "+1 (770) 743-3580",
+    "website": "https://www.lifetime.life/locations/ga/perimeter.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/ga/perimeter/sports/tennis.html",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $279",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-peachtree-corners-peachtree-corners",
+   "name": "Life Time Peachtree Corners",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.9650537,
+   "lon": -84.2444551,
+   "address": "6350 Courtside Dr NW, Peachtree Corners, GA 30092",
+   "facts": {
+    "factId": "life-time-peachtree-corners-peachtree-corners",
+    "name": "Life Time Peachtree Corners",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with 18 tennis courts, indoors and outdoors. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10pm, Sat-Sun 6am-9pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (470) 233-6130",
+    "website": "https://www.lifetime.life/locations/ga/peachtree-corners.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/ga/peachtree-corners/sports/tennis.html",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $229",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-north-druid-hills-atlanta",
+   "name": "Life Time North Druid Hills",
+   "aliases": [
+    "Athletic Club Northeast",
+    "Athletic Club Northeast Tennis Court",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 33.8241205,
+   "lon": -84.3366467,
+   "address": "1515 Sheridan Rd NE, Atlanta, GA 30324",
+   "facts": {
+    "factId": "life-time-north-druid-hills-atlanta",
+    "name": "Life Time North Druid Hills",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with six outdoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 4am-midnight, Sat-Sun 6am-11pm (club hours)",
+    "seasonal": null,
+    "indoor": null,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (404) 682-6180",
+    "website": "https://www.lifetime.life/locations/ga/north-druid-hills.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/ga/north-druid-hills/sports/tennis.html",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "from $369",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
