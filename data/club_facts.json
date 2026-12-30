@@ -1,6 +1,6 @@
 {
- "version": 2026122907,
- "generated": "2026-12-29T11:00:19",
+ "version": 2026123001,
+ "generated": "2026-12-30T10:09:07",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -25834,7 +25834,7 @@
     "factId": "kettering-tennis-center-kettering",
     "name": "Kettering Tennis Center",
     "publicPlay": "limited",
-    "publicPlayNote": "Adult beginner and advanced-beginner classes don't need a membership. The site doesn't say whether non-members can rent a court.",
+    "publicPlayNote": "Adult beginner classes ($89 for six weeks) and the 2.5-3.5 round robins don't need a membership. The site doesn't say whether non-members can rent a court.",
     "accessLabel": "Beginner classes",
     "nonMemberRate": null,
     "hours": "Mon-Fri 8:00am-11:00pm, Sat-Sun 8:00am-10:00pm",
@@ -25846,11 +25846,32 @@
     "website": "https://ktcquail.com",
     "bookingURL": null,
     "sourceURL": "https://ktcquail.com/adult-beginners",
-    "checked": "2026-12-10",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Junior",
+      "price": "$29",
+      "period": "month"
+     },
+     {
+      "plan": "Single",
+      "price": "$41",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$51",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$58",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$200 single, $300 couple, $350 family",
+    "duesNote": "From the 2025-26 membership sheet, before tax. One membership covers both Kettering Tennis Center and Quail Run. Members also pay for court time by the hour.",
+    "duesURL": "https://ktcquail.com/membership"
    }
   },
   {
@@ -25865,9 +25886,9 @@
    "facts": {
     "factId": "quail-run-racquet-club-dayton",
     "name": "Quail Run Racquet Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
-    "accessLabel": null,
+    "publicPlay": "limited",
+    "publicPlayNote": "Adult beginner classes here don't need a membership ($89 for six weeks). Members can bring guests. The site doesn't say whether non-members can rent a court.",
+    "accessLabel": "Beginner classes",
     "nonMemberRate": null,
     "hours": "Mon-Fri 8:00am-11:00pm, Sat-Sun 8:00am-10:00pm",
     "seasonal": null,
@@ -25875,14 +25896,35 @@
     "indoorCourts": 8,
     "surfaces": null,
     "phone": "+1 (937) 434-4082",
-    "website": "http://ktcquail.com",
+    "website": "https://ktcquail.com",
     "bookingURL": null,
-    "sourceURL": "https://ktcquail.com/facilities",
-    "checked": "2026-12-05",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "sourceURL": "https://ktcquail.com/adult-beginners",
+    "checked": "2026-12-30",
+    "dues": [
+     {
+      "plan": "Junior",
+      "price": "$29",
+      "period": "month"
+     },
+     {
+      "plan": "Single",
+      "price": "$41",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$51",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$58",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$200 single, $300 couple, $350 family",
+    "duesNote": "From the 2025-26 membership sheet, before tax. One membership covers both Kettering Tennis Center and Quail Run. Members also pay for court time by the hour.",
+    "duesURL": "https://ktcquail.com/membership"
    }
   },
   {
