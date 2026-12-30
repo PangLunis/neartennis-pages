@@ -1,6 +1,6 @@
 {
- "version": 2026123007,
- "generated": "2026-12-30T16:56:58",
+ "version": 2026123008,
+ "generated": "2026-12-30T18:46:02",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -16043,13 +16043,13 @@
     "hours": "Mon-Thu 5am-10pm, Fri 5am-8pm, Sat 7am-7pm, Sun 8am-7pm (facility hours)",
     "seasonal": null,
     "indoor": true,
-    "indoorCourts": null,
+    "indoorCourts": 7,
     "surfaces": null,
     "phone": "701.237.4805",
     "website": "https://courtsplus.org",
     "bookingURL": null,
     "sourceURL": "https://courtsplus.org/tennis/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-30",
     "dues": [
      {
       "plan": "Individual (12-month agreement)",
