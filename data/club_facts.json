@@ -1,6 +1,6 @@
 {
- "version": 2026123008,
- "generated": "2026-12-30T18:46:02",
+ "version": 2026123009,
+ "generated": "2026-12-30T19:20:03",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -67538,6 +67538,42 @@
     "initiationFee": "$50",
     "duesNote": null,
     "duesURL": "https://joingreatlife.com/memberships/"
+   }
+  },
+  {
+   "id": "parham-bridges-tennis-center-jackson",
+   "name": "Parham Bridges Tennis Center",
+   "aliases": [
+    "Parham Bridges Park",
+    "Bridges Tennis Center",
+    "Parham Bridges"
+   ],
+   "lat": 32.36602,
+   "lon": -90.14396,
+   "address": "5055 Old Canton Rd, Jackson, MS 39211",
+   "facts": {
+    "factId": "parham-bridges-tennis-center-jackson",
+    "name": "Parham Bridges Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Public tennis center in a city park, with 12 lighted courts and a pro shop. Anyone can rent a court. Call for the price.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "(601) 956-1105",
+    "website": "https://tennis.ms/",
+    "bookingURL": null,
+    "sourceURL": "https://tennis.ms/",
+    "checked": "2026-12-30",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
