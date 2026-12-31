@@ -1,6 +1,6 @@
 {
- "version": 2026123111,
- "generated": "2026-12-31T13:38:31",
+ "version": 2026123112,
+ "generated": "2026-12-31T14:05:53",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -13230,10 +13230,10 @@
     "indoorCourts": 8,
     "surfaces": null,
     "phone": "+1 (517) 355-2209",
-    "website": "http://msutennis.msu.edu",
+    "website": "https://msutennis.msu.edu/",
     "bookingURL": null,
     "sourceURL": "https://msutennis.msu.edu/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -68393,6 +68393,173 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "court-one-east-okemos",
+   "name": "Court One East",
+   "aliases": [
+    "Court One Athletic Clubs East",
+    "Court One Athletic Club East"
+   ],
+   "lat": 42.7053107,
+   "lon": -84.4353612,
+   "address": "2291 Research Cir, Okemos, MI 48864",
+   "facts": {
+    "factId": "court-one-east-okemos",
+    "name": "Court One East",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members' athletic club with eight indoor tennis courts. Members can bring up to two guests a day, who pay a guest fee and a court fee.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 6am-9pm, Fri 6am-8pm, Sat-Sun 8am-8pm (fall and winter hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 8,
+    "surfaces": null,
+    "phone": "+1 (517) 349-1199",
+    "website": "https://courtone.com/court-one-east/",
+    "bookingURL": null,
+    "sourceURL": "https://courtone.com/court-one-east/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Adult, court time extra",
+      "price": "$70",
+      "period": "month"
+     },
+     {
+      "plan": "Plus, court time included (2 hours a day)",
+      "price": "$90",
+      "period": "month"
+     },
+     {
+      "plan": "Family, court time extra",
+      "price": "$120",
+      "period": "month"
+     },
+     {
+      "plan": "Family Plus, court time included (2 hours a day)",
+      "price": "$140",
+      "period": "month"
+     },
+     {
+      "plan": "Senior (65+), court time extra",
+      "price": "$50",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$49 (may vary)",
+    "duesNote": "Membership covers both Court One clubs. There's also a $19 assessment each January 1.",
+    "duesURL": "https://courtone.com/membership/"
+   }
+  },
+  {
+   "id": "court-one-north-lansing",
+   "name": "Court One North",
+   "aliases": [
+    "Court One Athletic Clubs North",
+    "Court One Athletic Club North"
+   ],
+   "lat": 42.7622423,
+   "lon": -84.5275593,
+   "address": "1609 Lake Lansing Rd, Lansing, MI 48912",
+   "facts": {
+    "factId": "court-one-north-lansing",
+    "name": "Court One North",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members' athletic club with two indoor tennis courts and 12 indoor pickleball courts. Members can bring up to two guests a day, who pay a guest fee and a court fee.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 6am-9pm, Fri 6am-8pm, Sat-Sun 8am-8pm (fall and winter hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "+1 (517) 372-9531",
+    "website": "https://courtone.com/court-one-north/",
+    "bookingURL": null,
+    "sourceURL": "https://courtone.com/court-one-north/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Adult, court time extra",
+      "price": "$70",
+      "period": "month"
+     },
+     {
+      "plan": "Plus, court time included (2 hours a day)",
+      "price": "$90",
+      "period": "month"
+     },
+     {
+      "plan": "Family, court time extra",
+      "price": "$120",
+      "period": "month"
+     },
+     {
+      "plan": "Family Plus, court time included (2 hours a day)",
+      "price": "$140",
+      "period": "month"
+     },
+     {
+      "plan": "Senior (65+), court time extra",
+      "price": "$50",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$49 (may vary)",
+    "duesNote": "Membership covers both Court One clubs. There's also a $19 assessment each January 1.",
+    "duesURL": "https://courtone.com/membership/"
+   }
+  },
+  {
+   "id": "michigan-athletic-club-east-lansing",
+   "name": "Michigan Athletic Club",
+   "aliases": [
+    "The MAC",
+    "MAC Tennis Club"
+   ],
+   "lat": 42.7202822,
+   "lon": -84.4570401,
+   "address": "2900 Hannah Blvd, East Lansing, MI 48823",
+   "facts": {
+    "factId": "michigan-athletic-club-east-lansing",
+    "name": "Michigan Athletic Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members' club with 10 indoor and three outdoor tennis courts and no court fees for members. Private lessons are open to guests too.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-8pm, Sat-Sun 7am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 10,
+    "surfaces": null,
+    "phone": "+1 (517) 364-8888",
+    "website": "https://themac.org/programs/tennis/",
+    "bookingURL": null,
+    "sourceURL": "https://themac.org/programs/tennis/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$135",
+      "period": "month"
+     },
+     {
+      "plan": "Second adult in the household",
+      "price": "$70",
+      "period": "month"
+     },
+     {
+      "plan": "Each additional associate",
+      "price": "$35",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$250",
+    "duesNote": "2027 prices. Children under 13 on a parent's membership don't pay monthly dues.",
+    "duesURL": "https://themac.org/2027-standard-price-sheet/"
    }
   }
  ]
