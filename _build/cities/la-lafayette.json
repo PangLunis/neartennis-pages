@@ -1,0 +1,254 @@
+{
+ "city": "Lafayette",
+ "state": "LA",
+ "gov": "the City of Lafayette",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Lafayette, Louisiana: map, lights and clay courts",
+  "desc": "{courts} public tennis courts at {parks} parks in Lafayette, Louisiana: which have lights, where the clay courts and hitting walls are, and which courts are worn. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Lafayette, Louisiana. Just over half of them are at two tennis centers, Beaver Park and Thomas Park.",
+  "sub": "Beaver Park has eight clay courts and five hard courts, all with lights. Thomas Park got four new courts in September 2026.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis clubs nearby",
+  "indoor": "Red Lerille's is a private club. If you live within 40 miles of Lafayette, you can come as a member's guest up to three times a year."
+ },
+ "book": {
+  "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/",
+  "text": "Lafayette parks page",
+  "phone": "337-291-8374"
+ },
+ "rules": [
+  [
+   "Cost and booking",
+   "We didn't find a court fee, posted court hours or a way to book online on the city's pages. For Beaver Park call 337-889-3848, for Thomas Park 337-291-5554, and for the other parks 337-291-8374."
+  ],
+  [
+   "Clay courts",
+   "All eight are at Beaver Park. They're the only public clay courts we found in Lafayette."
+  ],
+  [
+   "New courts at Thomas Park",
+   "The city finished four new courts on September 30, 2026. They were built so lights can be added later, so for now play there by day. The four older courts to the east have lights."
+  ],
+  [
+   "Hitting walls",
+   "Beaver, Thomas, Heymann and Girard parks each have one."
+  ],
+  [
+   "Lessons",
+   "Beaver Park and Thomas Park offer lessons by appointment."
+  ],
+  [
+   "Worn courts",
+   "On photos from October 2025 the courts at Heymann, Debaillon and Dorsey-Donlon parks look worn. The newest courts in the city are at Thomas Park."
+  ],
+  [
+   "Pickleball",
+   "Beaullieu Park has lighted pickleball courts and no tennis. Picard Park in Milton got four new pickleball courts in March 2026."
+  ],
+  [
+   "Near the city",
+   "Lafayette's parks department also runs two courts at Picard Park in Milton, just south of the city, and two at Judice Park in Duson, to the west."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Lafayette: parks, trails and playgrounds",
+   "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/"
+  ],
+  [
+   "City of Lafayette: Beaver Park",
+   "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/beaver-park/"
+  ],
+  [
+   "City of Lafayette: Thomas Park",
+   "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/thomas-park/"
+  ],
+  [
+   "City of Lafayette: four new courts at Thomas Park, September 2026",
+   "https://www.lafayettela.gov/news/posts/lcg-celebrates-investment-in-thomas-park-with-four-new-tennis-courts/"
+  ],
+  [
+   "City of Lafayette: Picard Park reopens, March 2026",
+   "https://www.lafayettela.gov/news/posts/lcg-parc-reopens-picard-park-with-new-amenities/"
+  ],
+  [
+   "Acadiana Tennis Association: list of courts",
+   "https://playtennis.usta.com/acadianatennis/AboutUs/Facilities"
+  ]
+ ],
+ "source_from": "the city and the Acadiana Tennis Association",
+ "source_note": "The city's park pages don't say how many courts there are, so we counted them on aerial photos from October and November 2025. The phone numbers for Beaver Park and Thomas Park come from the Acadiana Tennis Association.",
+ "sources_differ": [
+  "Acadiana Park: 'Lighted Tennis Courts' on the city's page; 2 of 6 lighted on the tennis association's list. Counted as 2.",
+  "Thomas Park: 8 lighted on the tennis association's older list; the city's Sept 30, 2026 story says the four new courts have infrastructure for future lighting. Counted as 4.",
+  "Graham Brown Memorial Park: no tennis on the city's page; 2 courts with nets on the Nov 2, 2025 photo."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   30.2241,
+   -92.0165
+  ],
+  [
+   "River Ranch",
+   30.1745,
+   -92.033
+  ],
+  [
+   "Acadiana Mall",
+   30.1745,
+   -92.0779
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Beaver Park",
+   "lat": 30.2121048,
+   "lon": -91.9981197,
+   "address": "500 Fisher Rd",
+   "zip": "70508",
+   "courts": 13,
+   "lit": 13,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/beaver-park/",
+   "lights": true,
+   "backboard": true,
+   "surface": "8 clay, 5 hard",
+   "note": "The city's biggest tennis center. Two of the hard courts look worn",
+   "phone": "337-889-3848"
+  },
+  {
+   "name": "Thomas Park",
+   "lat": 30.1835821,
+   "lon": -92.0600908,
+   "address": "300 Geraldine St",
+   "zip": "70503",
+   "courts": 8,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/thomas-park/",
+   "lights": true,
+   "backboard": true,
+   "note": "Has a tennis clubhouse. The four courts in the west row are new, finished in September 2026, and don't have lights yet",
+   "phone": "337-291-5554"
+  },
+  {
+   "name": "Acadiana Park",
+   "lat": 30.2537066,
+   "lon": -91.9846496,
+   "address": "1205 E Alexander St",
+   "zip": "70501",
+   "courts": 6,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/acadiana-park/",
+   "lights": true,
+   "note": "The city says the courts are lighted. The local tennis association says two of the six are"
+  },
+  {
+   "name": "Heymann Park",
+   "lat": 30.2185238,
+   "lon": -91.9960853,
+   "address": "1500 S Orange St",
+   "zip": "70501",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/heymann-park/",
+   "lights": true,
+   "backboard": true,
+   "note": "Worn surface"
+  },
+  {
+   "name": "Chargois Park",
+   "lat": 30.1962829,
+   "lon": -92.0683566,
+   "address": "321 Guilbeau Rd",
+   "zip": "70506",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/chargois-park/"
+  },
+  {
+   "name": "Debaillon Park",
+   "lat": 30.2391547,
+   "lon": -92.0414717,
+   "address": "510 Saucier Dr",
+   "zip": "70506",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/debaillon-park/",
+   "note": "Worn surface"
+  },
+  {
+   "name": "Dorsey-Donlon Park",
+   "lat": 30.2472792,
+   "lon": -92.0254024,
+   "address": "301 Cora St",
+   "zip": "70501",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/dorsey-donlon-park/",
+   "note": "Badly worn, with faint lines. We couldn't make out nets on the October 2025 photo"
+  },
+  {
+   "name": "Girard Park",
+   "lat": 30.2060404,
+   "lon": -92.0194067,
+   "address": "500 Girard Park Dr",
+   "zip": "70503",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/girard-park/",
+   "backboard": true
+  },
+  {
+   "name": "Graham Brown Memorial Park",
+   "lat": 30.2714184,
+   "lon": -91.9979141,
+   "address": "1234 E Pont des Mouton Rd",
+   "zip": "70507",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/graham-brown-memorial-park/",
+   "note": "The city's page for this park doesn't mention tennis, but the courts and nets are there on a photo from November 2025"
+  },
+  {
+   "name": "Mouton Playground",
+   "lat": 30.2407809,
+   "lon": -91.9933846,
+   "address": "803 Center St",
+   "zip": "70501",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/parks-trails-and-playgrounds/mouton-playground/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "UL Lafayette courts": "Nothing official found about public play",
+  "High school courts": "Nothing official found about public play",
+  "Beaullieu Park": "Pickleball only",
+  "City Club at River Ranch, Oakbourne Country Club, Red Lerille's outdoor courts": "Members and their guests",
+  "Picard Park (Milton), Judice Park (Duson)": "Outside the city limits; named in the rules"
+ }
+}
