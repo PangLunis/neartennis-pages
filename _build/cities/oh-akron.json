@@ -1,0 +1,308 @@
+{
+ "city": "Akron",
+ "state": "OH",
+ "gov": "City of Akron",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "groups": [
+  "Parks with four or more courts",
+  "Parks with one or two courts"
+ ],
+ "locality": {
+  "Parks with four or more courts": "Akron",
+  "Parks with one or two courts": "Akron"
+ },
+ "words": {
+  "title": "Public tennis courts in Akron, Ohio: map, new surfaces and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Akron, Ohio: where they are, which were just resurfaced, which look worn, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Akron, Ohio. The biggest set is the eight at Hyre Park, and they were resurfaced in 2026.",
+  "sub": "Perkins Woods has six, and Firestone Park and Mason Park have four each. We found no charge to play at any of them.",
+  "indoor_head": "Indoor tennis near Akron",
+  "indoor": "Towpath Tennis Center and Green Tennis Club rent indoor courts by the hour to non-members. Latuchie, in Stow, takes them at its weekend social doubles."
+ },
+ "indoor_miles": 11,
+ "book": {
+  "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+  "text": "The city's tennis court list",
+  "phone": "330-375-2804",
+  "more": [
+   [
+    "Park projects around Akron",
+    "https://www.akronparks.org/akron-parks-challenge/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Can I just walk on?",
+   "Yes, as far as we can tell. The city says you don't pay or reserve for the courts at Heintz-Hillcrest, Northwest and Reservoir. It doesn't mention either one for the other tennis courts, only a permit for events and organized tournaments."
+  ],
+  [
+   "Hours",
+   "The city gives 7 a.m. to sundown, weather permitting, for the courts at Heintz-Hillcrest, Northwest and Reservoir. It doesn't list hours for the other tennis courts."
+  ],
+  [
+   "Lights",
+   "The city doesn't say that any of these courts have lights. We saw what look like light poles around the courts at Perkins Woods and Prentiss Park, but we don't know if they work."
+  ],
+  [
+   "Karona Park",
+   "The city's list still has one tennis court here. The Akron Parks Collaborative says the old courts were being repaved as a multi-purpose play area, and satellite pictures show a new surface since September 2026. We couldn't tell if there's still a tennis net, so we don't count it."
+  ],
+  [
+   "Prentiss Park",
+   "The Akron Parks Collaborative says partners are working to turn the tennis courts into a skate park. They were still there on satellite pictures from December 2026."
+  ],
+  [
+   "Pickleball",
+   "Davenport, Heintz-Hillcrest, Northwest and Reservoir have pickleball courts beside the tennis courts. Waters Park, 111 Olive St, has six and no tennis. Both tennis courts at Kerr Park have pickleball lines."
+  ],
+  [
+   "University and school courts",
+   "The University of Akron and Archbishop Hoban High School have their own tennis courts. They aren't city courts, so we don't count them."
+  ],
+  [
+   "Questions",
+   "Call Akron Recreation and Parks at 330-375-2804."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Akron: sports and court lists",
+   "https://www.akronohio.gov/departments/recreation_parks/sports.php"
+  ],
+  [
+   "City of Akron: recreation and parks phone number",
+   "https://www.akronohio.gov/departments/recreation_parks/contact.php"
+  ],
+  [
+   "City of Akron: park projects, with the Hyre Park courts",
+   "https://akron.clearpointstrategy.com/living-together/redesign-parks-with-residents-at-the-center/"
+  ],
+  [
+   "Akron Parks Collaborative: Akron Parks Challenge",
+   "https://www.akronparks.org/akron-parks-challenge/"
+  ]
+ ],
+ "source_from": "the City of Akron and the Akron Parks Collaborative",
+ "source_note": "We checked every court count on aerial photos from 2025, and looked for changes on satellite pictures through fall 2026.",
+ "sources_differ": [
+  "City list: 14 parks, 39 courts. Karona Park (1) is left out: repaved between August 3 and September 7, 2026 as a multi-purpose play area, tennis not confirmed.",
+  "The city's page gives Waters Park as 111 Olive Street for pickleball and 140 Olive Street for shuffleboard."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   41.08,
+   -81.519
+  ],
+  [
+   "Ellet",
+   41.066,
+   -81.439
+  ],
+  [
+   "Kenmore",
+   41.037,
+   -81.56
+  ],
+  [
+   "Merriman Valley",
+   41.129,
+   -81.54
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Hyre Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.05113,
+   "lon": -81.44624,
+   "address": "2449 Wedgewood Ave",
+   "zip": "44312",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://akron.clearpointstrategy.com/living-together/redesign-parks-with-residents-at-the-center/",
+   "note": "Resurfaced in 2026 with help from a USTA grant"
+  },
+  {
+   "name": "Perkins Woods",
+   "area": "Parks with four or more courts",
+   "lat": 41.07689,
+   "lon": -81.54026,
+   "address": "Edgewood Ave at Chestnut St",
+   "zip": "44320",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "The city calls these the Ed Davis courts"
+  },
+  {
+   "name": "Firestone Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.04228,
+   "lon": -81.51838,
+   "address": "1480 Girard St",
+   "zip": "44301",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php"
+  },
+  {
+   "name": "Mason Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.06923,
+   "lon": -81.49724,
+   "address": "700 E Exchange St",
+   "zip": "44306",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "By the community center"
+  },
+  {
+   "name": "Prentiss Park",
+   "area": "Parks with four or more courts",
+   "lat": 41.04713,
+   "lon": -81.56922,
+   "address": "1097 Battles Ave",
+   "zip": "44314",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronparks.org/akron-parks-challenge/",
+   "note": "Worn, and there's a plan to turn these courts into a skate park. Try another park first"
+  },
+  {
+   "name": "Kerr Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.083,
+   "lon": -81.57158,
+   "address": "964 Nome Ave",
+   "zip": "44320",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronparks.org/akron-parks-challenge/",
+   "note": "Resurfaced and fenced through the Akron Parks Challenge",
+   "pickleball": 2
+  },
+  {
+   "name": "Reservoir Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.07505,
+   "lon": -81.46508,
+   "address": "1735 Hillside Terrace",
+   "zip": "44305",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "Worn on the photos. Beside four pickleball courts"
+  },
+  {
+   "name": "Lane Field",
+   "area": "Parks with one or two courts",
+   "lat": 41.06913,
+   "lon": -81.54548,
+   "address": "630 Vernon Odom Blvd",
+   "zip": "44307",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "Faded, and we could see a net on only one of the two courts"
+  },
+  {
+   "name": "Patterson Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.10609,
+   "lon": -81.50459,
+   "address": "800 Patterson Ave",
+   "zip": "44310",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "Worn, with dirt on one court in the photos"
+  },
+  {
+   "name": "Davenport Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.05793,
+   "lon": -81.43176,
+   "address": "2756 Mogadore Rd",
+   "zip": "44312",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "Beside six pickleball courts"
+  },
+  {
+   "name": "Elizabeth Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.09262,
+   "lon": -81.5133,
+   "address": "68 E Lods St",
+   "zip": "44304",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php"
+  },
+  {
+   "name": "Heintz-Hillcrest Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.03211,
+   "lon": -81.50944,
+   "address": "1780 Highview Ave",
+   "zip": "44301",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "Beside two pickleball courts"
+  },
+  {
+   "name": "Northwest Park",
+   "area": "Parks with one or two courts",
+   "lat": 41.1156,
+   "lon": -81.5759,
+   "address": "1730 Shatto Ave",
+   "zip": "44313",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.akronohio.gov/departments/recreation_parks/sports.php",
+   "note": "Beside two pickleball courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Karona Park": "Repaved in 2026; look again in spring 2027",
+  "Waters Park": "Six pickleball courts now, no tennis",
+  "Ohio and Erie Canal Park": "Pickleball and basketball now, no tennis",
+  "University of Akron and Archbishop Hoban": "Six courts each, no word on public use",
+  "Akron public high schools": "No tennis courts at Firestone, Buchtel, North, Ellet, East or Garfield on Ohio's aerial photos",
+  "Fairlawn Swim & Tennis Club, Portage Country Club, Fairlawn Country Club": "Members",
+  "Apartment and condo courts": "Private"
+ }
+}
