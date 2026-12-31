@@ -1,0 +1,386 @@
+{
+ "city": "Oklahoma City",
+ "state": "OK",
+ "gov": "the City of Oklahoma City",
+ "checked": "2026-12-31",
+ "parks_word": "parks and tennis centers",
+ "indoor_miles": 16,
+ "groups": [
+  "City tennis centers",
+  "North side",
+  "East and west",
+  "South side",
+  "Other places anyone can pay to play"
+ ],
+ "locality": {
+  "City tennis centers": "Oklahoma City",
+  "North side": "Oklahoma City",
+  "East and west": "Oklahoma City",
+  "South side": "Oklahoma City",
+  "Other places anyone can pay to play": "Oklahoma City"
+ },
+ "words": {
+  "title": "Public tennis courts in Oklahoma City: map, lights, prices",
+  "desc": "{courts} outdoor tennis courts at {parks} places in Oklahoma City: where they are, which have lights and which are worn out. Checked {date}.",
+  "lead": "{courts} outdoor courts anyone can play on in Oklahoma City: 65 at 16 city parks and tennis centers, and 4 at two places that charge by the hour or by the visit.",
+  "sub": "More than half of the city's courts are at two tennis centers, with 24 at Will Rogers Park and 12 at Earlywine Park.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Places in and around Oklahoma City where non-members can play indoors."
+ },
+ "book": {
+  "url": "https://www.okctenniscenter.com/",
+  "text": "Reserve at the OKC Tennis Center",
+  "phone": "405-946-2739",
+  "more": [
+   [
+    "Earlywine Tennis Center",
+    "https://playtennis.usta.com/earlywinetennis"
+   ],
+   [
+    "City parks",
+    "https://www.okc.gov/Community-Recreation/OKC-Parks"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Tennis centers",
+   "You can reserve an indoor or outdoor court at the OKC Tennis Center online, after you make a Court Reserve account. It's open from 8 a.m. to 10 p.m. Monday to Thursday and 8 a.m. to 8 p.m. Friday to Sunday. We couldn't find court prices online for it or for Earlywine, so call first."
+  ],
+  [
+   "Park hours",
+   "City parks are open from 5 a.m. to 11 p.m."
+  ],
+  [
+   "Lights",
+   "On aerial photos from December 2025 we saw light poles at both tennis centers and at Riley Leroy Pitts Park. We didn't see any at the other city parks. We haven't checked that every light works."
+  ],
+  [
+   "Court condition",
+   "In its January 2025 park plan the city graded its neighborhood courts from A to F. Pitts got an A and Memorial a B. Macklanburg, Mackleman and North Rotary got a C. Belle Isle, Cornett, Goodholm, Hefner and McCracken got a D. Reed and Sellers got an F."
+  ],
+  [
+   "Work ahead",
+   "The city is fixing up all of its neighborhood parks through a program called MAPS 4. Pitts, Macklanburg and North Rotary are in the first group, and that work was due to start in fall 2026, so a court there could be closed. The plan would also give Sellers new courts, and swap the courts at McCracken and Reed for multi-use ones. Final designs can change."
+  ],
+  [
+   "Practice walls",
+   "The city's plan lists a wall to hit against at Goodholm, Belle Isle, Hefner and Cornett parks."
+  ],
+  [
+   "Santa Fe Family Life Center",
+   "Its courts are first come, first served unless someone has rented them. To rent one, call 405-840-1817 and pay when you book. You need to cancel 48 hours ahead to get your money back."
+  ],
+  [
+   "Hidden Trails",
+   "Guests can book up to 3 days ahead with a free Court Reserve account."
+  ],
+  [
+   "Just outside the city",
+   "Ripper Park in Bethany, 7800 NW 30th St, is about a mile and a half east of Overholser Park. We counted 11 tennis courts with nets and 4 pickleball courts there on an aerial photo from December 2025. They look worn, and Bethany's website doesn't list the tennis courts or any hours for them, so call Bethany Public Works first at 405-789-6285. They aren't in our count."
+  ]
+ ],
+ "sources": [
+  [
+   "park master plan (large PDF)",
+   "https://www.okc.gov/files/assets/city/v/1/maps/maps-4/parks-master-plan-compressed.pdf"
+  ],
+  [
+   "city parks and hours",
+   "https://www.okc.gov/Community-Recreation/OKC-Parks"
+  ],
+  [
+   "park addresses",
+   "https://www.okc.gov/Community-Recreation/OKC-Parks/Park-Locations"
+  ],
+  [
+   "first MAPS 4 parks",
+   "https://www.okc.gov/News-articles/City-Council-approves-final-plans-for-first-phase-of-MAPS-4-Neighborhood-and-Community-Parks"
+  ],
+  [
+   "Booker T. Washington Park plans",
+   "https://www.okc.gov/News-articles/City-Council-approves-final-plans-for-MAPS-4-Booker-T.-Washington-Park-improvements"
+  ],
+  [
+   "OKC Tennis Center",
+   "https://www.okctenniscenter.com/"
+  ],
+  [
+   "Earlywine Tennis Center",
+   "https://playtennis.usta.com/earlywinetennis"
+  ],
+  [
+   "Santa Fe Family Life Center",
+   "https://sfflc.com/rent-the-facility/"
+  ],
+  [
+   "Hidden Trails",
+   "https://hiddentrailsokc.com/tennis-memberships/"
+  ],
+  [
+   "Bethany parks",
+   "https://www.cityofbethany.org/departments/public_works/parks/index.php"
+  ]
+ ],
+ "source_from": "the City of Oklahoma City, its tennis centers and the two pay-to-play places",
+ "source_note": "We counted the courts on aerial photos from December 2025. The city's plan lists tennis at 13 neighborhood and community parks, and our count matches it at every one. We left out South Rotary Park, where the courts have no nets.",
+ "labels": [
+  [
+   "Downtown",
+   35.4676,
+   -97.5164
+  ],
+  [
+   "Capitol Hill",
+   35.433,
+   -97.52
+  ],
+  [
+   "Airport",
+   35.395,
+   -97.605
+  ],
+  [
+   "Lake Hefner",
+   35.565,
+   -97.6
+  ],
+  [
+   "Lake Overholser",
+   35.508,
+   -97.69
+  ],
+  [
+   "Tinker",
+   35.42,
+   -97.395
+  ]
+ ],
+ "parks": [
+  {
+   "name": "OKC Tennis Center at Will Rogers Park",
+   "area": "City tennis centers",
+   "lat": 35.505487,
+   "lon": -97.5819003,
+   "address": "3400 N Portland Ave",
+   "courts": 24,
+   "lit": 24,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Plus 6 indoor courts and 6 small courts for kids",
+   "book": "https://www.okctenniscenter.com/",
+   "phone": "405-946-2739"
+  },
+  {
+   "name": "Earlywine Tennis Center",
+   "area": "City tennis centers",
+   "lat": 35.3494092,
+   "lon": -97.5702464,
+   "address": "3101 SW 119th St",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Winter hours: noon to 8 p.m. daily, when it feels like 40 degrees or warmer",
+   "phone": "405-691-5430"
+  },
+  {
+   "name": "Goodholm Park",
+   "area": "North side",
+   "lat": 35.4961703,
+   "lon": -97.516514,
+   "address": "2701 N Robinson Ave",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Memorial Park",
+   "area": "North side",
+   "lat": 35.5062765,
+   "lon": -97.5326541,
+   "address": "1152 NW 36th St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Hefner Park",
+   "area": "North side",
+   "lat": 35.5461308,
+   "lon": -97.5726016,
+   "address": "3301 NW Grand Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Louis A. Macklanburg Park",
+   "area": "North side",
+   "lat": 35.5877953,
+   "lon": -97.5532482,
+   "address": "2234 NW 117th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "North Oklahoma City Rotary Park",
+   "area": "North side",
+   "lat": 35.5281139,
+   "lon": -97.5894433,
+   "address": "5708 N Tulsa Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Belle Isle Park",
+   "area": "North side",
+   "lat": 35.5349086,
+   "lon": -97.5605532,
+   "address": "2701 NW 62nd St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Riley Leroy Pitts Park",
+   "area": "East and west",
+   "lat": 35.4889101,
+   "lon": -97.4874292,
+   "address": "1920 N Kate Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Overholser Park",
+   "area": "East and west",
+   "lat": 35.4853214,
+   "lon": -97.6640016,
+   "address": "2402 E Overholser Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Jack W. Cornett Park",
+   "area": "East and west",
+   "lat": 35.4998329,
+   "lon": -97.6146804,
+   "address": "3001 N Grove Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Lincoln Park",
+   "area": "East and west",
+   "lat": 35.5189903,
+   "lon": -97.4761167,
+   "address": "4712 N Martin Luther King Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Reed Park",
+   "area": "East and west",
+   "lat": 35.4820257,
+   "lon": -97.5677773,
+   "address": "1217 N May Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Major cracks, says the city's 2025 park plan"
+  },
+  {
+   "name": "E.M. Sellers Park",
+   "area": "South side",
+   "lat": 35.3825749,
+   "lon": -97.557795,
+   "address": "8301 S Villa Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Major cracks, says the city's 2025 park plan"
+  },
+  {
+   "name": "McCracken Park",
+   "area": "South side",
+   "lat": 35.400435,
+   "lon": -97.5020367,
+   "address": "410 SE 64th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Mackleman Park",
+   "area": "South side",
+   "lat": 35.4101493,
+   "lon": -97.4305648,
+   "address": "5501 Mackleman Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The lines are faint"
+  },
+  {
+   "name": "Santa Fe Family Life Center",
+   "area": "Other places anyone can pay to play",
+   "lat": 35.535271,
+   "lon": -97.5117873,
+   "address": "6300 N Santa Fe Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "$25 an hour, or $35 after 4 p.m. on weekdays and all weekend",
+   "phone": "405-840-1817"
+  },
+  {
+   "name": "Hidden Trails Country Club",
+   "area": "Other places anyone can pay to play",
+   "lat": 35.4000027,
+   "lon": -97.5538355,
+   "address": "6501 S Country Club Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Guests pay $10 each for up to 2 hours",
+   "phone": "405-685-7751"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "South Rotary Park": "Its 3 old courts are badly worn and have no nets. The city plans to take them out",
+  "Booker T. Washington Park": "2 tennis courts are planned. Work was due to start in December 2026",
+  "Governor's Mansion": "One court, inside the grounds",
+  "Ripper Park": "In Bethany, just outside the city",
+  "Schools, clubs, apartments and homes": "No word on public hours, or private"
+ }
+}
