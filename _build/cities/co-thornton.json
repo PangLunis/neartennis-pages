@@ -1,0 +1,206 @@
+{
+ "city": "Thornton",
+ "state": "CO",
+ "gov": "the City of Thornton",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Thornton, Colorado: map, lights and lessons",
+  "desc": "{courts} public tennis courts at {parks} parks in Thornton, Colorado: which have lights, where the city's lessons are, the two courts non-residents can reserve, and indoor courts nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Thornton, Colorado, and 13 of them have lights. More than half are at two places, Eastlake and Carpenter Park.",
+  "sub": "Eastlake has six lighted courts, the city's lessons and the local tennis association. Carpenter Park has four, also lighted.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "We don't know of any indoor courts in Thornton. Apex Tennis Center in Arvada is the closest, about 12 miles away, and rents its courts to anyone. Denver Tennis Park does too. The other two are clubs, with rules for guests."
+ },
+ "indoor_miles": 16.8,
+ "indoor_pages": [
+  [
+   "Colorado",
+   "/indoor-tennis/colorado/"
+  ]
+ ],
+ "book": {
+  "url": "https://thorntonco.qscend.com/311/knowledgebase/article/836",
+  "text": "Thornton's list of tennis courts",
+  "phone": "720-977-5960"
+ },
+ "rules": [
+  [
+   "Cost and booking",
+   "We didn't find a court fee, posted court hours or a way to book online for the city's courts. The city gives 720-977-5960 for questions."
+  ],
+  [
+   "Orchard Farms Park",
+   "These two courts belong to a neighborhood district, but non-residents can reserve one for $7 an hour. Residents pay nothing. The slots are on Monday mornings, Wednesday afternoons and Saturdays. The other court always stays open for drop-in play. The form is from 2018, so check the price before you pay."
+  ],
+  [
+   "Lessons",
+   "The city's group lessons in June and July 2026 were at Eastlake. For ages 5 to 7 they were $30 for residents and $36 for non-residents, and for ages 8 to 16 they were $50 and $60."
+  ],
+  [
+   "Leagues",
+   "The Thornton Tennis Association plays at Eastlake. It runs leagues from March to September, plus ladders. Membership is $40 a calendar year for residents and $45 for non-residents."
+  ],
+  [
+   "Pickleball",
+   "Woodglen Park's tennis court is gone. On a photo from September 2025 there are eight pickleball courts in its place."
+  ],
+  [
+   "School courts",
+   "Thornton, Horizon and Riverdale Ridge high schools have courts, but we found nothing official about public play there, so we left them out."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Thornton: where the tennis courts are",
+   "https://thorntonco.qscend.com/311/knowledgebase/article/836"
+  ],
+  [
+   "City of Thornton: Carpenter Park",
+   "https://www.thorntonco.gov/parks-recreation/recreation-facilities/carpenter-park"
+  ],
+  [
+   "City of Thornton: sports programs",
+   "https://www.thorntonco.gov/parks-recreation/recreation-programs/sports"
+  ],
+  [
+   "City of Thornton: summer 2026 activities guide (PDF)",
+   "https://www.thorntonco.gov/media/file/summer-activities-guide-2026"
+  ],
+  [
+   "City of Thornton: trails map, 2017 (PDF)",
+   "https://www.thorntonco.gov/media/file/trails-user-map-parks-and-open-space"
+  ],
+  [
+   "Orchard Farms Metropolitan District: reservations",
+   "https://orchardfarmsmetrodistrict.specialdistrict.org/reservations"
+  ],
+  [
+   "Thornton Tennis Association: sign up",
+   "https://thorntontennis.com/sign-up/"
+  ]
+ ],
+ "source_from": "the city, the Orchard Farms district and the Thornton Tennis Association",
+ "source_note": "The city's list of courts is from October 2020, so we checked every count on aerial photos from September 2025. Cottonwood Park isn't on that list, but the city's trails map shows tennis there and the photo shows one court.",
+ "sources_differ": [
+  "Woodglen Park: 1 tennis court on the city's 2020 list (written 'Woodland Park') and the 2017 map; 8 pickleball courts on the Sept 2025 photo. Left out.",
+  "Cottonwood Park: not on the city's 2020 list; tennis on its 2017 map and 1 court on the Sept 2025 photo. Counted as 1.",
+  "City total: 17 in the 2017 parks plan; 16 now, after Woodglen's court became pickleball.",
+  "Carpenter Park hours: 6 a.m. to 11 p.m. in the page text and the 2026 guide; 6 a.m. to 10 p.m. in the page's hours box."
+ ],
+ "labels": [
+  [
+   "Eastlake",
+   39.9236,
+   -104.9607
+  ],
+  [
+   "Denver Premium Outlets",
+   39.9474,
+   -104.9854
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Eastlake Tennis Courts",
+   "lat": 39.9216405,
+   "lon": -104.9514331,
+   "address": "E 124th Ave & Fillmore St",
+   "zip": "80241",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thorntonco.gov/parks-recreation/recreation-programs/sports",
+   "lights": true,
+   "note": "The city's lessons and the Thornton Tennis Association's leagues are here"
+  },
+  {
+   "name": "Carpenter Park",
+   "lat": 39.8980965,
+   "lon": -104.9431591,
+   "address": "3498 E 112th Ave",
+   "zip": "80233",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thorntonco.gov/parks-recreation/recreation-facilities/carpenter-park",
+   "lights": true,
+   "note": "Park hours are 6am to 11pm",
+   "phone": "303-255-7800"
+  },
+  {
+   "name": "Community Park",
+   "lat": 39.8672732,
+   "lon": -104.9572386,
+   "address": "York St & Thornton Pkwy",
+   "zip": "80229",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://thorntonco.qscend.com/311/knowledgebase/article/836",
+   "lights": true
+  },
+  {
+   "name": "Orchard Farms Park",
+   "lat": 39.989514,
+   "lon": -104.9560991,
+   "address": "16120 Columbine St",
+   "zip": "80602",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://orchardfarmsmetrodistrict.specialdistrict.org/reservations",
+   "note": "Run by the Orchard Farms Metropolitan District, not the city. Non-residents can reserve one court for $7 an hour. The other is kept open for drop-in play"
+  },
+  {
+   "name": "Yorkborough Park",
+   "lat": 39.8745563,
+   "lon": -104.9515658,
+   "address": "E 99th Ave & Detroit St",
+   "zip": "80229",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://thorntonco.qscend.com/311/knowledgebase/article/836"
+  },
+  {
+   "name": "Summit Grove Park",
+   "lat": 39.9384687,
+   "lon": -104.9433122,
+   "address": "Summit Grove Pkwy & Garfield Pkwy",
+   "zip": "80241",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://thorntonco.qscend.com/311/knowledgebase/article/836",
+   "lights": true
+  },
+  {
+   "name": "Cottonwood Park",
+   "lat": 39.9318508,
+   "lon": -104.9466485,
+   "address": "Cottonwood Lakes Blvd & Steele Dr",
+   "zip": "80241",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thorntonco.gov/media/file/trails-user-map-parks-and-open-space"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Thornton, Horizon and Riverdale Ridge high schools; Rocky Top and Shadow Ridge middle schools": "Nothing official found about public play",
+  "Hunters Glen Marina Club, Oakshire, Avens Point and other HOA or apartment courts": "Residents and members",
+  "Woodglen Park": "Pickleball only since a photo of Sept 2025",
+  "Todd Creek Golf Club": "Outside the city; club"
+ }
+}
