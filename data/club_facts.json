@@ -1,6 +1,6 @@
 {
- "version": 2026123013,
- "generated": "2026-12-30T21:57:10",
+ "version": 2026123014,
+ "generated": "2026-12-30T22:16:10",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -67601,6 +67601,38 @@
     "website": "https://www.roanokecountryclub.org/tennis",
     "bookingURL": null,
     "sourceURL": "https://www.roanokecountryclub.org/tennis",
+    "checked": "2026-12-30",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "hunting-hills-country-club-roanoke",
+   "name": "Hunting Hills Country Club",
+   "aliases": [],
+   "lat": 37.21482,
+   "lon": -79.97832,
+   "address": "5220 Hunting Hills Dr, Roanoke, VA 24018",
+   "facts": {
+    "factId": "hunting-hills-country-club-roanoke",
+    "name": "Hunting Hills Country Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for members, with two indoor courts. Outside are three hard courts with lights, four clay courts and four pickleball courts.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": [
+     "cushioned"
+    ],
+    "phone": "+1 (540) 774-4435",
+    "website": "https://huntinghillscc.com/racquetsports",
+    "bookingURL": null,
+    "sourceURL": "https://huntinghillscc.com/racquetsports",
     "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
