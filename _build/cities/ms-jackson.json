@@ -1,0 +1,241 @@
+{
+ "city": "Jackson",
+ "state": "MS",
+ "gov": "the City of Jackson",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "groups": [
+  "Courts in good shape",
+  "Worn courts, so look before you go"
+ ],
+ "locality": {
+  "Courts in good shape": "Jackson",
+  "Worn courts, so look before you go": "Jackson"
+ },
+ "words": {
+  "title": "Public tennis courts in Jackson, Mississippi: map, lights and court condition",
+  "desc": "{courts} public tennis courts at {parks} parks in Jackson, Mississippi: where they are, which have lights, which are in good shape and which are worn. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Jackson, Mississippi. Start with Parham Bridges in the north or Dorothy Vest near downtown, which have the best courts.",
+  "sub": "Most of the other park courts looked badly worn on aerial photos from January 2026, so we list them separately. Dorothy Vest also has clay courts, the only public ones in the state according to the center."
+ },
+ "book": {
+  "url": "https://tennis.ms/",
+  "text": "Parham Bridges Tennis Center",
+  "phone": "601-956-1105",
+  "more": [
+   [
+    "Dorothy Vest Tennis Center",
+    "https://www.visitjackson.com/directory/dorothy-vest-tennis-center/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Renting a court",
+   "Parham Bridges is open to everyone and rents out courts. We found no price or online booking there or at Dorothy Vest, so call first: 601-956-1105 for Parham Bridges and 601-960-1388 for Dorothy Vest."
+  ],
+  [
+   "Opening hours",
+   "The visitor bureau gives 8 am to 7 pm on weekdays for Dorothy Vest and nothing for the weekend. We didn't find hours for Parham Bridges or for the other parks."
+  ],
+  [
+   "Lights",
+   "The city or the visitor bureau lists lights at every park here except Lake Hico and Presidential Hills. They don't say if the lights still work, so don't count on them at the worn courts."
+  ],
+  [
+   "Worn courts",
+   "We looked at every park on aerial photos from January 1, 2026. Courts can be repaired or get worse after a photo is taken, so bring a backup plan if you try one of these."
+  ],
+  [
+   "Lessons and events",
+   "Parham Bridges has lessons for kids from age 4 and for adults, plus drills, leagues and social mixers. Dorothy Vest has teaching pros too."
+  ],
+  [
+   "Pickleball",
+   "Parham Bridges has separate pickleball courts, open for play every day."
+  ],
+  [
+   "Indoor tennis",
+   "We didn't find an indoor court in Jackson that's open to the public. River Hills Club has indoor courts, but it's for members."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Jackson: city parks",
+   "https://jacksonms.gov/visit-jackson/city-parks/"
+  ],
+  [
+   "Parham Bridges Tennis Center",
+   "https://tennis.ms/"
+  ],
+  [
+   "Visit Jackson: Dorothy Vest Tennis Center",
+   "https://www.visitjackson.com/directory/dorothy-vest-tennis-center/"
+  ],
+  [
+   "Dorothy Vest Tennis Center",
+   "https://playtennis.usta.com/dorothyvesttenniscenter"
+  ],
+  [
+   "Visit Jackson: Parham Bridges Park",
+   "https://www.visitjackson.com/blog/parham-bridges-park-transformation/"
+  ]
+ ],
+ "source_from": "the city and the tennis centers",
+ "source_note": "We counted the courts on aerial photos from January 1, 2026, because the city's list has no date and doesn't match what's there now. The city lists 15 courts at Parham Bridges, where the center now says twelve, and four at Westside, where we see two.",
+ "sources_differ": [],
+ "labels": [
+  [
+   "Downtown",
+   32.3015,
+   -90.18
+  ],
+  [
+   "Fondren",
+   32.338,
+   -90.172
+  ],
+  [
+   "South Jackson",
+   32.24,
+   -90.21
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Parham Bridges Park",
+   "area": "Courts in good shape",
+   "lat": 32.36602,
+   "lon": -90.14396,
+   "address": "5055 Old Canton Rd",
+   "zip": "39211",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A tennis center with a pro shop and courts to rent. Pickleball has its own courts here",
+   "url": "https://tennis.ms/",
+   "phone": "601-956-1105",
+   "lights": true
+  },
+  {
+   "name": "Dorothy Vest Tennis Center, Battlefield Park",
+   "area": "Courts in good shape",
+   "lat": 32.28801,
+   "lon": -90.19996,
+   "address": "771 W Porter St",
+   "zip": "39204",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Six blue hard courts and five clay courts. A sixth clay court had no lines or net on the photo",
+   "url": "https://www.visitjackson.com/directory/dorothy-vest-tennis-center/",
+   "phone": "601-960-1388",
+   "lights": true
+  },
+  {
+   "name": "Lake Hico Park",
+   "area": "Courts in good shape",
+   "lat": 32.36836,
+   "lon": -90.19345,
+   "address": "4851 Watkins Dr",
+   "zip": "39206",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two courts with nets by Watkins Drive. The park also has a playground, restrooms and a walking trail"
+  },
+  {
+   "name": "Tennis Center South",
+   "area": "Worn courts, so look before you go",
+   "lat": 32.26736,
+   "lon": -90.24863,
+   "address": "1517 W McDowell Rd",
+   "zip": "39204",
+   "courts": 14,
+   "lit": 14,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The best of this group. The three pairs of courts closest to McDowell Road had nets, but at least two of the four pairs behind them didn't",
+   "lights": true
+  },
+  {
+   "name": "Grove Park",
+   "area": "Worn courts, so look before you go",
+   "lat": 32.35177,
+   "lon": -90.20577,
+   "address": "4126 Parkway Ave",
+   "zip": "39213",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Grass was growing in the cracks, and we couldn't see any nets",
+   "lights": true
+  },
+  {
+   "name": "Legion Complex",
+   "area": "Worn courts, so look before you go",
+   "lat": 32.32108,
+   "lon": -90.24213,
+   "address": "4500 South Dr",
+   "zip": "39209",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Cracked and faded, and we couldn't make out any nets",
+   "lights": true
+  },
+  {
+   "name": "Sykes Park",
+   "area": "Worn courts, so look before you go",
+   "lat": 32.25138,
+   "lon": -90.2386,
+   "address": "520 Sykes Rd",
+   "zip": "39212",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two pairs of cracked courts. We could see only one net",
+   "lights": true
+  },
+  {
+   "name": "Westside Park",
+   "area": "Worn courts, so look before you go",
+   "lat": 32.3093,
+   "lon": -90.27939,
+   "address": "1450 Wiggins Rd",
+   "zip": "39209",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's list still says four courts, but there are two, with faded paint and no nets that we could see",
+   "lights": true
+  },
+  {
+   "name": "Presidential Hills Park",
+   "area": "Worn courts, so look before you go",
+   "lat": 32.36399,
+   "lon": -90.26497,
+   "address": "900 Flag Chapel Rd",
+   "zip": "39209",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city itself says these courts are in poor condition"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Wingfield High School, Chastain and Whitten middle schools, Timberlawn Elementary": "Courts without nets, too worn to play",
+  "Jackson State, Millsaps, Tougaloo, Peeples and Cardozo middle schools, Jackson Prep": "Nothing official found about public play",
+  "River Hills Club, The Country Club of Jackson": "Members only",
+  "Apartment and backyard courts": "Private"
+ }
+}
