@@ -1,0 +1,164 @@
+{
+ "city": "North Charleston",
+ "state": "SC",
+ "gov": "the City of North Charleston",
+ "checked": "2026-12-31",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in North Charleston, South Carolina: map, addresses and lessons",
+  "desc": "{courts} public tennis courts at {parks} parks in North Charleston, South Carolina: where they are, what shape they're in, where lessons are, and which courts may close for a skatepark. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in North Charleston, South Carolina. The Sports Complex and Collins Park have five each. The Sports Complex courts are the newest, from 2024.",
+  "sub": "The city runs all of them. Two of the four at J.V. Morris Park may be lost to a skatepark.",
+  "day_head": "City courts"
+ },
+ "book": {
+  "url": "https://recreation.northcharleston.org/parks_facilities/index.php",
+  "text": "The city's list of parks",
+  "phone": "843-740-5809",
+  "more": [
+   [
+    "The skatepark plan at J.V. Morris Park",
+    "https://www.northcharleston.org/government/projects/skatepark.php"
+   ],
+   [
+    "Courts in Charleston",
+    "https://neartennis.com/tennis-courts/south-carolina/charleston/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We found no court fee on the city's pages, and no way to reserve a court online. Call the recreation department at 843-740-5809 if you need a court at a set time."
+  ],
+  [
+   "Lights",
+   "On photos from fall 2025 we saw light poles at the Sports Complex and Collins Park, but none at J.V. Morris or Miner Crosby. The city's pages don't say if or when the lights are on, so plan on daylight."
+  ],
+  [
+   "Skatepark at J.V. Morris",
+   "The city plans a skatepark here and expected to break ground in 2026. Local news reports say it will replace the two older courts. A satellite picture from December 28, 2026 showed all four courts still there."
+  ],
+  [
+   "Lessons and teams",
+   "The city offers tennis lessons for groups and single players, and team tennis for adults, at Collins Park. Call 843-740-5809 for dates and prices."
+  ],
+  [
+   "E.W. Myers Park",
+   "Photos show two painted courts at 8585 Vistavia Rd, but the city lists only a playground and a ball field there, so we don't count them."
+  ],
+  [
+   "Tennis centers nearby",
+   "The city of Charleston has bigger centers you can pay to use, like Peggy Bohne, Maybank and LTP Daniel Island. They're on our Charleston page."
+  ],
+  [
+   "Indoor tennis",
+   "We don't know of any indoor tennis courts in or near North Charleston."
+  ],
+  [
+   "School courts",
+   "Fort Dorchester High, Academic Magnet High and Charleston Southern University have courts. We found nothing that says when the public can use them, so we don't count them."
+  ],
+  [
+   "Questions",
+   "Call the North Charleston Recreation Department at 843-740-5809."
+  ]
+ ],
+ "sources": [
+  [
+   "City of North Charleston: parks and facilities",
+   "https://recreation.northcharleston.org/parks_facilities/index.php"
+  ],
+  [
+   "City of North Charleston: Sports Complex",
+   "https://recreation.northcharleston.org/parks_facilities/north_charleston_sport_complex.php"
+  ],
+  [
+   "City of North Charleston: adult sports",
+   "https://recreation.northcharleston.org/athletics/adult_sports.php"
+  ],
+  [
+   "City of North Charleston: skatepark project",
+   "https://www.northcharleston.org/government/projects/skatepark.php"
+  ],
+  [
+   "USTA South Carolina: the J.V. Morris courts, 2023",
+   "https://www.usta.com/en/home/stay-current/southern/madison-keys--kindness-wins-refurbishes-courts-in-north-charlest.html"
+  ]
+ ],
+ "source_from": "the City of North Charleston",
+ "runs": "The city",
+ "source_note": "We checked every court count on aerial photos from October and November 2025.",
+ "sources_differ": [
+  "J.V. Morris: the city's current list says 4824 North Blvd, an older one says 1103 North Blvd",
+  "Miner Crosby: ZIP 29406 in the city's 2017 guide, 29405 by the Census map",
+  "Collins Park: pickleball sites say 16 or 10 courts; the photo shows 10 of their own plus lines between the tennis courts",
+  "J.V. Morris cracks and the two older courts going: WCSC, March 2025 to August 2026, read only in search results because that site closes to us"
+ ],
+ "labels": [],
+ "parks": [
+  {
+   "name": "North Charleston Sports Complex",
+   "lat": 32.88383,
+   "lon": -79.99245,
+   "address": "1455 Monitor St",
+   "zip": "29405",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://recreation.northcharleston.org/parks_facilities/north_charleston_sport_complex.php",
+   "note": "The newest courts in the city, opened in 2024 where the old Danny Jones courts were. The building closes at 8 p.m. Monday to Thursday and 5 p.m. Friday and Saturday, and stays closed on Sunday. The city doesn't list separate hours for the courts",
+   "phone": "843-277-2913"
+  },
+  {
+   "name": "Collins Park",
+   "lat": 32.86935,
+   "lon": -80.04505,
+   "address": "4155 Fellowship Rd",
+   "zip": "29418",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://recreation.northcharleston.org/parks_facilities/index.php",
+   "note": "The city calls it the Collins Park Tennis Center and runs its lessons and team tennis here. Ten separate pickleball courts are next to the tennis courts",
+   "phone": "843-745-1028"
+  },
+  {
+   "name": "J.V. Morris Park",
+   "lat": 32.8821,
+   "lon": -79.98025,
+   "address": "4824 North Blvd",
+   "zip": "29405",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://recreation.northcharleston.org/parks_facilities/index.php",
+   "note": "Two blue courts south of the playground, redone in 2023 with help from Madison Keys's foundation, and two older ones north of it. Local TV news reported cracks in the blue courts in August 2026"
+  },
+  {
+   "name": "Miner Crosby Community Center",
+   "lat": 32.85022,
+   "lon": -80.02197,
+   "address": "3901 Paramount Dr",
+   "zip": "29405",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://recreation.northcharleston.org/parks_facilities/index.php",
+   "note": "Older courts beside the community center, with trees hanging over one end",
+   "phone": "843-745-1036"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "E.W. Myers Park": "2 painted courts on the photo, the city lists only a playground and ball field",
+  "Fort Dorchester High, Academic Magnet High, Charleston Southern University": "No word on public hours",
+  "Lambs Elementary": "Court gone, building site on the November 2025 photo",
+  "Coosaw Creek Country Club": "Members",
+  "Apartment and neighborhood courts": "Private"
+ }
+}
