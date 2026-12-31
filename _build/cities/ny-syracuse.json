@@ -1,0 +1,333 @@
+{
+ "city": "Syracuse",
+ "state": "NY",
+ "gov": "the City of Syracuse",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "groups": [
+  "North side",
+  "East side",
+  "South and west"
+ ],
+ "locality": {
+  "North side": "Syracuse",
+  "East side": "Syracuse",
+  "South and west": "Syracuse"
+ },
+ "words": {
+  "title": "Public tennis courts in Syracuse, New York: map, lights and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Syracuse, New York: where they are, which have lights or pickleball lines, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Syracuse, New York. Sunnycrest Park has the most, with 6, and Meachem Field is the only park where we found lights.",
+  "sub": "They're first come, first served. For winter, Drumlins Tennis Club has seven indoor courts, and people who aren't members can book one on the day they play.",
+  "indoor_head": "Indoor tennis clubs in Syracuse",
+  "indoor": "Drumlins belongs to Syracuse University, but anyone can play. If you aren't a member, call on the day you want to play. A court costs $46 an hour, and the club also lists a $20 guest fee."
+ },
+ "book": {
+  "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks",
+  "text": "Syracuse city parks",
+  "phone": "315-473-4330",
+  "more": [
+   [
+    "Indoor courts at Drumlins",
+    "https://drumlins.syracuse.edu/club-amenities-membership/tennis/reserve-a-court/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Turning up to play",
+   "The city doesn't take reservations for its courts, so it's first come, first served. If others are waiting, it asks people on the courts with pickleball lines to keep games to an hour."
+  ],
+  [
+   "Cost",
+   "The city says the courts at Upper Onondaga Park are free. We found no fee for the other parks either."
+  ],
+  [
+   "Hours",
+   "City parks are open every day from dawn to dusk."
+  ],
+  [
+   "Lights",
+   "The city says the lights at Meachem Field are there for evening play, but it doesn't say how late they stay on."
+  ],
+  [
+   "Pickleball lines",
+   "Nine of these parks have tennis courts with pickleball lines too. If you'd rather have a court without them, try Sunnycrest, Kirk or Thornden, or one of the two tennis-only courts at Upper Onondaga."
+  ],
+  [
+   "Season",
+   "We didn't find dates for when the nets go up in spring or come down in the fall."
+  ],
+  [
+   "Playing indoors",
+   "Call Drumlins at 315-446-2323 and ask for a same-day reservation. A court costs $46 an hour. The club also lists a $20 guest fee for non-members, so ask what you'll pay in total. A membership is $390 a year for one adult, or $195 for seniors and full-time students, and members can book a week ahead."
+  ],
+  [
+   "University students",
+   "Full-time undergraduates at Syracuse University and SUNY-ESF can play free at Drumlins with their student ID. They have to call first to reserve."
+  ],
+  [
+   "University courts",
+   "Syracuse University also has outdoor courts at Skytop and by the Women's Building. They're open from dawn to dusk, but the university doesn't say if people from outside can use them, so we left them out."
+  ],
+  [
+   "Questions",
+   "Syracuse Parks and Recreation is at 315-473-4330."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Syracuse: parks",
+   "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks"
+  ],
+  [
+   "City of Syracuse: pickleball, with the list of lined tennis courts",
+   "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Parks-Activities-and-Programs/Pickleball-in-Syracuse"
+  ],
+  [
+   "City of Syracuse: new courts at Upper Onondaga Park, August 2024",
+   "https://www.syr.gov/News/Parks-News/Parks-2024/2024-08-06-Parks-News"
+  ],
+  [
+   "Drumlins Tennis Club: courts",
+   "https://drumlins.syracuse.edu/club-amenities-membership/tennis/"
+  ],
+  [
+   "Drumlins Tennis Club: reservations and prices",
+   "https://drumlins.syracuse.edu/club-amenities-membership/tennis/reserve-a-court/"
+  ],
+  [
+   "Syracuse University: facilities and hours",
+   "https://experience.syracuse.edu/bewell/about/facilities-and-hours/"
+  ],
+  [
+   "Syracuse University: tennis for students",
+   "https://experience.syracuse.edu/bewell/recreation/tennis-and-golf/"
+  ]
+ ],
+ "source_from": "the city and the university",
+ "source_note": "Most park pages don't say how many courts there are, so we counted them on aerial photos from May and June 2025. We left out courts where the lines are gone. The city's page for Spirit of Jubilee Park also mentions a tennis court, but we couldn't find one on the photos.",
+ "sources_differ": [],
+ "labels": [
+  [
+   "Downtown",
+   43.049,
+   -76.15
+  ],
+  [
+   "Eastwood",
+   43.066,
+   -76.101
+  ],
+  [
+   "The Valley",
+   42.9905,
+   -76.148
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Schiller Park",
+   "area": "North side",
+   "lat": 43.06602,
+   "lon": -76.13714,
+   "address": "1099 Oak St",
+   "zip": "13203",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "All three in one row. The slabs next to them aren't tennis courts anymore",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Schiller-Park",
+   "pickleball": 3
+  },
+  {
+   "name": "McChesney Park",
+   "area": "North side",
+   "lat": 43.07449,
+   "lon": -76.14634,
+   "address": "2308 Grant Blvd",
+   "zip": "13208",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to the Magnarelli community center",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/McChesney-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "Lincoln Park",
+   "area": "North side",
+   "lat": 43.05781,
+   "lon": -76.1264,
+   "address": "140 Robinson St",
+   "zip": "13203",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A single court between the trees. The paint looked faded on a photo from June 2025",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Lincoln-Park",
+   "pickleball": 1
+  },
+  {
+   "name": "Sunnycrest Park",
+   "area": "East side",
+   "lat": 43.05991,
+   "lon": -76.1179,
+   "address": "698 Robinson St",
+   "zip": "13206",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The most courts of any city park, next to the running track. There's a group of four and a group of two",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Sunnycrest-Park"
+  },
+  {
+   "name": "Barry Park",
+   "area": "East side",
+   "lat": 43.0302,
+   "lon": -76.11722,
+   "address": "600 Broad St",
+   "zip": "13210",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Partly shaded by trees",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Barry-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "Homer Wheaton Park",
+   "area": "East side",
+   "lat": 43.05092,
+   "lon": -76.10059,
+   "address": "311 Mountainview Ave",
+   "zip": "13224",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "These looked in good shape on a photo from May 2025",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Homer-Wheaton-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "Comfort Tyler Park",
+   "area": "East side",
+   "lat": 43.02267,
+   "lon": -76.12956,
+   "address": "1100 Comstock Ave",
+   "zip": "13210",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A single court with clear lines. The park also has a playground and a splash pad",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Comfort-Tyler-Park"
+  },
+  {
+   "name": "Thornden Park",
+   "area": "East side",
+   "lat": 43.04231,
+   "lon": -76.12776,
+   "address": "201 Ostrom Ave",
+   "zip": "13210",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Only one court still has lines. The two beside it have faded away",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Thornden-Park"
+  },
+  {
+   "name": "Upper Onondaga Park",
+   "area": "South and west",
+   "lat": 43.02327,
+   "lon": -76.16806,
+   "address": "301 Crossett St",
+   "zip": "13207",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Redone in 2024, with four pickleball courts beside them. Two older courts on Arlington Avenue are badly worn",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Onondaga-Park-Upper",
+   "pickleball": 2
+  },
+  {
+   "name": "Meachem Field",
+   "area": "South and west",
+   "lat": 43.00071,
+   "lon": -76.1475,
+   "address": "121 W Seneca Tpke",
+   "zip": "13205",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The only city park where we found lights on the tennis courts",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Meachem-Field",
+   "lights": true,
+   "pickleball": 3
+  },
+  {
+   "name": "Kirk Park",
+   "area": "South and west",
+   "lat": 43.02729,
+   "lon": -76.15375,
+   "address": "300 W Borden Ave",
+   "zip": "13205",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Use the three courts at the south end. The six next to them are so worn that the lines are nearly gone",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Kirk-Park"
+  },
+  {
+   "name": "Burnet Park",
+   "area": "South and west",
+   "lat": 43.04135,
+   "lon": -76.18476,
+   "address": "299 Coleridge Ave",
+   "zip": "13204",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "On Tipperary Hill. The surface looked worn on a photo from June 2025",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Burnet-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "Wadsworth Park",
+   "area": "South and west",
+   "lat": 43.02639,
+   "lon": -76.18167,
+   "address": "1200 Glenwood Ave",
+   "zip": "13207",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park also has a playground and a little league field",
+   "url": "https://www.syr.gov/Living/Our-Community/Visit-Our-Parks/Visit-Our-Parks/Wadsworth-Park",
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Nottingham, Corcoran and Fowler high schools, Lincoln Middle School": "Nothing official found about public play",
+  "Syracuse University: Skytop and the Women's Building": "Open dawn to dusk, but the university doesn't say who may play",
+  "Upstate University downtown campus": "Nothing official found about public play",
+  "Spirit of Jubilee Park": "The city names a tennis court, none shows on the 2025 photos",
+  "Skiddy Park, Spencer Park": "The old courts are now a futsal court and a play area",
+  "Roesler Park": "Very worn, and the city doesn't list tennis there",
+  "Sedgwick Farm Tennis Club": "Members only",
+  "Franklin Square": "Private"
+ }
+}
