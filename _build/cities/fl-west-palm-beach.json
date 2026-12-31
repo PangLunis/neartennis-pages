@@ -1,0 +1,236 @@
+{
+ "city": "West Palm Beach",
+ "state": "FL",
+ "gov": "City of West Palm Beach",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in West Palm Beach, Florida: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} places in West Palm Beach, Florida, 31 of them with lights. Where they are, and what the new prices are at the three tennis centers. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in West Palm Beach, Florida. Most are at three tennis centers, and those are switching to paid courts between December 2026 and May 2027.",
+  "sub": "The other eight courts are at five neighborhood parks. The new prices don't cover them.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daytime courts"
+ },
+ "book": {
+  "url": "https://stetnews.org/2026/12/14/days-of-free-tennis-in-west-palm-are-about-to-end/",
+  "text": "What's changing at the tennis centers",
+  "phone": "561-804-4900",
+  "more": [
+   [
+    "South Olive tennis shop",
+    "https://www.thetennisproshop.com/"
+   ],
+   [
+    "County courts nearby",
+    "https://discover.pbc.gov/parks/Amenities/Tennis-Courts.aspx"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What's changing",
+   "A company called Let's Play Tennis is taking over the city's three tennis centers. It started at Gaines Park on December 15, 2026. Howard Park is next on January 4, 2027, then South Olive on May 1, 2027."
+  ],
+  [
+   "New prices",
+   "At peak times, residents pay $6 an hour at Gaines Park, $9 at South Olive and $13 at Howard Park. The middle of the day costs less, and non-residents pay nearly double. A yearly permit for all three costs up to $1,380."
+  ],
+  [
+   "Until the change",
+   "The hard courts at South Olive should stay free until May 1, 2027. Howard Park has been charging residents $8 and non-residents $10 for its clay courts."
+  ],
+  [
+   "Can I reserve a court?",
+   "Under the new operator you'll have to book online and play at your set time. We haven't found the booking page yet, so call the city's Parks and Recreation office at 561-804-4900 before you go."
+  ],
+  [
+   "Neighborhood parks",
+   "The new prices are only for the three tennis centers. We found no charge for the courts at Phipps, Coleman, Blum, Chillingworth and Vedado parks."
+  ],
+  [
+   "Currie Park",
+   "The three courts at Currie Park closed in January 2026 while the park is rebuilt. Satellite pictures from October 2026 show a building site there, so we don't count them. The city has said the new park should open in spring 2027."
+  ],
+  [
+   "Just outside the city",
+   "Palm Beach County has free courts with lights at Lake Lytal Park (3645 Gun Club Rd, four courts) and Okeeheelee Park (7715 Forest Hill Blvd, six courts). They're first come, first served until 10 p.m. Keep it to an hour if others are waiting."
+  ],
+  [
+   "School and private courts",
+   "Several schools and Palm Beach Atlantic University have courts too. We found nothing that says when the public can use them, so we don't count them."
+  ]
+ ],
+ "source_from": "local news, the county and our own look at aerial photos",
+ "sources": [
+  [
+   "Stet News: days of free tennis are about to end, December 2026",
+   "https://stetnews.org/2026/12/14/days-of-free-tennis-in-west-palm-are-about-to-end/"
+  ],
+  [
+   "WLRN: West Palm tennis, October 2026",
+   "https://www.wlrn.org/government-politics/2026-10-06/west-palm-tennis-turmoil-nears-resolution"
+  ],
+  [
+   "Stet News: tennis center shake-up, December 2025",
+   "https://stetnews.org/2025/12/01/west-palm-tennis-center-shake-up-angers-players/"
+  ],
+  [
+   "WPTV: Currie Park closed for its rebuild",
+   "https://www.wptv.com/news/region-c-palm-beach-county/west-palm-beach/currie-park-boat-ramps-parking-lot-will-be-closed-until-at-least-spring-2027-in-west-palm-beach"
+  ],
+  [
+   "The Tennis Pro Shop at South Olive",
+   "https://www.thetennisproshop.com/"
+  ],
+  [
+   "Palm Beach County: tennis courts",
+   "https://discover.pbc.gov/parks/Amenities/Tennis-Courts.aspx"
+  ],
+  [
+   "WPB Parks, a local guide to the parks",
+   "https://wpbparks.com/west-palm-beach-parks/"
+  ]
+ ],
+ "source_note": "We couldn't open the city's own site. We counted every court on aerial photos from 2024 and 2025, and checked the two newest centers on satellite pictures from November 2026. The lights at Blum Park are from an online listing.",
+ "sources_differ": [
+  "South Olive: the local guide still says nine courts, the December 2025 news story and the November 2025 photo say twelve",
+  "Phipps Park: the local guide doesn't list tennis, the November 2025 photo shows four tennis courts with players on them",
+  "Chillingworth Park: listings give 414, 420 and 474 Erie Pl"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   26.7135,
+   -80.053
+  ],
+  [
+   "Northwood",
+   26.744,
+   -80.059
+  ]
+ ],
+ "parks": [
+  {
+   "name": "South Olive Tennis Center",
+   "lat": 26.6512,
+   "lon": -80.0551,
+   "address": "345 Summa St",
+   "zip": "33405",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Resurfaced in 2025 with three new courts. Free until a new operator takes over on May 1, 2027",
+   "surface": "Hard",
+   "phone": "561-762-3047"
+  },
+  {
+   "name": "Howard Park Tennis Center",
+   "lat": 26.70375,
+   "lon": -80.06053,
+   "address": "1302 Parker Ave",
+   "zip": "33401",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Seven clay courts and two hard courts, next to four pickleball courts. New prices start on January 4, 2027",
+   "phone": "561-804-4929"
+  },
+  {
+   "name": "Gaines Park Tennis Center",
+   "lat": 26.72696,
+   "lon": -80.0679,
+   "address": "1501 N Australian Ave",
+   "zip": "33401",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Resurfaced in 2026 with two new courts and a clubhouse. Residents pay $6 an hour at peak times",
+   "surface": "Hard"
+  },
+  {
+   "name": "Coleman Park",
+   "lat": 26.73289,
+   "lon": -80.06396,
+   "address": "1116 21st St",
+   "zip": "33407",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Next to a basketball court",
+   "surface": "Hard",
+   "phone": "561-804-4965"
+  },
+  {
+   "name": "Blum Park",
+   "lat": 26.73442,
+   "lon": -80.05516,
+   "address": "2301 Spruce Ave",
+   "zip": "33407",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "In the Pleasant City neighborhood",
+   "surface": "Hard"
+  },
+  {
+   "name": "Phipps Park",
+   "lat": 26.67263,
+   "lon": -80.05732,
+   "address": "4715 S Dixie Hwy",
+   "zip": "33405",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open sunrise to sunset",
+   "surface": "Hard"
+  },
+  {
+   "name": "Chillingworth Park",
+   "lat": 26.70971,
+   "lon": -80.08405,
+   "address": "414 Erie Pl",
+   "zip": "33409",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open sunrise to sunset. Next to a basketball court",
+   "surface": "Hard"
+  },
+  {
+   "name": "Vedado Park",
+   "lat": 26.67837,
+   "lon": -80.06588,
+   "address": "3710 Paseo Andalusia",
+   "zip": "33405",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to a basketball court",
+   "surface": "Hard",
+   "phone": "561-804-4990"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Currie Park": "3 courts, closed January 2026, building site on the October 2026 satellite picture",
+  "Rinker Athletic Campus": "Palm Beach Atlantic University, 13 courts",
+  "The Greene School": "Private school, 4 courts",
+  "Palm Beach Lakes High and the middle schools": "No word on public hours",
+  "Bear Lakes Country Club and condo courts": "Private",
+  "Lake Lytal and Okeeheelee parks": "County parks outside the city limits, in a rule instead"
+ }
+}
