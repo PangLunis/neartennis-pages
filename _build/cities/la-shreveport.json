@@ -1,0 +1,308 @@
+{
+ "city": "Shreveport",
+ "state": "LA",
+ "gov": "the City of Shreveport",
+ "checked": "2026-12-31",
+ "parks_word": "city parks and tennis centers",
+ "groups": [
+  "City tennis centers",
+  "City parks"
+ ],
+ "locality": {
+  "City tennis centers": "Shreveport",
+  "City parks": "Shreveport"
+ },
+ "words": {
+  "title": "Public tennis courts in Shreveport, Louisiana: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Shreveport, Louisiana: which have lights, where the clay courts are, and what they cost. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers in Shreveport, Louisiana. Three city tennis centers have 29 of them, and Querbes has six clay courts.",
+  "sub": "At the tennis centers an adult pays $4 for an hour, going by the city's 2024 price list. We found no fee for the courts in the other parks."
+ },
+ "indoor_pages": [
+  [
+   "Louisiana",
+   "/indoor-tennis/louisiana/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.querbestennis.com/",
+  "text": "Reserve at Querbes",
+  "phone": "318-584-3127",
+  "more": [
+   [
+    "Court prices",
+    "https://www.myspar.org/Blog.aspx?IID=89#item"
+   ],
+   [
+    "City parks department",
+    "https://www.myspar.org/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Prices at the tennis centers",
+   "$4 for one hour or $8 for two for adults. $3 or $6 for juniors (10 to 18), seniors (65 and up), people who are disabled, and military, active or retired. Pickleball is $3.50 or $7. This is the city's January 2024 list, the newest we found, so ask when you call."
+  ],
+  [
+   "Yearly passes",
+   "The same list has a year (January to December) at $375 for an adult, $250 for a junior, $292 for a senior and $563 for a family of two. Each extra family member is $125."
+  ],
+  [
+   "Querbes hours",
+   "Monday to Thursday 8 a.m. to 9 p.m., Friday 8 a.m. to 6 p.m., Saturday 8 a.m. to 4 p.m., Sunday 10 a.m. to 4 p.m. From Memorial Day to Labor Day it closes from 1 to 4 p.m. Monday to Thursday. The rest of the year only the clay courts close at those times, for upkeep."
+  ],
+  [
+   "Clay courts",
+   "The six at Querbes are the only public clay courts we found in the city. All the other courts are hard courts."
+  ],
+  [
+   "Lights",
+   "The city's pages don't say which courts have lights. We saw light poles on aerial photos at Querbes, Southern Hills, Bill Cockrell, A.B. Palmer, David Raines and Bilberry. We couldn't confirm any at Valencia, Airport or A.C. Steere, so ask before you plan a night game."
+  ],
+  [
+   "Park hours",
+   "The city lists hours for the community centers beside the courts, not for the courts. Most are open 8 a.m. to 8 p.m. on weekdays and 9 a.m. to 3 p.m. on Saturday, and closed on Sunday."
+  ],
+  [
+   "A.C. Steere Park",
+   "The park is closed to the public during school hours in the school year. The city asked for bids in September 2026 to rebuild its two courts, so call 318-673-7727 before you go."
+  ],
+  [
+   "Courts to skip for now",
+   "Mamie Hicks Park and Highland Park still have tennis courts, but the lines are gone or nearly gone. The city asked for bids to fix both in fall 2026. The old courts at Fairgrounds Park and Hyde Park aren't usable for tennis either."
+  ],
+  [
+   "Pickleball",
+   "Southern Hills has six courts just for pickleball, and two of its tennis courts have pickleball lines too. Querbes has two pickleball courts."
+  ],
+  [
+   "Indoor courts",
+   "The Indoors Racket Club at 8201 Tennis Court Lane has an indoor tennis building. We couldn't find its own website, its prices or whether non-members can play, so call 318-869-3303 first."
+  ],
+  [
+   "Just outside the city",
+   "Bossier City, across the Red River, has its own tennis center. It isn't in Shreveport, so it isn't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "parks department",
+   "https://www.myspar.org/"
+  ],
+  [
+   "court prices",
+   "https://www.myspar.org/Blog.aspx?IID=89#item"
+  ],
+  [
+   "Querbes Tennis Center hours",
+   "https://www.querbestennis.com/hoursofoperation"
+  ],
+  [
+   "who runs Querbes and Southern Hills",
+   "https://www.querbestennis.com/about-rms"
+  ],
+  [
+   "Querbes",
+   "https://www.myspar.org/308/Querbes"
+  ],
+  [
+   "Southern Hills",
+   "https://www.myspar.org/309/Southern-Hills"
+  ],
+  [
+   "Bill Cockrell",
+   "https://www.myspar.org/300/Bill-Cockrell"
+  ],
+  [
+   "A.C. Steere Park",
+   "https://www.myspar.org/328/AC-Steere-Purple-Park"
+  ]
+ ],
+ "source_from": "the City of Shreveport and Querbes Tennis Center",
+ "source_note": "We also counted every court on aerial photos from October 2025.",
+ "sources_differ": [
+  "Southern Hills Tennis Center: the city's park page says ten tennis courts; the photos show eight, plus six pickleball courts.",
+  "Ford Park and Ingleside Park: the city's pages list a tennis court, but we couldn't find one on the photos."
+ ],
+ "labels": [
+  [
+   "Hollywood Ave",
+   32.4585,
+   -93.8215
+  ],
+  [
+   "W 70th St",
+   32.442,
+   -93.773
+  ],
+  [
+   "Hearne Ave",
+   32.4753,
+   -93.7805
+  ],
+  [
+   "Youree Dr",
+   32.427,
+   -93.7091
+  ],
+  [
+   "Mansfield Rd",
+   32.4188,
+   -93.788
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Querbes Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.477619,
+   "lon": -93.727884,
+   "address": "3507 Beverly Pl",
+   "zip": "71104",
+   "courts": 11,
+   "lit": 11,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/308/Querbes",
+   "note": "Six clay courts and five hard courts, plus two pickleball courts",
+   "book": "https://www.querbestennis.com/",
+   "phone": "318-584-3127",
+   "backboard": true
+  },
+  {
+   "name": "Bill Cockrell Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.466795,
+   "lon": -93.863222,
+   "address": "4109 Pines Rd",
+   "zip": "71119",
+   "courts": 10,
+   "lit": 10,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/300/Bill-Cockrell",
+   "note": "Also called Westside Park",
+   "phone": "318-673-7790"
+  },
+  {
+   "name": "Southern Hills Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.403024,
+   "lon": -93.783375,
+   "address": "1000 W Bert Kouns Industrial Loop",
+   "zip": "71118",
+   "courts": 8,
+   "lit": 8,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/309/Southern-Hills",
+   "pickleball": 2,
+   "note": "Six more courts here are just for pickleball",
+   "phone": "318-517-5674"
+  },
+  {
+   "name": "Valencia Park",
+   "area": "City parks",
+   "lat": 32.495485,
+   "lon": -93.718823,
+   "address": "1800 Viking Dr",
+   "zip": "71101",
+   "courts": 8,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/311/Valencia-Park",
+   "backboard": true
+  },
+  {
+   "name": "A.B. Palmer Park",
+   "area": "City parks",
+   "lat": 32.432543,
+   "lon": -93.747558,
+   "address": "547 E 79th St",
+   "zip": "71106",
+   "courts": 5,
+   "lit": 5,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/285/AB-Palmer"
+  },
+  {
+   "name": "Bilberry Park",
+   "area": "City parks",
+   "lat": 32.492978,
+   "lon": -93.784805,
+   "address": "1902 Alabama Ave",
+   "zip": "71109",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/298/Bilberry-Park",
+   "note": "Worn surface. The city asked for bids to resurface these courts in September 2026"
+  },
+  {
+   "name": "David Raines Park",
+   "area": "City parks",
+   "lat": 32.536465,
+   "lon": -93.828469,
+   "address": "2920 Round Grove Ln",
+   "zip": "71107",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/302/David-Raines"
+  },
+  {
+   "name": "Airport Park",
+   "area": "City parks",
+   "lat": 32.449069,
+   "lon": -93.811335,
+   "address": "6500 Kennedy Dr",
+   "zip": "71109",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/287/Airport-Park"
+  },
+  {
+   "name": "A.C. Steere Park",
+   "area": "City parks",
+   "lat": 32.464621,
+   "lon": -93.719683,
+   "address": "4009 Youree Dr",
+   "zip": "71105",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.myspar.org/328/AC-Steere-Purple-Park",
+   "note": "Closed to the public during school hours. Faded lines. The city asked for bids to rebuild these courts, so check first",
+   "backboard": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Mamie Hicks Park": "2 courts with the lines mostly gone; the city asked for bids to renovate them in October 2026",
+  "Highland Park": "3 courts with no lines; the city asked for bids to resurface them in September 2026",
+  "Fairgrounds Park": "Old, cracked court",
+  "Hyde Park": "Old court with no lines or net",
+  "Ford Park and Ingleside Park": "The city's pages list a tennis court, but we couldn't find one on the photos",
+  "Pierremont Oaks Tennis Club, Southern Trace Country Club, East Ridge Country Club": "Private clubs",
+  "LSU Shreveport": "8 courts, no word on public hours",
+  "Schools and apartments": "No word on public hours, or private",
+  "Bossier City courts": "Outside the city"
+ }
+}

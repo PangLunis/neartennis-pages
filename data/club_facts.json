@@ -1,6 +1,6 @@
 {
- "version": 2026123116,
- "generated": "2026-12-31T16:44:00",
+ "version": 2026123117,
+ "generated": "2026-12-31T17:32:14",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -69033,6 +69033,39 @@
     "initiationFee": null,
     "duesNote": "Paying by the quarter or the year costs less a month.",
     "duesURL": "https://gogbtc.com/single-adult"
+   }
+  },
+  {
+   "id": "indoors-racket-club-shreveport",
+   "name": "Indoors Racket Club",
+   "aliases": [
+    "Racket Club Indoors",
+    "Indoor Racquet Club"
+   ],
+   "lat": 32.4316,
+   "lon": -93.7388,
+   "address": "8201 Tennis Court Ln, Shreveport, LA 71106",
+   "facts": {
+    "factId": "indoors-racket-club-shreveport",
+    "name": "Indoors Racket Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "An indoor tennis building in Shreveport. Directories list six courts, but we couldn't find the club's own site, its prices or whether non-members can play. Call to check.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (318) 869-3303",
+    "website": null,
+    "bookingURL": null,
+    "sourceURL": "https://www.salt-tennis.com/",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
