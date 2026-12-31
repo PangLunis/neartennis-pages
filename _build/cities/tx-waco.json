@@ -1,0 +1,212 @@
+{
+ "city": "Waco",
+ "state": "TX",
+ "gov": "City of Waco",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Waco, Texas: map, lights and how to book",
+  "desc": "{courts} outdoor tennis courts anyone can use at {parks} places in Waco, Texas, 17 of them with lights. Where they are, which are free, and how to book. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} places in Waco, Texas. Seven are free, at five city parks.",
+  "sub": "The other 17 are at the Waco Regional Tennis & Fitness Center. They all have lights, and you can reserve one without being a member.",
+  "lit_head": "Courts with lights",
+  "day_head": "Free courts at city parks"
+ },
+ "book": {
+  "url": "https://www.wacotennis.com/court-reservations/",
+  "text": "Reserve a court at the tennis center",
+  "phone": "254-753-7675",
+  "more": [
+   [
+    "All Waco parks",
+    "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails"
+   ],
+   [
+    "Tennis center hours",
+    "https://www.wacotennis.com/about-wrtf/hours-of-operation/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Park hours",
+   "City parks are open from 6 a.m. to midnight. The city's pages don't mention lights on the park tennis courts, so plan on daylight."
+  ],
+  [
+   "Tennis center hours",
+   "Monday to Thursday 5 a.m. to 10 p.m., Friday 5 a.m. to 8 p.m., and weekends 7 a.m. to 6 p.m. Holidays can be shorter."
+  ],
+  [
+   "Cost",
+   "We found no charge for the park courts. The tennis center has a $10 daily fee for full use of the center, and a $30 week pass for guests from out of town."
+  ],
+  [
+   "Can I reserve a court?",
+   "At the tennis center, yes. It takes online reservations from members and non-members. We found no way to reserve a tennis court at the parks."
+  ],
+  [
+   "What isn't allowed",
+   "No alcohol in the parks, and pets have to be on a leash."
+  ],
+  [
+   "Pickleball",
+   "The tennis center has eight outdoor pickleball courts, and Jaycee Park has one."
+  ],
+  [
+   "Indoor tennis",
+   "Baylor University has an indoor tennis center in Waco. We found nothing that says the public can book it. We don't know of any other indoor courts in Waco."
+  ],
+  [
+   "College and school courts",
+   "Baylor, McLennan Community College and some schools have tennis courts too. We found nothing that says when the public can use them, so we don't count them."
+  ],
+  [
+   "Questions",
+   "Call Waco Parks and Recreation at 254-750-5980, or the tennis center at 254-753-7675."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Waco: parks",
+   "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails"
+  ],
+  [
+   "City of Waco: sports",
+   "https://www.waco-texas.com/Departments/Parks-Recreation/Sports-Leagues"
+  ],
+  [
+   "City of Waco: Mountainview Park",
+   "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Mountainview-Park"
+  ],
+  [
+   "City of Waco: Council Acres Park",
+   "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Council-Acres-Park"
+  ],
+  [
+   "City of Waco: Jaycee Park",
+   "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Jaycee-Park"
+  ],
+  [
+   "City of Waco: Viking Hills Park",
+   "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Viking-Hills-Park"
+  ],
+  [
+   "Waco Regional Tennis & Fitness Center: tennis",
+   "https://www.wacotennis.com/tennis/"
+  ],
+  [
+   "Waco Regional Tennis & Fitness Center: membership and daily fee",
+   "https://www.wacotennis.com/about-wrtf/membership/"
+  ]
+ ],
+ "source_note": "We checked every court count on aerial photos from April 2025.",
+ "sources_differ": [
+  "The city's sports page and a July 2026 USTA article say the tennis center has 18 courts. Its own site says 16 plus a stadium court, and the photos show 17.",
+  "The city's parks page puts basketball / tennis courts at Sul Ross Skate Park, 1301 Barnard. The park's own page says 500 N. 14th St. and leaves the courts out."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   31.556,
+   -97.131
+  ],
+  [
+   "Baylor University",
+   31.548,
+   -97.117
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Waco Regional Tennis & Fitness Center",
+   "lat": 31.5942427,
+   "lon": -97.1680937,
+   "address": "900 W Lake Shore Dr",
+   "zip": "76708",
+   "courts": 17,
+   "lit": 17,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.wacotennis.com/",
+   "lights": true,
+   "note": "$10 a day for full use of the center, or join. Sixteen courts and a stadium court, plus eight pickleball courts",
+   "surface": "Hard",
+   "phone": "254-753-7675",
+   "book": "https://www.wacotennis.com/court-reservations/"
+  },
+  {
+   "name": "Mountainview Park",
+   "lat": 31.542519,
+   "lon": -97.2068416,
+   "address": "2325 Mountainview Dr",
+   "zip": "76710",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Mountainview-Park"
+  },
+  {
+   "name": "Sul Ross Skate Park",
+   "lat": 31.5536888,
+   "lon": -97.1414103,
+   "address": "1301 Barnard St",
+   "zip": "76701",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails",
+   "note": "Next to a basketball court"
+  },
+  {
+   "name": "Council Acres Park",
+   "lat": 31.535804,
+   "lon": -97.125149,
+   "address": "1500 Bagby Ave",
+   "zip": "76706",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Council-Acres-Park",
+   "note": "On the same slab as a basketball court. The lines were worn in the 2025 photo"
+  },
+  {
+   "name": "Jaycee Park",
+   "lat": 31.5238077,
+   "lon": -97.1971497,
+   "address": "6300 Tennyson Dr",
+   "zip": "76710",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Jaycee-Park",
+   "note": "Shares its slab with basketball. There's one pickleball court beside it"
+  },
+  {
+   "name": "Viking Hills Park",
+   "lat": 31.5264771,
+   "lon": -97.2124401,
+   "address": "7042 Viking Dr",
+   "zip": "76710",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.waco-texas.com/Departments/Parks-Recreation/Parks-Playgrounds-Splash-Pads-Trails/Viking-Hills-Park",
+   "note": "Next to a volleyball court. Only part of the tennis lines showed in the 2025 photo"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Kendrick Park": "The city lists only basketball; the photo shows a long net and faint lines",
+  "Crestview Park": "Volleyball nets, no tennis lines on the 2025 photo",
+  "Baylor University (McLean courts, Hurd and Hawkins centers)": "No word on public use",
+  "McLennan Community College": "No word on public use",
+  "Texas State Technical College": "No word on public use",
+  "University High School and Indian Spring Middle School": "No word on public use",
+  "Ridgewood Country Club": "Members"
+ }
+}
