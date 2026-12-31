@@ -1,0 +1,253 @@
+{
+ "city": "St. Cloud",
+ "state": "MN",
+ "gov": "the City of St. Cloud",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "groups": [
+  "Courts with clear lines",
+  "Courts with worn lines"
+ ],
+ "locality": {
+  "Courts with clear lines": "St. Cloud",
+  "Courts with worn lines": "St. Cloud"
+ },
+ "words": {
+  "title": "Public tennis courts in St. Cloud, Minnesota: map and indoor courts",
+  "desc": "{courts} public tennis courts at {parks} city parks in St. Cloud, Minnesota: which have clear lines, which are worn, and where to play indoors in winter. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in St. Cloud, Minnesota. Hester Park and Riverside Park have two each with clear lines.",
+  "sub": "We found no fee and no booking page for the city's tennis courts. In winter there are indoor courts just north of the city and at St. Cloud State."
+ },
+ "indoor_pages": [
+  [
+   "Minnesota",
+   "/indoor-tennis/minnesota/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.ci.stcloud.mn.us/",
+  "text": "City of St. Cloud",
+  "phone": "320-255-7276",
+  "more": [
+   [
+    "Pickleball courts",
+    "https://www.ci.stcloud.mn.us/205/Pickleball"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours",
+   "City parks are open 6 a.m. to 10 p.m. every day."
+  ],
+  [
+   "Cost and booking",
+   "We found no fee and no booking page for the tennis courts. The parks office is at 320-255-7276."
+  ],
+  [
+   "Lights",
+   "The city doesn't say whether any tennis court has lights, and we couldn't confirm any on aerial photos. Plan to play in daylight."
+  ],
+  [
+   "Worn courts",
+   "The lines at Wilson Park were very faint in September 2025. The courts at Cimarron Park and McKinley Park look worn too. For a match, start with Hester, Riverside, Centennial or Rotary West."
+  ],
+  [
+   "Check before you go",
+   "The city also lists tennis at Central, Lions, Seberger and Southwood Heights parks. We saw no clear tennis lines there on photos from 2025, so we didn't count them. Call the parks office if one of them is your closest."
+  ],
+  [
+   "Schools and the university",
+   "Apollo High, Technical High and St. Cloud State have outdoor courts. We found no public hours for them, so they aren't counted here."
+  ],
+  [
+   "Pickleball",
+   "Calvary Hill Park and the Whitney Sports Complex have free pickleball courts, open 8 a.m. to dusk from mid-April to mid-October. A new complex with eight courts opened at Whitney in October 2026."
+  ],
+  [
+   "Indoor courts at Stā FIT",
+   "Five courts in Sartell, just north of the city. If you aren't a member you can book for the same day only. From fall to spring a court is $36 an hour from 8 a.m. to 3 p.m., $46 from 3 to 8 p.m. on weekdays and $32 after 8 p.m. on weekdays. Each guest pass is $10. Before 8 a.m. it's $28 with no guest pass."
+  ],
+  [
+   "Indoor courts at St. Cloud State",
+   "The Fieldhouse has six indoor courts, shared with basketball and volleyball. You need a Campus Recreation membership, which any adult can buy: $90 a semester or $160 a year. Call 320-308-3325 to ask when the tennis nets can go up."
+  ]
+ ],
+ "sources": [
+  [
+   "parks report, with a table of every park",
+   "https://www.ci.stcloud.mn.us/ArchiveCenter/ViewFile/Item/2348"
+  ],
+  [
+   "Riverside Park",
+   "https://www.ci.stcloud.mn.us/Facilities/Facility/Details/Riverside-Park-25"
+  ],
+  [
+   "Wilson Park",
+   "https://www.ci.stcloud.mn.us/Facilities/Facility/Details/Wilson-Park-24"
+  ],
+  [
+   "city pickleball courts",
+   "https://www.ci.stcloud.mn.us/205/Pickleball"
+  ],
+  [
+   "new pickleball courts at Whitney",
+   "https://wjon.com/st-cloud-pickleball-complex-opens/"
+  ],
+  [
+   "Stā FIT court rates",
+   "https://www.stafitnow.com/indoor-tennis-pickleball-facility"
+  ],
+  [
+   "St. Cloud State Fieldhouse",
+   "https://www.stcloudstate.edu/campusrec/facilities/fieldhouse.aspx"
+  ],
+  [
+   "St. Cloud State memberships",
+   "https://www.stcloudstate.edu/campusrec/memberships/default.aspx"
+  ]
+ ],
+ "source_from": "the City of St. Cloud, Stā FIT and St. Cloud State University",
+ "source_note": "The city says which parks have tennis but not how many courts, so we counted them on aerial photos from July and September 2025.",
+ "sources_differ": [
+  "Central, Lions, Seberger and Southwood Heights parks: the city's table lists tennis, but we saw no clear tennis lines on the photos."
+ ],
+ "labels": [
+  [
+   "Division St",
+   45.5533,
+   -94.1935
+  ],
+  [
+   "33rd Ave N",
+   45.5705,
+   -94.1982
+  ],
+  [
+   "Hwy 10",
+   45.5615,
+   -94.1345
+  ],
+  [
+   "33rd St S",
+   45.5151,
+   -94.1876
+  ],
+  [
+   "Cooper Ave S",
+   45.532,
+   -94.1772
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Hester Park",
+   "area": "Courts with clear lines",
+   "lat": 45.5720075,
+   "lon": -94.1683308,
+   "address": "1020 6th Ave N",
+   "zip": "56303",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "On the west side of the Mississippi, north of downtown"
+  },
+  {
+   "name": "Riverside Park",
+   "area": "Courts with clear lines",
+   "lat": 45.5481192,
+   "lon": -94.1432023,
+   "address": "1725 Kilian Blvd",
+   "zip": "56304",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ci.stcloud.mn.us/Facilities/Facility/Details/Riverside-Park-25"
+  },
+  {
+   "name": "Centennial Park",
+   "area": "Courts with clear lines",
+   "lat": 45.569075,
+   "lon": -94.17921,
+   "address": "1725 Centennial Dr",
+   "zip": "56303",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside the basketball court"
+  },
+  {
+   "name": "Rotary West Park",
+   "area": "Courts with clear lines",
+   "lat": 45.543301,
+   "lon": -94.187267,
+   "address": "1507 Goettens Way",
+   "zip": "56301",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to the splash pad"
+  },
+  {
+   "name": "Wilson Park",
+   "area": "Courts with worn lines",
+   "lat": 45.5738196,
+   "lon": -94.161743,
+   "address": "625 Riverside Dr NE",
+   "zip": "56304",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ci.stcloud.mn.us/Facilities/Facility/Details/Wilson-Park-24",
+   "note": "Very faint lines"
+  },
+  {
+   "name": "Cimarron Park",
+   "area": "Courts with worn lines",
+   "lat": 45.5195065,
+   "lon": -94.1685589,
+   "address": "3112 Crescent Ridge Trail",
+   "zip": "56301",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Has other lines painted on it too"
+  },
+  {
+   "name": "McKinley Park",
+   "area": "Courts with worn lines",
+   "lat": 45.5482721,
+   "lon": -94.1740554,
+   "address": "1009 McKinley Pl S",
+   "zip": "56301",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Has other lines painted on it too"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Central Park, Lions Park, Seberger Park, Southwood Heights Park": "The city lists tennis, but we saw no clear tennis lines on 2025 photos",
+  "Carlin Park": "The court is gone",
+  "West Whitney Park": "No tennis court now",
+  "Woodland Hills Park": "Basketball hoops, no tennis lines",
+  "Apollo High, Technical High, South Junior High, Talahi and Oak Hill schools": "No word on public hours",
+  "St. Cloud State University outdoor courts": "No word on public hours",
+  "Waite Park and Sartell courts": "Outside the city"
+ }
+}

@@ -1,6 +1,6 @@
 {
- "version": 2026123117,
- "generated": "2026-12-31T17:32:14",
+ "version": 2026123118,
+ "generated": "2026-12-31T18:09:28",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -69066,6 +69066,105 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "stafit-sartell",
+   "name": "Stā FIT",
+   "aliases": [
+    "Stafit",
+    "Sta-Fit",
+    "StaFit"
+   ],
+   "lat": 45.5873,
+   "lon": -94.2203,
+   "address": "805 County Rd 120, Sartell, MN 56377",
+   "facts": {
+    "factId": "stafit-sartell",
+    "name": "Stā FIT",
+    "publicPlay": "yes",
+    "publicPlayNote": "Five indoor courts. If you aren't a member you can book a court for the same day only, and you pay a $10 guest pass on top of the court rate. Fall to spring courts are $28 an hour before 8 AM (no guest pass), $36 from 8 AM to 3 PM, $46 from 3 to 8 PM on weekdays and $32 after 8 PM. Summer courts are $7 an hour.",
+    "accessLabel": null,
+    "nonMemberRate": "$28–$46/hr",
+    "hours": "Mon-Fri 4 AM-10 PM, Sat-Sun 6 AM-8 PM",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 5,
+    "surfaces": null,
+    "phone": "+1 (320) 654-9090",
+    "website": "https://www.stafitnow.com/indoor-tennis-pickleball-facility",
+    "bookingURL": null,
+    "sourceURL": "https://www.stafitnow.com/indoor-tennis-pickleball-facility",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Basic, age 30 and up",
+      "price": "$45",
+      "period": "month"
+     },
+     {
+      "plan": "All-Inclusive, age 30 and up",
+      "price": "$65",
+      "period": "month"
+     },
+     {
+      "plan": "Basic, age 18 to 29",
+      "price": "$30",
+      "period": "month"
+     },
+     {
+      "plan": "All-Inclusive, age 18 to 29",
+      "price": "$50",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$125",
+    "duesNote": "Month-to-month prices. Court rates are extra, and there is a $69 maintenance fee each year.",
+    "duesURL": "https://www.stafitnow.com/join-now"
+   }
+  },
+  {
+   "id": "st-cloud-state-university-fieldhouse",
+   "name": "St. Cloud State University Fieldhouse",
+   "aliases": [
+    "SCSU Fieldhouse",
+    "Halenbeck Fieldhouse"
+   ],
+   "lat": 45.5477,
+   "lon": -94.1526,
+   "address": "1000 4th Ave S, St. Cloud, MN 56301",
+   "facts": {
+    "factId": "st-cloud-state-university-fieldhouse",
+    "name": "St. Cloud State University Fieldhouse",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Six indoor courts shared with basketball and volleyball. A Campus Recreation membership is required, and any adult 18 or older can buy one ($90 a semester or $160 a year). Call first to ask when the tennis nets can go up.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (320) 308-3325",
+    "website": "https://www.stcloudstate.edu/campusrec/facilities/fieldhouse.aspx",
+    "bookingURL": null,
+    "sourceURL": "https://www.stcloudstate.edu/campusrec/facilities/fieldhouse.aspx",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Community member, one semester",
+      "price": "$90",
+      "period": null
+     },
+     {
+      "plan": "Community member, full year",
+      "price": "$160",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.stcloudstate.edu/campusrec/memberships/default.aspx"
    }
   }
  ]
