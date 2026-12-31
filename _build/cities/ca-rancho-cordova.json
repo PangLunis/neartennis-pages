@@ -1,0 +1,188 @@
+{
+ "city": "Rancho Cordova",
+ "state": "CA",
+ "gov": "the Cordova Recreation and Park District",
+ "checked": "2026-12-31",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Rancho Cordova, California: map, lights and lessons",
+  "desc": "{courts} public tennis courts at {parks} parks in Rancho Cordova, California: where they are, which have lights, what's closed, and four more parks just outside the city. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Rancho Cordova, California. Hagan and Lincoln Village have four each. The two at Eagle's Nest have lights.",
+  "sub": "The Cordova Recreation and Park District runs all of them, plus eight more courts at four parks just outside the city.",
+  "lit_head": "Courts with lights",
+  "day_head": "Other courts"
+ },
+ "book": {
+  "url": "https://www.cordovarpd.gov/DocumentCenter/View/1242/Current-District-Recreation-Guide",
+  "text": "The park district's activity guide",
+  "phone": "916-842-3300",
+  "more": [
+   [
+    "What the district is building",
+    "https://www.cordovarpd.gov/220/Park-Development"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just outside the city",
+   "The same district has two courts at each of these: Rosemont Community Park, 9326 Americana Way, and Larchmont Community Park, 2449 Stansberry Way, both with lights. It also has two each at Riviera East Park, 9580 Mira Del Rio Dr, and Veteran's Park, 4530 Excelsior Rd in Mather. Neither had lights in the district's 2012 report."
+  ],
+  [
+   "What it costs",
+   "We found no court fee and no way to reserve a single court online."
+  ],
+  [
+   "Parking at Hagan",
+   "From May to September, parking at Hagan Community Park costs $6 a car on Saturdays, Sundays and holidays. A season pass is $23."
+  ],
+  [
+   "Hours and lights",
+   "The parks are open from sunrise to sunset. You can stay later on lighted courts, where the lights turn off by themselves at 10 p.m."
+  ],
+  [
+   "Lessons",
+   "In fall 2026 the district ran tennis lessons for ages 9 to 14 at Heron Landing and Rosemont, and for ages 16 and up at Rosemont. Look in its guide for the next dates."
+  ],
+  [
+   "Riviera East",
+   "The fall 2026 guide says the courts there would be resurfaced in late fall. We couldn't find out if the work is done, so call 916-842-3300 first."
+  ],
+  [
+   "Dave Roberts Community Park",
+   "The old tennis courts at 10820 Mapola Way are out of use and closed to the public, so we don't count them."
+  ],
+  [
+   "Bikes",
+   "Bikes aren't allowed on the tennis courts."
+  ],
+  [
+   "Indoor tennis",
+   "The closest indoor courts we know of are at Spare Time Indoors, 11205 Pyrites Way in Gold River. They're for members of the Spare Time clubs, who can bring a guest for a daily fee."
+  ],
+  [
+   "School courts",
+   "Cordova High School's four courts are next to Hagan's. We found nothing that says when the public can use them, so we don't count them."
+  ],
+  [
+   "Questions",
+   "Call the Cordova Recreation and Park District at 916-842-3300."
+  ]
+ ],
+ "sources": [
+  [
+   "Park district: activity guide, fall 2026 (PDF)",
+   "https://www.cordovarpd.gov/DocumentCenter/View/1242/Current-District-Recreation-Guide"
+  ],
+  [
+   "Park district: park rules, January 2026 (PDF)",
+   "https://www.cordovarpd.gov/DocumentCenter/View/467/General-Rules--Regulations"
+  ],
+  [
+   "Park district: inventory of its parks, 2012 (PDF)",
+   "https://www.cordovarpd.gov/DocumentCenter/View/537/CRPD-Inventory-Assessment-Plan"
+  ],
+  [
+   "Spare Time Indoors",
+   "https://www.sparetimesportsclubs.com/indoors/visit/"
+  ],
+  [
+   "Park district: Dave Roberts Community Park",
+   "https://www.cordovarpd.gov/257/Dave-Roberts-Community-Park"
+  ],
+  [
+   "Park district: Rosemont Community Park",
+   "https://www.cordovarpd.gov/296/Rosemont-Community-Park"
+  ],
+  [
+   "Park district: Larchmont Community Park",
+   "https://www.cordovarpd.gov/271/Larchmont-Community-Park"
+  ]
+ ],
+ "source_from": "the Cordova Recreation and Park District",
+ "runs": "The park district",
+ "source_note": "We checked every court count on aerial photos from February 2026.",
+ "sources_differ": [
+  "Heron Landing: the district's picture says 4 tennis courts, the photo and the guide (Tennis Courts 1 & 2) say 2",
+  "Rosemont: the district's picture says 4 tennis courts, from before the 2024 rebuild; 2 tennis courts and separate pickleball courts now",
+  "Hagan: lights only in the 2012 inventory; Lincoln Village: 2012 inventory says its lights didn't work then",
+  "White Rock: the 2012 inventory lists 2 lighted courts that were removed; the courts there now came after, no word on lights"
+ ],
+ "labels": [],
+ "parks": [
+  {
+   "name": "Hagan Community Park",
+   "lat": 38.60221,
+   "lon": -121.30813,
+   "address": "2197 Chase Dr",
+   "zip": "95670",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cordovarpd.gov/269/Hagan-Community-Park",
+   "note": "The four older courts between the park and Cordova High's parking lot. The newer blue ones beside them are the school's. A 2012 district report lists lights here, but the park's page doesn't mention them"
+  },
+  {
+   "name": "Lincoln Village Community Park",
+   "lat": 38.5677,
+   "lon": -121.31868,
+   "address": "3480 Routier Rd",
+   "zip": "95827",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cordovarpd.gov/276/Lincoln-Village-Community-Park",
+   "town": "Sacramento",
+   "note": "In the city, with a Sacramento mailing address. The park's page lists lighting but doesn't say if it covers the courts",
+   "pickleball": 2
+  },
+  {
+   "name": "Eagle's Nest Park",
+   "lat": 38.54814,
+   "lon": -121.23681,
+   "address": "11810 Chrysanthy Blvd",
+   "zip": "95742",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cordovarpd.gov/256/Eagles-Nest-Park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Heron Landing Community Park",
+   "lat": 38.53817,
+   "lon": -121.24145,
+   "address": "11750 Justinian Dr",
+   "zip": "95742",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cordovarpd.gov/286/Heron-Landing-Community-Park",
+   "note": "Shaded seating between the courts. The district's kids' lessons use them on some Saturdays. The park's page lists lighting but doesn't say if it covers the courts"
+  },
+  {
+   "name": "White Rock Community Park",
+   "lat": 38.58536,
+   "lon": -121.29822,
+   "address": "10488 White Rock Rd",
+   "zip": "95670",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cordovarpd.gov/315/White-Rock-Community-Park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Rosemont, Larchmont, Riviera East and Veteran's parks": "Just outside the city limits, 2 courts each; named in a rule on the page",
+  "Dave Roberts Community Park": "4 old courts, decommissioned and closed to the public",
+  "Cordova High School": "4 courts, no word on public hours",
+  "Apartment, condo and backyard courts": "Private"
+ }
+}
