@@ -1,0 +1,459 @@
+{
+ "city": "Arlington",
+ "state": "VA",
+ "gov": "Arlington County",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "indoor_miles": 9,
+ "groups": [
+  "Courts with lights",
+  "Other county courts"
+ ],
+ "locality": {
+  "Courts with lights": "Arlington",
+  "Other county courts": "Arlington"
+ },
+ "indoor_pages": [
+  [
+   "Virginia",
+   "/indoor-tennis/virginia/"
+  ],
+  [
+   "Washington, DC",
+   "/indoor-tennis/washington-dc/"
+  ]
+ ],
+ "words": {
+  "title": "Public tennis courts in Arlington, Virginia: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} places in Arlington, Virginia: where they are, which have lights and practice walls, and what a reservation costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Arlington, Virginia. The county says the tennis courts are lit at 12 of them.",
+  "sub": "Reserving a court costs $12 an hour for Arlington County residents and $24 for everyone else. Courts nobody has reserved are first come, first served.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "The YMCA is the only one of these in Arlington, and you can only play there as a member's guest. Three are in Washington, DC, and one is in Falls Church."
+ },
+ "book": {
+  "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Rentals/Tennis-Courts",
+  "text": "Reserve on the county's tennis page",
+  "phone": "703-228-4747",
+  "more": [
+   [
+    "Shared court schedules",
+    "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/Sports/Tennis-and-Pickleball/Dual-Court-Schedule"
+   ],
+   [
+    "Fee list",
+    "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Rentals/DPR-Fee-Schedule"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving a court",
+   "You can book online for 60 or 90 minutes, from 14 days ahead up to 24 hours ahead. For questions, call 703-228-4747. If you need help during your reservation on a weekend, or after 5 p.m. on a weekday, call 571-238-0265."
+  ],
+  [
+   "Hours",
+   "County courts are open from sunrise to sunset, and courts with lights close at 10 p.m. For closings because of weather, call 703-228-4715."
+  ],
+  [
+   "Shared with pickleball",
+   "Fort Scott, Glebe Road, Hayes and Marcey Road have courts with lines for both games. The county posts a weekly schedule for each park that shows which hours are for drop-in tennis, drop-in pickleball or reservations. The ones online now are from October and November 2025, so check for a newer one before you go."
+  ],
+  [
+   "When people are waiting",
+   "On the shared courts, two players get 60 minutes and four players get 90. Someone with a reservation goes first."
+  ],
+  [
+   "Practice walls",
+   "Lyon Village, Marcey Road, Thomas Jefferson, Towers and Virginia Highlands have walls to hit against, and the county says those are all lit. Fort Scott's page lists one too. Keep it to 30 minutes when others are waiting. At Virginia Highlands it's an hour for singles and an hour and a half for doubles."
+  ],
+  [
+   "Lights",
+   "We only list lights where a county page says the tennis courts have them. On an aerial photo from February 2025 we saw no light poles at Greenbrier, Jamestown, Madison Manor or Maury. For Quincy, Thomas Jefferson, Barcroft and Bon Air we couldn't find out, so call 703-228-4747 before you plan a night match there."
+  ],
+  [
+   "Closed right now",
+   "The nine courts at Bluemont Park, 601 N Manchester St, closed in March 2026 while the county rebuilds them. It expects to finish in fall 2027. They aren't in our count."
+  ],
+  [
+   "No longer tennis",
+   "The courts at Walter Reed Park are now six courts for pickleball only."
+  ],
+  [
+   "School courts",
+   "We left out 14 courts at Wakefield High, Kenmore Middle and Hoffman-Boston Elementary. School rules say the county parks department schedules tennis courts at schools, but we couldn't find any hours when anyone can walk on."
+  ],
+  [
+   "Lessons",
+   "Anyone who teaches on a county court needs a contract with the county."
+  ]
+ ],
+ "sources": [
+  [
+   "Reserving tennis courts",
+   "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Rentals/Tennis-Courts"
+  ],
+  [
+   "practice walls",
+   "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Rentals/Tennis-Courts/Tennis-Court-Practice-Walls"
+  ],
+  [
+   "fee list from July 2026",
+   "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Rentals/DPR-Fee-Schedule"
+  ],
+  [
+   "tennis in Arlington",
+   "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/Sports/Tennis-and-Pickleball/Tennis"
+  ],
+  [
+   "shared court schedules",
+   "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/Sports/Tennis-and-Pickleball/Dual-Court-Schedule"
+  ],
+  [
+   "pickleball courts",
+   "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/Sports/Pickleball"
+  ],
+  [
+   "Bluemont Park courts project",
+   "https://www.arlingtonva.us/Government/Projects/Project-Types/Parks-Projects/Bluemont-Park-Tennis-Courts-Renovations"
+  ],
+  [
+   "Walter Reed Park project",
+   "https://www.arlingtonva.us/Government/Projects/Project-Types/Parks-Projects/Walter-Reed-Outdoor-Pickleball-Court-Project"
+  ],
+  [
+   "rules for school grounds (PDF)",
+   "https://www.apsva.us/wp-content/uploads/sites/57/2025/06/K-7-PIP-1-Financial-Management-Use-of-School-Facilities.pdf"
+  ]
+ ],
+ "source_from": "Arlington County and Arlington Public Schools",
+ "source_note": "Each place's own page is linked in its row. We checked every count on aerial photos from February 2025.",
+ "labels": [
+  [
+   "Clarendon",
+   38.8868,
+   -77.0953
+  ],
+  [
+   "Ballston",
+   38.8815,
+   -77.113
+  ],
+  [
+   "Rosslyn",
+   38.8968,
+   -77.0716
+  ],
+  [
+   "Crystal City",
+   38.8575,
+   -77.051
+  ],
+  [
+   "Shirlington",
+   38.841,
+   -77.087
+  ],
+  [
+   "Pentagon",
+   38.8719,
+   -77.0563
+  ],
+  [
+   "Westover",
+   38.885,
+   -77.142
+  ],
+  [
+   "National Airport",
+   38.8521,
+   -77.04
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Virginia Highlands Park",
+   "area": "Courts with lights",
+   "lat": 38.8580925,
+   "lon": -77.0609844,
+   "address": "1600 S Hayes St",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Virginia-Highlands-Park",
+   "lights": true,
+   "note": "Plus two half courts with practice walls, shared with pickleball",
+   "backboard": true
+  },
+  {
+   "name": "Towers Park",
+   "area": "Courts with lights",
+   "lat": 38.8670186,
+   "lon": -77.0771498,
+   "address": "801 S Scott St",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Towers-Park",
+   "lights": true,
+   "note": "Plus two half courts with practice walls",
+   "backboard": true
+  },
+  {
+   "name": "Fort Scott Park",
+   "area": "Courts with lights",
+   "lat": 38.8466079,
+   "lon": -77.0590959,
+   "address": "2800 Fort Scott Dr",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Fort-Scott-Park",
+   "lights": true,
+   "pickleball": 2,
+   "note": "Court 3 is set aside for drop-in tennis every day",
+   "backboard": true
+  },
+  {
+   "name": "Glebe Road Park",
+   "area": "Courts with lights",
+   "lat": 38.9216263,
+   "lon": -77.1255684,
+   "address": "4211 N Old Glebe Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Glebe-Road-Park",
+   "lights": true,
+   "pickleball": 2,
+   "note": "Court 3 is set aside for drop-in tennis every day"
+  },
+  {
+   "name": "Marcey Road Park",
+   "area": "Courts with lights",
+   "lat": 38.9111972,
+   "lon": -77.1089827,
+   "address": "2722 N Marcey Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Marcey-Road-Park",
+   "lights": true,
+   "pickleball": 2,
+   "note": "Court 1 has the practice wall and is set aside for drop-in tennis every day",
+   "backboard": true
+  },
+  {
+   "name": "Gunston Park",
+   "area": "Courts with lights",
+   "lat": 38.8465067,
+   "lon": -77.0675286,
+   "address": "1401 28th St S",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Gunston-Park",
+   "lights": true
+  },
+  {
+   "name": "Hayes Park",
+   "area": "Courts with lights",
+   "lat": 38.8899347,
+   "lon": -77.1041115,
+   "address": "1516 N Lincoln St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Hayes-Park",
+   "lights": true,
+   "pickleball": 2,
+   "note": "Drop-in tennis on Tuesday and Thursday mornings"
+  },
+  {
+   "name": "Lyon Village Park",
+   "area": "Courts with lights",
+   "lat": 38.8941628,
+   "lon": -77.0947186,
+   "address": "1800 N Highland St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Lyon-Village-Park",
+   "lights": true,
+   "note": "Court 2 has a practice wall. A sign asks people to use the wall between 8 a.m. and 9 p.m. only",
+   "backboard": true
+  },
+  {
+   "name": "Stratford Park",
+   "area": "Courts with lights",
+   "lat": 38.8997746,
+   "lon": -77.1132874,
+   "address": "4321 Old Dominion Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Stratford-Park",
+   "lights": true
+  },
+  {
+   "name": "Tuckahoe Park",
+   "area": "Courts with lights",
+   "lat": 38.8916186,
+   "lon": -77.1578928,
+   "address": "2400 N Sycamore St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Tuckahoe-Park",
+   "lights": true
+  },
+  {
+   "name": "Jennie Dean Park",
+   "area": "Courts with lights",
+   "lat": 38.843208,
+   "lon": -77.0875898,
+   "address": "3630 27th St S",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Jennie-Dean-Park",
+   "lights": true
+  },
+  {
+   "name": "Langston-Brown Community Center",
+   "area": "Courts with lights",
+   "lat": 38.8960712,
+   "lon": -77.1257983,
+   "address": "2121 N Culpeper St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Indoor-Facilities/Langston-Brown-Community-Center-and-Park",
+   "lights": true
+  },
+  {
+   "name": "Greenbrier Park",
+   "area": "Other county courts",
+   "lat": 38.9025561,
+   "lon": -77.1418085,
+   "address": "2700 N Greenbrier St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Greenbrier-Park",
+   "note": "Home park of Yorktown High School. Open sunrise to sunset"
+  },
+  {
+   "name": "Quincy Park",
+   "area": "Other county courts",
+   "lat": 38.8842167,
+   "lon": -77.1062252,
+   "address": "1021 N Quincy St",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Quincy-Park",
+   "note": "Open from sunrise until half an hour after sunset"
+  },
+  {
+   "name": "Thomas Jefferson Community Center",
+   "area": "Other county courts",
+   "lat": 38.8697933,
+   "lon": -77.0941611,
+   "address": "3501 S 2nd St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Indoor-Facilities/Thomas-Jefferson-Community-Center",
+   "note": "Plus a lit practice wall next to the basketball courts",
+   "backboard": true
+  },
+  {
+   "name": "Barcroft Park",
+   "area": "Other county courts",
+   "lat": 38.8493986,
+   "lon": -77.099768,
+   "address": "4200 S Four Mile Run Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Barcroft-Park",
+   "note": "Next to the Barcroft Sports & Fitness Center"
+  },
+  {
+   "name": "Bon Air Park",
+   "area": "Other county courts",
+   "lat": 38.8755024,
+   "lon": -77.1330595,
+   "address": "850 N Lexington St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Bon-Air-Park",
+   "note": "Open sunrise to sunset"
+  },
+  {
+   "name": "Jamestown Park",
+   "area": "Other county courts",
+   "lat": 38.9163509,
+   "lon": -77.1415138,
+   "address": "3618 N Dickerson St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Jamestown-Park",
+   "note": "Open sunrise to sunset"
+  },
+  {
+   "name": "Madison Manor Park",
+   "area": "Other county courts",
+   "lat": 38.8826541,
+   "lon": -77.1503391,
+   "address": "6225 12th Rd N",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Madison-Manor-Park",
+   "note": "Open sunrise to sunset"
+  },
+  {
+   "name": "Maury Park",
+   "area": "Other county courts",
+   "lat": 38.8811802,
+   "lon": -77.1018644,
+   "address": "3550 Wilson Blvd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Parks/Maury-Park",
+   "note": "Open sunrise to sunset"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bluemont Park": "9 courts, closed for rebuilding since March 2026. Put back when the county reopens them, expected fall 2027",
+  "Walter Reed Park": "Its tennis courts are now 6 courts for pickleball only",
+  "Wakefield High School, Kenmore Middle School, Hoffman-Boston Elementary School": "14 courts. No page says when anyone can walk on",
+  "Clubs, condos and apartments": "Private"
+ }
+}
