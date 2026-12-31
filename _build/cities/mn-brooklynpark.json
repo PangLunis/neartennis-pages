@@ -1,0 +1,295 @@
+{
+ "city": "Brooklyn Park",
+ "state": "MN",
+ "gov": "the City of Brooklyn Park",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "groups": [
+  "Parks with lights",
+  "Parks without lights"
+ ],
+ "locality": {
+  "Parks with lights": "Brooklyn Park",
+  "Parks without lights": "Brooklyn Park"
+ },
+ "words": {
+  "title": "Public tennis courts in Brooklyn Park, Minnesota: map and lights",
+  "desc": "{courts} public tennis courts at {parks} city parks in Brooklyn Park, Minnesota: which have lights, which share lines with pickleball, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Brooklyn Park, Minnesota. The four at Central Park and Noble Sports Park have lights.",
+  "sub": "We found no city page for reserving a tennis court and no court fee, so plan to walk on when a court is free. Parks are open from 6 a.m. to 10 p.m.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "We don't know of an indoor tennis club in Brooklyn Park itself. These are in nearby cities, and some have rules for guests."
+ },
+ "indoor_pages": [
+  [
+   "Minnesota",
+   "/indoor-tennis/minnesota/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.brooklynpark.org/adults/adult-sports-2/adult-tennis/",
+  "text": "City tennis lessons",
+  "more": [
+   [
+    "The city's chart of what each park has (PDF)",
+    "https://www.brooklynpark.org/wp-content/uploads/2022/09/Parks-Features.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city's pages don't show a way to reserve a tennis court. You need a permit from the city for a tournament or to have a court to yourself. To ask, call 763-493-8333."
+  ],
+  [
+   "Hours",
+   "City parks are open from 6 a.m. to 10 p.m."
+  ],
+  [
+   "Lights",
+   "Only Central Park and Noble Sports Park have lights on the tennis courts. The city doesn't say when they go off."
+  ],
+  [
+   "Lessons",
+   "The city taught adult lessons at Central Park in summer 2026: six Wednesday evenings for $85, with a beginner and an intermediate class. Its 2019 park plan also lists tennis lessons at Noble Sports Park, Willows of Aspen Park and Willowstone Park."
+  ],
+  [
+   "Play in the park",
+   "USTA Northern listed Central Park for its Tennis in Your Park program on Wednesdays and Saturdays from June to August 2026."
+  ],
+  [
+   "Pickleball",
+   "Ten of the courts have pickleball lines too. Norwood Park also has six courts just for pickleball. From April to October the city runs free pickleball at Norwood and Bass Creek, so those tennis courts can be busy."
+  ],
+  [
+   "New surface at Willows of Aspen",
+   "The city had the one court here repaved from August 2026, and satellite pictures from November show a colored surface. We haven't seen its new lines yet."
+  ],
+  [
+   "No tennis here anymore",
+   "The city's 2022 chart still lists tennis at Lakeland Park, but the April 2026 photo shows basketball courts and gardens there. At North Hennepin Community College it shows a lawn where a tennis court used to be."
+  ],
+  [
+   "School courts",
+   "Park Center Senior High has 10 courts, Champlin Park High has 12 and North View Middle School has 4. We found no official word that anyone can walk on, so we left them out."
+  ],
+  [
+   "Just outside the city",
+   "Sipe Park and Evergreen Park have two courts each. They aren't in Brooklyn Park, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "what each park has (PDF, 2022)",
+   "https://www.brooklynpark.org/wp-content/uploads/2022/09/Parks-Features.pdf"
+  ],
+  [
+   "park system plan (PDF, 2019)",
+   "https://www.brooklynpark.org/wp-content/uploads/2019/10/AppendixAandB.pdf"
+  ],
+  [
+   "parks and trails map (PDF, 2020)",
+   "https://www.brooklynpark.org/wp-content/uploads/2020/04/2020-Parks-and-Trails-Map.pdf"
+  ],
+  [
+   "park rules (PDF)",
+   "https://www.brooklynpark.org/wp-content/uploads/2020/08/Park-Ordinance-2022.pdf"
+  ],
+  [
+   "adult tennis lessons",
+   "https://www.brooklynpark.org/adults/adult-sports-2/adult-tennis/"
+  ],
+  [
+   "adult pickleball",
+   "https://www.brooklynpark.org/adults/adult-sports-2/adult-pickleball/"
+  ],
+  [
+   "Willows of Aspen project",
+   "https://www.brooklynpark.org/city-projects/park-improvement-projects/in-the-works/willows-of-aspen-park-project/"
+  ],
+  [
+   "USTA Northern park sites (PDF)",
+   "https://www.usta.com/content/dam/usta/sections/northern/pdf/2026-updated-tennis-in-your-park-sites.pdf"
+  ]
+ ],
+ "source_from": "the City of Brooklyn Park and USTA Northern",
+ "source_note": "We also counted every court on aerial photos from April 2026. The city doesn't give a number for Bass Creek and Norwood, so those two counts come from the photos.",
+ "sources_differ": [
+  "Hartkopf Park: two tennis courts in the 2019 plan, none in the 2022 chart; both courts and their nets are in the April 2026 photo.",
+  "Lakeland Park: tennis in the 2022 chart, but the 2019 plan said to remove the court and it's gone in the April 2026 photo.",
+  "Central Park: 8440 Regent Ave N in the city's plan, 8232 Regent Ave N in USTA Northern's list."
+ ],
+ "labels": [
+  [
+   "Brooklyn Blvd",
+   45.0945,
+   -93.3732
+  ],
+  [
+   "85th Ave N",
+   45.1088,
+   -93.32
+  ],
+  [
+   "93rd Ave N",
+   45.1231,
+   -93.37
+  ],
+  [
+   "Noble Pkwy",
+   45.116,
+   -93.3384
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Central Park",
+   "area": "Parks with lights",
+   "lat": 45.1055,
+   "lon": -93.34463,
+   "address": "8440 Regent Ave N",
+   "zip": "55443",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "City tennis lessons are here in summer"
+  },
+  {
+   "name": "Noble Sports Park",
+   "area": "Parks with lights",
+   "lat": 45.12944,
+   "lon": -93.33948,
+   "address": "4701 Oak Grove Pkwy",
+   "zip": "55443",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Bass Creek Park",
+   "area": "Parks without lights",
+   "lat": 45.07595,
+   "lon": -93.39182,
+   "address": "6665 Boone Ave N",
+   "zip": "55428",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Hamilton Park",
+   "area": "Parks without lights",
+   "lat": 45.102,
+   "lon": -93.36274,
+   "address": "6101 Candlewood Dr",
+   "zip": "55445",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Hartkopf Park",
+   "area": "Parks without lights",
+   "lat": 45.08869,
+   "lon": -93.36325,
+   "address": "7324 Hampshire Ave N",
+   "zip": "55428",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked worn in April 2026"
+  },
+  {
+   "name": "Norwood Park",
+   "area": "Parks without lights",
+   "lat": 45.10297,
+   "lon": -93.30783,
+   "address": "8100 Newton Ave N",
+   "zip": "55444",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "Six more courts here are just for pickleball"
+  },
+  {
+   "name": "River Park",
+   "area": "Parks without lights",
+   "lat": 45.10294,
+   "lon": -93.28254,
+   "address": "101 83rd Ave N",
+   "zip": "55444",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Sunnylane Park",
+   "area": "Parks without lights",
+   "lat": 45.06757,
+   "lon": -93.38173,
+   "address": "6240 Sunny Lane",
+   "zip": "55428",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked worn in April 2026"
+  },
+  {
+   "name": "Willowstone Park",
+   "area": "Parks without lights",
+   "lat": 45.12686,
+   "lon": -93.30759,
+   "address": "1909 95th Ave N",
+   "zip": "55444",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Willows of Aspen Park",
+   "area": "Parks without lights",
+   "lat": 45.13354,
+   "lon": -93.32815,
+   "address": "9838 Fallgold Pkwy",
+   "zip": "55443",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The court was repaved in fall 2026"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Lakeland Park": "The city's 2022 chart still lists tennis, but the court is gone in the April 2026 photo",
+  "North Hennepin Community College": "No tennis anymore; the April 2026 photo shows a lawn",
+  "Park Center Senior High School": "10 courts, no official word that anyone can walk on",
+  "Champlin Park High School": "12 courts, no official word that anyone can walk on",
+  "North View Middle School": "4 courts, no official word that anyone can walk on",
+  "Sipe Park and Evergreen Park": "2 courts each, just outside the city"
+ }
+}
