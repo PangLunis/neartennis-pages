@@ -1,0 +1,321 @@
+{
+ "city": "Memphis",
+ "state": "TN",
+ "gov": "the City of Memphis",
+ "checked": "2026-12-31",
+ "parks_word": "parks and tennis centers",
+ "indoor_miles": 14,
+ "groups": [
+  "Tennis centers",
+  "Parks"
+ ],
+ "locality": {
+  "Tennis centers": "Memphis",
+  "Parks": "Memphis"
+ },
+ "words": {
+  "title": "Public tennis courts in Memphis: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} parks and tennis centers in Memphis, TN: where they are, which have lights, what they cost and which are free. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks and tennis centers.",
+  "sub": "Frayser and Raleigh are free tennis centers with eight lighted courts each. Leftwich, Eldon Roark and Wolbrecht charge by the hour and a half.",
+  "indoor_head": "Indoor tennis nearby"
+ },
+ "book": {
+  "url": "https://tennismemphis.org/court-rental-rates-and-policies/",
+  "text": "Court prices and how to reserve",
+  "phone": "901-636-2700",
+  "more": [
+   [
+    "Free court times",
+    "https://tennismemphis.org/public-service-court-time/"
+   ],
+   [
+    "The tennis centers",
+    "https://tennismemphis.org/tennis-centers/"
+   ],
+   [
+    "City tennis page",
+    "https://memphisparks.com/activity/tennis/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "A nonprofit called Tennis Memphis runs the city's tennis centers. To reserve at Leftwich, Eldon Roark or Wolbrecht, call the center, go in, or use an online account. Anyone can reserve up to two days ahead, or five days with a Player Card, which you buy. If you cancel less than 24 hours before, you still pay."
+  ],
+  [
+   "Prices",
+   "Prices are per court for an hour and a half. Outdoor courts are $16 at Leftwich, $14 at Wolbrecht and $10 at Eldon Roark. Indoor courts are $40, $32 and $26."
+  ],
+  [
+   "Free court times",
+   "Eldon Roark's eight outdoor courts are free on Wednesdays from 9 a.m. to 9 p.m. On Fridays from 5:30 to 7:30 p.m. its indoor and outdoor courts are all free. There are no reservations for these times, and you can sign up for a court up to 30 minutes early."
+  ],
+  [
+   "Kids",
+   "Juniors can play free on any court that isn't reserved. An adult playing with a junior pays half. A paid reservation comes first."
+  ],
+  [
+   "Hours",
+   "Eldon Roark and Wolbrecht are open from 7:30 a.m. to 9 p.m. Monday through Thursday, and until 7:30 p.m. Friday through Sunday. Leftwich has the same hours, except that it opens at 6:30 a.m. on Tuesday and Thursday and stays open until 9 p.m. on Friday. City parks are open from 6 a.m. to 8 p.m. in summer and until 6 p.m. in winter."
+  ],
+  [
+   "Closed right now",
+   "Bellevue Tennis Center, at 1239 Orgill Ave, and Wooddale Tennis Center, at 3391 Castleman St, are both closed for renovation, so we don't count their 12 outdoor courts. In July 2026 the city expected Bellevue's indoor work to be done by late fall or early winter, but on December 31 its page still said closed. Wooddale's page doesn't give a date. Call 901-859-8822 for Bellevue and 901-767-2889 for Wooddale."
+  ],
+  [
+   "T.O. Fuller State Park",
+   "The state park has two courts inside the city, and entry is free. It's open from 30 minutes before sunrise to 30 minutes after sunset."
+  ],
+  [
+   "Lights",
+   "The city says Hickory Hill's courts have lights and Glenview's don't. The company that made Leftwich's lights says all 24 outdoor courts there have them. At Eldon Roark, Frayser, Raleigh and Wolbrecht we saw the light poles on aerial photos. We didn't find lights listed for the other parks, and we haven't checked that every light works."
+  ],
+  [
+   "Not there anymore",
+   "The city's page for Alonzo Weaver Park still lists two tennis courts. We found none there on a photo from December 2025."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis Memphis: prices",
+   "https://tennismemphis.org/court-rental-rates-and-policies/"
+  ],
+  [
+   "free court times",
+   "https://tennismemphis.org/public-service-court-time/"
+  ],
+  [
+   "the tennis centers",
+   "https://tennismemphis.org/tennis-centers/"
+  ],
+  [
+   "the city's tennis page",
+   "https://memphisparks.com/activity/tennis/"
+  ],
+  [
+   "the city's July 2026 newsletter",
+   "https://content.govdelivery.com/accounts/TNMEMPHIS/bulletins/423056e"
+  ],
+  [
+   "Leftwich's lights",
+   "https://sportsbeams.com/projects/leftwich-tennis-center/"
+  ],
+  [
+   "T.O. Fuller State Park",
+   "https://www.americasstateparks.org/state-park/t-o-fuller-state-park/"
+  ]
+ ],
+ "source_from": "the City of Memphis and Tennis Memphis",
+ "source_note": "We counted the courts on aerial photos from November and December 2025. The city's page says University Park has four tennis courts, but the photo shows three, next to four pickleball courts.",
+ "labels": [
+  [
+   "Downtown",
+   35.1465,
+   -90.052
+  ],
+  [
+   "Midtown",
+   35.139,
+   -90.005
+  ],
+  [
+   "East Memphis",
+   35.112,
+   -89.885
+  ],
+  [
+   "Whitehaven",
+   35.018,
+   -90.035
+  ],
+  [
+   "Cordova",
+   35.156,
+   -89.776
+  ],
+  [
+   "Airport",
+   35.048,
+   -89.979
+  ],
+  [
+   "Frayser",
+   35.225,
+   -90.025
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Leftwich Tennis Center",
+   "area": "Tennis centers",
+   "lat": 35.115154,
+   "lon": -89.922846,
+   "address": "4145 Southern Ave, in Audubon Park",
+   "courts": 24,
+   "lit": 24,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "$16 for an hour and a half. 12 indoor courts too",
+   "phone": "901-636-2700",
+   "url": "https://memphisparks.com/park/audubon-park/"
+  },
+  {
+   "name": "Eldon Roark Tennis Center",
+   "area": "Tennis centers",
+   "lat": 35.030607,
+   "lon": -90.013339,
+   "address": "1500 Finley Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "$10 for an hour and a half, free on Wednesdays from 9 a.m. 4 indoor courts too",
+   "phone": "901-332-0546",
+   "url": "https://memphisparks.com/park/raines-finley-park-whitehaven-community-center/"
+  },
+  {
+   "name": "Frayser Tennis Center",
+   "area": "Tennis centers",
+   "lat": 35.2067,
+   "lon": -90.004914,
+   "address": "2907 N Watkins St",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Free",
+   "phone": "901-636-2700",
+   "url": "https://memphisparks.com/park/frayser-park-ed-rice-community-center/"
+  },
+  {
+   "name": "Raleigh Tennis Center",
+   "area": "Tennis centers",
+   "lat": 35.2253,
+   "lon": -89.91116,
+   "address": "3680 Powers Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Free",
+   "phone": "901-709-0577",
+   "url": "https://memphisparks.com/park/harry-c-pierotti-park-raleigh-community-center/"
+  },
+  {
+   "name": "Wolbrecht Tennis Center",
+   "area": "Tennis centers",
+   "lat": 35.0922,
+   "lon": -89.85908,
+   "address": "1645 Ridgeway Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "$14 for an hour and a half. 2 indoor courts too",
+   "phone": "901-767-2889",
+   "url": "https://memphisparks.com/park/wolbrecht-tennis-center/"
+  },
+  {
+   "name": "Hickory Hill Park",
+   "area": "Parks",
+   "lat": 35.044246,
+   "lon": -89.85185,
+   "address": "3910 Ridgeway Rd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://memphisparks.com/park/hickory-hill-park-community-center/"
+  },
+  {
+   "name": "University Park",
+   "area": "Parks",
+   "lat": 35.166533,
+   "lon": -89.99034,
+   "address": "University St and Edward Ave",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "4 pickleball courts next to them",
+   "url": "https://memphisparks.com/park/university-park/"
+  },
+  {
+   "name": "Bert Ferguson Park",
+   "area": "Parks",
+   "lat": 35.13981,
+   "lon": -89.781293,
+   "address": "8505 Trinity Rd, Cordova",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://memphisparks.com/park/bert-ferguson-park-community-center/"
+  },
+  {
+   "name": "Glenview Park",
+   "area": "Parks",
+   "lat": 35.115851,
+   "lon": -90.0007,
+   "address": "1141 S Barksdale St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://memphisparks.com/park/glenview-park-community-center/"
+  },
+  {
+   "name": "Martin Luther King Jr. Riverside Park",
+   "area": "Parks",
+   "lat": 35.08994,
+   "lon": -90.083884,
+   "address": "South Pkwy W at Riverside Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked badly worn",
+   "url": "https://memphisparks.com/park/martin-luther-king-jr-riverside-park/"
+  },
+  {
+   "name": "T.O. Fuller State Park",
+   "area": "Parks",
+   "lat": 35.067268,
+   "lon": -90.112481,
+   "address": "W Mitchell Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "State park, free to enter",
+   "phone": "901-543-7581"
+  },
+  {
+   "name": "Gaisman Park",
+   "area": "Parks",
+   "lat": 35.159742,
+   "lon": -89.91925,
+   "address": "4223 Macon Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://memphisparks.com/park/gaisman-park-community-center/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bellevue Tennis Center": "Closed for renovation (4 outdoor, 2 indoor), no reopening date on its page",
+  "Wooddale Tennis Center": "Closed for renovation (8 outdoor), no reopening date on its page",
+  "Alonzo Weaver Park": "City page lists 2 courts, no tennis court on the December 2025 photo",
+  "Schools, colleges, clubs, apartments and homes": "No word on public hours, or private"
+ }
+}
