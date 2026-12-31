@@ -1,0 +1,413 @@
+{
+ "city": "Green Bay",
+ "state": "WI",
+ "gov": "the City of Green Bay",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "groups": [
+  "Parks with lights",
+  "Parks without lights"
+ ],
+ "locality": {
+  "Parks with lights": "Green Bay",
+  "Parks without lights": "Green Bay"
+ },
+ "words": {
+  "title": "Public tennis courts in Green Bay, Wisconsin: map, lights and indoor",
+  "desc": "{courts} public tennis courts at {parks} city parks in Green Bay, Wisconsin: which have lights, which share lines with pickleball, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Green Bay, Wisconsin. Five parks have lights. The biggest groups are seven courts each at Fisk Park and Joannes Park.",
+  "sub": "We found no city page for reserving a tennis court and no court fee, so plan to walk on when a court is free. City parks are open from 6 a.m. to 10 p.m.",
+  "indoor_head": "Indoor tennis in and near Green Bay",
+  "indoor": "Three places have indoor courts that people who aren't members can rent. Call ahead to reserve."
+ },
+ "indoor_pages": [
+  [
+   "Wisconsin",
+   "/indoor-tennis/wisconsin/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.greenbaywi.gov/DocumentCenter/View/14603",
+  "text": "The city's park plan (PDF)",
+  "more": [
+   [
+    "Pickleball in city parks",
+    "https://www.greenbaywi.gov/869/Pickleball"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city's pages don't show a way to reserve a tennis court or a price for one."
+  ],
+  [
+   "Hours",
+   "Every one of these parks is open from 6 a.m. to 10 p.m."
+  ],
+  [
+   "Lights",
+   "The city's park plan lists lighted tennis courts at Astor, Beaumont, Edison, Eisenhower and John Muir parks. It doesn't say when they go off."
+  ],
+  [
+   "Free lessons for kids",
+   "In summer 2026 the city's free Parkee program (ages 6 to 18) had a tennis visit at ten of these parks: Astor, Beaumont, Enos Colburn, Farlin, Fisk, Fritsch, Joannes, John Muir, Marquette and Red Smith. The dates for 2027 aren't out yet."
+  ],
+  [
+   "Pickleball",
+   "Twelve of the courts have pickleball lines too. Edison Park has six courts just for pickleball and Murphy Park has four, so try those first if you want pickleball."
+  ],
+  [
+   "Next to the high schools",
+   "Fisk Park is beside West High and Joannes Park is beside East High. Both are city parks, but school teams may be using the courts in season."
+  ],
+  [
+   "No tennis here anymore",
+   "Murphy Park's two tennis courts became four pickleball courts in 2024. The old courts at Danz Park are due to become a small soccer pitch in 2027."
+  ],
+  [
+   "What may change",
+   "The city's plan says it may close some courts that need big repairs and build fewer, larger groups instead. Pickleball players have also asked for Edison Park's last two tennis courts."
+  ],
+  [
+   "School courts",
+   "Southwest High and Preble High have seven courts each. We found no official word that anyone can walk on, so we left them out."
+  ],
+  [
+   "Just outside the city",
+   "Pioneer Park in Ashwaubenon has seven courts and Green Isle Park in Allouez has four. They aren't in Green Bay, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "park plan 2025-2029 (PDF)",
+   "https://www.greenbaywi.gov/DocumentCenter/View/14603"
+  ],
+  [
+   "pickleball",
+   "https://www.greenbaywi.gov/869/Pickleball"
+  ],
+  [
+   "Parkee program",
+   "https://www.greenbaywi.gov/397/Parkee-Program"
+  ],
+  [
+   "current park projects",
+   "https://www.greenbaywi.gov/1009/Current-Projects"
+  ],
+  [
+   "Fisk Park",
+   "https://www.greenbaywi.gov/Facilities/Facility/Details/Hiram-C-Fisk-80"
+  ],
+  [
+   "Joannes Park",
+   "https://www.greenbaywi.gov/Facilities/Facility/Details/Joannes-91"
+  ]
+ ],
+ "source_from": "the City of Green Bay",
+ "source_note": "We also counted every court on aerial photos from May 2025. The city's plan says it has 48 tennis courts on its own land, and our count of the parks comes to the same number.",
+ "sources_differ": [
+  "Fisk Park: the city's park page says one tennis court; its plan and the aerial photo show seven.",
+  "Fort Howard Park: the park page says one tennis court; the plan and the photo show two.",
+  "MacArthur Family Park: called Beaver Dam Park in the city's plan, with the address 1402 Springdale Ln."
+ ],
+ "labels": [
+  [
+   "W Mason St",
+   44.5205,
+   -88.1075
+  ],
+  [
+   "E Mason St",
+   44.4846,
+   -87.9176
+  ],
+  [
+   "Shawano Ave",
+   44.5293,
+   -88.0555
+  ],
+  [
+   "University Ave",
+   44.524,
+   -87.9454
+  ],
+  [
+   "Velp Ave",
+   44.542,
+   -88.03
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Astor Park",
+   "area": "Parks with lights",
+   "lat": 44.49896,
+   "lon": -88.00961,
+   "address": "1100 Porlier St",
+   "zip": "54301",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Astor-86",
+   "pickleball": 1
+  },
+  {
+   "name": "Beaumont Park",
+   "area": "Parks with lights",
+   "lat": 44.50407,
+   "lon": -88.05094,
+   "address": "1600 Sue Ln",
+   "zip": "54304",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Beaumont-103",
+   "pickleball": 2
+  },
+  {
+   "name": "Edison Park",
+   "area": "Parks with lights",
+   "lat": 44.49179,
+   "lon": -87.95012,
+   "address": "442 Alpine Dr",
+   "zip": "54302",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Edison-61",
+   "pickleball": 2,
+   "note": "Six more courts here are just for pickleball"
+  },
+  {
+   "name": "Eisenhower Park",
+   "area": "Parks with lights",
+   "lat": 44.48789,
+   "lon": -87.98343,
+   "address": "1762 Amy St",
+   "zip": "54302",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Eisenhower-74",
+   "note": "The surface looked worn in May 2025"
+  },
+  {
+   "name": "John Muir Park",
+   "area": "Parks with lights",
+   "lat": 44.51242,
+   "lon": -88.08009,
+   "address": "1761 Biemeret St",
+   "zip": "54304",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/John-Muir-15",
+   "pickleball": 1,
+   "note": "The surface looked worn in May 2025"
+  },
+  {
+   "name": "Baird Park",
+   "area": "Parks without lights",
+   "lat": 44.51119,
+   "lon": -87.93682,
+   "address": "2910 Humboldt Rd",
+   "zip": "54311",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Henry-S-Baird-98",
+   "pickleball": 1
+  },
+  {
+   "name": "Enos Colburn Park",
+   "area": "Parks without lights",
+   "lat": 44.51469,
+   "lon": -88.05952,
+   "address": "901 S Fisk St",
+   "zip": "54304",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Enos-Colburn-96",
+   "pickleball": 1,
+   "note": "The surface looked worn in May 2025"
+  },
+  {
+   "name": "Farlin Park",
+   "area": "Parks without lights",
+   "lat": 44.51507,
+   "lon": -87.98574,
+   "address": "1510 Harold St",
+   "zip": "54302",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Farlin-76",
+   "note": "The city's park plan calls for repairing or replacing these courts"
+  },
+  {
+   "name": "Fisk Park",
+   "area": "Parks without lights",
+   "lat": 44.52338,
+   "lon": -88.03283,
+   "address": "995 Dousman St",
+   "zip": "54303",
+   "courts": 7,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Hiram-C-Fisk-80",
+   "note": "Next to Green Bay West High School"
+  },
+  {
+   "name": "Fort Howard Park",
+   "area": "Parks without lights",
+   "lat": 44.52913,
+   "lon": -88.01883,
+   "address": "714 Augusta St",
+   "zip": "54303",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Fort-Howard-82",
+   "note": "The surface looked worn in May 2025"
+  },
+  {
+   "name": "Fritsch Park",
+   "area": "Parks without lights",
+   "lat": 44.52805,
+   "lon": -88.1216,
+   "address": "700 LaCount Rd",
+   "zip": "54313",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Ted-Fritsch-85",
+   "pickleball": 1,
+   "note": "The tennis lines were almost gone in May 2025"
+  },
+  {
+   "name": "Joannes Park",
+   "area": "Parks without lights",
+   "lat": 44.50568,
+   "lon": -87.99147,
+   "address": "215 S Baird St",
+   "zip": "54301",
+   "courts": 7,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Joannes-91",
+   "note": "Next to Green Bay East High School"
+  },
+  {
+   "name": "MacArthur Family Park",
+   "area": "Parks without lights",
+   "lat": 44.51887,
+   "lon": -88.08747,
+   "address": "1331 Hobart Dr",
+   "zip": "54304",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/MacArthur-Family-Park-105",
+   "note": "Used to be called Beaver Dam Park"
+  },
+  {
+   "name": "Marquette Park",
+   "area": "Parks without lights",
+   "lat": 44.51138,
+   "lon": -88.04469,
+   "address": "1061 Hickory Hill Dr",
+   "zip": "54304",
+   "courts": 3,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Marquette-12",
+   "pickleball": 1,
+   "note": "The surface looked faded in May 2025"
+  },
+  {
+   "name": "Perkins Park",
+   "area": "Parks without lights",
+   "lat": 44.5371,
+   "lon": -88.05202,
+   "address": "600 N Fisk St",
+   "zip": "54303",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Perkins-165"
+  },
+  {
+   "name": "Red Smith Park",
+   "area": "Parks without lights",
+   "lat": 44.54683,
+   "lon": -87.90698,
+   "address": "2820 Durham Rd",
+   "zip": "54311",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Red-Smith-167",
+   "pickleball": 2
+  },
+  {
+   "name": "Tank Park",
+   "area": "Parks without lights",
+   "lat": 44.51088,
+   "lon": -88.03483,
+   "address": "830 Fifth St",
+   "zip": "54304",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/Tank-118",
+   "note": "The surface looked worn in May 2025"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Murphy Park": "Its two tennis courts became four pickleball courts in 2024",
+  "Danz Park": "Old tennis courts; the city plans a small soccer pitch on them in 2027",
+  "Green Bay Southwest High School": "7 courts, no official word that anyone can walk on",
+  "Green Bay Preble High School": "7 courts, no official word that anyone can walk on",
+  "Notre Dame de la Baie Academy": "8 courts, private school",
+  "Oneida Golf & Country Club": "7 courts, members only",
+  "Green Isle Park, Webster Park, Langlade Park and East Lawn Park": "Outside the city",
+  "Pioneer Park": "7 courts in Ashwaubenon, outside the city"
+ }
+}

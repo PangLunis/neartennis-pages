@@ -1,6 +1,6 @@
 {
- "version": 2026123115,
- "generated": "2026-12-31T15:56:16",
+ "version": 2026123116,
+ "generated": "2026-12-31T16:44:00",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -35829,20 +35829,25 @@
     "factId": "western-racquet-fitness-club-green-bay",
     "name": "Western Racquet & Fitness Club",
     "publicPlay": "yes",
-    "publicPlayNote": "Court time is $30/hour standard, with a $20/hour non-member rate on weekends and non-prime hours.",
+    "publicPlayNote": "Six indoor courts here, and four more at Four Seasons Tennis Club, which the club also runs. The standard court price is $30 an hour, split among the players, and non-members may pay a guest fee on top. Friday to Sunday non-members pay $20 an hour with no guest fee.",
     "accessLabel": null,
     "nonMemberRate": "$20–$30/hr",
-    "hours": null,
+    "hours": "Mon-Thu 5am-10pm, Fri 5am-8pm, Sat-Sun 7am-7pm",
     "seasonal": null,
     "indoor": true,
-    "indoorCourts": 10,
+    "indoorCourts": 6,
     "surfaces": null,
     "phone": "+1 (920) 497-1161",
-    "website": "https://westernracquet.com",
+    "website": "https://www.westernracquet.com/",
     "bookingURL": null,
-    "sourceURL": "https://westernracquet.com/tennis",
-    "checked": "2026-12-16",
+    "sourceURL": "https://www.westernracquet.com/tennis",
+    "checked": "2026-12-31",
     "dues": [
+     {
+      "plan": "Individual",
+      "price": "$79",
+      "period": "month"
+     },
      {
       "plan": "Non-Primetime Single",
       "price": "$119",
@@ -35854,9 +35859,9 @@
       "period": "month"
      }
     ],
-    "initiationFee": null,
-    "duesNote": "Prime time is Mon-Thu 3pm-8pm; the standard court rate is $30 an hour.",
-    "duesURL": "https://westernracquet.com/tennis"
+    "initiationFee": "$79",
+    "duesNote": "Adding a family member to the $79 plan costs $25 a month each. The two Non-Primetime plans need a 12-month agreement; prime time is Mon-Thu 3pm-8pm. Members pay $10 an hour for a court Friday to Sunday.",
+    "duesURL": "https://www.westernracquet.com/individual"
    }
   },
   {
@@ -68943,6 +68948,91 @@
     "initiationFee": "$100 with a one-year agreement; $254 to $564 without",
     "duesNote": "2027 prices, plus tax. Outdoor clay courts are included; indoor courts cost about $22 an hour.",
     "duesURL": "https://www.racmn.com/membership/membership-pricing"
+   }
+  },
+  {
+   "id": "four-seasons-tennis-club-green-bay",
+   "name": "Four Seasons Tennis Club",
+   "aliases": [
+    "Four Seasons Tennis Club Green Bay"
+   ],
+   "lat": 44.46355,
+   "lon": -88.05136,
+   "address": "3600 Riverside Dr, Green Bay, WI 54301",
+   "facts": {
+    "factId": "four-seasons-tennis-club-green-bay",
+    "name": "Four Seasons Tennis Club",
+    "publicPlay": "yes",
+    "publicPlayNote": "Four indoor courts run by Western Racquet & Fitness Club; call the club to reserve. The standard court price is $30 an hour, split among the players, and non-members may pay a guest fee on top. Friday to Sunday non-members pay $20 an hour with no guest fee. Pickleball is played here every day from 9 a.m. to 1 p.m. and some evenings.",
+    "accessLabel": null,
+    "nonMemberRate": "$20–$30/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (920) 497-1161",
+    "website": "https://www.westernracquet.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.westernracquet.com/tennis",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "green-bay-tennis-center-de-pere",
+   "name": "Green Bay Tennis Center",
+   "aliases": [
+    "GBTC"
+   ],
+   "lat": 44.46039,
+   "lon": -88.12008,
+   "address": "1516 Fernando Dr, De Pere, WI 54115",
+   "facts": {
+    "factId": "green-bay-tennis-center-de-pere",
+    "name": "Green Bay Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Six indoor courts. A court is $63 an hour for non-members and $31.50 for members. Call to reserve. A ball machine is $15 an hour on top of the court.",
+    "accessLabel": null,
+    "nonMemberRate": "$63/hr",
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 6,
+    "surfaces": null,
+    "phone": "+1 (920) 347-3080",
+    "website": "https://gogbtc.com/",
+    "bookingURL": null,
+    "sourceURL": "https://gogbtc.com/court-rates",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Single adult, plus court fees",
+      "price": "$60.50",
+      "period": "month"
+     },
+     {
+      "plan": "Single adult, no court fees",
+      "price": "$120.75",
+      "period": "month"
+     },
+     {
+      "plan": "Family, plus court fees",
+      "price": "$120.75",
+      "period": "month"
+     },
+     {
+      "plan": "Family, no court fees",
+      "price": "$241",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Paying by the quarter or the year costs less a month.",
+    "duesURL": "https://gogbtc.com/single-adult"
    }
   }
  ]
