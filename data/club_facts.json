@@ -1,6 +1,6 @@
 {
- "version": 2026123014,
- "generated": "2026-12-30T22:16:10",
+ "version": 2026123101,
+ "generated": "2026-12-31T06:57:07",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -48789,7 +48789,7 @@
     "factId": "fretz-tennis-center-dallas",
     "name": "Fretz Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Outdoor only; anyone can create an account and reserve courts by the hour online, in the app or at the front desk.",
+    "publicPlayNote": "City tennis center, outdoor courts. Anyone can make an account and book up to 3 days ahead (today counts as one) for up to 90 minutes. Not a member? Ask for the price when you book.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Mon-Fri 8AM-10PM · Sat-Sun 8AM-8PM",
@@ -48801,11 +48801,22 @@
     "website": "https://www.impactactivities.com/fretz",
     "bookingURL": null,
     "sourceURL": "https://www.impactactivities.com/fretz",
-    "checked": "2026-12-13",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$25",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$54",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "Individual $69.99, Family $99.99",
+    "duesNote": "Good at all Impact Activities centers in Texas: a free outdoor court for 90 minutes a day, booked up to 8 days ahead. New memberships are on sale again from January 4, 2027.",
+    "duesURL": "https://www.impactactivities.com/fretz/membership"
    }
   },
   {
@@ -48886,7 +48897,7 @@
     "publicPlayNote": "Non-members can book courts online for $8 per person per hour, 2-player minimum, up to 3 days ahead.",
     "accessLabel": null,
     "nonMemberRate": "$8/hr a person",
-    "hours": null,
+    "hours": "Daily 7AM-10PM",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
@@ -48895,7 +48906,7 @@
     "website": "https://thecourtsatcypresswaters.com",
     "bookingURL": "https://book.thecourtsatcypresswaters.com/book/thecourtsatcypresswaters",
     "sourceURL": "https://thecourtsatcypresswaters.com",
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "dues": [
      {
       "plan": "Individual (non-resident)",
@@ -49838,7 +49849,7 @@
     "factId": "lb-houston-tennis-center-dallas",
     "name": "LB Houston Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Reserve a court by the hour in the Impact Activities app or at the front desk. You'll need an account.",
+    "publicPlayNote": "City tennis center, outdoor courts. Anyone can make an account and book up to 3 days ahead (today counts as one) for up to 90 minutes. Not a member? Ask for the price when you book.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Mon-Fri 8AM-10PM · Sat-Sun 8AM-8PM",
@@ -49850,11 +49861,22 @@
     "website": "https://www.impactactivities.com/lbhouston",
     "bookingURL": null,
     "sourceURL": "https://www.impactactivities.com/lbhouston",
-    "checked": "2026-12-13",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$25",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$54",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "Individual $69.99, Family $99.99",
+    "duesNote": "Good at all Impact Activities centers in Texas: a free outdoor court for 90 minutes a day, booked up to 8 days ahead. New memberships are on sale again from January 4, 2027.",
+    "duesURL": "https://www.impactactivities.com/lbhouston/membership"
    }
   },
   {
@@ -50475,28 +50497,39 @@
    "aliases": [],
    "lat": 32.797254,
    "lon": -96.741024,
-   "address": "6200 E Grand Ave, Dallas, TX 75223",
+   "address": "6220 E Grand Ave, Dallas, TX 75223",
    "facts": {
     "factId": "samuell-grand-tennis-center-dallas",
     "name": "Samuell Grand Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City-owned public tennis center; courts can be reserved a day ahead for 1.5 hours of general play.",
+    "publicPlayNote": "City tennis center, outdoor courts. Anyone can make an account and book up to 3 days ahead (today counts as one) for up to 90 minutes. Not a member? Ask for the price when you book.",
     "accessLabel": null,
     "nonMemberRate": null,
-    "hours": "Mon-Thu 9am-9pm, Fri 9am-7pm, Sat 8:30am-7pm, Sun 9am-6pm; closed 2pm-4pm Mon-Fri",
+    "hours": "Mon-Fri 8AM-9PM · Sat-Sun 8AM-8PM",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
     "surfaces": null,
     "phone": "+1 (469) 250-7887",
-    "website": "https://www.dallasparks.org/facilities/facility/details/Samuell-Grand-Tennis-Center-53",
+    "website": "https://www.impactactivities.com/samuellgrand",
     "bookingURL": null,
-    "sourceURL": "https://www.dallasparks.org/facilities/facility/details/Samuell-Grand-Tennis-Center-53",
-    "checked": "2026-12-16",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "sourceURL": "https://www.impactactivities.com/samuellgrand",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$25",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$54",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "Individual $69.99, Family $99.99",
+    "duesNote": "Good at all Impact Activities centers in Texas: a free outdoor court for 90 minutes a day, booked up to 8 days ahead. New memberships are on sale again from January 4, 2027.",
+    "duesURL": "https://www.impactactivities.com/samuellgrand/membership"
    }
   },
   {
@@ -67634,6 +67667,101 @@
     "bookingURL": null,
     "sourceURL": "https://huntinghillscc.com/racquetsports",
     "checked": "2026-12-30",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "aaron-family-jcc-dallas",
+   "name": "Aaron Family JCC",
+   "aliases": [
+    "Zahler Funk Tennis Facility",
+    "The J Dallas"
+   ],
+   "lat": 32.899395,
+   "lon": -96.77203,
+   "address": "7900 Northaven Rd, Dallas, TX 75230",
+   "facts": {
+    "factId": "aaron-family-jcc-dallas",
+    "name": "Aaron Family JCC",
+    "publicPlay": "limited",
+    "publicPlayNote": "Only members can reserve its eight lighted courts. Non-members can join the open drills: $35 for one hour, $40 for an hour and a half.",
+    "accessLabel": "Classes open to non-members",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 8AM-9PM · Fri-Sun 8AM-6PM (pro shop hours)",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (214) 239-7154",
+    "website": "https://jccdallas.org/racquet-sports/tennis/",
+    "bookingURL": null,
+    "sourceURL": "https://jccdallas.org/racquet-sports/tennis/",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "cooper-fitness-center-dallas",
+   "name": "Cooper Fitness Center",
+   "aliases": [],
+   "lat": 32.914778,
+   "lon": -96.801518,
+   "address": "12100 Preston Rd, Dallas, TX 75230",
+   "facts": {
+    "factId": "cooper-fitness-center-dallas",
+    "name": "Cooper Fitness Center",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with four lighted tennis courts. Non-members can join the adult drills for $30 and take private lessons.",
+    "accessLabel": "Lessons and programs",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5AM-9:30PM · Sat 5:30AM-8:30PM · Sun 11AM-7PM (club hours)",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (972) 233-4832",
+    "website": "https://www.cooperaerobics.com/cooper-fitness-center/sports-coaching-tennis-programs/",
+    "bookingURL": null,
+    "sourceURL": "https://www.cooperaerobics.com/cooper-fitness-center/sports-coaching-tennis-programs/",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "springside-athletic-club-akron",
+   "name": "Springside Athletic Club",
+   "aliases": [],
+   "lat": 41.139135,
+   "lon": -81.643531,
+   "address": "215 Springside Dr, Akron, OH 44333",
+   "facts": {
+    "factId": "springside-athletic-club-akron",
+    "name": "Springside Athletic Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Membership club with five indoor and six outdoor courts. Outdoor courts come with a membership; members book indoor courts by the hour.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 5,
+    "surfaces": null,
+    "phone": "+1 (330) 666-3778",
+    "website": "https://www.springsideathleticclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.springsideathleticclub.com/tennis",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
