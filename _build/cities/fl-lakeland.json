@@ -1,0 +1,192 @@
+{
+ "city": "Lakeland",
+ "state": "FL",
+ "gov": "City of Lakeland",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Lakeland, Florida: map, lights and hours",
+  "desc": "{courts} public tennis courts at {parks} places in Lakeland, Florida, 31 of them with lights. Where they are, when they're open, and how to get the lights on. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Lakeland, Florida, all of them hard courts. The Beerman Family Tennis Center has 18.",
+  "sub": "31 of them have lights, but each place has its own way of turning them on and its own closing time.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daytime courts"
+ },
+ "book": {
+  "url": "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/tennis-pickleball/",
+  "text": "The city's tennis page",
+  "phone": "863-834-2374",
+  "more": [
+   [
+    "Sign up for classes",
+    "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/online-registration/"
+   ],
+   [
+    "Kelly Recreation Complex",
+    "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/kelly-recreation-complex/"
+   ],
+   [
+    "Lake Parker Park",
+    "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/lake-parker-park/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "The city's tennis page gives no court fee, only $5 for lights at the Beerman center. The city also sells an activity pass that covers \"open tennis\", so call 863-834-2374 to ask if you need to pay."
+  ],
+  [
+   "Activity pass",
+   "It costs $150 for half a year or $300 for a year from age 14 to 59, and $120 or $240 from age 60. It also covers the weight rooms, swimming and some fitness classes."
+  ],
+  [
+   "Playing after dark",
+   "The Beerman center and Kelly are lit until 9 p.m., Monday to Friday. Woodlake is open until 8 p.m. every day, so it's the one for a weekend evening."
+  ],
+  [
+   "Beerman pro shop",
+   "Open Monday to Friday 9 a.m. to 9 p.m., and Saturday 9 a.m. to 1 p.m. The courts open an hour earlier. The center also has two racquetball courts."
+  ],
+  [
+   "Can I reserve a court?",
+   "We found no way to reserve one on the city's site. Simpson Park is first come, first served, and the city sometimes uses its court for other programs."
+  ],
+  [
+   "Pickleball",
+   "There are eight pickleball courts at Kelly, six at Woodlake, and six at Lake Parker Park, where you use Gate 4 at 820 E Robson St. The two tennis courts at Lake Parker have pickleball lines too."
+  ],
+  [
+   "Just outside the city",
+   "Hunt Fountain Park, 2020 Duff Rd, is a Polk County park north of Lakeland with two tennis courts. They aren't in our count."
+  ],
+  [
+   "Indoor tennis",
+   "We don't know of any indoor tennis courts in or near Lakeland."
+  ],
+  [
+   "College and school courts",
+   "Florida Southern College, Southeastern University and some high schools have courts. We found nothing that says when the public can use them, so we don't count them."
+  ],
+  [
+   "Questions",
+   "Call the tennis pro shop at 863-834-2374, or Lakeland's parks department at 863-834-2233."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Lakeland: tennis and pickleball",
+   "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/tennis-pickleball/"
+  ],
+  [
+   "City of Lakeland: Kelly Recreation Complex",
+   "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/kelly-recreation-complex/"
+  ],
+  [
+   "City of Lakeland: Lake Parker Park",
+   "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/lake-parker-park/"
+  ],
+  [
+   "City of Lakeland: Simpson Park Community Center",
+   "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/simpson-park-community-center/"
+  ],
+  [
+   "Polk County: Hunt Fountain Park",
+   "https://www.polkfl.gov/park/hunt-fountain-park/"
+  ]
+ ],
+ "source_note": "We checked every court count on aerial photos from January 29, 2026.",
+ "sources_differ": [
+  "Simpson Park: the tennis page says Martin Luther King Jr Blvd, the center's own page Ave"
+ ],
+ "labels": [],
+ "parks": [
+  {
+   "name": "Beerman Family Tennis Center",
+   "lat": 28.0121124,
+   "lon": -81.9440342,
+   "address": "1000 E Edgewood Dr",
+   "zip": "33803",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/tennis-pickleball/",
+   "lights": true,
+   "note": "Open 8 a.m. to 9 p.m. every day. Lights are $5, Monday to Friday, paid in the pro shop",
+   "surface": "Hard",
+   "phone": "863-834-2374"
+  },
+  {
+   "name": "Woodlake Park",
+   "lat": 28.0016886,
+   "lon": -81.9356909,
+   "address": "3415 New Jersey Rd",
+   "zip": "33803",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/tennis-pickleball/",
+   "lights": true,
+   "note": "Open 8 a.m. to 8 p.m. every day. The lights are on timers and there's no staff. Next to six pickleball courts",
+   "surface": "Hard"
+  },
+  {
+   "name": "Kelly Recreation Complex",
+   "lat": 28.0007481,
+   "lon": -81.9613791,
+   "address": "404 Imperial Blvd",
+   "zip": "33803",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/kelly-recreation-complex/",
+   "lights": true,
+   "note": "Open from dawn to dusk, and until 9 p.m. Monday to Friday. Ask inside the building for the lights. Next to eight pickleball courts",
+   "surface": "Hard",
+   "phone": "863-834-3284"
+  },
+  {
+   "name": "Lake Parker Park",
+   "lat": 28.07769,
+   "lon": -81.94755,
+   "address": "910 E Granada St",
+   "zip": "33805",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/lake-parker-park/",
+   "note": "Use Gate 1. The park is open 7 a.m. to 8 p.m., and the hours change with the season",
+   "surface": "Hard",
+   "phone": "863-834-2233",
+   "pickleball": 2
+  },
+  {
+   "name": "Simpson Park Community Center",
+   "lat": 28.0685746,
+   "lon": -81.9600576,
+   "address": "1725 Martin Luther King Jr Ave",
+   "zip": "33805",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.lakelandgov.net/departments/parks-recreation-and-cultural-arts/simpson-park-community-center/",
+   "note": "Open from dawn to dusk, first come, first served. The court is behind the building, between two basketball courts",
+   "surface": "Hard",
+   "phone": "863-834-2577"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Hunt Fountain Park": "2 courts, Polk County, outside the city",
+  "Florida Southern College": "10 courts, no word on public hours",
+  "Southeastern University": "2 courts, no word on public hours",
+  "Kathleen, Lake Gibson and George Jenkins high schools": "4, 6 and 8 courts, no word on public hours",
+  "Lakeland Yacht & Country Club, Grasslands": "5 courts each, members only",
+  "Neighborhood and apartment courts": "Private"
+ }
+}
