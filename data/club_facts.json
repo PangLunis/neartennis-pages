@@ -1,6 +1,6 @@
 {
- "version": 2026123103,
- "generated": "2026-12-31T08:27:55",
+ "version": 2026123104,
+ "generated": "2026-12-31T09:14:05",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -24919,9 +24919,9 @@
     "factId": "scarborough-east-tennis-club-columbus",
     "name": "Scarborough East Tennis Club",
     "publicPlay": "yes",
-    "publicPlayNote": "Open court time is bookable online at $36-$40/hr; guests pay a $6 fee per visit (max 3 visits) on top of the court fee.",
+    "publicPlayNote": "Non-members can play up to 3 visits: open court time is $40 an hour, plus a $6 guest fee per visit. The 8am to 9am rate is for members only.",
     "accessLabel": null,
-    "nonMemberRate": "$36–$40/hr + $6 fee",
+    "nonMemberRate": "$40/hr + $6 fee",
     "hours": "Tennis Mon-Thu 8AM-10PM, Fri 8AM-8PM, Sat 8AM-8PM, Sun 8AM-9PM (regular season)",
     "seasonal": null,
     "indoor": true,
@@ -24933,11 +24933,42 @@
     "website": "https://setennisclub.net",
     "bookingURL": null,
     "sourceURL": "https://setennisclub.net/rates/",
-    "checked": "2026-12-05",
-    "dues": null,
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$255",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$370",
+      "period": "year"
+     },
+     {
+      "plan": "Junior",
+      "price": "$145",
+      "period": "year"
+     },
+     {
+      "plan": "Senior (over 70)",
+      "price": "$190",
+      "period": "year"
+     },
+     {
+      "plan": "Play & Learn",
+      "price": "$150",
+      "period": "year"
+     },
+     {
+      "plan": "Quick Start",
+      "price": "$20",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "The membership year runs September 1 to August 31, and new members get 25% off. Indoor court time is extra.",
+    "duesURL": "https://setennisclub.net/rates/"
    }
   },
   {
@@ -26575,7 +26606,7 @@
     "factId": "wickertree-tennis-columbus",
     "name": "Wickertree Tennis",
     "publicPlay": "unknown",
-    "publicPlayNote": null,
+    "publicPlayNote": "A membership club with 8 indoor and 6 outdoor courts. Most of its programs are for members only, so call to ask about guest play.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": null,
@@ -26583,13 +26614,14 @@
     "indoor": true,
     "indoorCourts": 8,
     "surfaces": [
-     "Dynacushion"
+     "Dynacushion",
+     "hard"
     ],
     "phone": "+1 (614) 882-5724",
-    "website": "http://www.wickertree.com",
+    "website": "https://www.wickertree.com",
     "bookingURL": null,
-    "sourceURL": "http://www.wickertree.com/contact.html",
-    "checked": "2026-12-05",
+    "sourceURL": "https://www.wickertree.com/about_us.html",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -64768,11 +64800,11 @@
     "factId": "new-albany-tennis-center-new-albany",
     "name": "New Albany Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Anyone can rent an indoor court up to 7 days ahead. $48 an hour for non-members, $44 on weekdays 9am to 4pm.",
+    "publicPlayNote": "From May 1 to September 30 the courts are outdoors, open to the public and first come, first served. From October 1 to April 30 they are under bubbles, and anyone can rent one up to 7 days ahead: $48 an hour for non-members, $44 on weekdays 9am to 4pm.",
     "accessLabel": null,
     "nonMemberRate": "$44–$48/hr",
     "hours": "Mon-Fri 9am-9pm, Sat-Sun 8:30am-8pm",
-    "seasonal": "Indoors October 1 to April 30",
+    "seasonal": "Indoors October 1 to April 30, outdoors May 1 to September 30",
     "indoor": true,
     "indoorCourts": null,
     "surfaces": null,
@@ -64780,7 +64812,7 @@
     "website": "https://www.newalbanytenniscenter.com/",
     "bookingURL": null,
     "sourceURL": "https://www.newalbanytenniscenter.com/court-rentals",
-    "checked": "2026-12-26",
+    "checked": "2026-12-31",
     "dues": [
      {
       "plan": "Individual (22 and up)",
