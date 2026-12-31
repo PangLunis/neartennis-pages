@@ -1,6 +1,6 @@
 {
- "version": 2026123114,
- "generated": "2026-12-31T15:16:59",
+ "version": 2026123115,
+ "generated": "2026-12-31T15:56:16",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -14492,8 +14492,8 @@
     "RTC Indoor Site"
    ],
    "lat": 44.02235,
-   "lon": -92.502987,
-   "address": "2700 Second St SW, Rochester, MN 55902",
+   "lon": -92.50359,
+   "address": "2700 Country Club Rd SW, Rochester, MN 55902",
    "facts": {
     "factId": "rochester-tennis-connection-indoor-site-rocheste",
     "name": "Rochester Tennis Connection (Indoor Site)",
@@ -14501,7 +14501,7 @@
     "publicPlayNote": "Public players can reserve courts up to 7 days ahead. Courts are $24 an hour Mon-Fri 8am-4pm, or $30 Mon-Fri 4-10pm and weekends, plus tax. Non-members also pay a $10 visit fee per person.",
     "accessLabel": null,
     "nonMemberRate": "$24–$30/hr + $10 fee",
-    "hours": "September - May 8:00am-10:00pm, Daily",
+    "hours": "September - May 8:00am-10:00pm, Daily; shorter hours June - August",
     "seasonal": null,
     "indoor": true,
     "indoorCourts": 6,
@@ -14511,12 +14511,43 @@
     "phone": "+1 (507) 288-4851",
     "website": "https://www.rochestertennis.com",
     "bookingURL": null,
-    "sourceURL": "https://www.rochestertennis.com",
-    "checked": "2026-12-05",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "sourceURL": "https://www.rochestertennis.com/rtc/Facilities/Indoor",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$36",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$54",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$58",
+      "period": "month"
+     },
+     {
+      "plan": "Junior",
+      "price": "$28",
+      "period": "month"
+     },
+     {
+      "plan": "Senior (65+)",
+      "price": "$30",
+      "period": "month"
+     },
+     {
+      "plan": "Senior couple",
+      "price": "$44",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$35",
+    "duesNote": "Plus tax. Members pay the same court price but no visit fee, and they can use the outdoor courts at Kutzky Park too. 5% off if you pay for the year; $100 if you cancel in the first year.",
+    "duesURL": "https://www.rochestertennis.com/rtc/Documents/Indoor_Brochure.pdf"
    }
   },
   {
@@ -68848,6 +68879,70 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "rochester-athletic-club-rochester-mn",
+   "name": "Rochester Athletic Club",
+   "aliases": [
+    "RAC",
+    "Rochester Athletic Club MN"
+   ],
+   "lat": 44.04193,
+   "lon": -92.50761,
+   "address": "3100 19th St NW, Rochester, MN 55901",
+   "facts": {
+    "factId": "rochester-athletic-club-rochester-mn",
+    "name": "Rochester Athletic Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Members' club with 11 indoor courts and six outdoor clay courts. Visitors from more than about 60 miles away can buy a day pass for $25. If you live closer, you need to come with a member, once every 30 days at most ($21).",
+    "accessLabel": "Day pass or with a member",
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 5am-10:30pm, Sat-Sun 7am-9pm (club hours)",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 11,
+    "surfaces": null,
+    "phone": "+1 (507) 282-6000",
+    "website": "https://www.racmn.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.racmn.com/fitness-activities/raquet-sports/tennis",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$144",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$242",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$282",
+      "period": "month"
+     },
+     {
+      "plan": "Parent and child",
+      "price": "$158",
+      "period": "month"
+     },
+     {
+      "plan": "Senior (65+)",
+      "price": "$127",
+      "period": "month"
+     },
+     {
+      "plan": "Senior couple",
+      "price": "$213",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$100 with a one-year agreement; $254 to $564 without",
+    "duesNote": "2027 prices, plus tax. Outdoor clay courts are included; indoor courts cost about $22 an hour.",
+    "duesURL": "https://www.racmn.com/membership/membership-pricing"
    }
   }
  ]

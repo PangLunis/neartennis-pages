@@ -1,0 +1,284 @@
+{
+ "city": "Rochester",
+ "state": "MN",
+ "gov": "the City of Rochester",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "groups": [
+  "Outdoor Tennis Center",
+  "First come, first served"
+ ],
+ "locality": {
+  "Outdoor Tennis Center": "Rochester",
+  "First come, first served": "Rochester"
+ },
+ "words": {
+  "title": "Public tennis courts in Rochester, Minnesota: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} city parks in Rochester, Minnesota: which are free to walk on, which have lights, what the Outdoor Tennis Center costs, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Rochester, Minnesota. Eight are at the Outdoor Tennis Center in Kutzky Park, and the four at Soldiers Field have lights.",
+  "sub": "At eight of the parks, courts are first come, first served. At the Outdoor Tennis Center, anyone can reserve a court for $10 a player from May to September.",
+  "indoor_head": "Indoor tennis in Rochester",
+  "indoor": "Rochester's winters are long, so here's where to play inside. The Rochester Tennis Connection's indoor courts are open to everyone."
+ },
+ "indoor_pages": [
+  [
+   "Minnesota",
+   "/indoor-tennis/minnesota/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.rochestertennis.com/rtc/Facilities/Outdoor",
+  "text": "Outdoor Tennis Center hours and prices",
+  "more": [
+   [
+    "The city's tennis page",
+    "https://www.rochestermn.gov/activities-parks-culture/tennis-courts/"
+   ],
+   [
+    "Summer 2026 classes and prices (PDF)",
+    "https://www.rochestertennis.com/rtc/Documents/Outdoor_Brochure.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city says tennis courts in its parks are first come, first served, except for city leagues and tournaments. We found no court fee outside the Outdoor Tennis Center. For questions, call Parks and Recreation at 507-328-2311."
+  ],
+  [
+   "Outdoor Tennis Center",
+   "Rochester Tennis Connection runs the courts at Kutzky Park for the city. In 2026 the season started May 16, and the listed hours were 8 a.m. to 9 p.m. every day until September 15. To reserve a court, call 507-281-6186."
+  ],
+  [
+   "Prices at the center",
+   "Without a membership you paid $10 a player in 2026. Season memberships were $115 for an adult, $165 for a family, $90 for a senior and $65 for a student, plus tax. Members play and reserve for free. We haven't seen the 2027 prices yet."
+  ],
+  [
+   "Six courts closed until spring",
+   "The city is rebuilding courts 9 to 14 at the Outdoor Tennis Center. In October 2026 it said the fencing, court color and nets should be finished in spring 2027. The center will then have 14 courts, but we only count the eight that aren't being rebuilt."
+  ],
+  [
+   "Lights",
+   "The downtown visitor guide lists the Soldiers Field courts as lighted, and light poles show in the October 2025 aerial photo. We found no sign of lights at the other parks."
+  ],
+  [
+   "Lessons",
+   "In summer 2026 the Outdoor Tennis Center had classes for ages 4 and up. Adult lessons were $68 for four weeks. Call 507-288-4851 to sign up."
+  ],
+  [
+   "Pickleball",
+   "The tennis courts at Goose Egg Park and Allendale Park have pickleball lines too. Cook Park is pickleball only now, with six courts."
+  ],
+  [
+   "School courts",
+   "Century High has 8 courts, Mayo High 7, John Marshall High 7 and Willow Creek Middle School 4. We found no official word that anyone can walk on, so we left them out."
+  ]
+ ],
+ "sources": [
+  [
+   "tennis page",
+   "https://www.rochestermn.gov/activities-parks-culture/tennis-courts/"
+  ],
+  [
+   "Outdoor Tennis Center court news (October 2026)",
+   "https://www.rochestermn.gov/news/posts/rochester-outdoor-tennis-center-receives-200-000-usta-grant-for-court-reconstruction/"
+  ],
+  [
+   "first come, first served rule",
+   "https://www.rochestermn.gov/activities-parks-culture/event-hosting-rentals-reservations/picnic-shelters/"
+  ],
+  [
+   "park map with addresses (PDF, 2012)",
+   "https://www.rochestermn.gov/media/wmcgm4l4/park-trails-map-archive.pdf"
+  ],
+  [
+   "Soldiers Field plan (PDF, 2022)",
+   "https://www.rochestermn.gov/media/rf4jzbd0/soldiersfield_masterplanupdate_october2022.pdf"
+  ],
+  [
+   "Rochester Tennis Connection outdoor courts",
+   "https://www.rochestertennis.com/rtc/Facilities/Outdoor"
+  ],
+  [
+   "Rochester Tennis Connection indoor courts",
+   "https://www.rochestertennis.com/rtc/Facilities/Indoor"
+  ],
+  [
+   "downtown visitor guide on Soldiers Field",
+   "https://www.downtownrochestermn.com/go/soldiers-memorial-field-park"
+  ]
+ ],
+ "source_from": "the City of Rochester, Rochester Tennis Connection and the downtown visitor guide",
+ "source_note": "The city's map of parks with tennis is from 2012, so we looked at every one of them on aerial photos from October 2025 and counted the courts there.",
+ "sources_differ": [
+  "Soldiers Field: four courts in the city's 2022 plan and in the photo, six in the downtown visitor guide.",
+  "Outdoor Tennis Center: the city's tennis page says 14 courts, but six of them are being rebuilt.",
+  "Cook Park: tennis on the 2012 map, pickleball only now."
+ ],
+ "labels": [
+  [
+   "2nd St SW",
+   44.0217,
+   -92.512
+  ],
+  [
+   "19th St NW",
+   44.0438,
+   -92.513
+  ],
+  [
+   "55th St NW",
+   44.0796,
+   -92.5162
+  ],
+  [
+   "Broadway Ave S",
+   43.996,
+   -92.4629
+  ],
+  [
+   "12th St SE",
+   44.0078,
+   -92.44
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Kutzky Park",
+   "area": "Outdoor Tennis Center",
+   "lat": 44.026,
+   "lon": -92.485,
+   "address": "400 16th Ave NW",
+   "zip": "55901",
+   "courts": 8,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "$10 a player without a membership. Six more courts are being rebuilt until spring 2027",
+   "url": "https://www.rochestermn.gov/activities-parks-culture/tennis-courts/",
+   "book": "https://www.rochestertennis.com/rtc/Facilities/Outdoor",
+   "phone": "507-281-6186"
+  },
+  {
+   "name": "Soldiers Field Memorial Park",
+   "area": "First come, first served",
+   "lat": 44.013585,
+   "lon": -92.46855,
+   "address": "244 Soldiers Field Dr SW",
+   "zip": "55902",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 4,
+   "note": "The city doesn't say when the lights go off"
+  },
+  {
+   "name": "Allendale Park",
+   "area": "First come, first served",
+   "lat": 44.0559,
+   "lon": -92.49043,
+   "address": "1895 Allendale Park Ln NW",
+   "zip": "55901",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 1,
+   "pickleball": 1
+  },
+  {
+   "name": "Elmcroft Park",
+   "area": "First come, first served",
+   "lat": 43.983813,
+   "lon": -92.470408,
+   "address": "505 Elmview Pl SW",
+   "zip": "55902",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 1
+  },
+  {
+   "name": "Fox Valley Park",
+   "area": "First come, first served",
+   "lat": 44.010961,
+   "lon": -92.507199,
+   "address": "957 Foxcroft Cir SW",
+   "zip": "55902",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Goose Egg Park",
+   "area": "First come, first served",
+   "lat": 44.032687,
+   "lon": -92.46594,
+   "address": "199 8th St NW",
+   "zip": "55901",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2,
+   "pickleball": 2
+  },
+  {
+   "name": "Northern Heights Park",
+   "area": "First come, first served",
+   "lat": 44.045833,
+   "lon": -92.44807,
+   "address": "919 22nd St NE",
+   "zip": "55906",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "Next to Churchill Elementary School"
+  },
+  {
+   "name": "Quarry Hill Park",
+   "area": "First come, first served",
+   "lat": 44.03202,
+   "lon": -92.43929,
+   "address": "2100 9th St NE",
+   "zip": "55906",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2
+  },
+  {
+   "name": "Younge Park",
+   "area": "First come, first served",
+   "lat": 44.011174,
+   "lon": -92.500417,
+   "address": "2571 Fox Valley Dr SW",
+   "zip": "55902",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "The surface looked worn in October 2025"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Kutzky Park courts 9 to 14": "Being rebuilt; the city expects them to be finished in spring 2027",
+  "Cook Park": "Pickleball only now, six courts",
+  "Lutheran school site": "Tennis on the city's 2012 map, no court in the October 2025 photo",
+  "Martin Luther King Jr. Park": "A visitor page lists tennis; the October 2025 photo shows only a basketball court",
+  "Century High School": "8 courts, no official word that anyone can walk on",
+  "Mayo High School": "7 courts, no official word that anyone can walk on",
+  "John Marshall High School": "7 courts, no official word that anyone can walk on",
+  "Willow Creek Middle School": "4 courts, no official word that anyone can walk on"
+ }
+}
