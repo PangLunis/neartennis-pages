@@ -1,0 +1,293 @@
+{
+ "city": "Roanoke",
+ "state": "VA",
+ "gov": "the City of Roanoke",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "groups": [
+  "Southwest",
+  "Northwest",
+  "Southeast"
+ ],
+ "locality": {
+  "Southwest": "Roanoke",
+  "Northwest": "Roanoke",
+  "Southeast": "Roanoke"
+ },
+ "words": {
+  "title": "Public tennis courts in Roanoke, Virginia: map, lights and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Roanoke, Virginia: where they are, which have lights or pickleball lines, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Roanoke, Virginia. River's Edge has the most, with 12, and every park except Strauss has lights.",
+  "sub": "We found no court fee on the city's pages. For rain and winter, two indoor clubs nearby let people who aren't members rent a court.",
+  "indoor_head": "Indoor tennis clubs near Roanoke",
+  "indoor": "Both take people who aren't members. Sun Tennis Center charges by the player and Ridgewood Sports by the court, so compare the total for your group."
+ },
+ "book": {
+  "url": "https://www.playroanoke.com/parks-facilities/",
+  "text": "Roanoke city parks",
+  "phone": "540-853-2236",
+  "more": [
+   [
+    "Prices at Sun Tennis Center",
+    "https://www.suntenniscenter.com/rates.html"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours",
+   "City parks are open every day from 6 a.m. to 11 p.m."
+  ],
+  [
+   "Lights",
+   "There are lights at nine of the ten parks, but the city doesn't say how late they stay on or how to switch them on. At Shrine Hill, Raleigh Court, Eureka and Belmont we go by the light poles on a photo from November 2025, so check before you count on an evening game at those four."
+  ],
+  [
+   "Cost and booking",
+   "We didn't find a court fee, or a rule about reserving a tennis court. To hold a court for a group, call Parks and Recreation at 540-853-2236."
+  ],
+  [
+   "Pickleball lines",
+   "Eight of these parks have tennis courts with pickleball lines too. If you'd rather have a court without them, go to River's Edge."
+  ],
+  [
+   "Quiet pickleballs",
+   "Since September 15, 2026, pickleball players have to use quiet balls at Shrine Hill, Raleigh Court, Eureka and Belmont. The city keeps some in bins at the courts. This doesn't change anything for tennis."
+  ],
+  [
+   "Pickleball only",
+   "Fallon Park has six pickleball courts, where the tennis courts used to be."
+  ],
+  [
+   "Playing at Sun Tennis Center",
+   "Call 540-725-4200 for a court. Singles is $25 a player for an hour, and doubles is $25 a player for 90 minutes. Balls are included."
+  ],
+  [
+   "Playing at Ridgewood Sports",
+   "It's in Salem, just west of the city. The last prices we have are from 2024: $38 an hour for a court, after a $35 yearly sign-up. Ask for this season's price."
+  ],
+  [
+   "Questions",
+   "Roanoke Parks and Recreation is at 540-853-2236."
+  ]
+ ],
+ "sources": [
+  [
+   "Roanoke Parks and Recreation: parks",
+   "https://www.playroanoke.com/parks-facilities/"
+  ],
+  [
+   "Roanoke Parks and Recreation: park rules and hours",
+   "https://www.playroanoke.com/park-rules/"
+  ],
+  [
+   "Roanoke Parks and Recreation: pickleball and quiet balls",
+   "https://www.playroanoke.com/pickleball/"
+  ],
+  [
+   "Roanoke Parks and Recreation: new courts at River's Edge, 2016",
+   "https://www.playroanoke.com/rivers-edge-sports-complex-opens-new-tournament-ready-tennis-courts/"
+  ],
+  [
+   "Roanoke Parks and Recreation: court repairs",
+   "https://www.playroanoke.com/deferred-maintenance-priorities/"
+  ],
+  [
+   "Sun Tennis Center: prices",
+   "https://www.suntenniscenter.com/rates.html"
+  ],
+  [
+   "Ridgewood Sports",
+   "https://ridgewoodsports.com/"
+  ]
+ ],
+ "source_from": "the city and the clubs",
+ "source_note": "Most park pages don't say how many courts there are, so we counted them on aerial photos from November 2025. The city's page for River's Edge says 16 tennis courts. The photos show 12, and so does the city's own story about the new courts.",
+ "sources_differ": [
+  "River's Edge: 16 on the park page, 12 in the city's 2016 story and on the photos"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   37.2735,
+   -79.939
+  ],
+  [
+   "Airport",
+   37.3235,
+   -79.974
+  ],
+  [
+   "Mill Mountain",
+   37.244,
+   -79.93
+  ]
+ ],
+ "parks": [
+  {
+   "name": "River's Edge Sports Complex",
+   "area": "Southwest",
+   "lat": 37.25379,
+   "lon": -79.94945,
+   "address": "302 Wiley Dr SW",
+   "zip": "24014",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Six courts on Wiley Drive at River's Edge South, and six across the river at River's Edge North. There's a small practice court next to the south courts. No pickleball lines",
+   "url": "https://www.playroanoke.com/parks-facilities/rivers-edge-park/",
+   "lights": true
+  },
+  {
+   "name": "Highland Park",
+   "area": "Southwest",
+   "lat": 37.26342,
+   "lon": -79.95392,
+   "address": "502 Washington Ave SW",
+   "zip": "24016",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In the Old Southwest neighborhood. Regular pickleballs are fine here",
+   "url": "https://www.playroanoke.com/parks-facilities/highland-park/",
+   "lights": true,
+   "pickleball": 3
+  },
+  {
+   "name": "Shrine Hill Park",
+   "area": "Southwest",
+   "lat": 37.25487,
+   "lon": -79.98771,
+   "address": "2102 Grandin Rd SW",
+   "zip": "24015",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Just down the hill from Patrick Henry High School. Pickleball players have to use quiet balls",
+   "url": "https://www.playroanoke.com/parks-facilities/shrine-hill-park/",
+   "lights": true,
+   "pickleball": 3
+  },
+  {
+   "name": "Fishburn Park",
+   "area": "Southwest",
+   "lat": 37.24728,
+   "lon": -79.98092,
+   "address": "2304 Brambleton Ave SW",
+   "zip": "24015",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked worn on a photo from November 2025, one court more than the other",
+   "url": "https://www.playroanoke.com/parks-facilities/fishburn-park/",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Raleigh Court Park",
+   "area": "Southwest",
+   "lat": 37.26321,
+   "lon": -79.98841,
+   "address": "2330 Windsor Ave SW",
+   "zip": "24015",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Behind Woodrow Wilson Middle School. Pickleball players have to use quiet balls",
+   "url": "https://www.playroanoke.com/parks-facilities/raleigh-court-park/",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Eureka Park",
+   "area": "Northwest",
+   "lat": 37.28731,
+   "lon": -79.962,
+   "address": "1529 Carroll Ave NW",
+   "zip": "24017",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two pairs of courts. The park's new recreation center opened in June 2026. Pickleball players have to use quiet balls",
+   "url": "https://www.playroanoke.com/parks-facilities/eureka-park/",
+   "lights": true,
+   "pickleball": 4
+  },
+  {
+   "name": "Preston Park",
+   "area": "Northwest",
+   "lat": 37.31043,
+   "lon": -79.94676,
+   "address": "3142 Preston Ave NW",
+   "zip": "24012",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to a futsal court. Regular pickleballs are fine here",
+   "url": "https://www.playroanoke.com/parks-facilities/preston-park/",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Strauss Park",
+   "area": "Northwest",
+   "lat": 37.28246,
+   "lon": -80.00813,
+   "address": "644 Westside Blvd NW",
+   "zip": "24017",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No lights. The lines were hard to see on a photo from November 2025, so try another park first",
+   "url": "https://www.playroanoke.com/parks-facilities/strauss-park/"
+  },
+  {
+   "name": "Huff Lane Park",
+   "area": "Northwest",
+   "lat": 37.3032,
+   "lon": -79.95742,
+   "address": "4412 Huff Ln NW",
+   "zip": "24012",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A single court beside the basketball court and the skating rink. Regular pickleballs are fine here",
+   "url": "https://www.playroanoke.com/parks-facilities/huff-lane-park/",
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Belmont Park",
+   "area": "Southeast",
+   "lat": 37.26362,
+   "lon": -79.92487,
+   "address": "923 Montrose Ave SE",
+   "zip": "24013",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "At the bottom of the park, by the baseball diamond. Pickleball players have to use quiet balls",
+   "url": "https://www.playroanoke.com/parks-facilities/belmont-park/",
+   "lights": true,
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Virginia Western Community College": "One tennis court, nothing found about public play",
+  "William Fleming High School, Lucy Addison Middle School": "Nothing official found about public play",
+  "Roanoke Country Club": "Members only",
+  "Golden, Melrose, Sunrise and Washington parks": "The old courts are now basketball or a pool",
+  "Wasena, Morningside, Thrasher and Fallon parks": "Now skating, futsal or pickleball"
+ }
+}
