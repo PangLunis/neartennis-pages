@@ -1,0 +1,329 @@
+{
+ "city": "Tucson",
+ "state": "AZ",
+ "gov": "the City of Tucson",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "groups": [
+  "City tennis centers",
+  "City parks",
+  "School courts open after hours",
+  "Another place to play"
+ ],
+ "locality": {
+  "City tennis centers": "Tucson",
+  "City parks": "Tucson",
+  "School courts open after hours": "Tucson",
+  "Another place to play": "Tucson"
+ },
+ "words": {
+  "title": "Public tennis courts in Tucson, Arizona: map, lights and what they cost",
+  "desc": "{courts} public tennis courts at {parks} places in Tucson, AZ: where they are, which have lights, what the city's tennis centers cost and how to reserve. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Tucson, Arizona. The city's three tennis centers have 37 of them, all with lights, and an adult pays $4 to $7.50 for 90 minutes. Another 21 are free: 11 in five city parks and 10 at a high school. The Tucson Jewish Community Center has the last six, and guests can buy a day pass.",
+  "sub": "Reffkin Tennis Center is the biggest, with 23 courts. To reserve there, call 520-791-4896."
+ },
+ "book": {
+  "url": "https://reffkintenniscenter.com/rates-and-hours/",
+  "text": "Tennis center prices and hours",
+  "phone": "520-791-4896",
+  "more": [
+   [
+    "City list of courts",
+    "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Sports-Unit"
+   ],
+   [
+    "City parks and school yards",
+    "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "At the three tennis centers you pay per person for 90 minutes. Adults who live in Tucson pay $4 by day and $6 in the evening. Other adults pay $5.50 and $7.50. From August through May, evening prices start at 4:30 p.m."
+  ],
+  [
+   "Juniors, seniors and military",
+   "Players under 18 pay $2 by day and $4 in the evening. Players 60 and over and the military pay $3 and $5. If they don't live in Tucson, it's 50 cents more."
+  ],
+  [
+   "Monthly day pass",
+   "A pass for daytime tennis costs $40 a month for adults, $30 for players 60 and over and the military, and $20 for players under 18. It's $5 more if you don't live in Tucson."
+  ],
+  [
+   "Reserving a court",
+   "The tennis centers take reservations by phone, up to two days ahead: Reffkin 520-791-4896, Himmel 520-449-5580, Fort Lowell 520-448-8690. The city parks are first come, first served."
+  ],
+  [
+   "Tennis center hours",
+   "Reffkin is open every day from 8 a.m. to 9 p.m. from October through March, and from 7 a.m. to 9 p.m. from April through September. Himmel's courts are open from 7 a.m. to 9 p.m. from April through September. From October through March its pro shop opens from 8 to 11 a.m. every day, and again at 5 p.m., until 9 p.m. on weekdays and 8 p.m. on weekends. We didn't find hours for Fort Lowell, so call first."
+  ],
+  [
+   "Park hours",
+   "The five city parks are open from 6 a.m. to 10:30 p.m."
+  ],
+  [
+   "Catalina High School",
+   "The city lists it with the school yards people can use after school hours and on weekends. On weekends, holidays and school breaks, the usual hours are 6 a.m. to sunset. They can vary, so check the sign at the school."
+  ],
+  [
+   "Tucson Jewish Community Center",
+   "Its six courts are open to the public. A guest pass is $15 a visit for ages 16 and over, $10 for ages 11 to 15 and $5 for ages 2 to 10. It covers the tennis center. Members reserve courts for free, so ask if guests pay extra for a court. You can ask for a court online up to 72 hours ahead, for 90 minutes at most. For early the next morning, call 520-299-3000. The tennis center closes at 9 p.m. Monday through Thursday and at 6 p.m. Friday through Sunday. It opens at 6:30 a.m. on weekdays and 7 a.m. on weekends, and an hour earlier from April through October."
+  ],
+  [
+   "Closed right now",
+   "The two courts at Mission Manor Park are closed until the city resurfaces them, so they aren't counted here."
+  ],
+  [
+   "Pickleball",
+   "Reffkin, the Jewish Community Center and the Himmel, Jacobs and Rolling Hills parks have separate pickleball courts. At Stefan Gollob and James Thomas parks, we saw pickleball lines on the tennis courts."
+  ],
+  [
+   "Lights",
+   "The tennis centers say all their courts have lights. The city's plan for Jacobs Park includes a lighted court. At Stefan Gollob and James Thomas parks we saw light poles on a photo. The Jewish Community Center holds tennis classes after dark. We couldn't tell at Rolling Hills or Kennedy. We haven't checked that every light works."
+  ],
+  [
+   "University of Arizona",
+   "The university's Robson Tennis Center has six recreation courts, first come, first served. Its page doesn't say who can use them, so they aren't counted here. The university sells recreation memberships to people in the community. Ask if you need one before you go."
+  ]
+ ],
+ "sources": [
+  [
+   "city list of courts",
+   "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Sports-Unit"
+  ],
+  [
+   "city parks and school yards",
+   "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks"
+  ],
+  [
+   "tennis center prices and hours",
+   "https://reffkintenniscenter.com/rates-and-hours/"
+  ],
+  [
+   "Himmel Park courts",
+   "https://reffkintenniscenter.com/himmel-park-2/"
+  ],
+  [
+   "Himmel Park project",
+   "https://www.tucsonaz.gov/files/sharedassets/public/living-and-working/parks-and-recreation/documents/himmelpark.pdf"
+  ],
+  [
+   "Jacobs Park project",
+   "https://www.tucsonaz.gov/files/sharedassets/public/living-and-working/parks-and-recreation/documents/jacobspark.pdf"
+  ],
+  [
+   "Jacobs Park reopening",
+   "https://content.govdelivery.com/accounts/AZTUCSON/bulletins/42d1cfb"
+  ],
+  [
+   "Jewish Community Center racquet sports",
+   "https://tucsonjcc.org/programs-events/racquet-sports/"
+  ],
+  [
+   "its court reservations",
+   "https://tucsonjcc.org/programs-events/sports-racquet-sports/court-reservations/"
+  ],
+  [
+   "its guest passes",
+   "https://tucsonjcc.org/join/"
+  ],
+  [
+   "its hours",
+   "https://tucsonjcc.org/jcc-facility-hours/"
+  ],
+  [
+   "Robson Tennis Center",
+   "https://rec.arizona.edu/hours-locations/locations/robson-tennis-center"
+  ],
+  [
+   "university recreation memberships",
+   "https://rec.arizona.edu/membership/affiliates-alumni-community-families-retirees-membership"
+  ]
+ ],
+ "source_from": "the City of Tucson, Reffkin Tennis Center and the Tucson Jewish Community Center",
+ "source_note": "We counted the courts on aerial photos from November and December 2025. Jacobs Park was being rebuilt then, so its number is the city's. The city's list has older numbers for some parks: 25 courts at Randolph Park, where the tennis center has 23, and 8 at Himmel Park, where two became pickleball courts. It says 2 at Jacobs Park, where one is a futsal court now, and 2 at Palo Verde Park, where they're pickleball courts now.",
+ "labels": [
+  [
+   "Downtown",
+   32.2217,
+   -110.9709
+  ],
+  [
+   "University",
+   32.24,
+   -110.953
+  ],
+  [
+   "South Tucson",
+   32.1975,
+   -110.969
+  ],
+  [
+   "Airport",
+   32.12,
+   -110.94
+  ],
+  [
+   "Rita Ranch",
+   32.095,
+   -110.775
+  ],
+  [
+   "East side",
+   32.225,
+   -110.8
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Reffkin Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.22048,
+   "lon": -110.91095,
+   "address": "50 S Alvernon Way",
+   "courts": 23,
+   "lit": 23,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Randolph-Park",
+   "lights": true,
+   "note": "In Randolph Park. It has separate pickleball courts too",
+   "phone": "520-791-4896"
+  },
+  {
+   "name": "Fort Lowell Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.26,
+   "lon": -110.8718,
+   "address": "2900 N Craycroft Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Fort-Lowell-Park",
+   "lights": true,
+   "note": "In Fort Lowell Park",
+   "phone": "520-448-8690"
+  },
+  {
+   "name": "Himmel Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.23428,
+   "lon": -110.93412,
+   "address": "1000 N Tucson Blvd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Himmel-Park",
+   "lights": true,
+   "note": "In Himmel Park, with 6 separate pickleball courts",
+   "phone": "520-449-5580"
+  },
+  {
+   "name": "Stefan Gollob Park",
+   "area": "City parks",
+   "lat": 32.21517,
+   "lon": -110.83102,
+   "address": "395 S Prudence Rd",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Stefan-Gollob-Park",
+   "lights": true
+  },
+  {
+   "name": "James Thomas Park",
+   "area": "City parks",
+   "lat": 32.1858,
+   "lon": -110.93115,
+   "address": "3200 S Forgeus Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/James-Thomas-Park",
+   "lights": true,
+   "note": "Surface looked worn and patched in December 2025"
+  },
+  {
+   "name": "John F. Kennedy Park",
+   "area": "City parks",
+   "lat": 32.17951,
+   "lon": -111.0056,
+   "address": "3700 S Mission Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/John-F.-Kennedy-Park",
+   "note": "Surface looked worn in December 2025"
+  },
+  {
+   "name": "Rolling Hills Park",
+   "area": "City parks",
+   "lat": 32.19815,
+   "lon": -110.80372,
+   "address": "8820 E 29th St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Rolling-Hills-Park",
+   "note": "Separate pickleball courts too"
+  },
+  {
+   "name": "Jacobs Park",
+   "area": "City parks",
+   "lat": 32.26722,
+   "lon": -110.98971,
+   "address": "3300 N Fairview Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks/Jacobs-Park",
+   "lights": true,
+   "note": "The park reopened in October 2026 after a rebuild"
+  },
+  {
+   "name": "Catalina High School",
+   "area": "School courts open after hours",
+   "lat": 32.24388,
+   "lon": -110.91712,
+   "address": "3645 E Pima St",
+   "courts": 10,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Parks",
+   "note": "Free after school hours and on weekends. Check the sign for hours"
+  },
+  {
+   "name": "Tucson Jewish Community Center",
+   "area": "Another place to play",
+   "lat": 32.27284,
+   "lon": -110.91133,
+   "address": "3800 E River Rd",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "book": "https://tucsonjcc.org/programs-events/sports-racquet-sports/court-reservations/",
+   "lights": true,
+   "note": "Called the Sarver Tennis Center. $15 day pass for guests 16 and over",
+   "phone": "520-299-3000"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Mission Manor Park": "2 courts, closed until the city resurfaces them (Tucson Delivers, Prop 407)",
+  "Palo Verde Park": "Its tennis courts are pickleball courts now; the Sports Unit page still lists 2",
+  "Robson Tennis Center (University of Arizona)": "6 recreation courts, first come first served; the page doesn't say who may play. Campus Recreation sells memberships to the community",
+  "Utterback Middle School": "On the city's school yard list, but a December 2025 photo shows a bare slab with no tennis lines",
+  "Tucson Racquet and Fitness Club": "Members' club; no guest fee found on its site",
+  "Other schools, colleges, apartments, resorts and homes": "No word on public hours, or private"
+ }
+}
