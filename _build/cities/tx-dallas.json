@@ -1,0 +1,1134 @@
+{
+ "city": "Dallas",
+ "state": "TX",
+ "gov": "the City of Dallas",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "indoor_miles": 14,
+ "groups": [
+  "City tennis centers",
+  "Central and East Dallas",
+  "Lake Highlands and northeast",
+  "North and northwest",
+  "South Dallas and Pleasant Grove",
+  "Oak Cliff and West Dallas",
+  "Far south"
+ ],
+ "locality": {
+  "City tennis centers": "Dallas",
+  "Central and East Dallas": "Dallas",
+  "Lake Highlands and northeast": "Dallas",
+  "North and northwest": "Dallas",
+  "South Dallas and Pleasant Grove": "Dallas",
+  "Oak Cliff and West Dallas": "Dallas",
+  "Far south": "Dallas"
+ },
+ "words": {
+  "title": "Public tennis courts in Dallas: map, lights, how to reserve",
+  "desc": "{courts} public tennis courts at {parks} city parks and tennis centers in Dallas, TX: where they are, which have lights and how to reserve one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks and tennis centers.",
+  "sub": "Four city tennis centers take reservations. We found no charge for the neighborhood courts.",
+  "indoor_head": "Indoor tennis nearby"
+ },
+ "book": {
+  "url": "https://www.impactactivities.com/samuellgrand",
+  "text": "Reserve at Samuell Grand",
+  "phone": "469-250-7887",
+  "more": [
+   [
+    "Reserve at Fretz",
+    "https://www.impactactivities.com/fretz"
+   ],
+   [
+    "Reserve at L.B. Houston",
+    "https://www.impactactivities.com/lbhouston"
+   ],
+   [
+    "Kiest Tennis Center",
+    "https://www.kiesttenniscenter.com"
+   ],
+   [
+    "City tennis page",
+    "https://www.dallasparks.org/281/Tennis-Centers"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "The four tennis centers take reservations. One company runs Fretz, L.B. Houston and Samuell Grand. You book in its app, or by phone with a card on file. If you aren't a member you can book up to three days ahead, counting today, for up to 90 minutes. For Kiest, call at least a day ahead."
+  ],
+  [
+   "New from January 4",
+   "Fretz, L.B. Houston and Samuell Grand switch to a new booking app on January 4, 2027. From then on, every reservation needs at least two players, each with their own account."
+  ],
+  [
+   "Prices",
+   "Kiest charges $4 plus tax per person for up to 90 minutes. The other three centers don't show a guest price on their pages, so ask when you book. Their membership is $25 a month for one person or $54 for a family, plus a joining fee."
+  ],
+  [
+   "Neighborhood parks",
+   "We found no fee for the neighborhood courts, and no page to reserve one. The city's reservations office is at 214-670-8740."
+  ],
+  [
+   "Hours",
+   "City parks are open from 5 a.m. to 11 p.m. Fretz and L.B. Houston are open from 8 a.m. to 10 p.m. on weekdays, and Samuell Grand until 9. All three close at 8 on weekends. Kiest is open from 9 to 1 and 3 to 9 on weekdays, and 9 to 6 on weekends."
+  ],
+  [
+   "Lights",
+   "The city doesn't publish a list of neighborhood courts with lights. We marked the ones where we could see light poles on aerial photos. We haven't checked that they all work."
+  ],
+  [
+   "Pickleball lines",
+   "Some neighborhood courts have pickleball lines painted on a tennis court, and the list says which. Someone may be playing pickleball there when you arrive."
+  ],
+  [
+   "Worn courts",
+   "The list says so where the surface or lines looked bad on aerial photos from October 2025."
+  ],
+  [
+   "Not there anymore",
+   "The city's tennis list also names Everglade, Herndon, Turtle Creek, Westhaven and Wonderview parks. We found no usable tennis court at any of them on the October 2025 photos."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.dallasparks.org/281/Tennis-Centers"
+  ],
+  [
+   "its pickleball page",
+   "https://www.dallasparks.org/578/Pickleball"
+  ],
+  [
+   "its reservations page",
+   "https://www.dallasparks.org/365/Make-a-Reservation"
+  ],
+  [
+   "its park hours",
+   "https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Park%20Curfew%20Hours%20-%20January%2013,%202022.pdf"
+  ],
+  [
+   "Fretz Tennis Center",
+   "https://www.impactactivities.com/fretz"
+  ],
+  [
+   "L.B. Houston Tennis Center",
+   "https://www.impactactivities.com/lbhouston"
+  ],
+  [
+   "Samuell Grand Tennis Center",
+   "https://www.impactactivities.com/samuellgrand"
+  ],
+  [
+   "Kiest Tennis Center",
+   "https://www.kiesttenniscenter.com"
+  ],
+  [
+   "the Dallas Open on the new surface at Moore Park",
+   "https://www.dallasopen.com/en/tournament/community"
+  ]
+ ],
+ "source_from": "the city, the groups that run its tennis centers and the Dallas Open",
+ "source_note": "The city doesn't say how many courts each park has, so we counted them on aerial photos from October 2025.",
+ "labels": [
+  [
+   "Downtown",
+   32.78,
+   -96.8
+  ],
+  [
+   "White Rock Lake",
+   32.83,
+   -96.723
+  ],
+  [
+   "Lake Highlands",
+   32.89,
+   -96.72
+  ],
+  [
+   "Preston Hollow",
+   32.88,
+   -96.815
+  ],
+  [
+   "Far North Dallas",
+   32.985,
+   -96.8
+  ],
+  [
+   "Love Field",
+   32.847,
+   -96.852
+  ],
+  [
+   "West Dallas",
+   32.778,
+   -96.88
+  ],
+  [
+   "Oak Cliff",
+   32.74,
+   -96.83
+  ],
+  [
+   "Fair Park",
+   32.779,
+   -96.76
+  ],
+  [
+   "Pleasant Grove",
+   32.733,
+   -96.675
+  ],
+  [
+   "Red Bird",
+   32.685,
+   -96.875
+  ],
+  [
+   "Kleberg",
+   32.692,
+   -96.615
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Samuell Grand Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.79775,
+   "lon": -96.740533,
+   "address": "6220 E Grand Ave",
+   "courts": 16,
+   "lit": 16,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "12 pickleball courts too",
+   "phone": "469-250-7887",
+   "book": "https://www.impactactivities.com/samuellgrand"
+  },
+  {
+   "name": "Kiest Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.704674,
+   "lon": -96.85458,
+   "address": "2324 W Kiest Blvd",
+   "courts": 16,
+   "lit": 16,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "$4 plus tax per person for up to 90 minutes. Reserve by phone a day ahead",
+   "phone": "972-213-0435"
+  },
+  {
+   "name": "Fretz Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.948267,
+   "lon": -96.783066,
+   "address": "6998 Belt Line Rd",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "12 pickleball courts too",
+   "phone": "469-372-6587",
+   "book": "https://www.impactactivities.com/fretz"
+  },
+  {
+   "name": "L.B. Houston Tennis Center",
+   "area": "City tennis centers",
+   "lat": 32.889181,
+   "lon": -96.921033,
+   "address": "11225 Luna Rd",
+   "courts": 12,
+   "lit": 12,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "8 pickleball courts and 2 shared courts too",
+   "phone": "972-654-2844",
+   "book": "https://www.impactactivities.com/lbhouston"
+  },
+  {
+   "name": "Cole Park",
+   "area": "Central and East Dallas",
+   "lat": 32.81271,
+   "lon": -96.793665,
+   "address": "4000 Cole Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "6 pickleball courts next to them"
+  },
+  {
+   "name": "Willis C. Winters Park",
+   "area": "Central and East Dallas",
+   "lat": 32.804397,
+   "lon": -96.752343,
+   "address": "101 S Glasgow Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Craddock Park",
+   "area": "Central and East Dallas",
+   "lat": 32.818667,
+   "lon": -96.816651,
+   "address": "4600 Lemmon Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Glencoe Park",
+   "area": "Central and East Dallas",
+   "lat": 32.833212,
+   "lon": -96.777203,
+   "address": "5300 Martel Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Reverchon Park",
+   "area": "Central and East Dallas",
+   "lat": 32.800608,
+   "lon": -96.809682,
+   "address": "3505 Maple Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Ridgewood Park",
+   "area": "Central and East Dallas",
+   "lat": 32.846613,
+   "lon": -96.742562,
+   "address": "6818 Fisher Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Tokalon Park",
+   "area": "Central and East Dallas",
+   "lat": 32.820672,
+   "lon": -96.734487,
+   "address": "7100 Tokalon Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Buckner Park",
+   "area": "Central and East Dallas",
+   "lat": 32.794447,
+   "lon": -96.769681,
+   "address": "4550 Worth St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Cochran Park",
+   "area": "Central and East Dallas",
+   "lat": 32.817275,
+   "lon": -96.781798,
+   "address": "2600 N Henderson Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "J.W. Ray Park",
+   "area": "Central and East Dallas",
+   "lat": 32.80065,
+   "lon": -96.78839,
+   "address": "2010 N Washington Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Tietze Park",
+   "area": "Central and East Dallas",
+   "lat": 32.823376,
+   "lon": -96.761267,
+   "address": "2700 Skillman St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Fair Oaks Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.876253,
+   "lon": -96.744532,
+   "address": "7621 Fair Oaks Ave",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2,
+   "note": "The other courts here are cracked or under silt, so we don't count them"
+  },
+  {
+   "name": "Casa Linda Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.820944,
+   "lon": -96.698161,
+   "address": "1500 San Saba Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Cotillion Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.843967,
+   "lon": -96.65502,
+   "address": "3600 Barnes Bridge Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Ferguson Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.815413,
+   "lon": -96.681596,
+   "address": "1900 Gross Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Hamilton Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.914616,
+   "lon": -96.764868,
+   "address": "12225 Willowdell Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Harry Stone Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.827252,
+   "lon": -96.674458,
+   "address": "2403 Millmar Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Lakeland Hills Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.804501,
+   "lon": -96.696947,
+   "address": "2600 St. Francis Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Lochwood Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.857295,
+   "lon": -96.692152,
+   "address": "11000 Lippitt Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "McCree Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.870436,
+   "lon": -96.699982,
+   "address": "9016 Plano Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Orbiter Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.898955,
+   "lon": -96.761563,
+   "address": "9100 Orbiter Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "St. Francis Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.809746,
+   "lon": -96.708286,
+   "address": "2000 St. Francis Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Lake Highlands Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.842129,
+   "lon": -96.712796,
+   "address": "E Lake Highlands Dr, by White Rock Lake",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Norbuck Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.854764,
+   "lon": -96.716995,
+   "address": "200 N Buckner Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Walne Park",
+   "area": "Lake Highlands and northeast",
+   "lat": 32.885737,
+   "lon": -96.730087,
+   "address": "9344 Church Rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "4 pickleball courts next to it. This was Lake Highlands North Park"
+  },
+  {
+   "name": "Churchill Park",
+   "area": "North and northwest",
+   "lat": 32.91842,
+   "lon": -96.782865,
+   "address": "7025 Churchill Way",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "4 pickleball courts next to them"
+  },
+  {
+   "name": "Royal Park",
+   "area": "North and northwest",
+   "lat": 32.898452,
+   "lon": -96.863695,
+   "address": "3461 Royal Ln",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Bentwood Park",
+   "area": "North and northwest",
+   "lat": 33.004298,
+   "lon": -96.801808,
+   "address": "6011 Bentwood Trl",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Campbell Green Park",
+   "area": "North and northwest",
+   "lat": 32.977935,
+   "lon": -96.788505,
+   "address": "16600 Park Hill Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "4 pickleball courts next to them"
+  },
+  {
+   "name": "Kiowa Park",
+   "area": "North and northwest",
+   "lat": 32.961729,
+   "lon": -96.795479,
+   "address": "6600 Arapaho Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Netherland Park",
+   "area": "North and northwest",
+   "lat": 32.888925,
+   "lon": -96.809282,
+   "address": "5600 Dittmar Pl",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Northaven Park",
+   "area": "North and northwest",
+   "lat": 32.903978,
+   "lon": -96.848414,
+   "address": "3875 Northaven Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Old Renner Park",
+   "area": "North and northwest",
+   "lat": 32.995126,
+   "lon": -96.78782,
+   "address": "6725 Winding Rose Trl",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Preston Hollow Park",
+   "area": "North and northwest",
+   "lat": 32.873089,
+   "lon": -96.790332,
+   "address": "6600 Park Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Rose Haggar Park",
+   "area": "North and northwest",
+   "lat": 32.99684,
+   "lon": -96.8048,
+   "address": "18100 Campbell Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Walnut Hill Park",
+   "area": "North and northwest",
+   "lat": 32.881649,
+   "lon": -96.84016,
+   "address": "10011 Midway Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Marcus Park",
+   "area": "North and northwest",
+   "lat": 32.90483,
+   "lon": -96.87727,
+   "address": "3003 Northaven Rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Gateway Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.756409,
+   "lon": -96.700784,
+   "address": "2400 N Jim Miller Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Exline Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.757241,
+   "lon": -96.760401,
+   "address": "2525 Pine St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Fireside Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.69832,
+   "lon": -96.67063,
+   "address": "8600 Fireside Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "J.P. Hawn Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.758944,
+   "lon": -96.65867,
+   "address": "2600 N St. Augustine Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Juanita J. Craft Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.773386,
+   "lon": -96.742064,
+   "address": "4500 Spring Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Pemberton Hill Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.718219,
+   "lon": -96.710038,
+   "address": "6424 Elam Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Pleasant Oaks Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.752283,
+   "lon": -96.672548,
+   "address": "8701 Greenmound Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Willie Mae Butler Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.761339,
+   "lon": -96.736547,
+   "address": "5315 Grovewood St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Kleberg-Rylie Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.685687,
+   "lon": -96.603003,
+   "address": "1515 Edd Rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "2 pickleball courts next to it"
+  },
+  {
+   "name": "Wheatley Park",
+   "area": "South Dallas and Pleasant Grove",
+   "lat": 32.764846,
+   "lon": -96.758952,
+   "address": "3700 Meyers St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Kiest Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.713841,
+   "lon": -96.853141,
+   "address": "3080 S Hampton Rd",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "North of the tennis center. 12 small courts for kids and 4 pickleball courts too"
+  },
+  {
+   "name": "Annie L. Stevens Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.762641,
+   "lon": -96.845019,
+   "address": "Kessler Pkwy, by the Stevens Park golf course",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Hattie R. Moore Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.78023,
+   "lon": -96.838067,
+   "address": "3212 N Winnetka Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Resurfaced in January 2026"
+  },
+  {
+   "name": "Jaycee Zaragoza Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.779524,
+   "lon": -96.909193,
+   "address": "3114 Clymer St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Kidd Springs Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.754203,
+   "lon": -96.835244,
+   "address": "700 W Canty St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Nash-Davis Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.78747,
+   "lon": -96.854789,
+   "address": "3700 N Hampton Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Beckley-Saner Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.71433,
+   "lon": -96.825726,
+   "address": "114 W Hobson Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Eloise Lundy Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.756755,
+   "lon": -96.806769,
+   "address": "1200 Reverend CBT Smith St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Lake Cliff Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.756745,
+   "lon": -96.817112,
+   "address": "300 E Colorado Blvd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Martin Weiss Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.732039,
+   "lon": -96.877377,
+   "address": "3400 W Clarendon Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Oak Cliff Founders Park",
+   "area": "Oak Cliff and West Dallas",
+   "lat": 32.762466,
+   "lon": -96.825233,
+   "address": "1300 N Zang Blvd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Glendale Park",
+   "area": "Far south",
+   "lat": 32.679495,
+   "lon": -96.794459,
+   "address": "1515 E Ledbetter Dr",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Beckley Heights Park",
+   "area": "Far south",
+   "lat": 32.666228,
+   "lon": -96.831915,
+   "address": "6700 Starkey St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Danieldale Park",
+   "area": "Far south",
+   "lat": 32.64715,
+   "lon": -96.830835,
+   "address": "540 W Wheatland Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface or lines looked worn"
+  },
+  {
+   "name": "Fahim J. Minkah Park",
+   "area": "Far south",
+   "lat": 32.682417,
+   "lon": -96.76602,
+   "address": "3300 Highland Woods Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "This was College Park"
+  },
+  {
+   "name": "Hiawatha Williams Park",
+   "area": "Far south",
+   "lat": 32.699362,
+   "lon": -96.770228,
+   "address": "2900 Cummings St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "This was Cummings Park"
+  },
+  {
+   "name": "J.J. Lemmon Park",
+   "area": "Far south",
+   "lat": 32.669848,
+   "lon": -96.749267,
+   "address": "6100 J.J. Lemmon Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "John C. Phelps Park",
+   "area": "Far south",
+   "lat": 32.722778,
+   "lon": -96.773019,
+   "address": "3000 Tips Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Meadow Stone Park",
+   "area": "Far south",
+   "lat": 32.656881,
+   "lon": -96.862185,
+   "address": "2700 Meadow Stone Ln",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Park in the Woods",
+   "area": "Far south",
+   "lat": 32.641975,
+   "lon": -96.953539,
+   "address": "6801 Mountain Creek Pkwy",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "Singing Hills Park",
+   "area": "Far south",
+   "lat": 32.670652,
+   "lon": -96.794125,
+   "address": "1919 Crouch Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Thurgood Marshall Park",
+   "area": "Far south",
+   "lat": 32.68382,
+   "lon": -96.85208,
+   "address": "5150 Mark Trail Way",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Tommie M. Allen Park",
+   "area": "Far south",
+   "lat": 32.659404,
+   "lon": -96.753772,
+   "address": "7071 Bonnie View Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Everglade, Herndon, Turtle Creek, Westhaven and Wonderview parks": "On the city's tennis list, but no usable tennis court on the October 2025 photos",
+  "Garrett, Timberglen, Umphress, Coombs Creek, Doris Berry, Lakewood, Moore and Wahoo parks": "City park pages mention tennis, no tennis court on the October 2025 photos",
+  "Schools, colleges, clubs, apartments and homes": "No word on public hours, or private"
+ }
+}
