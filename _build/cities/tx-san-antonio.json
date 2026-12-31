@@ -1,0 +1,580 @@
+{
+ "city": "San Antonio",
+ "state": "TX",
+ "gov": "the City of San Antonio",
+ "checked": "2026-12-31",
+ "parks_word": "parks and tennis centers",
+ "indoor_miles": 14,
+ "groups": [
+  "Tennis centers",
+  "North side",
+  "West side",
+  "East side",
+  "South side"
+ ],
+ "locality": {
+  "Tennis centers": "San Antonio",
+  "North side": "San Antonio",
+  "West side": "San Antonio",
+  "East side": "San Antonio",
+  "South side": "San Antonio"
+ },
+ "words": {
+  "title": "Public tennis courts in San Antonio: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} parks and tennis centers in San Antonio, TX: where they are, which have lights, what they cost and how to reserve. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks and tennis centers.",
+  "sub": "Most city park courts are first come, first served, and we found no fee for them. You need a reservation at McFarlin.",
+  "indoor_head": "Indoor tennis nearby"
+ },
+ "book": {
+  "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Buildings-Centers/McFarlin-Tennis-Center",
+  "text": "McFarlin hours and prices",
+  "phone": "210-207-5357",
+  "more": [
+   [
+    "North East Tennis Center",
+    "https://www.neisd.net/Departments/Athletics--Physical-Education/Athletics/Tennis-Center/"
+   ],
+   [
+    "Annemarie Tennis Center",
+    "https://www.nisd.net/o/athletics/page/tennis-programs"
+   ],
+   [
+    "City tennis page",
+    "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Tennis"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving",
+   "You need a reservation at McFarlin, the city's tennis center. Call 210-207-5357. Most other city courts are first come, first served. North East Tennis Center takes reservations at 210-491-6108."
+  ],
+  [
+   "McFarlin prices",
+   "Prices are per person, per hour. San Antonio residents ages 18 to 49 pay $7 before 5 p.m. and $8 after. Students and people 50 and older pay $4 and $5. If you live outside the city, add $2. Tuesdays are free community open play, all day."
+  ],
+  [
+   "Hours",
+   "City parks are open from 5 a.m. to 11 p.m., and Woodlawn Lake until midnight. McFarlin is open from 8 to noon and 3 to 8 Monday through Thursday, and from 8 to 1 Friday through Sunday."
+  ],
+  [
+   "North East Tennis Center",
+   "This one belongs to the North East school district. Adults pay $4 and students $2. It's open from 8 a.m. to 9:30 p.m. Monday through Thursday, until 9 on Friday, from 8 to 5 on Saturday and from 1 to 5 on Sunday. It closes on school holidays."
+  ],
+  [
+   "Annemarie Tennis Center",
+   "This one belongs to the Northside school district. The courts are open to the public from 9 a.m. to 9 p.m. Monday through Saturday. They're closed on Sunday, except during scheduled events. The district's page doesn't show a price, so call 210-397-7592 first."
+  ],
+  [
+   "Just outside the city",
+   "Northside Tennis Center, at 12045 Leslie Rd in Helotes, is Annemarie's twin: 18 lighted courts and the same public hours. The number is 210-398-1800. Its courts aren't in our count."
+  ],
+  [
+   "County parks",
+   "MacArthur and Pletz are Bexar County parks. From November through March they're open from 9 a.m. to 6 p.m. From April through October, MacArthur stays open until 9 p.m. and Pletz until 8. They close on Thanksgiving, Christmas and New Year's Day. The county's Rodriguez Park has four more courts, but they were badly worn and had no nets on the photos, so we left them out."
+  ],
+  [
+   "Lights",
+   "Most of this comes from the city's park pages and the school districts. The city says the courts at Collins Garden, Escobar, Las Palmas, Monterrey, Normoyle and Pittman-Sullivan have no lights. The city doesn't say whether the courts at Denver Heights and Woodlawn Lake have lights, but we could see light poles there on aerial photos. We haven't checked that every light works."
+  ],
+  [
+   "Pickleball lines",
+   "Some courts have pickleball lines painted on a tennis court, and the list says which. Someone may be playing pickleball there when you arrive."
+  ],
+  [
+   "Not there anymore",
+   "The city's site still lists tennis at Martin Luther King, Pickwell, Southside Lions and Windsor parks. We found no tennis court at any of them on recent photos."
+  ],
+  [
+   "Call first",
+   "Alamo Heights Tennis Center, at 705 Trafalgar Rd, has 12 courts and belongs to the Alamo Heights school district. We couldn't find its current public hours, so call 210-366-3155 before you go. Its courts aren't in our count."
+  ]
+ ],
+ "sources": [
+  [
+   "The city's tennis page",
+   "https://www.sa.gov/Directory/Departments/Parks/Programs-Classes/Sports/Tennis"
+  ],
+  [
+   "McFarlin Tennis Center",
+   "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Buildings-Centers/McFarlin-Tennis-Center"
+  ],
+  [
+   "Fairchild Park",
+   "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Fairchild-Park"
+  ],
+  [
+   "North East Tennis Center",
+   "https://www.neisd.net/Departments/Athletics--Physical-Education/Athletics/Tennis-Center/"
+  ],
+  [
+   "its lights",
+   "https://www.neisd.net/subsites/Construction-Management--Engineering/Bonds/By-Facility/Athletic-Facilities/North-East-Tennis-Center-Bond-Projects/index.html"
+  ],
+  [
+   "the Northside school district's tennis centers",
+   "https://www.nisd.net/o/athletics/page/tennis-programs"
+  ],
+  [
+   "MacArthur Park",
+   "https://www.bexar.org/3651/MacArthur-Park"
+  ],
+  [
+   "Pletz Park",
+   "https://www.bexar.org/3652/Pletz-Park"
+  ],
+  [
+   "Rodriguez Park",
+   "https://www.bexar.org/3658/Rodriguez-Park"
+  ]
+ ],
+ "source_from": "the city, Bexar County and two school districts",
+ "source_note": "The city says it has more than 140 public tennis courts but doesn't list them. We counted 79 at its parks on aerial photos from November and December 2025.",
+ "labels": [
+  [
+   "Downtown",
+   29.417,
+   -98.49
+  ],
+  [
+   "Alamo Heights",
+   29.4849,
+   -98.4658
+  ],
+  [
+   "Stone Oak",
+   29.645,
+   -98.46
+  ],
+  [
+   "Medical Center",
+   29.508,
+   -98.575
+  ],
+  [
+   "Airport",
+   29.533,
+   -98.469
+  ],
+  [
+   "Lackland",
+   29.385,
+   -98.62
+  ],
+  [
+   "Brooks",
+   29.345,
+   -98.44
+  ],
+  [
+   "Alamo Ranch",
+   29.49,
+   -98.73
+  ],
+  [
+   "Mission San José",
+   29.362,
+   -98.479
+  ]
+ ],
+ "parks": [
+  {
+   "name": "McFarlin Tennis Center",
+   "area": "Tennis centers",
+   "lat": 29.448245,
+   "lon": -98.500583,
+   "address": "1503 San Pedro Ave, in San Pedro Springs Park",
+   "courts": 22,
+   "lit": 22,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "City center. Reserve by phone. $4 to $10 an hour per person, free on Tuesdays",
+   "phone": "210-207-5357",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Buildings-Centers/McFarlin-Tennis-Center"
+  },
+  {
+   "name": "North East Tennis Center",
+   "area": "Tennis centers",
+   "lat": 29.549337,
+   "lon": -98.465305,
+   "address": "12002 Jones Maltsberger Rd",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "School district center. $4 for adults, $2 for students",
+   "phone": "210-491-6108"
+  },
+  {
+   "name": "Annemarie Tennis Center",
+   "area": "Tennis centers",
+   "lat": 29.454487,
+   "lon": -98.625065,
+   "address": "7001 Culebra Rd",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "School district center. 6 small courts for kids and 2 backboards too",
+   "phone": "210-397-7592"
+  },
+  {
+   "name": "Fairchild Park",
+   "area": "Tennis centers",
+   "lat": 29.423112,
+   "lon": -98.468582,
+   "address": "1214 E Crockett St",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "18 pickleball courts too. Events can take over the courts",
+   "phone": "210-226-6912",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Fairchild-Park"
+  },
+  {
+   "name": "MacArthur Park",
+   "area": "North side",
+   "lat": 29.516775,
+   "lon": -98.443807,
+   "address": "1611 NE Loop 410",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "County park. The county planned to finish redoing the courts in January 2026",
+   "phone": "210-335-7275"
+  },
+  {
+   "name": "Blossom Park",
+   "area": "North side",
+   "lat": 29.578404,
+   "lon": -98.466201,
+   "address": "15015 Heimer Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Blossom-Park"
+  },
+  {
+   "name": "New Territories Park",
+   "area": "North side",
+   "lat": 29.517968,
+   "lon": -98.671876,
+   "address": "9023 Bowen Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "2 pickleball courts next to it",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/New-Territories-Park"
+  },
+  {
+   "name": "Oak Haven Park",
+   "area": "North side",
+   "lat": 29.594469,
+   "lon": -98.458458,
+   "address": "2215 Rest Haven Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1,
+   "note": "Lights go off at 9 each night",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Oak-Haven-Park"
+  },
+  {
+   "name": "Kennedy Park",
+   "area": "West side",
+   "lat": 29.394615,
+   "lon": -98.554495,
+   "address": "3101 Roselawn Rd",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Kennedy-Park"
+  },
+  {
+   "name": "Woodlawn Lake Park",
+   "area": "West side",
+   "lat": 29.45341,
+   "lon": -98.534414,
+   "address": "1103 Cincinnati Ave",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "The Joe V. Alderete, Jr. Tennis Courts, at the northwest end of the lake",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Woodlawn-Lake-Park"
+  },
+  {
+   "name": "Garza Park",
+   "area": "West side",
+   "lat": 29.454025,
+   "lon": -98.600369,
+   "address": "1450 Mira Vista",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Garza-Park"
+  },
+  {
+   "name": "Monterrey Park",
+   "area": "West side",
+   "lat": 29.43395,
+   "lon": -98.57794,
+   "address": "5909 W Commerce St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "8 pickleball courts next to them",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Monterrey-Park"
+  },
+  {
+   "name": "Escobar Park",
+   "area": "West side",
+   "lat": 29.413991,
+   "lon": -98.528245,
+   "address": "1400 S Zarzamora St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Escobar-Park"
+  },
+  {
+   "name": "Las Palmas Park",
+   "area": "West side",
+   "lat": 29.418775,
+   "lon": -98.547759,
+   "address": "503 Castroville Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Surface looked badly worn",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Las-Palmas-Park"
+  },
+  {
+   "name": "Rosedale Park",
+   "area": "West side",
+   "lat": 29.437424,
+   "lon": -98.54999,
+   "address": "303 Dartmouth St",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Rosedale-Park"
+  },
+  {
+   "name": "Highland Park",
+   "area": "East side",
+   "lat": 29.399074,
+   "lon": -98.454867,
+   "address": "901 Rigsby Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Cracks in the surface",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Highland-Park"
+  },
+  {
+   "name": "Copernicus Park",
+   "area": "East side",
+   "lat": 29.414722,
+   "lon": -98.39434,
+   "address": "5003 Lord Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Copernicus-Park"
+  },
+  {
+   "name": "Denver Heights Park",
+   "area": "East side",
+   "lat": 29.405419,
+   "lon": -98.463887,
+   "address": "300 Porter St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Denver-Heights-Park"
+  },
+  {
+   "name": "Pittman-Sullivan Park",
+   "area": "East side",
+   "lat": 29.413523,
+   "lon": -98.462211,
+   "address": "1101 Iowa St, behind the YMCA",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Pittman-Sullivan-Park"
+  },
+  {
+   "name": "Dafoste Park",
+   "area": "East side",
+   "lat": 29.419058,
+   "lon": -98.428782,
+   "address": "210 Da Foste Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Dafoste-Park"
+  },
+  {
+   "name": "Pletz Park",
+   "area": "East side",
+   "lat": 29.442324,
+   "lon": -98.428042,
+   "address": "3831 Belgium Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "County park. 2 pickleball courts next to it",
+   "phone": "210-335-7275"
+  },
+  {
+   "name": "Collins Garden Park",
+   "area": "South side",
+   "lat": 29.398673,
+   "lon": -98.518047,
+   "address": "1525 Nogalitos St",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two single courts at opposite ends of the park, 0.4 miles apart",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Collins-Garden-Park"
+  },
+  {
+   "name": "Villa Coronado Park",
+   "area": "South side",
+   "lat": 29.314892,
+   "lon": -98.469946,
+   "address": "11030 Ruidosa St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Villa-Coronado-Park"
+  },
+  {
+   "name": "Forge Park",
+   "area": "South side",
+   "lat": 29.362853,
+   "lon": -98.53961,
+   "address": "1900 W Pyron Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Forge-Park"
+  },
+  {
+   "name": "Mattox Park",
+   "area": "South side",
+   "lat": 29.293207,
+   "lon": -98.476743,
+   "address": "1222 Mission Grande",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Mattox-Park"
+  },
+  {
+   "name": "Normoyle Park",
+   "area": "South side",
+   "lat": 29.38167,
+   "lon": -98.53959,
+   "address": "700 Culberson Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Normoyle-Park"
+  },
+  {
+   "name": "Palo Alto Terrace Park",
+   "area": "South side",
+   "lat": 29.32103,
+   "lon": -98.55721,
+   "address": "9700 Celeste Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface looked worn",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Palo-Alto-Terrace"
+  },
+  {
+   "name": "Royalgate Park",
+   "area": "South side",
+   "lat": 29.372733,
+   "lon": -98.610211,
+   "address": "5900 Royalgate Dr",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Surface looked worn",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Royalgate-Park"
+  },
+  {
+   "name": "Tejeda Park",
+   "area": "South side",
+   "lat": 29.37993,
+   "lon": -98.509385,
+   "address": "541 Division Ave",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "6 pickleball courts next to it",
+   "url": "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Parks/Directory/Tejeda-Park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Southside Lions, Martin Luther King, Windsor and Pickwell parks": "City pages list tennis, no tennis court on the photos",
+  "Rodriguez Park (county)": "4 badly worn courts, no nets on the November 2025 photos",
+  "Alamo Heights Tennis Center": "No current word on public hours",
+  "Northside Tennis Center": "In Helotes, outside the city",
+  "Schools, colleges, clubs, apartments and homes": "No word on public hours, or private"
+ }
+}
