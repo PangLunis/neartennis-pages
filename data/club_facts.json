@@ -1,6 +1,6 @@
 {
- "version": 2026123105,
- "generated": "2026-12-31T10:12:36",
+ "version": 2026123106,
+ "generated": "2026-12-31T10:56:11",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -43295,19 +43295,19 @@
     "factId": "okc-tennis-center-oklahoma-city",
     "name": "OKC Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "City park tennis center; anyone can create a CourtReserve account and reserve an indoor or outdoor court.",
+    "publicPlayNote": "City tennis center in Will Rogers Park with 6 indoor and 24 outdoor courts, plus 6 small ones for kids. Anyone can create a free CourtReserve account and reserve an indoor or outdoor court. We couldn't find the price online.",
     "accessLabel": null,
     "nonMemberRate": null,
-    "hours": "Monday - Thursday 8AM - 10PM Friday - Saturday 8AM - 8PM Sunday 8AM - 8PM",
+    "hours": "Mon-Thu 8am-10pm, Fri-Sun 8am-8pm",
     "seasonal": null,
     "indoor": true,
     "indoorCourts": 6,
     "surfaces": null,
     "phone": "(405) 946-2739",
-    "website": "https://okctenniscenter.net",
-    "bookingURL": "https://app.courtreserve.com/Online/Portal/Index/8038",
+    "website": "https://www.okctenniscenter.com",
+    "bookingURL": "https://www.okctenniscenter.com",
     "sourceURL": "https://www.okctenniscenter.com/",
-    "checked": "2026-12-13",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -43388,20 +43388,20 @@
    "facts": {
     "factId": "hidden-trails-country-club-tennis-pickleball-cen",
     "name": "Hidden Trails Country Club Tennis & Pickleball Center",
-    "publicPlay": "limited",
-    "publicPlayNote": "Guests can make a free CourtReserve account and book open courts up to 3 days ahead. Call for the guest price.",
+    "publicPlay": "yes",
+    "publicPlayNote": "Non-members can make a free CourtReserve account and book open courts up to 3 days ahead. The guest fee is $20 a player indoors or $10 a player outdoors, for up to 2 hours.",
     "accessLabel": null,
-    "nonMemberRate": null,
+    "nonMemberRate": "$10–$20 a person",
     "hours": null,
     "seasonal": null,
     "indoor": true,
     "indoorCourts": 3,
     "surfaces": null,
-    "phone": null,
+    "phone": "+1 (405) 685-7751",
     "website": "https://hiddentrailsokc.com/",
     "bookingURL": "https://hiddentrailsokc.com/court-booking/",
     "sourceURL": "https://hiddentrailsokc.com/court-booking/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "dues": [
      {
       "plan": "Single (18+)",
@@ -43430,7 +43430,7 @@
      }
     ],
     "initiationFee": null,
-    "duesNote": "Prices are plus tax; guests pay $20 per player for up to 2 hours indoors.",
+    "duesNote": "Prices are plus tax.",
     "duesURL": "https://hiddentrailsokc.com/tennis-memberships/"
    }
   },
@@ -68055,6 +68055,179 @@
     "initiationFee": null,
     "duesNote": "With a 12-month commitment, paid from a checking account, plus an enrollment fee",
     "duesURL": "https://tucsonjcc.org/join/"
+   }
+  },
+  {
+   "id": "santa-fe-family-life-center-oklahoma-city",
+   "name": "Santa Fe Family Life Center",
+   "aliases": [
+    "SFFLC",
+    "Santa Fe Family Life"
+   ],
+   "lat": 35.5358408,
+   "lon": -97.5109199,
+   "address": "6300 N Santa Fe Ave, Oklahoma City, OK 73118",
+   "facts": {
+    "factId": "santa-fe-family-life-center-oklahoma-city",
+    "name": "Santa Fe Family Life Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Nonprofit sports center that rents its courts by the hour. An indoor tennis court is $35 an hour on weekdays before 4pm and $50 after 4pm and on weekends; the one outdoor court is $25 or $35. Call to reserve and pay when you book.",
+    "accessLabel": null,
+    "nonMemberRate": "$35–$50/hr",
+    "hours": "Mon-Thu 5:30am-10pm, Fri 5:30am-7:30pm, Sat-Sun 8am-6pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "+1 (405) 840-1817",
+    "website": "https://sfflc.com",
+    "bookingURL": null,
+    "sourceURL": "https://sfflc.com/rent-the-facility/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$50",
+      "period": "month"
+     },
+     {
+      "plan": "Family (up to 5)",
+      "price": "$80",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$40",
+    "duesNote": "Members reserve courts at the lower daytime price all week.",
+    "duesURL": "https://sfflc.com/memberships/standard/"
+   }
+  },
+  {
+   "id": "quail-creek-golf-country-club-oklahoma-city",
+   "name": "Quail Creek Golf & Country Club",
+   "aliases": [
+    "Quail Creek"
+   ],
+   "lat": 35.59955,
+   "lon": -97.58245,
+   "address": "3501 Quail Creek Rd, Oklahoma City, OK 73120",
+   "facts": {
+    "factId": "quail-creek-golf-country-club-oklahoma-city",
+    "name": "Quail Creek Golf & Country Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for members, with three indoor courts and six lighted outdoor courts, three of them clay.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 8am-9pm, Sat-Sun 8am-7pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "+1 (405) 751-0811",
+    "website": "https://www.quailcreekgcc.com/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.quailcreekgcc.com/tennis",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "the-greens-country-club-oklahoma-city",
+   "name": "The Greens Country Club",
+   "aliases": [
+    "The Greens"
+   ],
+   "lat": 35.6042,
+   "lon": -97.5967,
+   "address": "13100 Green Valley Dr, Oklahoma City, OK 73120",
+   "facts": {
+    "factId": "the-greens-country-club-oklahoma-city",
+    "name": "The Greens Country Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for members, with four indoor courts, four outdoor red clay courts and two outdoor hard courts. It also has padel and pickleball.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 4,
+    "surfaces": null,
+    "phone": "+1 (405) 751-1094",
+    "website": "https://www.thegreenscc.com/racquet",
+    "bookingURL": null,
+    "sourceURL": "https://www.thegreenscc.com/racquet",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "oklahoma-city-golf-country-club-nichols-hills",
+   "name": "Oklahoma City Golf & Country Club",
+   "aliases": [
+    "OKCGCC"
+   ],
+   "lat": 35.54515,
+   "lon": -97.55085,
+   "address": "7000 NW Grand Blvd, Nichols Hills, OK 73116",
+   "facts": {
+    "factId": "oklahoma-city-golf-country-club-nichols-hills",
+    "name": "Oklahoma City Golf & Country Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for members, with three indoor courts. Outside are two lighted hard courts, two clay courts and a small clay court for kids.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "+1 (405) 848-5611",
+    "website": "https://www.okcgcc.com/tennis1",
+    "bookingURL": null,
+    "sourceURL": "https://www.okcgcc.com/tennis1",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-oklahoma-city",
+   "name": "Life Time Oklahoma City",
+   "aliases": [
+    "Life Time",
+    "Lifetime Fitness Oklahoma City"
+   ],
+   "lat": 35.6145,
+   "lon": -97.5602,
+   "address": "2563 W Memorial Rd, Oklahoma City, OK 73134",
+   "facts": {
+    "factId": "life-time-oklahoma-city",
+    "name": "Life Time Oklahoma City",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor and outdoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis 5am-9pm, outdoor 7am-9pm, daily",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (405) 832-5230",
+    "website": "https://www.lifetime.life/locations/ok/oklahoma-city.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/ok/oklahoma-city/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
