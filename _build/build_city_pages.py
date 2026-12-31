@@ -110,7 +110,7 @@ def city_page(c, land):
     up = f'<a class="up" href="/indoor-tennis/{slug(NAMES[st])}/">Indoor in {esc(NAMES[st])}</a>' if has_state else '<a class="up" href="/indoor-tennis/">Indoor tennis</a>'
     out = B.head(title, desc, path, ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{B.WORDMARK}</a>{up}</nav>
 <div class="cols"><div><h1>Tennis courts in {esc(city)}</h1><p class="lead">{esc(say["lead"]) if "lead" in say else f"{courts} public outdoor courts at {parks} {esc(c['parks_word'])}, and {nl} of those parks have lights."}</p><p class="sub">{esc(say["sub"]) if "sub" in say else f"Walk on to an open court, or reserve one for {esc(c['price'])}."}</p>
-<nav class="jump" aria-label="On this page">{jump}</nav>{key}<p class="when">Checked {checked}. Numbers are courts, not parks.</p></div>
+<nav class="jump" aria-label="On this page">{jump}</nav>{key}<p class="when">Checked {checked}. Numbers are courts, not parks.{" For indoor tennis, it&#x27;s the number of clubs." if clubs else ""}</p></div>
 {city_map(c, land, kinds)}</div></div></header>
 <main class="wrap">
 <section id="how"><h2>How to get a court</h2><dl class="how">{"".join(f"<div><dt>{esc(a)}</dt><dd>{esc(b)}</dd></div>" for a, b in c["rules"])}</dl>
