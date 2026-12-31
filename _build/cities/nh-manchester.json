@@ -1,0 +1,183 @@
+{
+ "city": "Manchester",
+ "state": "NH",
+ "gov": "the City of Manchester",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "groups": [
+  "City parks",
+  "High schools"
+ ],
+ "locality": {
+  "City parks": "Manchester",
+  "High schools": "Manchester"
+ },
+ "words": {
+  "title": "Public tennis courts in Manchester, New Hampshire: map, hours and rules",
+  "desc": "{courts} public tennis courts at {parks} places in Manchester, New Hampshire: where they are, when they're open, how to book, and where to play indoors in winter. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Manchester, New Hampshire. The two high schools have the most, with 6 each.",
+  "sub": "Three city parks have the other nine courts. We found no lights listed at any of the 21, so plan on playing in daylight.",
+  "indoor_head": "Indoor clubs near Manchester",
+  "indoor": "We didn't find an indoor club in Manchester that rents courts to people who aren't members. These two clubs outside the city do."
+ },
+ "indoor_miles": 16,
+ "book": {
+  "url": "https://manchesternh.recdesk.com/Community/Facility?type=9",
+  "text": "Manchester's court list and booking site",
+  "phone": "603-624-6444"
+ },
+ "rules": [
+  [
+   "Turning up to play",
+   "The city calls all of these public tennis courts. We found no rule that says you have to book, and no price for a court."
+  ],
+  [
+   "Booking a court",
+   "The city's booking site lists every court with its hours. To book at West High School, call the school district at 603-624-6300."
+  ],
+  [
+   "Hours",
+   "The booking site shows 7 am to 8 pm every day at the three parks, 8 am to 8 pm at West High School, and 8 am to 5 pm at Memorial High School. Livingston Park itself is open from sunrise to sunset."
+  ],
+  [
+   "School days",
+   "The city doesn't say how school classes and teams share the high school courts with the public, so call before you go on a school day."
+  ],
+  [
+   "Lights",
+   "The city doesn't list lights at any of these courts. If you want to play after dark, ask Parks and Recreation first."
+  ],
+  [
+   "Pickleball",
+   "Prout Park and Rock Rimmon Park have six pickleball courts each. The two tennis courts at Youngsville Park can be used for pickleball too."
+  ],
+  [
+   "Playing indoors",
+   "In Bow, anyone can rent the one indoor court. In Nashua, people who aren't members can call up to 7 days ahead. The indoor club in Hooksett, just outside Manchester, is for members only."
+  ],
+  [
+   "Season",
+   "We didn't find dates for when the nets go up in spring or come down in the fall."
+  ],
+  [
+   "Questions",
+   "Manchester Parks and Recreation is at 603-624-6444."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Manchester: public tennis courts",
+   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Programs-and-Activities/Activities/Tennis"
+  ],
+  [
+   "City of Manchester: tennis courts and hours on the booking site",
+   "https://manchesternh.recdesk.com/Community/Facility?type=9"
+  ],
+  [
+   "City of Manchester: Livingston Park",
+   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Parks-Trails-and-Facilities/Parks/Livingston-Park"
+  ],
+  [
+   "City of Manchester: Youngsville Park",
+   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Parks-Trails-and-Facilities/Parks/Youngsville-Park"
+  ],
+  [
+   "City of Manchester: Parks and Recreation contact page",
+   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Contact-Parks"
+  ]
+ ],
+ "source_note": "The city's website doesn't give the number of courts at the two high schools, so we counted those on an aerial photo from May 2025. The numbers for the parks come from the city and match the same photo.",
+ "sources_differ": [],
+ "labels": [
+  [
+   "Downtown",
+   42.9925,
+   -71.456
+  ],
+  [
+   "North End",
+   43.0215,
+   -71.4655
+  ],
+  [
+   "West Side",
+   42.999,
+   -71.487
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Derryfield Park",
+   "area": "City parks",
+   "lat": 42.9981267,
+   "lon": -71.4411169,
+   "address": "Bridge St and Highland St",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Parks-Trails-and-Facilities/Parks/Derryfield-Park",
+   "note": "Northeast of downtown. The courts looked worn and cracked on a photo from May 2025"
+  },
+  {
+   "name": "Livingston Park",
+   "area": "City parks",
+   "lat": 43.0080191,
+   "lon": -71.4575617,
+   "address": "156 Hooksett Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Parks-Trails-and-Facilities/Parks/Livingston-Park",
+   "note": "In the north end, with a parking lot next to the courts. They looked in good shape on a photo from May 2025"
+  },
+  {
+   "name": "Youngsville Park",
+   "area": "City parks",
+   "lat": 43.0000625,
+   "lon": -71.3994759,
+   "address": "Candia Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Parks-Trails-and-Facilities/Parks/Youngsville-Park",
+   "note": "Near the Auburn line. The city says these two can be used for pickleball too. They looked worn on a photo from May 2025"
+  },
+  {
+   "name": "Memorial High School",
+   "area": "High schools",
+   "lat": 42.9684386,
+   "lon": -71.4336361,
+   "address": "1 Crusader Way",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://manchesternh.recdesk.com/Community/Facility/Detail?facilityId=192",
+   "note": "The city's booking site shows shorter hours here, 8 am to 5 pm"
+  },
+  {
+   "name": "West High School",
+   "area": "High schools",
+   "lat": 42.9872372,
+   "lon": -71.4735836,
+   "address": "9 Notre Dame Ave",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://manchesternh.recdesk.com/Community/Facility/Detail?facilityId=1",
+   "note": "Across the river from downtown. The school district looks after these courts and takes the bookings by phone",
+   "phone": "603-624-6300"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "The Derryfield School, Southern New Hampshire University": "Nothing found about public play",
+  "Prout Park, Rock Rimmon Park": "Pickleball only",
+  "Wolfe Park": "Basketball now",
+  "Apartment and condominium courts": "Private"
+ }
+}
