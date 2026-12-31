@@ -1,6 +1,6 @@
 {
- "version": 2026123112,
- "generated": "2026-12-31T14:05:53",
+ "version": 2026123113,
+ "generated": "2026-12-31T14:42:51",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -8437,23 +8437,44 @@
     "factId": "combe-tennis-center-evanston",
     "name": "Combe Tennis Center",
     "publicPlay": "limited",
-    "publicPlayNote": "Public group and private lessons are open; courts are reserved by Northwestern students and members, and non-members pay a daily entry fee.",
+    "publicPlayNote": "Six indoor courts at Northwestern University. Only students and members can reserve a court, up to one day ahead at 847-491-4312, but anyone can buy a membership. Lessons are open to the public.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
     "indoor": true,
-    "indoorCourts": null,
+    "indoorCourts": 6,
     "surfaces": null,
     "phone": "+1 (847) 491-4303",
     "website": "https://nurecreation.com/facilities/combe-tennis-center/4/",
     "bookingURL": null,
-    "sourceURL": "https://nurecreation.com/sports/2015/8/28/policiescombetenniscenter.aspx?id=219",
-    "checked": "2026-12-05",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "sourceURL": "https://nurecreation.com/sports/2015/8/12/openrectennis",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual, court time extra",
+      "price": "$635",
+      "period": "year"
+     },
+     {
+      "plan": "Individual, court time extra",
+      "price": "$60",
+      "period": "month"
+     },
+     {
+      "plan": "Child 7-18 of a member, court time extra",
+      "price": "$330",
+      "period": "year"
+     },
+     {
+      "plan": "Child 7-18 of a member, court time extra",
+      "price": "$37",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "$100",
+    "duesNote": "The $100 is charged once per household. Members pay $20 an hour for a court from 4pm on weekdays and all weekend, $18 at other times.",
+    "duesURL": "https://nurecreation.com/sports/2015/8/12/pubmembership.aspx?id=59"
    }
   },
   {
@@ -9553,7 +9574,7 @@
     "website": "https://nurecreation.com/facilities/vandy-christie-tennis-center/7",
     "bookingURL": null,
     "sourceURL": "https://nurecreation.com/facilities/vandy-christie-tennis-center/7",
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
