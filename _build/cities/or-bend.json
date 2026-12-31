@@ -1,0 +1,207 @@
+{
+ "city": "Bend",
+ "state": "OR",
+ "gov": "the Bend Park and Recreation District",
+ "checked": "2026-12-30",
+ "parks_word": "places",
+ "groups": [
+  "Free park courts",
+  "College courts, with a term pass"
+ ],
+ "locality": {
+  "Free park courts": "Bend",
+  "College courts, with a term pass": "Bend"
+ },
+ "words": {
+  "title": "Tennis courts in Bend, Oregon: map, free courts, hours and prices",
+  "desc": "Where anyone can play tennis in Bend, Oregon: {courts} outdoor courts at {parks} places, which ones are free, when they're open and what the college's pass costs. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} places in Bend, Oregon that anyone can use. Eight of them are free, at three parks, and you don't need to book.",
+  "sub": "Juniper Park has the most free courts, with four. The other four are at Central Oregon Community College, where people from the community can buy a pass for the term."
+ },
+ "book": {
+  "url": "https://www.bendparksandrec.org/parks-trails/tennis/",
+  "text": "Bend Park and Recreation District",
+  "phone": "541-389-7275",
+  "more": [
+   [
+    "Central Oregon Community College passes",
+    "https://cocc.edu/departments/sports/rates.aspx"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "The free courts",
+   "The courts at the three parks are first come, first served. The park district's partner programs may have them at times."
+  ],
+  [
+   "Juniper Park from April to October",
+   "The park district lists these four courts among the sports facilities it rents out from April 1 to October 31, so a group may have them."
+  ],
+  [
+   "Park hours",
+   "The three parks are open 5 am to 10 pm."
+  ],
+  [
+   "Lights",
+   "Neither the park district nor the college mentions lights on these courts, so plan on playing by daylight."
+  ],
+  [
+   "The college's pass",
+   "Register, sign the waiver and pick up a sticker at the Boyle Education Center each term. The community price is $130, and it goes down as the term goes on: four weeks in, it's $91."
+  ],
+  [
+   "The college's hours",
+   "From January 4 to March 19, 2027 the hours are Monday to Friday 7 am to 8 pm, Saturday 10 am to 1 pm and Sunday 5 to 8 pm, with January 18 closed. Classes come first, and times can change."
+  ],
+  [
+   "Lessons",
+   "The park district offers tennis lessons for adults, and for kids aged 6 to 14 from April to June."
+  ],
+  [
+   "Indoor tennis",
+   "We didn't find an indoor court in Bend that's open to everyone. The Athletic Club of Bend has seven, for its tennis members. Kids aged 5 to 17 who aren't members can join its clinics."
+  ],
+  [
+   "Pickleball",
+   "Pine Nursery Park has 24 pickleball courts. Ponderosa Park and Quail Park have pickleball too."
+  ],
+  [
+   "High school courts",
+   "We didn't find a page that says when the public can use them, so they aren't on this map."
+  ]
+ ],
+ "sources": [
+  [
+   "Bend Park and Recreation District: Juniper Park",
+   "https://www.bendparksandrec.org/park/juniper-park/"
+  ],
+  [
+   "Bend Park and Recreation District: Summit Park",
+   "https://www.bendparksandrec.org/park/summit-park/"
+  ],
+  [
+   "Bend Park and Recreation District: Sylvan Park",
+   "https://www.bendparksandrec.org/park/sylvan-park/"
+  ],
+  [
+   "Bend Park and Recreation District: rentals",
+   "https://www.bendparksandrec.org/facility-rental/"
+  ],
+  [
+   "Bend Park and Recreation District: adult sports",
+   "https://www.bendparksandrec.org/activities/sports/adult-sports/"
+  ],
+  [
+   "Bend Park and Recreation District: youth sports",
+   "https://www.bendparksandrec.org/activities/sports/youth-sports/"
+  ],
+  [
+   "Bend Park and Recreation District: pickleball",
+   "https://www.bendparksandrec.org/parks-trails/pickleball/"
+  ],
+  [
+   "Central Oregon Community College: open play",
+   "https://cocc.edu/departments/sports/open-play-and-events.aspx"
+  ],
+  [
+   "Central Oregon Community College: rates",
+   "https://cocc.edu/departments/sports/rates.aspx"
+  ],
+  [
+   "Central Oregon Community College: hours",
+   "https://cocc.edu/departments/sports/mazama-gym-schedule.aspx"
+  ],
+  [
+   "Athletic Club of Bend: tennis",
+   "https://www.athleticclubofbend.com/tennis"
+  ]
+ ],
+ "source_from": "the park district and the college",
+ "source_note": "We checked the number of courts at each place on aerial photos from September 2025.",
+ "sources_differ": [],
+ "labels": [
+  [
+   "Downtown",
+   44.056,
+   -121.319
+  ],
+  [
+   "Awbrey Butte",
+   44.0895,
+   -121.34
+  ],
+  [
+   "Southeast Bend",
+   44.027,
+   -121.279
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Juniper Park",
+   "area": "Free park courts",
+   "lat": 44.0569041,
+   "lon": -121.2948759,
+   "address": "800 NE 6th St",
+   "zip": "97701",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 4,
+   "note": "Next to Juniper Swim & Fitness Center, with a parking lot and a restroom that's open all year",
+   "url": "https://www.bendparksandrec.org/park/juniper-park/"
+  },
+  {
+   "name": "Summit Park",
+   "area": "Free park courts",
+   "lat": 44.075074,
+   "lon": -121.3274528,
+   "address": "1150 NW Promontory Dr",
+   "zip": "97703",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "On Awbrey Butte, renovated in 2016. There's a parking lot, and a restroom from spring to fall",
+   "url": "https://www.bendparksandrec.org/park/summit-park/"
+  },
+  {
+   "name": "Sylvan Park",
+   "area": "Free park courts",
+   "lat": 44.0795705,
+   "lon": -121.3341346,
+   "address": "2996 NW Three Sisters Dr",
+   "zip": "97703",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "note": "At the top of Awbrey Butte, joined to Summit Park by an unpaved trail. Street parking, and a restroom from spring to fall",
+   "url": "https://www.bendparksandrec.org/park/sylvan-park/"
+  },
+  {
+   "name": "Central Oregon Community College",
+   "area": "College courts, with a term pass",
+   "lat": 44.0705308,
+   "lon": -121.3495652,
+   "address": "2600 NW College Way",
+   "zip": "97703",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside Mazama Gym. Open to the community with a $130 term pass, when classes don't have the courts. Pickleball is played here too",
+   "url": "https://cocc.edu/departments/sports/open-play-and-events.aspx",
+   "phone": "541-383-7700"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Summit, Bend Senior, Mountain View and Caldera high schools": "No page found about public use",
+  "Athletic Club of Bend, Broken Top Club, Bend Golf Club": "Private clubs",
+  "Awbrey Glen, City View, Mountain High, North Rim, River Canyon Estates, Rivers Edge Village, Sunrise Village": "For the people living there",
+  "One court near NW Skyline Ranch Rd": "Owner unknown",
+  "Apartment courts": "Private"
+ }
+}
