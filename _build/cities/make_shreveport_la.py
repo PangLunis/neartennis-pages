@@ -66,8 +66,8 @@ city = {"city": "Shreveport", "state": "LA", "gov": "the City of Shreveport", "c
     ["Courts to skip for now", "Mamie Hicks Park and Highland Park still have tennis courts, but the lines are gone or nearly gone. The city asked for bids to fix both in fall 2026. The old courts at Fairgrounds Park and Hyde Park aren't usable for tennis either."],
     ["Pickleball", "Southern Hills has six courts just for pickleball, and two of its tennis courts have pickleball lines too. Querbes has two pickleball courts."],
     ["Indoor courts", "The Indoors Racket Club at 8201 Tennis Court Lane has an indoor tennis building. We couldn't find its own website, its prices or whether non-members can play, so call 318-869-3303 first."],
-    ["Just outside the city", "Bossier City, across the Red River, has its own tennis center. It isn't in Shreveport, so it isn't counted here."]],
-  "sources": [["parks department", S], ["court prices", RATES], ["Querbes Tennis Center hours", QT + "hoursofoperation"], ["who runs Querbes and Southern Hills", QT + "about-rms"]] + [[n, S + s] for n, s in (("Querbes", "308/Querbes"), ("Southern Hills", "309/Southern-Hills"), ("Bill Cockrell", "300/Bill-Cockrell"), ("A.C. Steere Park", "328/AC-Steere-Purple-Park"))],
+    ["Just outside the city", "The Bossier Tennis Center in Bossier City, across the Red River, is a public center with 18 courts, 12 of them clay. It isn't in Shreveport, so it isn't counted here. Call 318-213-2108 for hours and prices."]],
+  "sources": [["parks department", S], ["court prices", RATES], ["Querbes Tennis Center hours", QT + "hoursofoperation"], ["who runs Querbes and Southern Hills", QT + "about-rms"], ["Bossier Tennis Center", "https://www.bossiercity.org/414/Bossier-Tennis-Center"]] + [[n, S + s] for n, s in (("Querbes", "308/Querbes"), ("Southern Hills", "309/Southern-Hills"), ("Bill Cockrell", "300/Bill-Cockrell"), ("A.C. Steere Park", "328/AC-Steere-Purple-Park"))],
   "source_from": "the City of Shreveport and Querbes Tennis Center",
   "source_note": "We also counted every court on aerial photos from October 2025.",
   "sources_differ": [
