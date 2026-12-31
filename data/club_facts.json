@@ -1,6 +1,6 @@
 {
- "version": 2026123009,
- "generated": "2026-12-30T19:20:03",
+ "version": 2026123010,
+ "generated": "2026-12-30T20:22:31",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -54127,7 +54127,7 @@
     "factId": "tuscaloosa-tennis-center-tuscaloosa",
     "name": "Tuscaloosa Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Non-members can rent the 3 indoor courts for $16 an hour, or $24 at prime time, plus a $15 daily guest fee. Reserve online with a credit card up to 24 hours ahead.",
+    "publicPlayNote": "Non-members can play. A $15 daily guest fee covers the 30 outdoor courts for the day; the 3 indoor courts are $16 an hour more, or $24 at prime time. Reserve up to 24 hours ahead with a credit card.",
     "accessLabel": null,
     "nonMemberRate": "$16–$24/hr + $15 fee",
     "hours": "Mon-Thu 7am-9pm, Fri 7am-8pm, Sat 8am-5pm, Sun 12pm-6pm",
@@ -54142,7 +54142,7 @@
     "website": "https://tennis.tcpara.org",
     "bookingURL": "https://app.courtreserve.com/Online/Portal/CreateAccountAndRequestAccessToOrg/7858",
     "sourceURL": "https://tennis.tcpara.org",
-    "checked": "2026-12-13",
+    "checked": "2026-12-30",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -54659,7 +54659,6 @@
    "id": "roberta-alison-baumgardner-tennis-facility-tusca",
    "name": "Roberta Alison Baumgardner Tennis Facility",
    "aliases": [
-    "Parker Haun Tennis Facility",
     "University of Alabama tennis"
    ],
    "lat": 33.21188,
