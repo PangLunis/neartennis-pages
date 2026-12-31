@@ -1,0 +1,306 @@
+{
+ "city": "Bryan",
+ "state": "TX",
+ "gov": "the City of Bryan",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "groups": [
+  "City parks",
+  "Covered courts, with a city membership",
+  "Another place to play"
+ ],
+ "locality": {
+  "City parks": "Bryan",
+  "Covered courts, with a city membership": "Bryan",
+  "Another place to play": "Bryan"
+ },
+ "words": {
+  "title": "Public tennis courts in Bryan, Texas: map, lights, prices",
+  "desc": "{courts} tennis courts at {parks} places in Bryan, Texas, all with lights: 29 in city parks, 3 covered courts and 6 you can pay to use by the hour. Checked {date}.",
+  "lead": "{courts} tennis courts at {parks} places in Bryan, Texas, all with lights. 29 of them are outdoors in ten city parks.",
+  "sub": "The city also has three covered courts, which need a membership. The six courts at Phillips Event Center are open to anyone for $10 a person per hour."
+ },
+ "book": {
+  "url": "https://www.bryantx.gov/news/posts/find-your-match-on-our-30plus-pickleball-courts/",
+  "text": "The city's court list and prices",
+  "phone": "979-209-5528",
+  "more": [
+   [
+    "City parks",
+    "https://www.bryantx.gov/parks-facilities/"
+   ],
+   [
+    "Phillips Event Center",
+    "https://phillipsevents.com/golf-tennis/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Can I reserve a court?",
+   "Park courts are first come, first served unless someone has reserved them. The city's 2024 price list says a court costs $6 an hour for Bryan residents and $8 for everyone else. That list is for its pickleball courts, so ask about tennis. Call 979-209-5528, or go to the Parks and Recreation office at 1309 E Martin Luther King Jr St, open Monday to Friday from 8 a.m. to 5 p.m."
+  ],
+  [
+   "Hours",
+   "City parks are open from 5 a.m. to 11 p.m. every day."
+  ],
+  [
+   "School days",
+   "Several parks share their grounds with a school. At Jane Long and Sam Rayburn, parts of the park are closed from 5 a.m. to 5 p.m. on weekdays in the school year. At Neal, Tiffany and Austin's Colony, parts are closed until 5 p.m. on school days. The city doesn't say if that includes the tennis courts, so plan to play after 5 p.m. or on a weekend."
+  ],
+  [
+   "Bryan Tennis Center",
+   "You need a city membership, and you don't have to live in Bryan to buy one. For one person it's $60 for three months or $216 a year, or $50 and $180 for Bryan residents. For two people in a family it's $432 a year, or $360 for residents. Courts are first come, first served unless reserved. Reserving one is $18 an hour, or $15 for residents."
+  ],
+  [
+   "Phillips Event Center",
+   "The courts are open from 8 a.m. to 8 p.m. Monday to Friday and 9 a.m. to 6 p.m. on weekends. A tennis membership is $35 a month plus tax."
+  ],
+  [
+   "Lights",
+   "The city's 2024 court list says lights can be turned on from 7 to 11 p.m. Its pages don't mention tennis lights at Tiffany, Villa West, Sue Haswell or the Regional Athletic Complex, but we saw light poles or their shadows by those courts on aerial photos from January 2026."
+  ],
+  [
+   "School courts",
+   "We left out 25 courts at Bryan High, Rudder High, Davila Middle and Stephen F. Austin Middle. The school district takes requests from local organizations, but we found nothing that says when anyone can walk on."
+  ],
+  [
+   "Next door in College Station",
+   "College Station has 14 more public courts with lights, at five parks. They have their own page on this site."
+  ]
+ ],
+ "sources": [
+  [
+   "court list and prices, August 2024",
+   "https://www.bryantx.gov/news/posts/find-your-match-on-our-30plus-pickleball-courts/"
+  ],
+  [
+   "Bryan Tennis Center",
+   "https://www.bryantx.gov/parks-and-recreation/adult-programs/"
+  ],
+  [
+   "city parks",
+   "https://www.bryantx.gov/parks-facilities/"
+  ],
+  [
+   "park rules",
+   "https://www.bryantx.gov/parks-and-recreation/park-rules/"
+  ],
+  [
+   "court and pavilion reservations",
+   "https://www.bryantx.gov/parks-and-recreation/facility-rental/"
+  ],
+  [
+   "Phillips Event Center tennis",
+   "https://phillipsevents.com/golf-tennis/"
+  ],
+  [
+   "school district facilities",
+   "https://www.bryanisd.org/page/facilities"
+  ]
+ ],
+ "source_from": "the City of Bryan, Phillips Event Center and Bryan ISD",
+ "source_note": "If a park has its own page, it's linked in its row. We checked every count on aerial photos from January 2026.",
+ "labels": [
+  [
+   "Downtown Bryan",
+   30.6744,
+   -96.3725
+  ],
+  [
+   "Coulter Airfield",
+   30.7157,
+   -96.3314
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Jane Long Park",
+   "area": "City parks",
+   "lat": 30.65184,
+   "lon": -96.39648,
+   "address": "1106 N Harvey Mitchell Pkwy",
+   "zip": "77803",
+   "courts": 8,
+   "lit": 8,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-C889B95A-FA5C-44B7-A2A3-61DE6D58CF10",
+   "note": "Parts of the park are closed from 5 a.m. to 5 p.m. on weekdays in the school year. The courts look worn on the January 2026 photo"
+  },
+  {
+   "name": "Sam Rayburn Park",
+   "area": "City parks",
+   "lat": 30.68071,
+   "lon": -96.34259,
+   "address": "1048 N Earl Rudder Fwy",
+   "zip": "77802",
+   "courts": 8,
+   "lit": 8,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-19AFD9E3-D90A-4A79-9C81-05FB5927397D",
+   "note": "Parts of the park are closed from 5 a.m. to 5 p.m. on weekdays in the school year"
+  },
+  {
+   "name": "Bonham Park",
+   "area": "City parks",
+   "lat": 30.7013,
+   "lon": -96.37989,
+   "address": "2315 Russell St",
+   "zip": "77803",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-CD189871-F015-4C36-AAEA-8A47D2DF60B0",
+   "pickleball": 1,
+   "note": "Bring your own net for pickleball"
+  },
+  {
+   "name": "Sue Haswell Memorial Park",
+   "area": "City parks",
+   "lat": 30.6734,
+   "lon": -96.35853,
+   "address": "1142 E William J Bryan Pkwy",
+   "zip": "77803",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-3EE11281-379D-4204-AB23-6B47024EB1D0"
+  },
+  {
+   "name": "Tanglewood Park",
+   "area": "City parks",
+   "lat": 30.64221,
+   "lon": -96.33676,
+   "address": "3901 Carter Creek Pkwy",
+   "zip": "77802",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-79334281-690A-4300-BB42-50FDC82C9AB7"
+  },
+  {
+   "name": "Tiffany Park",
+   "area": "City parks",
+   "lat": 30.65684,
+   "lon": -96.30395,
+   "address": "3890 Copperfield Dr",
+   "zip": "77802",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-53EE8B15-5074-47B7-9D1E-74C4762408D9",
+   "note": "Parts of the park are closed until 5 p.m. on school days. The city lists two lined pickleball courts here too"
+  },
+  {
+   "name": "Villa West Park",
+   "area": "City parks",
+   "lat": 30.62354,
+   "lon": -96.3911,
+   "address": "2050 W Villa Maria Rd",
+   "zip": "77807",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-5DBADBB4-F2C8-4BE3-BCDE-06B44053D206",
+   "pickleball": 1,
+   "note": "The school next door can use the park during school hours. One court looks worn on the January 2026 photo"
+  },
+  {
+   "name": "Bryan Regional Athletic Complex",
+   "area": "City parks",
+   "lat": 30.7181585,
+   "lon": -96.4020947,
+   "address": "5440 N Texas Ave",
+   "zip": "77803",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to three pickleball courts"
+  },
+  {
+   "name": "Copperfield Park",
+   "area": "City parks",
+   "lat": 30.67182,
+   "lon": -96.29476,
+   "address": "5001 Canterbury Dr",
+   "zip": "77802",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-3257FBAC-EA1C-4789-AA04-16B18D3ACC6F",
+   "pickleball": 1,
+   "note": "New LED lights in 2026"
+  },
+  {
+   "name": "Neal Park",
+   "area": "City parks",
+   "lat": 30.67829,
+   "lon": -96.37845,
+   "address": "600 W 22nd St",
+   "zip": "77803",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-6BB32091-2DAB-476D-BE8C-EEE820E21335",
+   "note": "Parts of the park are closed until 5 p.m. on school days. Three pickleball courts are separate"
+  },
+  {
+   "name": "Bryan Tennis Center",
+   "area": "Covered courts, with a city membership",
+   "lat": 30.6818246,
+   "lon": -96.3336554,
+   "address": "2496 Austin's Colony Pkwy",
+   "zip": "77802",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.bryantx.gov/parks-facilities/details/?facilityId=TNT-COB-00000266-198B41D8-11AF-4013-8B8D-3985E3133BE6",
+   "pickleball": 3,
+   "note": "In Austin's Colony Park. Open 6 a.m. to 10 p.m. every day, for members",
+   "phone": "979-209-5528"
+  },
+  {
+   "name": "The Courts at Phillips Event Center",
+   "area": "Another place to play",
+   "lat": 30.6582931,
+   "lon": -96.3352724,
+   "address": "1929 Country Club Dr",
+   "zip": "77802",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "$10 a person per hour if you're not a member. Members get first pick of the courts",
+   "phone": "979-776-0133"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bryan High School, Rudder High School, Davila Middle School, Stephen F. Austin Middle School": "25 courts. The district takes requests from local organizations; no page says when anyone can walk on",
+  "The Traditions Club, Miramont Country Club": "Members",
+  "Apartments and homes": "Private"
+ }
+}
