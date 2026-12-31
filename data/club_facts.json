@@ -1,6 +1,6 @@
 {
- "version": 2026123011,
- "generated": "2026-12-30T20:53:59",
+ "version": 2026123012,
+ "generated": "2026-12-30T21:28:02",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -21665,21 +21665,22 @@
     "factId": "drumlins-tennis-club-syracuse-university-syracus",
     "name": "Drumlins Tennis Club (Syracuse University)",
     "publicPlay": "yes",
-    "publicPlayNote": "Non-members can reserve an indoor court only on the day of play ($46 per court hour) and a $20 guest fee applies for open court time.",
-    "accessLabel": null,
+    "publicPlayNote": "Non-members can book a court only on the day of play, by phone, for $46 per court hour, at any time of day. The club also lists a $20 guest fee for non-members on top of the court price, so ask what you'll pay when you call.",
+    "accessLabel": "Same-day booking by phone",
     "nonMemberRate": "$46/hr + $20 fee",
     "hours": "Mon-Thu 7am-9:30pm, Fri 7am-8pm, Sat 8am-6pm, Sun 8am-9:30pm (tennis facilities)",
     "seasonal": null,
     "indoor": true,
-    "indoorCourts": null,
+    "indoorCourts": 7,
     "surfaces": [
-     "Plexi-Cushion Prestige"
+     "Plexi-Cushion Prestige",
+     "Fast-Dri clay (2 outdoor)"
     ],
-    "phone": null,
+    "phone": "+1 (315) 446-2323",
     "website": "https://drumlins.syracuse.edu/club-amenities-membership/tennis",
     "bookingURL": null,
     "sourceURL": "https://drumlins.syracuse.edu/club-amenities-membership/tennis/reserve-a-court",
-    "checked": "2026-12-16",
+    "checked": "2026-12-30",
     "dues": [
      {
       "plan": "Individual",
