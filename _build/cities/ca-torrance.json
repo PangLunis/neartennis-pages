@@ -1,0 +1,258 @@
+{
+ "city": "Torrance",
+ "state": "CA",
+ "gov": "the City of Torrance",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "groups": [
+  "City parks",
+  "Courts you pay for by the hour"
+ ],
+ "locality": {
+  "City parks": "Torrance",
+  "Courts you pay for by the hour": "Torrance"
+ },
+ "words": {
+  "title": "Public tennis courts in Torrance, California: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} places in Torrance, California, all with lights: 12 in city parks and 6 you can rent by the hour. Checked {date}.",
+  "lead": "{courts} public tennis courts at {parks} places in Torrance, California, all outdoors and all with lights. 12 of them are in seven city parks.",
+  "sub": "The other six are at South Bay Tennis & Pickleball Center, where anyone can rent a court for $20 an hour."
+ },
+ "book": {
+  "url": "https://www.torranceca.gov/Our-Community/Classes-and-Programs/Classes-Programs/Pickleball-and-Tennis",
+  "text": "The city's tennis page",
+  "phone": "310-618-2720",
+  "more": [
+   [
+    "Rent a court at South Bay",
+    "https://www.southbaytenniscenter.com/court-rentals"
+   ],
+   [
+    "How the park courts are shared",
+    "https://www.rec.us/newsroom/rec-teams-up-with-the-city-of-torrance-to-power-up-pickleball-and-tennis"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Do I need to book a park court?",
+   "No. Park courts are first come, first served when there's no lesson or organized play on them. A company called Rec runs the city's tennis and pickleball programs, and it says its calendar at rec.us/torranceca shows when courts are in use and when they're free. For questions, call the city at 310-618-2720."
+  ],
+  [
+   "Park hours",
+   "All seven parks are open from 6 a.m. to 10 p.m. every day."
+  ],
+  [
+   "South Bay Tennis & Pickleball Center",
+   "It's open from 8 a.m. to 9 p.m. Monday to Friday and 8 a.m. to 5 p.m. on weekends. Members can book seven days ahead and pay $15 an hour, and a membership is $200 a year. If you're not a member, plan to book on the day you play. Book online, in person or at 310-415-1969. The center holds a court for 10 minutes, and you get a credit if it rains."
+  ],
+  [
+   "Pickleball",
+   "Wilson Park gets eight pickleball courts with lights. They open on January 12, 2027 at 11 a.m. All six tennis courts at the South Bay center have pickleball lines too, and it has nine courts just for pickleball."
+  ],
+  [
+   "Paradise Park",
+   "The city plans to rebuild the park from July 2027 to July 2028. We'll check again before then to see if the tennis courts close."
+  ],
+  [
+   "Lights",
+   "The city's page for El Retiro says its tennis courts have lights. Its page for Walteria lists lighting for the park. The other park pages don't mention tennis lights, but we saw light poles or their shadows by those courts on aerial photos from April 2026."
+  ],
+  [
+   "Dogs",
+   "Dogs aren't allowed on any of the city's sports courts."
+  ],
+  [
+   "School courts",
+   "We left out the courts at South, Torrance, West, North and Bishop Montgomery high schools. We found no official word that anyone can walk on."
+  ],
+  [
+   "Next door in Redondo Beach",
+   "Alta Vista Park has city tennis courts, but every player needs a membership, which is $25 a year. A court is $10 to $13 an hour, plus $6 an hour for lights. Call 310-318-0670."
+  ]
+ ],
+ "sources": [
+  [
+   "city tennis page",
+   "https://www.torranceca.gov/Our-Community/Classes-and-Programs/Classes-Programs/Pickleball-and-Tennis"
+  ],
+  [
+   "Rec's story about the city's courts",
+   "https://www.rec.us/newsroom/rec-teams-up-with-the-city-of-torrance-to-power-up-pickleball-and-tennis"
+  ],
+  [
+   "parks questions and answers",
+   "https://www.torranceca.gov/Our-Community/Parks/Parks-Beaches-FAQ"
+  ],
+  [
+   "Wilson Park's new pickleball courts",
+   "https://www.torranceca.gov/Our-Community/Events/Grand-Opening-Wilson-Park-Pickle-Ball-Courts"
+  ],
+  [
+   "Paradise Park plan",
+   "https://engage.zencity.io/torrance-ca/en-US/projects/paradise-park-renovation"
+  ],
+  [
+   "South Bay center prices",
+   "https://www.southbaytenniscenter.com/court-rentals"
+  ],
+  [
+   "South Bay center rules",
+   "https://www.southbaytenniscenter.com/rules-rates"
+  ],
+  [
+   "Redondo Beach court prices",
+   "https://cms2.revize.com/revize/redondobeachca/Community%20Services/Alta%20Vista%20&%20Wilderness%20Park/Alta%20Vista%20Court%20Fees.pdf"
+  ]
+ ],
+ "source_from": "the City of Torrance, Rec, South Bay Tennis & Pickleball Center and the City of Redondo Beach",
+ "source_note": "Each city park has its own page, linked in its row. The city doesn't say how many courts each park has, so we counted them on aerial photos from April 2026.",
+ "labels": [
+  [
+   "Old Torrance",
+   33.8345,
+   -118.3195
+  ],
+  [
+   "Del Amo",
+   33.8312,
+   -118.35
+  ],
+  [
+   "Walteria",
+   33.801,
+   -118.35
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Wilson Park",
+   "area": "City parks",
+   "lat": 33.82686,
+   "lon": -118.3237,
+   "address": "2200 Crenshaw Blvd",
+   "zip": "90501",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/Wilson-Park-Charles-H",
+   "note": "Two smaller courts for paddle tennis and pickleball are next to them"
+  },
+  {
+   "name": "El Retiro Park",
+   "area": "City parks",
+   "lat": 33.8151908,
+   "lon": -118.3779043,
+   "address": "126 Vista Del Parque",
+   "zip": "90277",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/El-Retiro-Park",
+   "note": "The mailing address says Redondo Beach, but it's a Torrance city park. The baselines look worn on the April 2026 photo"
+  },
+  {
+   "name": "Paradise Park",
+   "area": "City parks",
+   "lat": 33.835238,
+   "lon": -118.3640861,
+   "address": "5006 Lee St",
+   "zip": "90503",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/Paradise-Park",
+   "pickleball": 2,
+   "note": "The city plans to rebuild this park from July 2027 to July 2028"
+  },
+  {
+   "name": "Sur La Brea Park",
+   "area": "City parks",
+   "lat": 33.8102241,
+   "lon": -118.3132007,
+   "address": "23610 Cabrillo Ave",
+   "zip": "90501",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/Sur-La-Brea-Park",
+   "pickleball": 1
+  },
+  {
+   "name": "Hickory Park",
+   "area": "City parks",
+   "lat": 33.8180332,
+   "lon": -118.3349457,
+   "address": "2850 232nd St",
+   "zip": "90505",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/Hickory-Park"
+  },
+  {
+   "name": "La Romeria Park",
+   "area": "City parks",
+   "lat": 33.8531991,
+   "lon": -118.3614061,
+   "address": "19501 Inglewood Ave",
+   "zip": "90503",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/La-Romeria-Park"
+  },
+  {
+   "name": "Walteria Park",
+   "area": "City parks",
+   "lat": 33.8049498,
+   "lon": -118.3528836,
+   "address": "3855 242nd St",
+   "zip": "90505",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.torranceca.gov/Our-Community/Parks/Walteria-Park",
+   "pickleball": 1,
+   "note": "Next to the basketball court. It has cracks on the April 2026 photo"
+  },
+  {
+   "name": "South Bay Tennis & Pickleball Center",
+   "area": "Courts you pay for by the hour",
+   "lat": 33.7886857,
+   "lon": -118.337794,
+   "address": "25924 Rolling Hills Rd",
+   "zip": "90505",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 6,
+   "note": "$20 an hour, or $15 for members. Lights are $3 an hour more",
+   "phone": "310-415-1969",
+   "book": "https://www.southbaytenniscenter.com/court-rentals"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "South High, Torrance High, West High, North High, Bishop Montgomery High": "School courts. We found no official word that anyone can walk on",
+  "West End Racquet & Health Club, South End Racquet & Health Club": "Members and their guests",
+  "Apartments, condos and company courts": "Private",
+  "Alta Vista Park": "In Redondo Beach. Membership needed"
+ }
+}
