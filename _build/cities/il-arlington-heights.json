@@ -1,0 +1,375 @@
+{
+ "city": "Arlington Heights",
+ "state": "IL",
+ "gov": "the Arlington Heights Park District",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "groups": [
+  "Parks with lights",
+  "Parks without lights",
+  "Courts you pay for"
+ ],
+ "locality": {
+  "Parks with lights": "Arlington Heights",
+  "Parks without lights": "Arlington Heights",
+  "Courts you pay for": "Arlington Heights"
+ },
+ "words": {
+  "title": "Public tennis courts in Arlington Heights, Illinois: map, lights and indoor courts",
+  "desc": "{courts} public tennis courts at {parks} places in Arlington Heights, Illinois: which have lights, when they're open, and what an indoor court costs. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Arlington Heights, Illinois, and 22 of them have lights. 37 are in parks, where you can walk on when a court is free.",
+  "sub": "The park district closes its outdoor courts for the winter and opens them again in spring. It also runs two indoor clubs with 14 courts, and you don't have to be a member to play there.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Heritage and Forest View are the park district's own clubs, open to everyone for the court price plus a guest fee. The others are in nearby towns, some with rules for guests."
+ },
+ "indoor_miles": 9.0,
+ "indoor_pages": [
+  [
+   "Illinois",
+   "/indoor-tennis/illinois/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.ahpd.org/parks/outdoor-courts/",
+  "text": "The park district's outdoor courts page",
+  "more": [
+   [
+    "The park district's two tennis clubs",
+    "https://www.ahpd.org/facilities/tennis-clubs/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Winter",
+   "The park district says its outdoor courts are open from spring through fall and closed in winter. It doesn't give exact dates. The nets stay up all year."
+  ],
+  [
+   "Playing in the parks",
+   "Courts are first come, first served, but park district classes, permits and tournaments go first. If others are waiting, play for an hour and change on the hour. No more than four people on a court. We didn't find a fee for walking on."
+  ],
+  [
+   "Summer permits",
+   "From June 1 through August 31, some courts are reserved at set times for residents who won a permit in a spring drawing. The park district's page links a schedule for each of those parks. Carefree, Creekside, Greenbrier, Hasbrook and Victory are walk-on only."
+  ],
+  [
+   "Lights",
+   "The courts page says the lights work until 10:15 p.m. from mid-April to mid-November. Some of the park pages say until 11 p.m., starting around April 1. At Forest View five of the six outdoor courts have lights, until 9 p.m. in spring and fall and 10 p.m. in summer."
+  ],
+  [
+   "Pickleball",
+   "The park district says no pickleball on its outdoor tennis courts. But Carefree Park's own page calls its two courts tennis and pickleball courts, and Creekside and Greenbrier have the lines too. There are separate pickleball courts at Dryden, Green Slopes and Volz parks."
+  ],
+  [
+   "Heritage and Forest View clubs",
+   "From September 8, 2026 through May 27, 2027 an indoor court is $36 an hour in prime time and $30 at other times. Without a membership you also pay a guest fee of $14, or $7.50 for juniors. You can reserve an open court up to 24 hours ahead and you pay when you book. Heritage is 847-398-7780 and Forest View is 847-640-2574."
+  ],
+  [
+   "Joining the clubs",
+   "One membership covers both clubs: $312 a year for an adult, $110 for a junior or $468 for a family. Members can reserve seven days ahead and don't pay the guest fee, but court time still costs extra."
+  ],
+  [
+   "School courts",
+   "John Hersey High School has eight courts. We found no official word that anyone can walk on, so we left them out."
+  ]
+ ],
+ "sources": [
+  [
+   "outdoor courts",
+   "https://www.ahpd.org/parks/outdoor-courts/"
+  ],
+  [
+   "tennis clubs",
+   "https://www.ahpd.org/facilities/tennis-clubs/"
+  ],
+  [
+   "Forest View Racquet & Fitness Club",
+   "https://www.ahpd.org/location/forest-view-racquet-and-fitness-club/"
+  ],
+  [
+   "Heritage Tennis Club",
+   "https://www.ahpd.org/location/heritage-tennis-club/"
+  ],
+  [
+   "capital improvements",
+   "https://www.ahpd.org/about-us/capital-improvements/"
+  ]
+ ],
+ "source_from": "the Arlington Heights Park District",
+ "source_note": "Each park has its own page, linked in its row. We also counted every court on aerial photos from March 2026, and the numbers match the park district's table. Pioneer Park's own page says three courts, but the table and the photo both show four.",
+ "sources_differ": [
+  "Pioneer Park: 'three outdoor courts' on its own page; 4 lighted in the table and 4 on the March 2026 photo. Counted as 4.",
+  "Lights: until 10:15 p.m. mid-April to mid-November on the courts page; until 11 p.m. from about April 1 on some park pages.",
+  "Pickleball: 'No pickleball to be played on outdoor tennis courts' on the courts page; Carefree Park's page calls its two courts pickleball/tennis courts.",
+  "Winter: 'closed during the winter months' in the guidelines; the notice at the top of the same page still said 'open for the season' on Dec 31, 2026."
+ ],
+ "labels": [
+  [
+   "Dundee Rd",
+   42.1391,
+   -87.995
+  ],
+  [
+   "Rand Rd",
+   42.118,
+   -87.9884
+  ],
+  [
+   "Northwest Hwy",
+   42.0923,
+   -88.0013
+  ],
+  [
+   "Golf Rd",
+   42.0513,
+   -87.986
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Pioneer Park",
+   "area": "Parks with lights",
+   "lat": 42.07681,
+   "lon": -87.99252,
+   "address": "500 S Fernandez Ave",
+   "zip": "60005",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/pioneer-park/",
+   "phone": "847-577-3035"
+  },
+  {
+   "name": "Camelot Park",
+   "area": "Parks with lights",
+   "lat": 42.12042,
+   "lon": -87.96944,
+   "address": "1005 E Suffield Dr",
+   "zip": "60004",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/camelot-park/",
+   "note": "The courts were replaced in 2026",
+   "phone": "847-577-3010"
+  },
+  {
+   "name": "Heritage Park",
+   "area": "Parks with lights",
+   "lat": 42.05488,
+   "lon": -87.99121,
+   "address": "506 W Victoria Ln",
+   "zip": "60005",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/heritage-park/",
+   "phone": "847-577-3020"
+  },
+  {
+   "name": "Recreation Park",
+   "area": "Parks with lights",
+   "lat": 42.08305,
+   "lon": -87.97763,
+   "address": "500 E Miner St",
+   "zip": "60004",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/recreation-park/",
+   "note": "The courts are new and opened in June 2025",
+   "phone": "847-577-3040"
+  },
+  {
+   "name": "Frontier Park",
+   "area": "Parks with lights",
+   "lat": 42.11097,
+   "lon": -87.99419,
+   "address": "1913 N Kennicott Dr",
+   "zip": "60004",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/frontier-park/"
+  },
+  {
+   "name": "Hasbrook Park",
+   "area": "Parks with lights",
+   "lat": 42.10487,
+   "lon": -87.9884,
+   "address": "333 W Maude Ave",
+   "zip": "60004",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.ahpd.org/location/hasbrook-park/",
+   "phone": "847-577-3028"
+  },
+  {
+   "name": "Centennial Park",
+   "area": "Parks without lights",
+   "lat": 42.12892,
+   "lon": -87.96564,
+   "address": "1301 E Burr Oak Dr",
+   "zip": "60004",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/centennial-park/"
+  },
+  {
+   "name": "Raven Park",
+   "area": "Parks without lights",
+   "lat": 42.12879,
+   "lon": -87.98641,
+   "address": "2913 N Mitchell Ave",
+   "zip": "60004",
+   "courts": 3,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/raven-park/"
+  },
+  {
+   "name": "Wildwood Park",
+   "area": "Parks without lights",
+   "lat": 42.11739,
+   "lon": -87.95908,
+   "address": "2321 N Prindle Ave",
+   "zip": "60004",
+   "courts": 3,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/wildwood-park/"
+  },
+  {
+   "name": "Carefree Park",
+   "area": "Parks without lights",
+   "lat": 42.06083,
+   "lon": -87.97559,
+   "address": "508 E Lincoln St",
+   "zip": "60005",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.ahpd.org/location/carefree-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Creekside Park",
+   "area": "Parks without lights",
+   "lat": 42.1499,
+   "lon": -88.00061,
+   "address": "1928 N Schaefer Rd",
+   "zip": "60004",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.ahpd.org/location/creekside-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Dryden Park",
+   "area": "Parks without lights",
+   "lat": 42.07077,
+   "lon": -87.97236,
+   "address": "811 E Rockwell St",
+   "zip": "60005",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/dryden-park/",
+   "note": "Behind the school, beside six pickleball courts. Renovated in 2022"
+  },
+  {
+   "name": "Green Slopes Park",
+   "area": "Parks without lights",
+   "lat": 42.10151,
+   "lon": -87.97615,
+   "address": "1341 N Belmont Ave",
+   "zip": "60004",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/green-slopes-park/",
+   "note": "Beside four pickleball courts. Open 8 a.m. to dusk, renovated in 2021"
+  },
+  {
+   "name": "Greenbrier Park",
+   "area": "Parks without lights",
+   "lat": 42.12129,
+   "lon": -87.99999,
+   "address": "1410 W Roanoke Dr",
+   "zip": "60004",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.ahpd.org/location/greenbrier-park/",
+   "pickleball": 1
+  },
+  {
+   "name": "Victory Park",
+   "area": "Parks without lights",
+   "lat": 42.05972,
+   "lon": -87.99751,
+   "address": "1313 S Harvard Ave",
+   "zip": "60005",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.ahpd.org/location/victory-park/"
+  },
+  {
+   "name": "Forest View Racquet & Fitness Club",
+   "area": "Courts you pay for",
+   "lat": 42.04474,
+   "lon": -87.97362,
+   "address": "800 E Falcon Dr",
+   "zip": "60005",
+   "courts": 6,
+   "lit": 5,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.ahpd.org/location/forest-view-racquet-and-fitness-club/",
+   "note": "The park district's club. In summer 2026 an outdoor court was $17 an hour, or $14 for members. You pay when you book",
+   "phone": "847-640-2574"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "John Hersey High School": "8 courts. The park district lists the school as a place it uses, but we found no official word that anyone can walk on",
+  "Buffalo Grove High School": "Just outside the village, and nothing official found about public play",
+  "Clearwater, Florey, Waverly, South and Cambridge parks, Prospect High School, Kilmer School": "Just outside the village",
+  "Apartment and condo courts": "Residents"
+ }
+}
