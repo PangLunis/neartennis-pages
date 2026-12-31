@@ -1,6 +1,6 @@
 {
- "version": 2026123107,
- "generated": "2026-12-31T11:38:30",
+ "version": 2026123108,
+ "generated": "2026-12-31T12:11:09",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -68223,6 +68223,133 @@
     "website": "https://www.lifetime.life/locations/ok/oklahoma-city.html",
     "bookingURL": null,
     "sourceURL": "https://www.lifetime.life/locations/ok/oklahoma-city/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "bryan-tennis-center-bryan",
+   "name": "Bryan Tennis Center",
+   "aliases": [
+    "Bryan Indoor Tennis Courts",
+    "Austin's Colony Park Tennis Center"
+   ],
+   "lat": 30.6818246,
+   "lon": -96.3336554,
+   "address": "2496 Austin's Colony Pkwy, Bryan, TX 77802",
+   "facts": {
+    "factId": "bryan-tennis-center-bryan",
+    "name": "Bryan Tennis Center",
+    "publicPlay": "limited",
+    "publicPlayNote": "City center with three covered, lighted tennis courts, also lined for pickleball. You need a city membership, which anyone can buy at the Parks and Recreation office. Courts are first come, first served unless reserved.",
+    "accessLabel": "Public memberships",
+    "nonMemberRate": null,
+    "hours": "Daily 6am-10pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (979) 209-5528",
+    "website": "https://www.bryantx.gov/parks-and-recreation/adult-programs",
+    "bookingURL": null,
+    "sourceURL": "https://www.bryantx.gov/news/posts/find-your-match-on-our-30plus-pickleball-courts/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$60 (Bryan residents $50)",
+      "period": "3 months"
+     },
+     {
+      "plan": "Individual",
+      "price": "$216 (Bryan residents $180)",
+      "period": "year"
+     },
+     {
+      "plan": "Family of two",
+      "price": "$432 (Bryan residents $360)",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Reserving a court costs $18 an hour, or $15 for Bryan residents.",
+    "duesURL": "https://www.bryantx.gov/news/posts/find-your-match-on-our-30plus-pickleball-courts/"
+   }
+  },
+  {
+   "id": "the-courts-at-phillips-event-center-bryan",
+   "name": "The Courts at Phillips Event Center",
+   "aliases": [
+    "City Course at the Phillips Event Center",
+    "The Courts @ PEC",
+    "Phillips Event Center"
+   ],
+   "lat": 30.6582931,
+   "lon": -96.3352724,
+   "address": "1929 Country Club Dr, Bryan, TX 77802",
+   "facts": {
+    "factId": "the-courts-at-phillips-event-center-bryan",
+    "name": "The Courts at Phillips Event Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "Non-members are welcome on the six lighted outdoor courts for $10 a person per hour. Members get first pick of the courts.",
+    "accessLabel": null,
+    "nonMemberRate": "$10/hr a person",
+    "hours": "Mon-Fri 8am-8pm, Sat-Sun 9am-6pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (979) 776-0133",
+    "website": "https://phillipsevents.com/golf-tennis/",
+    "bookingURL": null,
+    "sourceURL": "https://phillipsevents.com/golf-tennis/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$35",
+      "period": "month"
+     },
+     {
+      "plan": "Individual, paid for the year",
+      "price": "$360",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "Prices are plus tax. There's no initiation fee.",
+    "duesURL": "https://phillipsevents.com/golf-tennis/"
+   }
+  },
+  {
+   "id": "traditions-club-bryan",
+   "name": "The Traditions Club",
+   "aliases": [
+    "Traditions Club",
+    "The Traditions Club at Texas A&M"
+   ],
+   "lat": 30.6017717,
+   "lon": -96.3871414,
+   "address": "3870 S Traditions Dr, Bryan, TX 77807",
+   "facts": {
+    "factId": "traditions-club-bryan",
+    "name": "The Traditions Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club for members, with six lighted outdoor tennis courts, four pickleball courts and two padel courts.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (979) 779-1007",
+    "website": "https://www.traditionsclub.com/amenities/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.traditionsclub.com/amenities/tennis",
     "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
