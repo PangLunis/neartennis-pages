@@ -1,0 +1,235 @@
+{
+ "city": "Santa Ana",
+ "state": "CA",
+ "gov": "City of Santa Ana",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Santa Ana, California: map, lights and tennis center hours",
+  "desc": "{courts} public tennis courts at {parks} places in Santa Ana, California, 29 of them with lights. Two tennis centers, three red clay courts, six city parks, and when each one is open. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Santa Ana, California, and 29 of them have lights. Most are at the city's two tennis centers, and three of those are red clay.",
+  "sub": "The Neal Machander center opens to the public in the evening on weekdays, and from 9 a.m. to 9 p.m. on weekends. The parks are open from 6 a.m. to 10 p.m. every day.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights"
+ },
+ "book": {
+  "url": "https://santa-ana.gov/athletic-facility-reservations/",
+  "text": "Ask the city to reserve a court",
+  "phone": "714-571-4225",
+  "more": [
+   [
+    "The city's list of parks with tennis",
+    "https://santa-ana.gov/sports/"
+   ],
+   [
+    "Neal Machander hours",
+    "https://santa-ana.gov/locations/neal-machander-tennis-center"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Park hours",
+   "The six city parks are open from 6 a.m. to 10 p.m. every day."
+  ],
+  [
+   "Neal Machander Tennis Center",
+   "Open to the public from 6 to 9 p.m. Monday to Friday, and from 9 a.m. to 9 p.m. on Saturday and Sunday."
+  ],
+  [
+   "Cabrillo Tennis Center",
+   "MatchPoint Tennis Academy runs these courts. Call 714-541-0503 for hours, prices and how to book, and ask about the red clay."
+  ],
+  [
+   "Lights",
+   "We saw light poles at all eight places on aerial photos from April 2026. The city's park pages don't say how late the tennis lights stay on."
+  ],
+  [
+   "Can I reserve a court?",
+   "The city says its tennis courts can be reserved, but how many depends on the park. Call the Reservations Office at 714-571-4225, Monday to Thursday, 8 a.m. to 5 p.m. Requests have to be in at least 30 days ahead."
+  ],
+  [
+   "Pickleball",
+   "Eight of the park courts have pickleball lines painted on them. Morrison Park and the Neal Machander center have separate pickleball courts."
+  ],
+  [
+   "Indoor tennis",
+   "We don't know of any indoor tennis courts in or near Santa Ana."
+  ],
+  [
+   "School courts",
+   "Santa Ana College and several high schools have courts. We couldn't find a page that says the public can use them, so we don't count them."
+  ],
+  [
+   "Private courts",
+   "Several neighborhoods and apartment complexes have their own courts for the people who live there, so we don't count those."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Santa Ana: sports, with the list of parks that have tennis",
+   "https://santa-ana.gov/sports/"
+  ],
+  [
+   "City of Santa Ana: Neal Machander Tennis Center",
+   "https://santa-ana.gov/locations/neal-machander-tennis-center"
+  ],
+  [
+   "City of Santa Ana: Neal Machander weekday hours",
+   "https://santa-ana.gov/neal-machander-tennis-center-hours/"
+  ],
+  [
+   "City of Santa Ana: athletic facility reservations",
+   "https://santa-ana.gov/athletic-facility-reservations/"
+  ],
+  [
+   "City of Santa Ana: Parks Master Plan, 2022",
+   "https://santa-ana.gov/read-the-parks-master-plan"
+  ],
+  [
+   "City of Santa Ana: Santiago Park",
+   "https://santa-ana.gov/santiago-park/"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from April 2026. The city's 2022 plan lists 30. Since then one court at Morrison Park and one at Neal Machander have become pickleball courts, and Cabrillo has three clay courts that aren't in the plan.",
+ "sources_differ": [
+  "The Parks Master Plan (2022, Table A-1) lists 30 tennis courts: Morrison 2 (1 on the April 2026 photos), Neal Machander 11 (10), Cabrillo Tennis Center 9 (12 with the clay courts)",
+  "The plan's sports lighting column is blank for these parks, so the lights are from the photos. At Cabrillo Tennis Center only one lamp pole shows between the two east clay courts, so those two are not counted as lit",
+  "The Neal Machander page gives weekend hours. The city's October 2026 news post only gives the weekday ones"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   33.7475,
+   -117.8677
+  ],
+  [
+   "South Coast Metro",
+   33.6975,
+   -117.886
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Cabrillo Tennis Center",
+   "lat": 33.7515,
+   "lon": -117.8411,
+   "address": "800 N Cabrillo Park Dr",
+   "zip": "92701",
+   "courts": 12,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "surface": "9 hard, 3 red clay",
+   "phone": "714-541-0503",
+   "note": "Run by MatchPoint Tennis Academy. Call for court times and prices"
+  },
+  {
+   "name": "Neal Machander Tennis Center",
+   "lat": 33.7451367,
+   "lon": -117.8754761,
+   "address": "614 W 1st St",
+   "zip": "92701",
+   "courts": 10,
+   "lit": 10,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://santa-ana.gov/locations/neal-machander-tennis-center",
+   "note": "Open to the public 6 to 9 p.m. Monday to Friday, and 9 a.m. to 9 p.m. on weekends. Three pickleball courts are here too"
+  },
+  {
+   "name": "Sandpointe Park",
+   "lat": 33.6995168,
+   "lon": -117.8721465,
+   "address": "3700 S Birch St",
+   "zip": "92707",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2,
+   "url": "https://santa-ana.gov/sandpointe-park/"
+  },
+  {
+   "name": "Santiago Park",
+   "lat": 33.7728211,
+   "lon": -117.8615377,
+   "address": "600 E Memory Ln",
+   "zip": "92706",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2,
+   "url": "https://santa-ana.gov/santiago-park/",
+   "note": "The park's page says its tennis courts can be reserved"
+  },
+  {
+   "name": "Windsor Park",
+   "lat": 33.7311033,
+   "lon": -117.9078626,
+   "address": "2915 W La Verne Ave",
+   "zip": "92704",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 2,
+   "url": "https://santa-ana.gov/windsor-park/"
+  },
+  {
+   "name": "Cabrillo Park",
+   "lat": 33.7514913,
+   "lon": -117.8392249,
+   "address": "1820 E Fruit St",
+   "zip": "92701",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1,
+   "url": "https://santa-ana.gov/cabrillo-park/",
+   "note": "Across the street from the Cabrillo Tennis Center"
+  },
+  {
+   "name": "Morrison Park",
+   "lat": 33.7747188,
+   "lon": -117.8793988,
+   "address": "2801 N Westwood Ave",
+   "zip": "92706",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "url": "https://santa-ana.gov/morrison-park/",
+   "note": "Four pickleball courts are next to it"
+  },
+  {
+   "name": "Portola Park",
+   "lat": 33.766554,
+   "lon": -117.844297,
+   "address": "1700 E Santa Clara Ave",
+   "zip": "92705",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 1,
+   "url": "https://santa-ana.gov/portola-park/"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Santa Ana College, Segerstrom, Century and Valley high schools, McFadden and Fitz": "Schools: no official page about public play",
+  "South Coast Racquet Club apartments, St. Albans and other neighborhood courts": "Residents",
+  "10th and Flower Street Park": "New city park, being built, no tennis planned"
+ }
+}
