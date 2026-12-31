@@ -1,6 +1,6 @@
 {
- "version": 2026123104,
- "generated": "2026-12-31T09:14:05",
+ "version": 2026123105,
+ "generated": "2026-12-31T10:12:36",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -55076,7 +55076,7 @@
     "website": "http://www.tucsonracquetclub.com",
     "bookingURL": null,
     "sourceURL": "https://tucsonracquetclub.com/adult-tennis-and-padel/",
-    "checked": "2026-12-13",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -56619,8 +56619,8 @@
     "phone": "+1 (520) 791-4896",
     "website": "https://reffkintenniscenter.com",
     "bookingURL": null,
-    "sourceURL": "https://reffkintenniscenter.com/our-facility/",
-    "checked": "2026-12-26",
+    "sourceURL": "https://reffkintenniscenter.com/rates-and-hours/",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -67937,6 +67937,124 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "himmel-tennis-center-tucson",
+   "name": "Himmel Tennis Center",
+   "aliases": [
+    "Himmel Park",
+    "Himmel Tennis and Pickleball Center"
+   ],
+   "lat": 32.23428,
+   "lon": -110.93412,
+   "address": "1000 N. Tucson Blvd, Tucson, AZ 85716",
+   "facts": {
+    "factId": "himmel-tennis-center-tucson",
+    "name": "Himmel Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center, open to everyone; reserve by phone up to 2 days ahead. Each player pays $5.50 by day or $7.50 in the evening for 90 minutes ($4 and $6 for residents).",
+    "accessLabel": null,
+    "nonMemberRate": "$5.50–$7.50/90 min",
+    "hours": "Pro shop Oct-Mar 8-11am and 5-9pm (8pm weekends), courts Apr-Sep 7am-9pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (520) 449-5580",
+    "website": "https://reffkintenniscenter.com",
+    "bookingURL": null,
+    "sourceURL": "https://reffkintenniscenter.com/rates-and-hours/",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "fort-lowell-tennis-center-tucson",
+   "name": "Fort Lowell Tennis Center",
+   "aliases": [
+    "Ft. Lowell Tennis Center",
+    "Fort Lowell Park"
+   ],
+   "lat": 32.26,
+   "lon": -110.8718,
+   "address": "2900 N. Craycroft Rd, Tucson, AZ 85712",
+   "facts": {
+    "factId": "fort-lowell-tennis-center-tucson",
+    "name": "Fort Lowell Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center, open to everyone; reserve by phone up to 2 days ahead. Each player pays $5.50 by day or $7.50 in the evening for 90 minutes ($4 and $6 for residents).",
+    "accessLabel": null,
+    "nonMemberRate": "$5.50–$7.50/90 min",
+    "hours": null,
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (520) 448-8690",
+    "website": "https://reffkintenniscenter.com",
+    "bookingURL": null,
+    "sourceURL": "https://reffkintenniscenter.com/rates-and-hours/",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "tucson-jewish-community-center-tennis",
+   "name": "Tucson Jewish Community Center (Sarver Tennis Center)",
+   "aliases": [
+    "Sarver Tennis Center",
+    "Tucson J",
+    "Tucson JCC",
+    "Tucson Jewish Community Center"
+   ],
+   "lat": 32.27284,
+   "lon": -110.91133,
+   "address": "3800 E. River Rd, Tucson, AZ 85718",
+   "facts": {
+    "factId": "tucson-jewish-community-center-tennis",
+    "name": "Tucson Jewish Community Center (Sarver Tennis Center)",
+    "publicPlay": "yes",
+    "publicPlayNote": "Tennis is open to the public. A guest pass is $15 a visit for ages 16 and over ($10 ages 11-15, $5 ages 2-10); members reserve courts for free, so ask if a guest pays extra for a court.",
+    "accessLabel": null,
+    "nonMemberRate": "$15 guest pass",
+    "hours": "Mon-Thu 6:30am-9pm, Fri 6:30am-6pm, Sat-Sun 7am-6pm (opens an hour earlier Apr-Oct)",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "+1 (520) 299-3000",
+    "website": "https://tucsonjcc.org",
+    "bookingURL": "https://tucsonjcc.org/programs-events/sports-racquet-sports/court-reservations/",
+    "sourceURL": "https://tucsonjcc.org/join/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Adult (31-67)",
+      "price": "$99",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$158",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": "With a 12-month commitment, paid from a checking account, plus an enrollment fee",
+    "duesURL": "https://tucsonjcc.org/join/"
    }
   }
  ]
