@@ -1,0 +1,427 @@
+{
+ "city": "Bethesda",
+ "state": "MD",
+ "gov": "Montgomery Parks",
+ "checked": "2026-12-31",
+ "parks_word": "parks",
+ "indoor_miles": 7.9,
+ "groups": [
+  "Courts with lights",
+  "Other county courts"
+ ],
+ "locality": {
+  "Courts with lights": "Bethesda",
+  "Other county courts": "Bethesda"
+ },
+ "indoor_pages": [
+  [
+   "Maryland",
+   "/indoor-tennis/maryland/"
+  ],
+  [
+   "Virginia",
+   "/indoor-tennis/virginia/"
+  ]
+ ],
+ "words": {
+  "title": "Public tennis courts in Bethesda, Maryland: map, lights, rules",
+  "desc": "{courts} free public tennis courts at {parks} parks in Bethesda, Maryland: where they are, which have lights and practice walls, and how long you can play. Checked {date}.",
+  "lead": "{courts} free public courts at {parks} parks in Bethesda, Maryland. The county says the tennis courts at three of them have lights.",
+  "sub": "You don't need a reservation. Courts are first come, first served, and the ones with lights stay open until 11 p.m.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Pauline Betz Addie is the county's own indoor center, and it's in Bethesda. Anyone can book a court there up to 8 days ahead, for up to two hours a day. Two of the others are in Maryland and two are in Virginia."
+ },
+ "book": {
+  "url": "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/",
+  "text": "Read the county's court rules",
+  "phone": "301-495-2525",
+  "more": [
+   [
+    "Permit prices",
+    "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+   ],
+   [
+    "Pauline Betz Addie indoor courts",
+    "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/indoor-tennis-center/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Walk on. The county's outdoor courts are free and first come, first served."
+  ],
+  [
+   "When people are waiting",
+   "Play starts and ends on the hour. If a court is empty and nobody is waiting, you can start right away. Give it up at the end of the next full hour if others want it."
+  ],
+  [
+   "Hours",
+   "Parks are open from sunrise to sunset. Courts with lights stay open until 11 p.m., when the lights shut off."
+  ],
+  [
+   "Lights",
+   "Cabin John, Fleming and Whittier Woods are the only parks here where the county says the tennis courts have lights. The pages for Burning Tree and Maplewood-Alta Vista say lit courts are open until 11 p.m., but not which courts. We saw no light poles at Burning Tree on aerial photos. Call 301-495-2595 before you plan a night match at either one."
+  ],
+  [
+   "Permits",
+   "These are for lessons, team practices and tournaments. They cost $10 an hour for Montgomery County residents and $12 for everyone else, and you need to ask at least 10 business days ahead. Call the permits office at 301-495-2525, Monday to Friday, 8:30 a.m. to 5 p.m. Someone with a permit for that hour gets the court."
+  ],
+  [
+   "Courts that stay open",
+   "At local parks, permits can't take more than half of the courts. At Cabin John they can take up to six, and one group of courts stays open to the public."
+  ],
+  [
+   "Practice walls",
+   "The county lists a tennis wall at every park here except Cabin John and Whittier Woods."
+  ],
+  [
+   "Pickleball",
+   "Whittier Woods has pickleball lines taped on one tennis court. Seven Locks Park, just outside Bethesda, has two courts only for pickleball. You can't reserve pickleball courts."
+  ],
+  [
+   "Lessons",
+   "Teaching on a county court without a permit is against park rules."
+  ],
+  [
+   "On the court",
+   "No dogs, bikes, skateboards or roller skates. Don't play if there's a sign saying the court is closed or the gate is locked."
+  ],
+  [
+   "Just outside Bethesda",
+   "Bethesda isn't a city with its own parks department, so we used the Census Bureau's outline and the ZIP codes 20814, 20816 and 20817. Close by, Leland Park at 4300 Elm Street in Chevy Chase has two courts. Seven Locks Park at 6922 Seven Locks Road in Cabin John has two with lights."
+  ],
+  [
+   "School courts",
+   "The two courts at Bradley Park, 8703 Hartsdale Avenue, belong to the public schools, so they aren't in our count. We left out courts at school buildings too. We couldn't find a current page that says when anyone can walk on."
+  ]
+ ],
+ "sources": [
+  [
+   "Outdoor court rules",
+   "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/"
+  ],
+  [
+   "permit prices and hours",
+   "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+  ],
+  [
+   "pickleball courts",
+   "https://montgomeryparks.org/projects/directory/pickleball-in-montgomery-parks/"
+  ],
+  [
+   "Maplewood-Alta Vista project",
+   "https://montgomeryparks.org/projects/directory/maplewood-alta-vista-park-renovations/"
+  ],
+  [
+   "Bradley Park",
+   "https://montgomeryparks.org/parks-and-trails/bradley-park/"
+  ],
+  [
+   "Leland Park",
+   "https://montgomeryparks.org/parks-and-trails/leland-park/"
+  ],
+  [
+   "Seven Locks Park",
+   "https://montgomeryparks.org/parks-and-trails/seven-locks-park/"
+  ],
+  [
+   "Pauline Betz Addie Tennis Center",
+   "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/indoor-tennis-center/"
+  ]
+ ],
+ "source_from": "Montgomery Parks, the county's park agency",
+ "source_note": "Each park's own page is linked in its row. We checked every count on aerial photos from early 2025. Cabin John's page doesn't give a number, so we counted its nine courts on the photo.",
+ "labels": [
+  [
+   "Downtown",
+   38.9845,
+   -77.0975
+  ],
+  [
+   "NIH",
+   39.001,
+   -77.104
+  ],
+  [
+   "Westfield Montgomery",
+   39.0245,
+   -77.1405
+  ],
+  [
+   "Carderock Springs",
+   38.9808,
+   -77.1785
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Cabin John Regional Park",
+   "area": "Courts with lights",
+   "lat": 39.0301,
+   "lon": -77.1503,
+   "address": "7400 Tuckerman Ln",
+   "courts": 9,
+   "lit": 9,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/",
+   "lights": true,
+   "note": "By the ball fields at 10600 Westlake Drive, in three groups of three"
+  },
+  {
+   "name": "Fleming Park",
+   "area": "Courts with lights",
+   "lat": 39.019811,
+   "lon": -77.1106851,
+   "address": "9929 Fleming Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/fleming-park/",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Whittier Woods Park",
+   "area": "Courts with lights",
+   "lat": 38.9826726,
+   "lon": -77.1281369,
+   "address": "7400 Whittier Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/whittier-woods-park/",
+   "lights": true,
+   "pickleball": 1,
+   "note": "The pickleball lines are tape. The courts are behind the Whittier Woods Center"
+  },
+  {
+   "name": "Norwood Park",
+   "area": "Other county courts",
+   "lat": 38.9761718,
+   "lon": -77.0933859,
+   "address": "4700 Norwood Dr",
+   "courts": 5,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/norwood-park/",
+   "note": "The county's page says the basketball courts have lights, but not the tennis courts",
+   "backboard": true
+  },
+  {
+   "name": "Ayrlawn Park",
+   "area": "Other county courts",
+   "lat": 39.0047356,
+   "lon": -77.1180174,
+   "address": "5652 Oakmont Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/ayrlawn-local-park/",
+   "note": "Listed as accessible",
+   "backboard": true
+  },
+  {
+   "name": "Burning Tree Park",
+   "area": "Other county courts",
+   "lat": 38.991079,
+   "lon": -77.1423917,
+   "address": "7904 Beechtree Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/burning-tree-park/",
+   "note": "Listed as accessible. See the note about lights above",
+   "backboard": true
+  },
+  {
+   "name": "Fernwood Park",
+   "area": "Other county courts",
+   "lat": 39.00947,
+   "lon": -77.1375,
+   "address": "6708 Michaels Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/fernwood-park/",
+   "note": "Watch the signs about parking on the streets around it",
+   "backboard": true
+  },
+  {
+   "name": "Greenwich Park",
+   "area": "Other county courts",
+   "lat": 38.9940862,
+   "lon": -77.1088694,
+   "address": "8400 Old Georgetown Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/greenwich-park/",
+   "backboard": true
+  },
+  {
+   "name": "Hillmead Park",
+   "area": "Other county courts",
+   "lat": 38.9966202,
+   "lon": -77.1250032,
+   "address": "8609 Ridge Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/hillmead-park/",
+   "backboard": true
+  },
+  {
+   "name": "Lynnbrook Park",
+   "area": "Other county courts",
+   "lat": 38.9914217,
+   "lon": -77.0849942,
+   "address": "8008 Newdale Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/lynnbrook-park/",
+   "backboard": true
+  },
+  {
+   "name": "Maplewood-Alta Vista Park",
+   "area": "Other county courts",
+   "lat": 39.0127987,
+   "lon": -77.1065841,
+   "address": "5209 Alta Vista Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/maplewood-alta-vista-park/",
+   "note": "The county plans to start rebuilding this park in summer 2027. See the note about lights above",
+   "backboard": true
+  },
+  {
+   "name": "Merrimac Park",
+   "area": "Other county courts",
+   "lat": 38.9731009,
+   "lon": -77.1314351,
+   "address": "6415 Winston Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/merrimac-park/",
+   "note": "Listed as accessible. Open again after the county rebuilt the park",
+   "backboard": true
+  },
+  {
+   "name": "Sangamore Park",
+   "area": "Other county courts",
+   "lat": 38.9523729,
+   "lon": -77.1236492,
+   "address": "4802 Sangamore Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/sangamore-park/",
+   "backboard": true
+  },
+  {
+   "name": "Stratton Park",
+   "area": "Other county courts",
+   "lat": 39.0205483,
+   "lon": -77.1369091,
+   "address": "9925 Harrogate Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/stratton-park/",
+   "backboard": true
+  },
+  {
+   "name": "Westmoreland Hills Park",
+   "area": "Other county courts",
+   "lat": 38.9514066,
+   "lon": -77.108925,
+   "address": "5315 Elliott Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/westmoreland-hills-park/",
+   "backboard": true
+  },
+  {
+   "name": "Woodacres Park",
+   "area": "Other county courts",
+   "lat": 38.9668195,
+   "lon": -77.1208058,
+   "address": "5850 Wynnwood Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/woodacres-park/",
+   "note": "The grass field is closed through March 2027. The county's notice doesn't mention the courts",
+   "backboard": true
+  },
+  {
+   "name": "Battery Lane Park",
+   "area": "Other county courts",
+   "lat": 38.992064,
+   "lon": -77.1003472,
+   "address": "4960 Battery Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/battery-lane-park/",
+   "note": "The Bethesda Trolley Trail runs through the park",
+   "backboard": true
+  },
+  {
+   "name": "Brookmont Park",
+   "area": "Other county courts",
+   "lat": 38.944412,
+   "lon": -77.1201427,
+   "address": "4232 Silverwood Ln",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/brookmont-park/",
+   "note": "The county's page gives the town as Cabin John",
+   "backboard": true
+  },
+  {
+   "name": "Glen Mar Park",
+   "area": "Other county courts",
+   "lat": 38.9618155,
+   "lon": -77.1195319,
+   "address": "5900 Massachusetts Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/glen-mar-park/",
+   "note": "The county is planning work on the paths and playground. Signs will say if anything is closed",
+   "backboard": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Bradley Park": "2 courts that belong to the public schools. The county park page says so. No page says when anyone can walk on",
+  "Leland Park, Seven Locks Park, Chevy Chase Park": "Chevy Chase and Cabin John addresses. Leland and Seven Locks are named in the rules",
+  "Public school courts": "No current official page says when anyone can walk on",
+  "Clubs, condos, apartments and private schools": "Private"
+ }
+}
