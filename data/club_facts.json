@@ -1,6 +1,6 @@
 {
- "version": 2026123109,
- "generated": "2026-12-31T12:44:32",
+ "version": 2026123110,
+ "generated": "2026-12-31T13:12:53",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -38088,21 +38088,21 @@
     "factId": "coral-springs-cypress-tennis-coral-springs",
     "name": "Coral Springs Cypress Tennis",
     "publicPlay": "yes",
-    "publicPlayNote": "City park courts with open play during operating hours; no membership needed.",
+    "publicPlayNote": "City park with eight lighted hard courts and open play every day. City programs and permitted events go first. No membership needed.",
     "accessLabel": null,
     "nonMemberRate": null,
-    "hours": "Open Daily: 8 a.m. to 10 p.m.",
+    "hours": "Daily 8am-10pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
     "surfaces": [
      "hard"
     ],
-    "phone": "954-345-2100",
+    "phone": "+1 (954) 345-2100",
     "website": "https://www.coralsprings.gov/Parks-Directory/Cypress-Park-Tennis",
     "bookingURL": null,
     "sourceURL": "https://www.coralsprings.gov/Parks-Directory/Cypress-Park-Tennis",
-    "checked": "2026-12-13",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -38742,14 +38742,14 @@
    "aliases": [
     "Coral Springs Tennis Center"
    ],
-   "lat": 26.261342,
-   "lon": -80.293364,
+   "lat": 26.26186,
+   "lon": -80.29235,
    "address": "2575 Sportsplex Dr, Coral Springs, FL 33065",
    "facts": {
     "factId": "tennis-center-coral-springs",
     "name": "Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Visitors can play without joining. Adults pay $7.23 a person before 5pm or $10.04 after 5pm. Visitors reserve by phone on the day of play.",
+    "publicPlayNote": "City center with 12 clay and 4 hard courts, all lighted. Visitors can play without joining. Adults pay $7.23 a person before 5pm or $10.04 after 5pm. Visitors reserve by phone on the day of play.",
     "accessLabel": null,
     "nonMemberRate": "$7.23–$10.04 a person",
     "hours": "Mon-Thu 8am-10pm, Fri 8am-7pm, Sat-Sun 8am-3pm",
@@ -38761,11 +38761,27 @@
     "website": "https://www.coralsprings.gov/Parks-Directory/Tennis-Center",
     "bookingURL": null,
     "sourceURL": "https://www.coralsprings.gov/Parks-Directory/Tennis-Center",
-    "checked": "2026-12-16",
-    "dues": null,
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "$535.14",
+      "period": "year"
+     },
+     {
+      "plan": "Junior",
+      "price": "$230.45",
+      "period": "year"
+     },
+     {
+      "plan": "Family of up to four",
+      "price": "$765.62",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "Plus 7% sales tax. Members pay no court fees and can reserve up to two days ahead. Three- and six-month memberships are sold too.",
+    "duesURL": "https://www.coralsprings.gov/Government/Departments/Parks-and-Recreation/Sports-Aquatics-Fitness/Tennis-and-Pickleball/Tennis-Membership-Packages"
    }
   },
   {
