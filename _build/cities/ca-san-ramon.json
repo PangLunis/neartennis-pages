@@ -1,0 +1,229 @@
+{
+ "city": "San Ramon",
+ "state": "CA",
+ "gov": "City of San Ramon",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in San Ramon, California: map, lights and reservations",
+  "desc": "{courts} public tennis courts at {parks} places in San Ramon, California, 19 of them with lights. Where they are, when lessons and school teams use them, and how residents reserve one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in San Ramon, California, and 19 of them have lights. More than half are at the two high schools, which are closed to the public while school is in session.",
+  "sub": "People who live in San Ramon can reserve a court at five of these places for $10. Lessons and school teams use the bigger ones most weekday afternoons.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights"
+ },
+ "book": {
+  "url": "https://www.sanramonrecguide.com",
+  "text": "Reserve a court (San Ramon residents)",
+  "phone": "925-973-3200",
+  "more": [
+   [
+    "The city's tennis page and court schedules",
+    "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/sports_fitness/tennis"
+   ],
+   [
+    "All San Ramon parks",
+    "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours",
+   "City parks are open from dawn until dusk. Courts with lights are open until 10 p.m. when the lights are on, or by reservation."
+  ],
+  [
+   "High school courts",
+   "California High School and Dougherty Valley High School are closed to the public while school is in session."
+  ],
+  [
+   "Can I reserve a court?",
+   "Yes, if you live in San Ramon. It costs $10 for 90 minutes, online, 48 hours ahead, and one reservation a day. You can do it for Athan Downs, Central Park, Rancho San Ramon and the two high schools. The city's page doesn't offer it to people from other towns."
+  ],
+  [
+   "Lessons and team practice",
+   "The city posts court schedules for the five bigger places on its tennis page. On December 31 the newest ones were still October's, so call 925-973-3200 if you want to be sure about a weekday afternoon."
+  ],
+  [
+   "Coaching",
+   "Only the city's own programs may give paid lessons on city courts."
+  ],
+  [
+   "Pickleball",
+   "Central Park has four pickleball courts with no reservations, open from dawn until 10 p.m."
+  ],
+  [
+   "Indoor tennis",
+   "We don't know of any indoor tennis courts in or near San Ramon."
+  ],
+  [
+   "Private courts",
+   "Several neighborhoods and apartment complexes have their own courts for the people who live there, so we don't count those."
+  ],
+  [
+   "Questions",
+   "Call the San Ramon Community Center at 925-973-3200 about tennis, or 925-973-3333 about the parks."
+  ]
+ ],
+ "sources": [
+  [
+   "City of San Ramon: tennis courts, October 2026 schedules and reservations",
+   "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/sports_fitness/tennis"
+  ],
+  [
+   "City of San Ramon: parks and hours",
+   "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks"
+  ],
+  [
+   "City of San Ramon: fee schedule for 2026-27",
+   "https://www.sanramon.ca.gov/our_city/fee_resolution"
+  ],
+  [
+   "City of San Ramon: pickleball",
+   "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/sports_fitness/pickleball"
+  ],
+  [
+   "City of San Ramon: California High School courts",
+   "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/california_high_school_tennis_courts_track"
+  ],
+  [
+   "City of San Ramon: Dougherty Valley High School courts",
+   "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/dougherty_valley_high_school_tennis_courts"
+  ],
+  [
+   "City of San Ramon: Sunrise Ridge Park",
+   "https://www.sanramon.ca.gov/cms/One.aspx?portalId=10826130&pageId=20570331"
+  ]
+ ],
+ "source_note": "We checked every court count on aerial photos from March 2026. The city's tennis page leaves out the court at Sunrise Ridge Park, which is on that park's own page.",
+ "sources_differ": [],
+ "labels": [
+  [
+   "Bishop Ranch",
+   37.7655,
+   -121.97
+  ],
+  [
+   "Dougherty Valley",
+   37.756,
+   -121.908
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Dougherty Valley High School",
+   "lat": 37.7677119,
+   "lon": -121.9053689,
+   "address": "10550 Albion Rd",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/dougherty_valley_high_school_tennis_courts",
+   "lights": true,
+   "note": "Closed to the public while school is in session. In October the school team practiced here on weekday afternoons, and lessons used courts 1 to 4 in the evening and on weekends"
+  },
+  {
+   "name": "California High School",
+   "lat": 37.7487576,
+   "lon": -121.9474923,
+   "address": "9900 Broadmoor Dr",
+   "courts": 6,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/california_high_school_tennis_courts_track",
+   "lights": true,
+   "note": "Closed to the public while school is in session. In October the school team had all six courts on weekday afternoons from 4 p.m. on"
+  },
+  {
+   "name": "Athan Downs",
+   "lat": 37.7499257,
+   "lon": -121.9552518,
+   "address": "Montevideo Dr and Davona Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/athan_downs",
+   "lights": true,
+   "note": "In October lessons used courts 1 and 2 every afternoon. None were listed on courts 3 and 4"
+  },
+  {
+   "name": "Central Park",
+   "lat": 37.7673645,
+   "lon": -121.9547918,
+   "address": "12501 Alcosta Blvd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/central_park",
+   "lights": true,
+   "note": "Four pickleball courts are here too. In October lessons used one tennis court every day but Sunday"
+  },
+  {
+   "name": "Rancho San Ramon Community Park",
+   "lat": 37.7482677,
+   "lon": -121.9193961,
+   "address": "1998 Rancho Park Loop Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/rancho_san_ramon_community_park",
+   "lights": true,
+   "note": "In October lessons used court 2 on weekday afternoons and on Sunday mornings. None were listed on court 1"
+  },
+  {
+   "name": "Coyote Crossing",
+   "lat": 37.7771592,
+   "lon": -121.9420693,
+   "address": "3495 Rosincress Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks/coyote_crossing"
+  },
+  {
+   "name": "Souyen Park",
+   "lat": 37.7636267,
+   "lon": -121.9079979,
+   "address": "1548 Watermill Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/cms/One.aspx?portalId=10826130&pageId=11693251"
+  },
+  {
+   "name": "Sunrise Ridge Park",
+   "lat": 37.7774765,
+   "lon": -121.9924092,
+   "address": "7500 Faria Preserve Pkwy",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/cms/One.aspx?portalId=10826130&pageId=20570331",
+   "note": "The city doesn't say whether this court has lights"
+  },
+  {
+   "name": "Valley View Park",
+   "lat": 37.7760488,
+   "lon": -121.9183458,
+   "address": "Monarch Rd and Star Jasmine Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.sanramon.ca.gov/cms/One.aspx?portalId=10826130&pageId=11693272"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Canyon Lakes, The Bridges, Country View and other neighborhood or apartment courts": "Residents",
+  "Diablo Vista Park and the Crow Canyon courts": "Outside the city limits"
+ }
+}
