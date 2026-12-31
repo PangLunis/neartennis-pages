@@ -1,6 +1,6 @@
 {
- "version": 2026123110,
- "generated": "2026-12-31T13:12:53",
+ "version": 2026123111,
+ "generated": "2026-12-31T13:38:31",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -8136,19 +8136,19 @@
     "factId": "heritage-tennis-club-arlington-heights",
     "name": "Heritage Tennis Club",
     "publicPlay": "yes",
-    "publicPlayNote": "Non-members can pay a daily guest fee and reserve court time up to 3 days ahead.",
+    "publicPlayNote": "Park district club. Non-members can reserve open court time up to 24 hours ahead and pay when they book. Indoor courts are $36 an hour in prime time or $30 at other times. The daily guest fee is $14, or $7.50 for juniors.",
     "accessLabel": null,
-    "nonMemberRate": null,
+    "nonMemberRate": "$30–$36/hr + $14 fee",
     "hours": "Mon-Thu 9am-9pm, Fri 8am-9pm, Sat 8am-6pm, Sun 8am-5pm (club hours, Sept 8 2026 - May 27 2027; may close earlier depending on reservations)",
     "seasonal": "Indoor season September 8, 2026 to May 27, 2027",
     "indoor": true,
-    "indoorCourts": null,
+    "indoorCourts": 8,
     "surfaces": null,
     "phone": "+1 (847) 398-7780",
-    "website": "https://www.ahpd.org/tennis/heritage-tennis-club-about-us/",
+    "website": "https://www.ahpd.org/facilities/tennis-clubs/",
     "bookingURL": null,
-    "sourceURL": "https://www.ahpd.org/tennis/heritage-tennis-club-about-us/",
-    "checked": "2026-12-16",
+    "sourceURL": "https://www.ahpd.org/facilities/tennis-clubs/",
+    "checked": "2026-12-31",
     "dues": [
      {
       "plan": "Junior (19 & younger)",
@@ -8167,8 +8167,8 @@
      }
     ],
     "initiationFee": null,
-    "duesNote": "Court fees apply for Tennis Membership; the membership also covers Forest View.",
-    "duesURL": "https://www.ahpd.org/tennis/heritage-tennis-club-about-us/"
+    "duesNote": "Court fees are extra. One membership covers both Heritage and Forest View.",
+    "duesURL": "https://www.ahpd.org/facilities/tennis-clubs/"
    }
   },
   {
@@ -9374,23 +9374,39 @@
     "factId": "forest-view-racquet-fitness-club-arlington-heigh",
     "name": "Forest View Racquet & Fitness Club",
     "publicPlay": "yes",
-    "publicPlayNote": "Park District club; non-members can reserve open court time up to 24 hours ahead with payment, or pay a daily guest fee.",
+    "publicPlayNote": "Park district club with six indoor and six outdoor courts. Non-members can reserve open court time up to 24 hours ahead and pay when they book. Indoor courts are $30 to $36 an hour plus a $14 guest fee. Outdoor courts were $17 an hour for non-members in summer 2026.",
     "accessLabel": null,
-    "nonMemberRate": "$17/hr",
-    "hours": null,
-    "seasonal": null,
-    "indoor": false,
-    "indoorCourts": null,
+    "nonMemberRate": "$30–$36/hr + $14 fee",
+    "hours": "Mon-Fri 7am-10pm, Sat 7am-8pm, Sun 7am-6pm (club hours, Sept 8 2026 - May 27 2027; may close earlier depending on reservations)",
+    "seasonal": "Indoor season September 8, 2026 to May 27, 2027",
+    "indoor": true,
+    "indoorCourts": 6,
     "surfaces": null,
     "phone": "+1 (847) 640-2574",
-    "website": null,
+    "website": "https://www.ahpd.org/location/forest-view-racquet-and-fitness-club/",
     "bookingURL": null,
-    "sourceURL": "https://www.ahpd.org/tennis/heritage-tennis-club-about-us/",
-    "checked": "2026-12-16",
-    "dues": null,
+    "sourceURL": "https://www.ahpd.org/facilities/tennis-clubs/",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Junior (19 & younger)",
+      "price": "$110",
+      "period": "year"
+     },
+     {
+      "plan": "Adult",
+      "price": "$312",
+      "period": "year"
+     },
+     {
+      "plan": "Family",
+      "price": "$468",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "Court fees are extra. One membership covers both Forest View and Heritage.",
+    "duesURL": "https://www.ahpd.org/facilities/tennis-clubs/"
    }
   },
   {
