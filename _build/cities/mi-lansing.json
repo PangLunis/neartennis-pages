@@ -1,0 +1,242 @@
+{
+ "city": "Lansing",
+ "state": "MI",
+ "gov": "the City of Lansing",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "groups": [
+  "Downtown and the east side",
+  "South side"
+ ],
+ "locality": {
+  "Downtown and the east side": "Lansing",
+  "South side": "Lansing"
+ },
+ "words": {
+  "title": "Public tennis courts in Lansing, Michigan: map, court condition and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Lansing, Michigan: where they are, which look worn, which have pickleball lines, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Lansing, Michigan. The biggest set is the four at Letts Community Center, just west of downtown.",
+  "sub": "Ranney Park on the east side has two more in good shape. We didn't find a fee or a booking system for any of the city's courts. When it's cold, the MSU Tennis Center has eight indoor courts that anyone can rent.",
+  "indoor_head": "Indoor tennis in Lansing",
+  "indoor": "The MSU Tennis Center is open to everyone, with no membership. The other indoor clubs around Lansing are for members and their guests: Court One's two clubs and the Michigan Athletic Club."
+ },
+ "indoor_miles": 9.0,
+ "indoor_pages": [
+  [
+   "Michigan",
+   "/indoor-tennis/michigan/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.lansingmi.gov/524/Parks",
+  "text": "The city's parks page",
+  "phone": "517-483-4277",
+  "more": [
+   [
+    "Kids' tennis program",
+    "https://www.tmyl.org/school-year-tennis"
+   ],
+   [
+    "MSU Tennis Center",
+    "https://msutennis.msu.edu/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Playing in the parks",
+   "The city's parks pages don't mention a court fee or a way to book a tennis court. For questions, Parks and Recreation is at 517-483-4277, Monday through Friday from 8:30 a.m. to 5 p.m."
+  ],
+  [
+   "Lights",
+   "The city doesn't say that any of its tennis courts have lights. In the July 2025 photo there are light poles beside the courts at Letts and Wainwright, but we don't know if they work."
+  ],
+  [
+   "Court condition",
+   "Letts and Ranney looked good on the July 2025 photo. Elmhurst and Wainwright looked worn and Quentin looked faded. The city's 2026-2030 parks plan includes repairs at Quentin Park."
+  ],
+  [
+   "More courts at Letts",
+   "In 2025 the city applied for a $400,000 grant to go from four courts to six at Letts, with a better surface. Its parks plan doesn't say yet if the money was approved."
+  ],
+  [
+   "Pickleball",
+   "Both courts at Ranney and Elmhurst and the one at Clifford have pickleball lines too. Clifford also has six courts just for pickleball."
+  ],
+  [
+   "Lessons for kids",
+   "Teaching & Mentoring Young Leaders runs kids' tennis with the city. Thursday classes at Letts for ages 6 to 10 start January 7, 2027 and cost $65 for Lansing residents and $100 for others. Friday Night Tennis at the Michigan Athletic Club, for ages 7 to 18, starts January 8 and costs $70 or $100. You sign up for a waitlist first."
+  ],
+  [
+   "Indoor courts",
+   "The MSU Tennis Center charges the public $39 an hour for a court. You can book up to three days ahead, online or at 517-355-2209. Its hours change around university breaks, so check before you go."
+  ],
+  [
+   "Moores Park",
+   "The city's plan lists two tennis courts there, but they had basketball hoops and no tennis nets in the July 2025 photo, so we didn't count them. The city plans to repair them for tennis, pickleball or both."
+  ],
+  [
+   "School courts",
+   "There are eight courts beside Lansing Catholic High School and six on the old Eastern High School sports grounds. We found nothing official that says anyone can walk on, so we left them out."
+  ]
+ ],
+ "sources": [
+  [
+   "parks",
+   "https://www.lansingmi.gov/524/Parks"
+  ],
+  [
+   "Parks and Recreation",
+   "https://www.lansingmi.gov/parks-recreation"
+  ],
+  [
+   "parks tax projects",
+   "https://www.lansingmi.gov/2025-parks-millage-ballot-proposal-facts"
+  ],
+  [
+   "2026-2030 parks plan (PDF)",
+   "https://content.civicplus.com/api/assets/mi-lansing/63e4ca1a-17ff-4b3e-9ee9-94b13ec5b348"
+  ]
+ ],
+ "source_from": "the City of Lansing",
+ "source_note": "The court counts are in the parks plan's own table, on pages 34 to 39. We also counted every court, and checked the lines and the surfaces, on aerial photos from July 21, 2025. The counts match except at Clifford Park and Moores Park. The table still lists three tennis courts at Clifford, but the same plan says the city turned them into one tennis court and six for pickleball, and that's what the photo shows.",
+ "sources_differ": [
+  "Clifford Park: 3 tennis courts in the parks plan's table; 6 pickleball courts and 1 tennis court in the same plan's text and on the July 2025 photo. Counted as 1.",
+  "Moores Park: 2 tennis courts in the table; basketball hoops and no nets on the July 2025 photo. Not counted."
+ ],
+ "labels": [
+  [
+   "Saginaw St",
+   42.7407,
+   -84.54
+  ],
+  [
+   "Holmes Rd",
+   42.6974,
+   -84.5468
+  ],
+  [
+   "Jolly Rd",
+   42.6831,
+   -84.5772
+  ],
+  [
+   "Miller Rd",
+   42.6693,
+   -84.5441
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Letts Community Center",
+   "area": "Downtown and the east side",
+   "lat": 42.73044,
+   "lon": -84.5708,
+   "address": "1220 W Kalamazoo St",
+   "zip": "48915",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The two courts in the middle are marked for singles only. There are lines for kids' courts too"
+  },
+  {
+   "name": "Ranney Park",
+   "area": "Downtown and the east side",
+   "lat": 42.73462,
+   "lon": -84.50447,
+   "address": "3201 E Michigan Ave",
+   "zip": "48912",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "Upgraded with the city's parks tax. Beside the skatepark"
+  },
+  {
+   "name": "Elmhurst Park",
+   "area": "South side",
+   "lat": 42.70755,
+   "lon": -84.57576,
+   "address": "1715 Gordon Ave",
+   "zip": "48910",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "On the city's list of upgraded courts, but the surface looked worn on the July 2025 photo"
+  },
+  {
+   "name": "Georgetown Park",
+   "area": "South side",
+   "lat": 42.66646,
+   "lon": -84.57525,
+   "address": "6300 Haag Rd",
+   "zip": "48911",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Quentin Park",
+   "area": "South side",
+   "lat": 42.71607,
+   "lon": -84.5745,
+   "address": "1600 Pingree St",
+   "zip": "48910",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked faded and dirty on the July 2025 photo. The city plans to repair these courts"
+  },
+  {
+   "name": "Wainwright Park",
+   "area": "South side",
+   "lat": 42.6912,
+   "lon": -84.59599,
+   "address": "4115 Stillwell Ave",
+   "zip": "48911",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The surface looked worn on the July 2025 photo"
+  },
+  {
+   "name": "Clifford Park",
+   "area": "South side",
+   "lat": 42.71154,
+   "lon": -84.54511,
+   "address": "578 E Mt Hope Ave",
+   "zip": "48910",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "Resurfaced by the city, with six separate pickleball courts next to it"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Moores Park": "2 old tennis courts. No nets, and basketball hoops on them, in the July 2025 photo. The city plans to repair them",
+  "Courts beside Lansing Catholic High School": "8 courts. We found nothing official about public play",
+  "The old Eastern High School sports grounds": "6 courts. The youth tennis program uses them in summer, but we found nothing official about walking on",
+  "Slater Park": "4 courts, in Lansing Township, just outside the city",
+  "Hunter, Cherry Hill, Wilson and St. Joseph parks": "The courts are gone",
+  "Michigan State University's outdoor courts": "East Lansing, and no official word about public play",
+  "Country Club of Lansing": "Members",
+  "Apartment courts": "Residents"
+ }
+}
