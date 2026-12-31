@@ -1,6 +1,6 @@
 {
- "version": 2026123113,
- "generated": "2026-12-31T14:42:51",
+ "version": 2026123114,
+ "generated": "2026-12-31T15:16:59",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -68581,6 +68581,273 @@
     "initiationFee": "$250",
     "duesNote": "2027 prices. Children under 13 on a parent's membership don't pay monthly dues.",
     "duesURL": "https://themac.org/2027-standard-price-sheet/"
+   }
+  },
+  {
+   "id": "life-time-fridley",
+   "name": "Life Time Fridley",
+   "aliases": [
+    "Life Time",
+    "Lifetime Fitness Fridley"
+   ],
+   "lat": 45.08013,
+   "lon": -93.23899,
+   "address": "1200 Moore Lake Dr E, Fridley, MN 55432",
+   "facts": {
+    "factId": "life-time-fridley",
+    "name": "Life Time Fridley",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor and outdoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis Mon-Fri 4am-11pm, Sat-Sun 6am-9pm; outdoor sunrise to sunset",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (763) 656-1530",
+    "website": "https://www.lifetime.life/locations/mn/fridley.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/fridley/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-bloomington-south",
+   "name": "Life Time Bloomington South",
+   "aliases": [
+    "Life Time",
+    "Lifetime Fitness Bloomington South"
+   ],
+   "lat": 44.82355,
+   "lon": -93.29288,
+   "address": "1001 W 98th St, Bloomington, MN 55431",
+   "facts": {
+    "factId": "life-time-bloomington-south",
+    "name": "Life Time Bloomington South",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor and outdoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis Mon-Fri 5am-10:30pm, Sat-Sun 6am-8:30pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (952) 830-7930",
+    "website": "https://www.lifetime.life/locations/mn/bloomington-south.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/bloomington-south/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-crosstown-eden-prairie",
+   "name": "Life Time Crosstown",
+   "aliases": [
+    "Life Time",
+    "Life Time Crosstown Eden Prairie",
+    "Lifetime Fitness Crosstown"
+   ],
+   "lat": 44.88976,
+   "lon": -93.44574,
+   "address": "6233 Baker Rd, Eden Prairie, MN 55346",
+   "facts": {
+    "factId": "life-time-crosstown-eden-prairie",
+    "name": "Life Time Crosstown",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis Mon-Fri 5am-10pm, Sat-Sun 6am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (952) 943-4630",
+    "website": "https://www.lifetime.life/locations/mn/crosstown-eden-prairie.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/crosstown-eden-prairie/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-eden-prairie-athletic",
+   "name": "Life Time Eden Prairie Athletic",
+   "aliases": [
+    "Life Time",
+    "Life Time Athletic Eden Prairie",
+    "Lifetime Fitness Eden Prairie"
+   ],
+   "lat": 44.85602,
+   "lon": -93.43695,
+   "address": "755 Prairie Center Dr, Eden Prairie, MN 55344",
+   "facts": {
+    "factId": "life-time-eden-prairie-athletic",
+    "name": "Life Time Eden Prairie Athletic",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor and outdoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (952) 829-8430",
+    "website": "https://www.lifetime.life/locations/mn/eden-prairie-athletic.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/eden-prairie-athletic/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-lakeville",
+   "name": "Life Time Lakeville",
+   "aliases": [
+    "Life Time",
+    "Lifetime Fitness Lakeville"
+   ],
+   "lat": 44.68369,
+   "lon": -93.25119,
+   "address": "18425 Dodd Blvd, Lakeville, MN 55044",
+   "facts": {
+    "factId": "life-time-lakeville",
+    "name": "Life Time Lakeville",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis Sun-Fri 8am-9pm, Sat 8am-5pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (952) 232-1335",
+    "website": "https://www.lifetime.life/locations/mn/lakeville.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/lakeville/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-oakdale-village-tennis",
+   "name": "Life Time Oakdale Village Tennis",
+   "aliases": [
+    "Life Time",
+    "Oakdale Village Tennis",
+    "Life Time Athletic Oakdale Village"
+   ],
+   "lat": 44.97173,
+   "lon": -93.40475,
+   "address": "1201 Ford Rd, Minnetonka, MN 55305",
+   "facts": {
+    "factId": "life-time-oakdale-village-tennis",
+    "name": "Life Time Oakdale Village Tennis",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership tennis and pickleball club with indoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Mon-Thu 7am-11pm, Fri 7am-8pm, Sat 8am-6pm, Sun 8am-8pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (952) 593-3900",
+    "website": "https://www.lifetime.life/locations/mn/oakdale-village-tennis.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/oakdale-village-tennis/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-st-louis-park",
+   "name": "Life Time St. Louis Park",
+   "aliases": [
+    "Life Time",
+    "Lifetime Fitness St. Louis Park"
+   ],
+   "lat": 44.96165,
+   "lon": -93.34971,
+   "address": "5525 Cedar Lake Rd S, St. Louis Park, MN 55416",
+   "facts": {
+    "factId": "life-time-st-louis-park",
+    "name": "Life Time St. Louis Park",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis Mon-Fri 6am-10pm, Sat-Sun 6am-9pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (952) 541-7130",
+    "website": "https://www.lifetime.life/locations/mn/st-louis-park.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/st-louis-park/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-white-bear-lake",
+   "name": "Life Time White Bear Lake",
+   "aliases": [
+    "Life Time",
+    "Lifetime Fitness White Bear Lake"
+   ],
+   "lat": 45.08365,
+   "lon": -93.04715,
+   "address": "4800 White Bear Pkwy, White Bear Lake, MN 55110",
+   "facts": {
+    "factId": "life-time-white-bear-lake",
+    "name": "Life Time White Bear Lake",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with indoor tennis courts. Tennis is for members, or with a day or guest pass. Call for the price.",
+    "accessLabel": "Day or guest pass",
+    "nonMemberRate": null,
+    "hours": "Indoor tennis Mon-Fri 5am-10:50pm, Sat-Sun 6am-8:50pm",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "+1 (651) 292-2350",
+    "website": "https://www.lifetime.life/locations/mn/white-bear-lake.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/mn/white-bear-lake/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
