@@ -1,6 +1,6 @@
 {
- "version": 2026123108,
- "generated": "2026-12-31T12:11:09",
+ "version": 2026123109,
+ "generated": "2026-12-31T12:44:32",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -44275,34 +44275,40 @@
   },
   {
    "id": "south-bay-tennis-center-torrance",
-   "name": "South Bay Tennis Center",
+   "name": "South Bay Tennis & Pickleball Center",
    "aliases": [
-    "South Bay Tennis & Pickleball Center"
+    "South Bay Tennis Center"
    ],
    "lat": 33.788655,
    "lon": -118.337673,
    "address": "25924 Rolling Hills Rd, Torrance, CA 90505",
    "facts": {
     "factId": "south-bay-tennis-center-torrance",
-    "name": "South Bay Tennis Center",
+    "name": "South Bay Tennis & Pickleball Center",
     "publicPlay": "yes",
-    "publicPlayNote": "Public facility; non-members can rent courts for $20/hour (same-day) online or by phone.",
+    "publicPlayNote": "Public center with six lighted outdoor tennis courts. Non-members can rent one for $20 an hour, a day ahead at most, online or by phone.",
     "accessLabel": null,
     "nonMemberRate": "$20/hr",
-    "hours": "Monday through Friday 7 AM - 9 PM; Weekends 7 AM- 5 PM",
+    "hours": "Mon-Fri 8am-9pm, Sat-Sun 8am-5pm",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
     "surfaces": null,
     "phone": "+1 (310) 415-1969",
-    "website": "http://www.southbaytenniscenter.com/",
+    "website": "https://www.southbaytenniscenter.com/",
     "bookingURL": "https://sbtc.playbypoint.com/",
     "sourceURL": "https://www.southbaytenniscenter.com/rules-rates",
-    "checked": "2026-12-13",
-    "dues": null,
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Membership",
+      "price": "$200",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "duesNote": "Members pay $15 an hour for a court and can book seven days ahead. Lights are $3 an hour more for everyone.",
+    "duesURL": "https://www.southbaytenniscenter.com/court-rentals"
    }
   },
   {
