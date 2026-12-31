@@ -1,0 +1,316 @@
+{
+ "city": "Coral Springs",
+ "state": "FL",
+ "gov": "the City of Coral Springs",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "groups": [
+  "City tennis center",
+  "City parks"
+ ],
+ "locality": {
+  "City tennis center": "Coral Springs",
+  "City parks": "Coral Springs"
+ },
+ "words": {
+  "title": "Public tennis courts in Coral Springs, Florida: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} places in Coral Springs, Florida: 12 clay and 4 hard courts at the city's Tennis Center and 25 courts in city parks. Checked {date}.",
+  "lead": "{courts} public tennis courts at {parks} places in Coral Springs, Florida, all outdoors. 28 of them have lights and 12 are clay.",
+  "sub": "16 are at the city's Tennis Center, where anyone can play for $7.23 to $10.04 a person. The other 25 are park courts."
+ },
+ "book": {
+  "url": "https://www.coralsprings.gov/Parks-Directory/Tennis-Center",
+  "text": "The Tennis Center",
+  "phone": "954-344-1840",
+  "more": [
+   [
+    "Cypress Park Tennis",
+    "https://www.coralsprings.gov/Parks-Directory/Cypress-Park-Tennis"
+   ],
+   [
+    "The city's list of tennis parks",
+    "https://www.coralsprings.gov/Government/Departments/Parks-and-Recreation/Sports-Aquatics-Fitness/Tennis-and-Pickleball/Find-a-Tennis-Court"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Playing at the Tennis Center",
+   "You don't need to be a member. Visitors reserve on the day they play by calling 954-344-1840, and a court is yours for an hour and a half. Before 5 p.m. it's $7.23 for adults and $5.79 for juniors. After 5 p.m. it's $10.04 and $7.23. All of those prices are per person. A pass for 10 visits is $62.57 for daytime or $90.56 for after 5 p.m."
+  ],
+  [
+   "Tennis Center hours",
+   "Monday to Thursday 8 a.m. to 10 p.m., Friday 8 a.m. to 7 p.m., and Saturday and Sunday 8 a.m. to 3 p.m. Tournaments, events and holidays can change that."
+  ],
+  [
+   "Joining the Tennis Center",
+   "Members don't pay court fees and can reserve up to two days ahead. A year is $535.14 for an adult, $230.45 for a junior or $765.62 for a family of up to four, plus 7% sales tax. You can also join for three or six months."
+  ],
+  [
+   "Cypress Park Tennis",
+   "Eight hard courts with lights, open every day from 8 a.m. to 10 p.m. The city's page says open play is available but doesn't mention a price. For questions, call 954-345-2100."
+  ],
+  [
+   "Park hours",
+   "Mullins, North Community and Forest Hills parks close their courts at 10 p.m. The smaller parks and Veterans Park are open from 8 a.m. to sunset. All city parks close at sunset on holidays. The parks office is 954-345-2200."
+  ],
+  [
+   "Turtle Run Park",
+   "The city and the school district turned six old courts at Forest Glen Middle School into three tennis courts and six pickleball courts. They're for the school during school hours."
+  ],
+  [
+   "Lights",
+   "The city says all courts at the Tennis Center and Cypress Park have lights. At Mullins and North Community parks we saw light poles by the courts on aerial photos. We didn't see any at the other parks."
+  ],
+  [
+   "Pickleball",
+   "The Tennis Center has four pickleball courts. A court is $12.65 before 5 p.m. and $19.02 after, for up to four players. The tennis courts at Mullins and North Community parks have pickleball lines too."
+  ],
+  [
+   "Parks we left out",
+   "The city's list also has tennis at Betti Stradling Park, Lions Park and the Sportsplex. On the January 2024 aerial photo we only found basketball courts there. The Tennis Center is on the Sportsplex grounds."
+  ],
+  [
+   "School courts",
+   "We left out the courts at Coral Springs High, Coral Springs Middle and Ramblewood Middle. We found no official word that anyone can walk on."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis Center",
+   "https://www.coralsprings.gov/Parks-Directory/Tennis-Center"
+  ],
+  [
+   "Tennis Center memberships",
+   "https://www.coralsprings.gov/Government/Departments/Parks-and-Recreation/Sports-Aquatics-Fitness/Tennis-and-Pickleball/Tennis-Membership-Packages"
+  ],
+  [
+   "Cypress Park Tennis",
+   "https://www.coralsprings.gov/Parks-Directory/Cypress-Park-Tennis"
+  ],
+  [
+   "city list of tennis parks",
+   "https://www.coralsprings.gov/Government/Departments/Parks-and-Recreation/Sports-Aquatics-Fitness/Tennis-and-Pickleball/Find-a-Tennis-Court"
+  ],
+  [
+   "Turtle Run Park project",
+   "https://www.coralsprings.gov/Residents/Work-Around-Town/Completed-Projects/Turtle-Run-Park-Enhancements"
+  ]
+ ],
+ "source_from": "the City of Coral Springs",
+ "source_note": "Each park has its own city page, linked in its row. The city only gives court counts for the Tennis Center, Cypress Park and Turtle Run, so we counted the rest on aerial photos from January 2024.",
+ "labels": [
+  [
+   "Wiles Rd",
+   26.287,
+   -80.249
+  ],
+  [
+   "Sample Rd",
+   26.2725,
+   -80.256
+  ],
+  [
+   "Atlantic Blvd",
+   26.2405,
+   -80.256
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Tennis Center",
+   "area": "City tennis center",
+   "lat": 26.26186,
+   "lon": -80.29235,
+   "address": "2575 Sportsplex Dr",
+   "zip": "33065",
+   "courts": 16,
+   "lit": 16,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Tennis-Center",
+   "note": "12 clay courts and 4 hard courts. Visitors pay $7.23 each before 5 p.m. or $10.04 after, and call to reserve on the day they play",
+   "phone": "954-344-1840"
+  },
+  {
+   "name": "Cypress Park Tennis",
+   "area": "City parks",
+   "lat": 26.2461,
+   "lon": -80.2702,
+   "address": "1300 Coral Springs Dr",
+   "zip": "33071",
+   "courts": 8,
+   "lit": 8,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Cypress-Park-Tennis",
+   "note": "Inside Cypress Hammock Park. Open play every day from 8 a.m. to 10 p.m., but city programs and permitted events go first",
+   "phone": "954-345-2100"
+  },
+  {
+   "name": "Turtle Run Park",
+   "area": "City parks",
+   "lat": 26.28469,
+   "lon": -80.21289,
+   "address": "6400 Wiles Rd",
+   "zip": "33065",
+   "courts": 3,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Turtle-Run-Park",
+   "note": "The courts are at Forest Glen Middle School next to the park, and the work on them finished in April 2026. Open to everyone 5 p.m. to sunset on weekdays and 8 a.m. to sunset on weekends"
+  },
+  {
+   "name": "Mullins Park",
+   "area": "City parks",
+   "lat": 26.26381,
+   "lon": -80.2606,
+   "address": "10000 Ben Geiger Dr",
+   "zip": "33065",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Mullins-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "North Community Park",
+   "area": "City parks",
+   "lat": 26.29897,
+   "lon": -80.26315,
+   "address": "5601 Coral Springs Dr",
+   "zip": "33076",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/North-Community-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "Poinciana Park",
+   "area": "City parks",
+   "lat": 26.28387,
+   "lon": -80.24495,
+   "address": "8850 NW 44th Ct",
+   "zip": "33065",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Poinciana-Park"
+  },
+  {
+   "name": "Veterans Park",
+   "area": "City parks",
+   "lat": 26.25933,
+   "lon": -80.2394,
+   "address": "8601 Royal Palm Blvd",
+   "zip": "33065",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Veterans-Park"
+  },
+  {
+   "name": "Dede Gilmore Memorial Park",
+   "area": "City parks",
+   "lat": 26.25762,
+   "lon": -80.26171,
+   "address": "10201 NW 19th St",
+   "zip": "33071",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Dede-Gilmore-Memorial-Park"
+  },
+  {
+   "name": "Eagle Ridge Park",
+   "area": "City parks",
+   "lat": 26.25763,
+   "lon": -80.281,
+   "address": "11650 NW 20th Dr",
+   "zip": "33065",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Eagle-Ridge-Park"
+  },
+  {
+   "name": "Forest Hills Park",
+   "area": "City parks",
+   "lat": 26.26052,
+   "lon": -80.23705,
+   "address": "2500 Forest Hills Blvd",
+   "zip": "33065",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Forest-Hills-Park"
+  },
+  {
+   "name": "Jaycee Park",
+   "area": "City parks",
+   "lat": 26.2891,
+   "lon": -80.23654,
+   "address": "4800 Riverside Dr",
+   "zip": "33065",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Jaycee-Park"
+  },
+  {
+   "name": "Village Green Park",
+   "area": "City parks",
+   "lat": 26.27477,
+   "lon": -80.2413,
+   "address": "8610 NW 38th Dr",
+   "zip": "33065",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Village-Green-Park"
+  },
+  {
+   "name": "Volunteer Park",
+   "area": "City parks",
+   "lat": 26.29343,
+   "lon": -80.20985,
+   "address": "6101 NW 66th Ter",
+   "zip": "33065",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.coralsprings.gov/Parks-Directory/Volunteer-Park"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Betti Stradling Park, Lions Park, Sportsplex Park": "The city's directory lists tennis there, but the January 2024 aerial photo shows only basketball courts. The Tennis Center is on the Sportsplex grounds",
+  "Coral Springs Middle, Ramblewood Middle, Coral Springs High": "School courts. We found no official word that anyone can walk on",
+  "Apartments, condos and home courts": "Private"
+ }
+}
