@@ -1,0 +1,238 @@
+{
+ "city": "Wilmington",
+ "state": "NC",
+ "gov": "the City of Wilmington",
+ "checked": "2026-12-30",
+ "parks_word": "parks",
+ "groups": [
+  "Hard courts",
+  "Clay courts"
+ ],
+ "locality": {
+  "Hard courts": "Wilmington",
+  "Clay courts": "Wilmington"
+ },
+ "words": {
+  "title": "Public tennis courts in Wilmington, North Carolina: map, lights and prices",
+  "desc": "{courts} public tennis courts at {parks} parks in Wilmington, North Carolina: 40 hard courts and 5 clay, which have lights, what a reservation costs and where you can just walk on. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Wilmington, North Carolina. 40 are hard courts and five are clay, and every park except Maides has lights.",
+  "sub": "More than half of them are at the Althea Gibson Tennis Complex, where you can walk up and play for free. Reserving a court there costs $4 or $8 an hour."
+ },
+ "book": {
+  "url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Althea-Gibson-Tennis-Complex",
+  "text": "Althea Gibson Tennis Complex",
+  "phone": "910-341-4631"
+ },
+ "rules": [
+  [
+   "Playing for free",
+   "At Althea Gibson you can walk up to an open court and play at no charge. We didn't find a fee for the courts at Robert Strange, Legion, Long Leaf or Maides either."
+  ],
+  [
+   "Reserving at Althea Gibson",
+   "It's $4 for 60 minutes if you live in New Hanover County and $8 if you don't. Call 910-341-4631, or use the link on the city's page."
+  ],
+  [
+   "Hours at Althea Gibson",
+   "The courts are open from sunrise to 11 p.m. From November through February the clubhouse is open Monday to Thursday 9 to 6, Friday 8:30 to noon and Saturday 9 to 2:30, and it's closed on Sunday."
+  ],
+  [
+   "Clay courts",
+   "At Echo Farms Park you reserve a court, but you can walk in if one is free. It's $5 an hour for county residents and $8 for everyone else. Call 910-798-7730."
+  ],
+  [
+   "Hours at Echo Farms",
+   "Monday to Thursday 8 a.m. to 8 p.m., Friday and Saturday 8 to 6, and Sunday 9 to 4. Call ahead, since hours can change with the season."
+  ],
+  [
+   "New clay courts",
+   "Work on five more clay courts at Echo Farms started in the summer of 2026. The county expected it to take about six months. We'll add them when they open."
+  ],
+  [
+   "Long Leaf Park",
+   "Leagues can reserve courts 1 to 3. Court 4 is always first come, first served."
+  ],
+  [
+   "Free sessions",
+   "Althea Gibson has free drop-in doubles from 9 to 10:30 a.m.: senior men on Monday, Wednesday and Friday, senior women on Tuesday and Thursday. Wheelchair tennis is Friday from 10 to 11:30 a.m., and adaptive tennis is Thursday from 4:30 to 6 p.m., September through May. All are free, and you don't have to sign up."
+  ],
+  [
+   "Pickleball lines",
+   "Legion and Maides have them on every court, and Robert Strange on three of its six. For tennis lines only, go to Althea Gibson, Long Leaf or Echo Farms."
+  ],
+  [
+   "Greenfield Park",
+   "The city's tennis page still lists two tennis courts here, but the park's own page lists only pickleball, and pickleball courts are all we see on a photo from June 2025."
+  ],
+  [
+   "Near the city",
+   "Two more county parks have nine courts each with lights: Ogden Park to the northeast and Veterans Park to the south. Wrightsville Beach Park has three courts."
+  ],
+  [
+   "Indoor tennis",
+   "We looked for an indoor court in or near Wilmington that's open to the public and didn't find one."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Wilmington: Althea Gibson Tennis Complex and other city courts",
+   "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Althea-Gibson-Tennis-Complex"
+  ],
+  [
+   "City of Wilmington: Robert Strange Park",
+   "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Parks-Trails/Robert-Strange-Park"
+  ],
+  [
+   "City of Wilmington: Legion Sports Complex",
+   "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Legion-Sports-Complex"
+  ],
+  [
+   "City of Wilmington: Greenfield Park",
+   "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Parks-Trails/Greenfield-Park"
+  ],
+  [
+   "New Hanover County: Echo Farms Park prices and lights, 2020",
+   "https://content.govdelivery.com/accounts/NCNEWHAN/bulletins/2a78585"
+  ],
+  [
+   "New Hanover County: five new clay courts, July 2026",
+   "https://content.govdelivery.com/accounts/NCNEWHAN/bulletins/41dba77"
+  ],
+  [
+   "New Hanover County: resurfaced courts, January 2026",
+   "https://content.govdelivery.com/accounts/NCNEWHAN/bulletins/4024877"
+  ],
+  [
+   "The Good Life Wilmington: county parks and their hours, July 2026",
+   "https://goodlifewilmington.com/outdoor-activities/2026/7/21/get-outside-new-hanover-county-parks-every-resident-should-know/382"
+  ]
+ ],
+ "source_from": "the city and the county",
+ "source_note": "Most park pages don't say how many courts there are or which have pickleball lines, so we checked both on aerial photos from June 2025. The hours at Echo Farms, the league rule at Long Leaf and the lights at Ogden and Veterans come from New Hanover County's park pages.",
+ "sources_differ": [
+  "Greenfield Park: 2 tennis courts on the city's tennis page; pickleball only on the park's own page and on the June 2025 photo"
+ ],
+ "labels": [
+  [
+   "Downtown",
+   34.2395,
+   -77.9365
+  ],
+  [
+   "UNCW",
+   34.229,
+   -77.872
+  ],
+  [
+   "Mayfaire",
+   34.2395,
+   -77.829
+  ],
+  [
+   "Pine Valley",
+   34.187,
+   -77.901
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Althea Gibson Tennis Complex",
+   "area": "Hard courts",
+   "lat": 34.221317,
+   "lon": -77.9025561,
+   "address": "3405 Park Ave",
+   "zip": "28403",
+   "courts": 24,
+   "lit": 24,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "In Empie Park. Walk up and play for free, or pay to reserve a court. There's a clubhouse with a lounge and snack counter. No pickleball lines",
+   "url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Althea-Gibson-Tennis-Complex",
+   "phone": "910-341-4631",
+   "lights": true
+  },
+  {
+   "name": "Robert Strange Park",
+   "area": "Hard courts",
+   "lat": 34.2317526,
+   "lon": -77.9384287,
+   "address": "401 S. 8th St",
+   "zip": "28401",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to the MLK Community Center, just south of downtown. The three courts without pickleball lines are the south ones",
+   "url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Parks-Trails/Robert-Strange-Park",
+   "lights": true,
+   "pickleball": 3
+  },
+  {
+   "name": "Legion Sports Complex",
+   "area": "Hard courts",
+   "lat": 34.2030744,
+   "lon": -77.9389345,
+   "address": "2131 Carolina Beach Rd",
+   "zip": "28401",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Beside Legion Stadium",
+   "url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Legion-Sports-Complex",
+   "lights": true,
+   "pickleball": 4
+  },
+  {
+   "name": "Long Leaf Park",
+   "area": "Hard courts",
+   "lat": 34.2078829,
+   "lon": -77.8811831,
+   "address": "314 Pine Grove Dr",
+   "zip": "28409",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A county park, open 8 a.m. to 10 p.m. The county said in January 2026 that the courts had just been resurfaced. No pickleball lines",
+   "lights": true
+  },
+  {
+   "name": "Maides Park",
+   "area": "Hard courts",
+   "lat": 34.2501512,
+   "lon": -77.9017301,
+   "address": "1101 Manly Ave",
+   "zip": "28405",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "No lights. At the Davis Community Center",
+   "url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Parks-Trails/Maides-Park",
+   "pickleball": 2
+  },
+  {
+   "name": "Echo Farms Park",
+   "area": "Clay courts",
+   "lat": 34.1679591,
+   "lon": -77.9237636,
+   "address": "4112 Echo Farms Blvd",
+   "zip": "28412",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A county park with a tennis clubhouse and restrooms. Reserve for $5 an hour if you live in New Hanover County, $8 if you don't. Five more clay courts are being built",
+   "phone": "910-798-7730",
+   "lights": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "UNCW courts": "Students, staff and their guests only",
+  "High school courts": "Nothing official found about public play",
+  "Greenfield Park": "Pickleball only on the June 2025 photo",
+  "Country Club of Landfall, Cape Fear Country Club, Pine Valley Country Club, The Club at Midtown": "Members only"
+ }
+}
