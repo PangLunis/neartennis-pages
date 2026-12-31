@@ -1,0 +1,303 @@
+{
+ "city": "Skokie",
+ "state": "IL",
+ "gov": "the Skokie Park District",
+ "checked": "2026-12-31",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Skokie, Illinois: map, lights and indoor courts",
+  "desc": "{courts} public tennis courts at {parks} parks in Skokie, Illinois: which have lights, which share pickleball lines, and the indoor clubs nearby that let non-members play. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Skokie, Illinois, and 10 of them have lights. They all belong to the Skokie Park District.",
+  "sub": "The biggest is the Skokie Park Tennis Center, with eight lighted courts and no reservations. Central Park has four courts, and the rest have one to three each.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "We didn't find a public indoor tennis court in Skokie itself. These are in the towns around it, some with rules for guests."
+ },
+ "indoor_miles": 6.2,
+ "indoor_pages": [
+  [
+   "Illinois",
+   "/indoor-tennis/illinois/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.skokieparks.org/skokie-park-tennis-center",
+  "text": "The Skokie Park Tennis Center page",
+  "phone": "847-674-1500"
+ },
+ "rules": [
+  [
+   "Cost and booking",
+   "The park district says the Tennis Center needs no reservation. We didn't find a fee or a way to book for any of the courts, so just turn up."
+  ],
+  [
+   "Lessons",
+   "The Tennis Center is where most classes and camps are held. When it reopened after its rebuild, the district said two of the eight courts were used for those and the other six were almost always open."
+  ],
+  [
+   "Park hours",
+   "The parks close at 10pm."
+  ],
+  [
+   "Pickleball",
+   "The courts at Gleiss, Lauth, Lockwood, Lorel, Schack and Terminal parks have pickleball lines too. Hamlin, Laramie, Oakton and Reid parks have separate pickleball courts."
+  ],
+  [
+   "Doubles league",
+   "The Skokie Tennis Association runs a social mixed doubles league at the Tennis Center from May through September, on Tuesday and Thursday evenings. It's for adults at about a 3.0 level or better, and costs $40 for residents and $50 for everyone else."
+  ],
+  [
+   "Dogs",
+   "The district never allows dogs on its tennis courts."
+  ],
+  [
+   "School courts",
+   "Niles North and Niles West high schools have courts, but we found nothing official about public play there, so we left them out."
+  ]
+ ],
+ "sources": [
+  [
+   "Skokie Park District: Skokie Park Tennis Center",
+   "https://www.skokieparks.org/skokie-park-tennis-center"
+  ],
+  [
+   "Skokie Park District: tennis",
+   "https://www.skokieparks.org/tennis"
+  ],
+  [
+   "Skokie Park District: pickleball",
+   "https://www.skokieparks.org/pickleball"
+  ],
+  [
+   "Skokie Park District: master and capital plans",
+   "https://www.skokieparks.org/master-capital-plans"
+  ],
+  [
+   "Skokie Park District: the Tennis Center after its rebuild",
+   "https://www.skokieparks.org/news/refurbished-skokie-park-tennis-center-now-open"
+  ]
+ ],
+ "source_from": "the Skokie Park District",
+ "source_note": "We counted the courts on aerial photos from March 2026, and every park matches the table in the district's 2026 to 2031 master plan.",
+ "sources_differ": [
+  "Oakton Park: no tennis lights named on the district's pages; 4 light poles around the 2 courts on the March 2026 photo. Counted as lit.",
+  "Skokie Park Tennis Center: 60076 on the district's page, 60077 in the Census address file. The district's used.",
+  "Emerson Park: pickleball lines on the March 2026 photo, but not on the district's pickleball page. Said in the note."
+ ],
+ "labels": [
+  [
+   "Old Orchard",
+   42.0635,
+   -87.7455
+  ],
+  [
+   "Downtown Skokie",
+   42.0262,
+   -87.7515
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Skokie Park Tennis Center",
+   "lat": 42.032928,
+   "lon": -87.7533185,
+   "address": "8330 Niles Center Rd",
+   "zip": "60076",
+   "courts": 8,
+   "lit": 8,
+   "reserve": 0,
+   "walkon": 8,
+   "url": "https://www.skokieparks.org/skokie-park-tennis-center",
+   "lights": true,
+   "note": "The biggest group of courts in town, just south of Main Street. Lessons and camps use some of them"
+  },
+  {
+   "name": "Oakton Park",
+   "lat": 42.0235279,
+   "lon": -87.7436604,
+   "address": "4701 Oakton St",
+   "zip": "60076",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/oakton-park",
+   "lights": true,
+   "note": "The district doesn't mention lights for the tennis courts. We saw light poles around them on a March 2026 photo. Six pickleball courts are separate"
+  },
+  {
+   "name": "Central Park",
+   "lat": 42.0513741,
+   "lon": -87.7198096,
+   "address": "9350 Central Park Ave",
+   "zip": "60203",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/central-park"
+  },
+  {
+   "name": "Devonshire Park",
+   "lat": 42.0439037,
+   "lon": -87.7395374,
+   "address": "4422 Greenwood St",
+   "zip": "60076",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/devonshire-park"
+  },
+  {
+   "name": "Main Hamlin Tennis Complex",
+   "lat": 42.0332849,
+   "lon": -87.7235644,
+   "address": "3811 Main St",
+   "zip": "60076",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/main-hamlin-tennis-complex",
+   "note": "Only tennis here, plus a drinking fountain"
+  },
+  {
+   "name": "Emerson Park",
+   "lat": 42.0509737,
+   "lon": -87.7539375,
+   "address": "9350 Lawler Ave",
+   "zip": "60077",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/emerson-park",
+   "note": "We saw pickleball lines on a March 2026 photo"
+  },
+  {
+   "name": "Gleiss Park",
+   "lat": 42.0505489,
+   "lon": -87.7283883,
+   "address": "9301 Keystone Ave",
+   "zip": "60076",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/gleiss-park",
+   "note": "Has pickleball lines too"
+  },
+  {
+   "name": "Laramie Park",
+   "lat": 42.01347,
+   "lon": -87.7592743,
+   "address": "5251 Sherwin Ave",
+   "zip": "60077",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/laramie-park",
+   "note": "The two pickleball courts next door have lights"
+  },
+  {
+   "name": "Lauth Park",
+   "lat": 42.0270494,
+   "lon": -87.729872,
+   "address": "8031 Keystone Ave",
+   "zip": "60076",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/lauth-park",
+   "note": "Has pickleball lines too"
+  },
+  {
+   "name": "Lockwood Park",
+   "lat": 42.0405488,
+   "lon": -87.7581492,
+   "address": "5230 Carol St",
+   "zip": "60077",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/lockwood-park",
+   "note": "Has pickleball lines too"
+  },
+  {
+   "name": "Lyon Park",
+   "lat": 42.0205146,
+   "lon": -87.7388942,
+   "address": "7640 Kostner Ave",
+   "zip": "60076",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/lyon-park"
+  },
+  {
+   "name": "Schack Park",
+   "lat": 42.0081763,
+   "lon": -87.7588108,
+   "address": "6940 Laramie Ave",
+   "zip": "60077",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/schack-park",
+   "note": "Has pickleball lines too"
+  },
+  {
+   "name": "Terminal Park",
+   "lat": 42.0523401,
+   "lon": -87.7417423,
+   "address": "9401 Kenton Ave",
+   "zip": "60076",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/terminal-park",
+   "note": "Has pickleball lines too"
+  },
+  {
+   "name": "Hamlin Park",
+   "lat": 42.0207195,
+   "lon": -87.7225348,
+   "address": "7651 Hamlin Ave",
+   "zip": "60076",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/hamlin-park",
+   "note": "One tennis court beside one pickleball court"
+  },
+  {
+   "name": "Lorel Park",
+   "lat": 42.0296936,
+   "lon": -87.7599028,
+   "address": "8135 Lorel Ave",
+   "zip": "60077",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.skokieparks.org/lorel-park",
+   "note": "Has pickleball lines too"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Niles North and Niles West high schools": "Nothing official found about public play",
+  "Reid Park": "Tennis courts turned into 4 pickleball courts",
+  "Evanston Golf Club": "Members",
+  "Gross Point & Terminal Park": "No courts; a different park from Terminal Park"
+ }
+}
