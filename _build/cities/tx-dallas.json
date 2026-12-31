@@ -89,6 +89,10 @@
   [
    "Not there anymore",
    "The city's tennis list also names Everglade, Herndon, Turtle Creek, Westhaven and Wonderview parks. We found no usable tennis court at any of them on the October 2025 photos."
+  ],
+  [
+   "Another place to play",
+   "The Courts at Cypress Waters, at 2300 Olympus Blvd near Coppell, isn't a city park, but anyone can book one of its three tennis courts: $8 an hour per person, two players, up to three days ahead. It's open daily from 7 a.m. to 10 p.m. Its courts aren't in our count."
   ]
  ],
  "sources": [
@@ -127,9 +131,13 @@
   [
    "the Dallas Open on the new surface at Moore Park",
    "https://www.dallasopen.com/en/tournament/community"
+  ],
+  [
+   "The Courts at Cypress Waters",
+   "https://thecourtsatcypresswaters.com/faq/"
   ]
  ],
- "source_from": "the city, the groups that run its tennis centers and the Dallas Open",
+ "source_from": "the city, the groups that run its tennis centers, the Dallas Open and The Courts at Cypress Waters",
  "source_note": "The city doesn't say how many courts each park has, so we counted them on aerial photos from October 2025.",
  "labels": [
   [

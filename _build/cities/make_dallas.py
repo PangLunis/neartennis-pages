@@ -14,6 +14,7 @@ CURFEW = "https://dallascityhall.com/government/meetings/DCH%20Documents/park-bo
 IMPACT = "https://www.impactactivities.com"
 FRETZ, LBH, SAMUELL = IMPACT + "/fretz", IMPACT + "/lbhouston", IMPACT + "/samuellgrand"
 KIEST = "https://www.kiesttenniscenter.com"
+CYPRESS = "https://thecourtsatcypresswaters.com/faq/"
 OPEN = "https://www.dallasopen.com/en/tournament/community"
 CENTERS, CENTRAL, NORTHEAST, NORTH, SOUTHEAST, WEST, SOUTH = "City tennis centers", "Central and East Dallas", "Lake Highlands and northeast", "North and northwest", "South Dallas and Pleasant Grove", "Oak Cliff and West Dallas", "Far south"
 WORN = "Surface or lines looked worn"
@@ -137,9 +138,10 @@ city = {"city": "Dallas", "state": "TX", "gov": "the City of Dallas", "checked":
     ["Lights", "The city doesn't publish a list of neighborhood courts with lights. We marked the ones where we could see light poles on aerial photos. We haven't checked that they all work."],
     ["Pickleball lines", "Some neighborhood courts have pickleball lines painted on a tennis court, and the list says which. Someone may be playing pickleball there when you arrive."],
     ["Worn courts", "The list says so where the surface or lines looked bad on aerial photos from October 2025."],
-    ["Not there anymore", "The city's tennis list also names Everglade, Herndon, Turtle Creek, Westhaven and Wonderview parks. We found no usable tennis court at any of them on the October 2025 photos."]],
-  "sources": [["The city's tennis page", CENTERPAGE], ["its pickleball page", PICKLE], ["its reservations page", HALL], ["its park hours", CURFEW], ["Fretz Tennis Center", FRETZ], ["L.B. Houston Tennis Center", LBH], ["Samuell Grand Tennis Center", SAMUELL], ["Kiest Tennis Center", KIEST], ["the Dallas Open on the new surface at Moore Park", OPEN]],
-  "source_from": "the city, the groups that run its tennis centers and the Dallas Open",
+    ["Not there anymore", "The city's tennis list also names Everglade, Herndon, Turtle Creek, Westhaven and Wonderview parks. We found no usable tennis court at any of them on the October 2025 photos."],
+    ["Another place to play", "The Courts at Cypress Waters, at 2300 Olympus Blvd near Coppell, isn't a city park, but anyone can book one of its three tennis courts: $8 an hour per person, two players, up to three days ahead. It's open daily from 7 a.m. to 10 p.m. Its courts aren't in our count."]],
+  "sources": [["The city's tennis page", CENTERPAGE], ["its pickleball page", PICKLE], ["its reservations page", HALL], ["its park hours", CURFEW], ["Fretz Tennis Center", FRETZ], ["L.B. Houston Tennis Center", LBH], ["Samuell Grand Tennis Center", SAMUELL], ["Kiest Tennis Center", KIEST], ["the Dallas Open on the new surface at Moore Park", OPEN], ["The Courts at Cypress Waters", CYPRESS]],
+  "source_from": "the city, the groups that run its tennis centers, the Dallas Open and The Courts at Cypress Waters",
   "source_note": "The city doesn't say how many courts each park has, so we counted them on aerial photos from October 2025.",
   "labels": [["Downtown", 32.7800, -96.8000], ["White Rock Lake", 32.8300, -96.7230], ["Lake Highlands", 32.8900, -96.7200], ["Preston Hollow", 32.8800, -96.8150], ["Far North Dallas", 32.9850, -96.8000], ["Love Field", 32.8470, -96.8520], ["West Dallas", 32.7780, -96.8800], ["Oak Cliff", 32.7400, -96.8300], ["Fair Park", 32.7790, -96.7600], ["Pleasant Grove", 32.7330, -96.6750], ["Red Bird", 32.6850, -96.8750], ["Kleberg", 32.6920, -96.6150]],
   "parks": parks, "schools": [], "left_off": OFF}
