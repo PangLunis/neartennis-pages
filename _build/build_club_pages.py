@@ -251,15 +251,16 @@ def town_index(clubs):
                    for r in sorted(clubs, key=lambda r: (town_of(r["address"]).lower(), r["name"].lower())))
     return f'<details class="towns"><summary>Find your town</summary><ul>{rows}</ul></details>\n'
 
-def city_line(st):
-    """'Playing outside?' line with links to this state's city pages (tennis-courts/, from _build/cities/*.json)."""
+def city_line(*states):
+    """'Playing outside?' line with links to these states' city pages (tennis-courts/, from _build/cities/*.json)."""
     links = []
     for p in sorted((ROOT / "_build/cities").glob("*.json")):
-        c = json.loads(p.read_text())
-        if c.get("state") != st: continue
+        c = json.loads(p.read_text()); st = c.get("state")
+        if st not in states: continue
         url = c.get("path") or f"/tennis-courts/{path_of(st).strip('/').split('/')[-1]}/{re.sub(r'[^a-z0-9]+', '-', c['city'].lower()).strip('-')}/"
         assert (ROOT / url.strip("/") / "index.html").exists(), url
         links.append((url, esc(c["city"])))
+    if len(states) > 1: links.sort(key=lambda x: x[1])
     if not links: return ""
     if len(links) == 1:
         return f'<p class="sub">Playing outside? See the <a href="{links[0][0]}" style="color:inherit">public courts in {links[0][1]}</a>.</p>'
@@ -335,7 +336,7 @@ def hub():
     ld = {"@context": "https://schema.org", "@graph": [crumbs(("NearTennis", "/"), ("Indoor tennis by state", "/indoor-tennis/"))]}
     rows = "".join(f'<li><a href="{path_of(s)}"><b>{esc(NAMES[s])}</b><span>{plural(len(indoor[s]), "club")}</span><span>{rents(s)}</span></a></li>' for s in PAGES)
     return head(title, desc, "/indoor-tennis/", ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{WORDMARK}</a><a class="up" href="/">Club map</a></nav>
-<h1>Indoor tennis by state</h1><p class="lead">{total} indoor clubs, and at {ty} of them anyone can book a court without joining. Pick a state for prices, hours and guest rules.</p></div></header>
+<h1>Indoor tennis by state</h1><p class="lead">{total} indoor clubs, and at {ty} of them anyone can book a court without joining. Pick a state for prices, hours and guest rules.</p>{city_line(*(s for s in NAMES if s not in PAGES))}</div></header>
 <main class="wrap"><ul class="states">{rows}</ul>
 <aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which club is closest to you</b>The free NearTennis app sorts indoor clubs by drive time. No account needed.</p>{BADGE}</aside></main>
 ''' + FOOT
