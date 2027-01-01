@@ -25,7 +25,7 @@ ROWS = [
   ("Rebel Tennis Center", 35.18644, -101.86086, "2501 Elmwood Dr", "79109", 11, 11, "Owned by the school district. Call for today's hours and any fee", {"phone": "806-326-3040"}),
   ("Sam Houston Park", 35.20709, -101.88175, "4101 Line Ave", "79106", 2, 2, "The city lists nets here. The lines looked faded on the 2024 photos", {}),
   ("Paramount Park", 35.17777, -101.87888, "3400 Fleetwood Dr", "79109", 1, 1, "", {}),
-  ("Western Plateau School Park", 35.15598, -101.89231, "4927 Shawnee Trl", "79109", 1, 1, "One sports court, marked for tennis and basketball", {}),
+  ("Western Plateau School Park", 35.15598, -101.89231, "4927 Shawnee Trl", "79109", 1, 1, "The city lists it as a sports court, for tennis and basketball", {}),
   ("Memorial Park", 35.18450, -101.84659, "2501 S Washington St", "79109", 3, 0, "Six pickleball courts right beside them", {}),
   ("Ridgecrest School Park", 35.17168, -101.89697, "5306 SW 37th Ave", "79109", 1, 0, "", {"backboard": True}),
   ("Belmar School Park", 35.18346, -101.91289, "6342 Adirondack Trl", "79106", 1, 0, "", {}),

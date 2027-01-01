@@ -1,6 +1,6 @@
 {
- "version": 2027010102,
- "generated": "2027-01-01T00:43:10",
+ "version": 2027010103,
+ "generated": "2027-01-01T01:16:19",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -45092,7 +45092,7 @@
     "factId": "meyer-tennis-center-oakland",
     "name": "Meyer Tennis Center",
     "publicPlay": "limited",
-    "publicPlayNote": "Community members can buy an annual gate key by appointment (prorated by month); there is no hourly rental.",
+    "publicPlayNote": "Six lit outdoor courts behind a locked gate. Community members can buy a yearly key by appointment (August to July, costs less the later you join). There is no hourly rental.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Daily 6am-10pm",
@@ -45106,11 +45106,32 @@
     "website": "https://sportsandrec.oakland.northeastern.edu/tennis-court-access-membership/",
     "bookingURL": null,
     "sourceURL": "https://sportsandrec.oakland.northeastern.edu/tennis-court-access-membership/",
-    "checked": "2026-12-26",
-    "dues": null,
+    "checked": "2027-01-01",
+    "dues": [
+     {
+      "plan": "Community key, singles",
+      "price": "$400",
+      "period": "year"
+     },
+     {
+      "plan": "Community key, doubles (50 and over)",
+      "price": "$400",
+      "period": "year"
+     },
+     {
+      "plan": "Community key, doubles (49 and under)",
+      "price": "$600",
+      "period": "year"
+     },
+     {
+      "plan": "Community key, family",
+      "price": "$600",
+      "period": "year"
+     }
+    ],
     "initiationFee": null,
     "duesNote": null,
-    "duesURL": null
+    "duesURL": "https://sportsandrec.oakland.northeastern.edu/tennis-court-access-membership/"
    }
   },
   {
@@ -45855,19 +45876,19 @@
     "factId": "davie-tennis-stadium-piedmont",
     "name": "Davie Tennis Stadium",
     "publicPlay": "yes",
-    "publicPlayNote": "City-run outdoor courts that can be reserved by phone.",
+    "publicPlayNote": "City of Oakland courts anyone can rent by the hour, online or by phone. $13 an hour for Oakland residents, $15 for everyone else. Five lit outdoor courts.",
     "accessLabel": null,
-    "nonMemberRate": null,
-    "hours": null,
+    "nonMemberRate": "$15/hr",
+    "hours": "Mon and Fri 8:30 AM-8 PM, Tue-Thu 8:30 AM-8:30 PM, Sat-Sun 8:30 AM-5 PM",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
     "surfaces": null,
     "phone": "+1 (510) 444-5663",
-    "website": "https://www.oaklandca.gov/resources/davie-tennis-stadium",
-    "bookingURL": null,
-    "sourceURL": "https://www.visitoakland.com/listing/davie-tennis-stadium/288/",
-    "checked": "2026-12-13",
+    "website": "https://www.visitoakland.com/listing/davie-tennis-stadium/288/",
+    "bookingURL": "https://cityofoakland.perfectmind.com/23603/Reports/BookMe4FacilityList/List?widgetId=ef709cfd-55bf-4afc-b375-1be4775ff667&calendarId=e4facb93-38df-44e3-8e2e-db4778408327",
+    "sourceURL": "https://www.oaklandca.gov/files/assets/city/v/2/finance/documents/financial-reporting/master-fee-schedules/fiscal-year-2026-27-adopted-mfs.pdf",
+    "checked": "2027-01-01",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,

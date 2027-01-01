@@ -1,0 +1,295 @@
+{
+ "city": "Oakland",
+ "state": "CA",
+ "gov": "the City of Oakland",
+ "checked": "2027-01-01",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Oakland, California: map, lights, fees",
+  "desc": "{courts} public tennis courts at {parks} places in Oakland, California: where they are, which have lights, what shape they're in, what a court costs and how to book one. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} places run by the City of Oakland, and 22 of them have lights. Davie Tennis Stadium has the most, with five.",
+  "sub": "Walking on is free everywhere except Davie Tennis Stadium.",
+  "indoor_head": "Nearest indoor tennis",
+  "indoor": "We don't know of any indoor tennis in Oakland itself. The closest is a club across the bay in Daly City, where people who aren't members can only play as a member's guest."
+ },
+ "indoor_miles": 14,
+ "book": {
+  "url": "https://cityofoakland.perfectmind.com/23603/Reports/BookMe4FacilityList/List?widgetId=ef709cfd-55bf-4afc-b375-1be4775ff667&calendarId=e4facb93-38df-44e3-8e2e-db4778408327",
+  "text": "Book a court",
+  "phone": "510-444-5663",
+  "more": [
+   [
+    "City parks page",
+    "https://www.oaklandca.gov/Community/Parks-Facilities"
+   ],
+   [
+    "City fees (PDF)",
+    "https://www.oaklandca.gov/files/assets/city/v/2/finance/documents/financial-reporting/master-fee-schedules/fiscal-year-2026-27-adopted-mfs.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just want to play?",
+   "Walk-on play is free at every city court except Davie Tennis Stadium. Someone with a booking may have the court, though."
+  ],
+  [
+   "Booking a court",
+   "You can book Athol Plaza, Bushrod, Chabot, Davie, de Fremery, Dimond, Montclair and Mosswood online. Outside Davie, the city's 2026-27 fee list has a reservation at $10 for Oakland residents and $12 for everyone else. It doesn't say how long that covers. You need to give 48 hours' notice to cancel."
+  ],
+  [
+   "Davie Tennis Stadium",
+   "A court is $13 an hour for Oakland residents and $15 for everyone else. Players 55 and over pay $11 an hour if they walk on between 9 a.m. and 3 p.m. on a weekday. Ball machines and outside private lessons aren't allowed."
+  ],
+  [
+   "Davie hours",
+   "It opens at 8:30 a.m. every day. It closes at 8 p.m. on Mondays and Fridays, 8:30 p.m. from Tuesday to Thursday and 5 p.m. on weekends."
+  ],
+  [
+   "Lights",
+   "The city's 2025 inventory lists lights at eight of these places. Online booking runs until 10 p.m. at Montclair, 9 p.m. at Mosswood and 8 p.m. at Dimond (9 p.m. on Mondays). We didn't find shut-off times for the rest, so call 510-444-5663 before you plan a night match."
+  ],
+  [
+   "Which courts are in good shape?",
+   "The city graded every court in 2025. Athol Plaza, Bushrod, Chabot, de Fremery and Dimond were rated good. Elmhurst came in average to good and Montclair average, though its pair of courts was called poor. Davie, Mosswood, Brookdale, Brookfield and Burckhalter were rated poor. Mosswood and Brookfield look repainted on photos from early 2026."
+  ],
+  [
+   "Pickleball",
+   "Montclair Park has four lit pickleball courts, and three of them can be booked online. The tennis courts at Bushrod Park have pickleball lines too."
+  ],
+  [
+   "Meyer Tennis Center",
+   "Northeastern University's Oakland campus has six lit hard courts, a hitting wall and a locked gate. People from the neighborhood can buy a key for the year, August to July, for $400 or $600. It costs less the later you join."
+  ],
+  [
+   "No tennis court there",
+   "An older city list has tennis at Arroyo Viejo, Concordia and San Antonio parks. The 2025 inventory lists none at any of them, and we saw none on the 2026 photos. Laney College's old courts had portable buildings on them in March 2026."
+  ],
+  [
+   "School and college courts",
+   "Merritt College, Oakland Tech and Skyline High School have courts. We found nothing official about public play on them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Oakland: court booking",
+   "https://cityofoakland.perfectmind.com/23603/Reports/BookMe4FacilityList/List?widgetId=ef709cfd-55bf-4afc-b375-1be4775ff667&calendarId=e4facb93-38df-44e3-8e2e-db4778408327"
+  ],
+  [
+   "City of Oakland: Parks Inventory and Assessment, June 2025 draft (a very large PDF)",
+   "https://www.oaklandca.gov/files/assets/city/v/1/2025.06.12-oakland-parks-inventory-and-assessment-report-draft.pdf"
+  ],
+  [
+   "City of Oakland: 2026-27 fee schedule (PDF)",
+   "https://www.oaklandca.gov/files/assets/city/v/2/finance/documents/financial-reporting/master-fee-schedules/fiscal-year-2026-27-adopted-mfs.pdf"
+  ],
+  [
+   "City of Oakland: parks and addresses",
+   "https://www.oaklandca.gov/Community/Parks-Facilities"
+  ],
+  [
+   "City of Oakland: Montclair Recreation Center",
+   "https://www.oaklandca.gov/Community/Parks-Facilities/Recreation-Centers/Montclair-Recreation-Center"
+  ],
+  [
+   "Visit Oakland: Davie Tennis Stadium",
+   "https://www.visitoakland.com/listing/davie-tennis-stadium/288/"
+  ],
+  [
+   "Northeastern University Oakland: Meyer Tennis Center",
+   "https://sportsandrec.oakland.northeastern.edu/tennis-court-access-membership/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also looked at every court on aerial photos from January and March 2026.",
+ "labels": [
+  [
+   "Telegraph Ave",
+   37.8299,
+   -122.2644
+  ],
+  [
+   "Broadway",
+   37.8382,
+   -122.2501
+  ],
+  [
+   "Park Blvd",
+   37.8045,
+   -122.2288
+  ],
+  [
+   "International Blvd",
+   37.766,
+   -122.2013
+  ],
+  [
+   "98th Ave",
+   37.7508,
+   -122.1569
+  ],
+  [
+   "Hegenberger Rd",
+   37.7418,
+   -122.1964
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Davie Tennis Stadium",
+   "lat": 37.81646,
+   "lon": -122.23014,
+   "address": "198 Oak Rd",
+   "zip": "94610",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "510-444-5663",
+   "url": "https://www.visitoakland.com/listing/davie-tennis-stadium/288/",
+   "note": "The only city courts with an hourly fee to play. The city's 2025 inventory said they needed resurfacing and better drainage"
+  },
+  {
+   "name": "Montclair Park",
+   "lat": 37.82921,
+   "lon": -122.21126,
+   "address": "6300 Moraga Ave",
+   "zip": "94611",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.oaklandca.gov/Community/Parks-Facilities/Recreation-Centers/Montclair-Recreation-Center",
+   "note": "A pair of courts by Mountain Blvd and a single one farther west. Four lit pickleball courts as well"
+  },
+  {
+   "name": "Mosswood Park",
+   "lat": 37.82333,
+   "lon": -122.261,
+   "address": "3612 Webster St",
+   "zip": "94609",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Newly painted blue on the March 2026 photo, but we couldn't see any court lines yet"
+  },
+  {
+   "name": "Bushrod Park",
+   "lat": 37.84531,
+   "lon": -122.2644,
+   "address": "560 59th St",
+   "zip": "94609",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city says these are also striped for six pickleball courts"
+  },
+  {
+   "name": "de Fremery Park",
+   "lat": 37.81267,
+   "lon": -122.2869,
+   "address": "1651 Adeline St",
+   "zip": "94607",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two of the three can be booked online. The city's 2025 inventory calls the surface newer"
+  },
+  {
+   "name": "Dimond Park",
+   "lat": 37.8036,
+   "lon": -122.21543,
+   "address": "3860 Hanly Rd",
+   "zip": "94602",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "510-482-7831",
+   "note": "The city's 2025 inventory calls the surface newer"
+  },
+  {
+   "name": "Brookdale Park",
+   "lat": 37.78309,
+   "lon": -122.20569,
+   "address": "2535 High St",
+   "zip": "94601",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Worn courts. The city's 2025 inventory found significant cracks"
+  },
+  {
+   "name": "Brookfield Park",
+   "lat": 37.73755,
+   "lon": -122.18913,
+   "address": "525 Jones Ave",
+   "zip": "94603",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to a small soccer court. The city found no net here in 2025. The court looked repainted on the January 2026 photo"
+  },
+  {
+   "name": "Chabot Park",
+   "lat": 37.8506,
+   "lon": -122.24052,
+   "address": "6850 Chabot Rd",
+   "zip": "94618",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Tennis only. The city's booking page says there's no lighting"
+  },
+  {
+   "name": "Athol Plaza",
+   "lat": 37.79983,
+   "lon": -122.25452,
+   "address": "1692 2nd Ave",
+   "zip": "94606",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near the south end of Lake Merritt. The city's booking page says there's no lighting"
+  },
+  {
+   "name": "Elmhurst Plaza",
+   "lat": 37.7432,
+   "lon": -122.1739,
+   "address": "1201 98th Ave",
+   "zip": "94603",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Good surface, but the city found no nets here in 2025. Bring your own or call first"
+  },
+  {
+   "name": "Burckhalter Park",
+   "lat": 37.77523,
+   "lon": -122.16331,
+   "address": "4062 Edwards Ave",
+   "zip": "94605",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Mostly under trees. The city's 2025 inventory calls them poor, with a lot of cracks and fading"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "San Antonio Park, Concordia Park, Arroyo Viejo Park": "On an older city list for tennis. Not in the 2025 inventory, and no tennis court on the 2026 photos",
+  "Laney College": "Portable buildings on the courts on the March 2026 photo",
+  "Meyer Tennis Center (6)": "A yearly key only, so it's in the notes and not in the count",
+  "Merritt College (6), Oakland Tech (4), Skyline High (3), East Oakland Pride Elementary (4)": "We found no page that says the public may just walk on",
+  "Chabot Canyon Racquet Club, Claremont and Sequoyah country clubs, and other club and apartment courts": "Private"
+ }
+}
