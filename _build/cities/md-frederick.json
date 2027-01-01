@@ -1,0 +1,226 @@
+{
+ "city": "Frederick",
+ "state": "MD",
+ "gov": "the City of Frederick",
+ "checked": "2027-01-01",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Frederick, Maryland: map, lights, rules",
+  "desc": "{courts} public tennis courts at {parks} city parks in Frederick, Maryland: where they are, which have lights, how long you can play, and what a reservation costs. Checked {date}.",
+  "lead": "{courts} public courts at {parks} city parks in Frederick, Maryland. Baker Park alone has 11, all with lights.",
+  "sub": "Courts are first come, first served. At Baker Park, groups reserve some times, and the city posts a calendar you can check first.",
+  "lit_head": "Courts with lights",
+  "day_head": "Daytime courts",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "West Winds in New Market rents indoor courts by the hour to people who aren't members. Tennis Frederick has drills and round robins anyone can join, but you need a membership to rent a court."
+ },
+ "indoor_pages": [
+  [
+   "Maryland",
+   "/indoor-tennis/maryland/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.cityoffrederickmd.gov/675/Tennis-Court-Information",
+  "text": "The city's tennis page",
+  "phone": "301-600-1492",
+  "more": [
+   [
+    "Baker Park court calendars",
+    "https://www.cityoffrederickmd.gov/977/Court-Schedule"
+   ],
+   [
+    "Rental prices",
+    "https://www.cityoffrederickmd.gov/1095/Athletic-FieldCourt-Rentals"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Walk on. Courts are first come, first served, unless a group has a permit for that time."
+  ],
+  [
+   "When people are waiting",
+   "Keep your turn to an hour and a half."
+  ],
+  [
+   "Baker Park calendars",
+   "The city posts one calendar for the Fleming Avenue courts and one for West 2nd Street. They show when groups have the courts."
+  ],
+  [
+   "Reserving a court",
+   "Each court costs $10 for a block of time if you live in the city, or $20 if you don't. The blocks are 6 a.m. to noon, noon to 4 p.m., and 4 to 10 p.m. Ask at least 7 days ahead."
+  ],
+  [
+   "What a reservation takes",
+   "You need an online account with the city. Its rental page also asks for a 20% deposit by Visa or MasterCard, a certificate of insurance and a list of contacts for your group. Questions? Call 301-600-1492."
+  ],
+  [
+   "Lights",
+   "The city lists lights at Baker Park, Amber Meadows, Max Kehne and Overlook. Its tennis page doesn't say when they go off. The last block you can reserve ends at 10 p.m., and Amber Meadows closes then."
+  ],
+  [
+   "Lessons",
+   "Teaching for pay isn't allowed on the city's courts."
+  ],
+  [
+   "On the court",
+   "Wear tennis shoes. No pets, bikes, skateboards, roller skates or hockey."
+  ],
+  [
+   "Pickleball",
+   "Amber Meadows, Max Kehne, Monarch Ridge and Wetherburne have pickleball lines on their tennis courts. For courts that are only for pickleball, go to Monocacy Village Park, which has six, or Overlook Park, which has three."
+  ],
+  [
+   "School and college courts",
+   "Frederick's high schools, Hood College and Frederick Community College have courts too. We couldn't find a page that says when the public can use them, so they aren't in our count."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis courts and rules",
+   "https://www.cityoffrederickmd.gov/675/Tennis-Court-Information"
+  ],
+  [
+   "court rental prices",
+   "https://www.cityoffrederickmd.gov/1095/Athletic-FieldCourt-Rentals"
+  ],
+  [
+   "Baker Park court calendars",
+   "https://www.cityoffrederickmd.gov/977/Court-Schedule"
+  ],
+  [
+   "Amber Meadows Park",
+   "https://www.cityoffrederickmd.gov/Facilities/Facility/Details/Amber-Meadows-Park-75"
+  ],
+  [
+   "city parks update, May 2023",
+   "https://www.businessinfrederickblog.com/businessinfrederick/2023/5/2/updates-from-city-parks-amp-recreation"
+  ]
+ ],
+ "source_from": "the City of Frederick",
+ "source_note": "We counted every court on the state's newest aerial photos, taken between 2023 and 2025. The city's table says 21 courts at seven parks. It lists two at Overlook Park, where the photo shows one, and one at Hillcrest Park, where the old tennis court is now painted as a children's play track.",
+ "labels": [
+  [
+   "US-15",
+   39.47752,
+   -77.39744
+  ],
+  [
+   "Rosemont Ave",
+   39.43609,
+   -77.43668
+  ],
+  [
+   "I-70",
+   39.39871,
+   -77.43149
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Baker Park, Fleming Avenue",
+   "lat": 39.4157198,
+   "lon": -77.4215262,
+   "address": "500 Fleming Ave",
+   "zip": "21701",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The most courts in one spot. Groups reserve them at times, so look at the city's calendar first"
+  },
+  {
+   "name": "Baker Park, West 2nd Street",
+   "lat": 39.416783,
+   "lon": -77.417759,
+   "address": "West 2nd St",
+   "zip": "21701",
+   "courts": 5,
+   "lit": 5,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A short walk from the Fleming Avenue courts. These have their own calendar of group times"
+  },
+  {
+   "name": "Amber Meadows Park",
+   "lat": 39.4491941,
+   "lon": -77.4114329,
+   "address": "201 Amber Dr",
+   "zip": "21702",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cityoffrederickmd.gov/Facilities/Facility/Details/Amber-Meadows-Park-75",
+   "pickleball": 2,
+   "note": "The park is open from dawn to 10 p.m., with street parking, a playground and a basketball court with lights"
+  },
+  {
+   "name": "Max Kehne Park",
+   "lat": 39.4260715,
+   "lon": -77.4206709,
+   "address": "1100 W 7th St",
+   "zip": "21701",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Overlook Park",
+   "lat": 39.40641,
+   "lon": -77.44052,
+   "address": "501 Coralberry Ct",
+   "zip": "21703",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city's table still says two. The newest aerial photo shows one tennis court, with three pickleball courts beside it"
+  },
+  {
+   "name": "Wetherburne Park",
+   "lat": 39.4584642,
+   "lon": -77.4521259,
+   "address": "2285 Wetherburne Way",
+   "zip": "21702",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Monarch Ridge Park",
+   "lat": 39.4095392,
+   "lon": -77.4657079,
+   "address": "607 Swallowtail Dr",
+   "zip": "21703",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1,
+   "note": "Next to a basketball court and a playground"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Hillcrest Park": "In the city's table, but the court is painted as a children's play track on photos since 2020-22",
+  "Monocacy Village Park": "Six pickleball courts, no tennis",
+  "Frederick, Gov. Thomas Johnson and other public schools": "No page says when the public can use them",
+  "Hood College": "7 courts, public use not confirmed",
+  "Frederick Community College": "6 courts, public use not confirmed",
+  "Dearbought, Worman's Mill and other neighborhood courts": "Private"
+ }
+}
