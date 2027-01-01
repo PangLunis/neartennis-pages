@@ -1,0 +1,399 @@
+{
+ "city": "Miami",
+ "state": "FL",
+ "gov": "the City of Miami",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "groups": [
+  "Tennis centers",
+  "Other city parks"
+ ],
+ "words": {
+  "title": "Public tennis courts in Miami, Florida: map, lights, hours",
+  "desc": "{courts} public tennis courts at {parks} city parks in Miami, Florida, with hours, lights and phone numbers. Three of the parks have tennis centers. Checked {date}.",
+  "lead": "{courts} public courts at {parks} city parks in Miami, Florida. We saw lights over 47 of them in aerial photos.",
+  "sub": "Three of the parks have tennis centers, and Moore Park's is the biggest with 11 courts. The other 13 parks have one to four courts each."
+ },
+ "book": {
+  "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory",
+  "text": "City of Miami parks directory",
+  "phone": "305-416-1300",
+  "more": [
+   [
+    "Miami Parks and Recreation",
+    "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "What it costs",
+   "We couldn't find an hourly price on the city's website. Its 2026-27 handbook says the fees and rules for most of its tennis courts are posted at the courts. It also says the city sells annual passes for tennis. Call the park before you go, or the parks office at 305-416-1300."
+  ],
+  [
+   "Booking a court",
+   "We didn't find a way to book a tennis court online. The city's park permits are for things like parties, events and sports seasons."
+  ],
+  [
+   "Playing on a Sunday",
+   "The Moore Park tennis center is closed on Sundays. Morningside is open from 7 a.m. to 6 p.m. and Kirk Munroe from 8 a.m. to 10 p.m. We saw no Sunday closing at the other 13 parks."
+  ],
+  [
+   "Shared with pickleball",
+   "The city has set pickleball times at some parks. At Coral Gate they're Sunday, Tuesday and Thursday from 9 a.m. to sunset. At Athalie Range they're Monday, Wednesday and Friday from 8 to 1 and 6 to 9, and Sunday from 9 to 4. Both parks have just one tennis court, with pickleball lines on it, so call first on those days. Kirk Munroe has pickleball on Tuesday, Thursday and Sunday, and Douglas on Tuesday, Thursday, Friday and Sunday."
+  ],
+  [
+   "Lights",
+   "We looked for light poles in aerial photos. The two courts at Legion Memorial and one of the three at Douglas don't seem to have any. We couldn't find what time the lights go off, so check with the park if you plan to play late."
+  ],
+  [
+   "Lessons",
+   "The city has a flyer for adult clinics at Moore Park, at $10 a class. Beginners meet on Monday and Wednesday from 6:30 to 7:30 p.m., and intermediate and advanced players on Tuesday and Thursday at the same time. The flyer has no date on it, so call 305-960-5173 to confirm."
+  ],
+  [
+   "Teams and leagues",
+   "A seasonal sports permit costs $30 per court per hour at Armbrister, Athalie Range and Douglas."
+  ],
+  [
+   "Building work",
+   "Gerry Curtis Park is getting a new community center. Work started in February 2026 and should take about 18 months. The plans show it south of the tennis court. At Morningside the city is rebuilding the shoreline, and it says the western side of the park, where the tennis courts are, stays open."
+  ],
+  [
+   "Legion Memorial Park",
+   "The city's page for this park doesn't mention tennis. But its building project there included a new tennis court and a new surface for the old one, and we saw both in photos from November 2025."
+  ],
+  [
+   "What we left out",
+   "This page is only for parks run by the City of Miami. Courts in Miami Beach, Coral Gables and Key Biscayne aren't here. We also left out two courts at Seamans Park, which is inside the port, and school courts, because we couldn't find a page that says when the public can use them."
+  ]
+ ],
+ "sources": [
+  [
+   "parks directory",
+   "https://www.miami.gov/Parks-Public-Places/Parks-Directory"
+  ],
+  [
+   "Parks and Recreation",
+   "https://www.miami.gov/My-Government/Departments/Parks-and-Recreation"
+  ],
+  [
+   "2026-27 permit handbook",
+   "https://www.miami.gov/files/sharedassets/public/v/1/parks/city-of-miami-parks-permit-handbook-26-27.pdf"
+  ],
+  [
+   "Moore Park clinic flyer",
+   "https://www.miami.gov/files/sharedassets/public/v/1/parks/moore-park-tennis-clinics.pdf"
+  ],
+  [
+   "Gerry Curtis Park project",
+   "https://www.miami.gov/My-Government/Departments/Office-of-Capital-Improvements/Capital-Improvements-Projects-Construction-Notices-Per-District/District-1-Capital-Improvements-Highlights/Gerry-Curtis-Park-New-Community-Center"
+  ],
+  [
+   "Morningside Park project",
+   "https://www.miami.gov/My-Government/Departments/Office-of-Capital-Improvements/Capital-Improvements-Projects-Construction-Notices-Per-District/District-2-Capital-Improvements-Projects-1-1/Morningside-Park-Waterfront-Improvements"
+  ],
+  [
+   "Legion Park project",
+   "https://www.miami.gov/My-Government/Departments/Office-of-Capital-Improvements/Capital-Improvements-Projects-Construction-Notices-Per-District/District-5-Capital-Improvements-Projects/Legion-Park-Community-Building-Improvements-District-5"
+  ]
+ ],
+ "source_note": "We counted the courts on aerial photos from January and November 2025. The city's park pages list tennis at 15 of these 16 parks, but they don't say how many courts each one has.",
+ "labels": [
+  [
+   "I-95",
+   25.82437,
+   -80.2067
+  ],
+  [
+   "I-195",
+   25.81138,
+   -80.19287
+  ],
+  [
+   "SR 836",
+   25.78426,
+   -80.24652
+  ],
+  [
+   "US-1",
+   25.74063,
+   -80.23597
+  ],
+  [
+   "NW 20th St",
+   25.7952,
+   -80.20846
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Moore Park",
+   "lat": 25.810514,
+   "lon": -80.208477,
+   "address": "765 NW 36th St",
+   "zip": "33127",
+   "courts": 11,
+   "lit": 11,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Moore-Park",
+   "phone": "305-960-5166",
+   "area": "Tennis centers",
+   "note": "The tennis center is open 8 a.m. to 8 p.m. Monday to Friday and 8 to 2 on Saturday. It's closed on Sunday"
+  },
+  {
+   "name": "Morningside Park",
+   "lat": 25.82642,
+   "lon": -80.181504,
+   "address": "750 NE 55th Ter",
+   "zip": "33137",
+   "courts": 8,
+   "lit": 8,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Morningside-Park",
+   "phone": "305-533-3531",
+   "area": "Tennis centers",
+   "note": "The tennis center is open 7 a.m. to 9 p.m. on weekdays, and 7 to 6 on weekends and holidays"
+  },
+  {
+   "name": "Kirk Munroe Tennis Center",
+   "lat": 25.729652,
+   "lon": -80.244103,
+   "address": "3101 Florida Ave",
+   "zip": "33133",
+   "courts": 5,
+   "lit": 5,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Kirk-Munroe-Tennis-Center",
+   "phone": "305-533-3537",
+   "area": "Tennis centers",
+   "pickleball": 1,
+   "note": "Open 8 a.m. to 10 p.m. every day"
+  },
+  {
+   "name": "Shenandoah Park",
+   "lat": 25.756041,
+   "lon": -80.228726,
+   "address": "1800 SW 21st Ave",
+   "zip": "33145",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Shenandoah-Park",
+   "phone": "305-533-3510",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 10 p.m. every day. Two of the courts also have junior lines"
+  },
+  {
+   "name": "Douglas Park",
+   "lat": 25.739187,
+   "lon": -80.25303,
+   "address": "2755 SW 37th Ave",
+   "zip": "33133",
+   "courts": 3,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Douglas-Park",
+   "phone": "305-476-9780",
+   "area": "Other city parks",
+   "pickleball": 1,
+   "note": "Open 7 a.m. to 10 p.m. every day. The third court has its own fence, and we saw no lights over it"
+  },
+  {
+   "name": "Bryan Park",
+   "lat": 25.760953,
+   "lon": -80.232403,
+   "address": "2301 SW 13th St",
+   "zip": "33145",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Bryan-Park",
+   "phone": "305-533-3501",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 8:30 p.m. every day. Four pickleball courts are next to the tennis courts"
+  },
+  {
+   "name": "Esther Mae Armbrister Park",
+   "lat": 25.726832,
+   "lon": -80.25635,
+   "address": "4000 Grand Ave",
+   "zip": "33133",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Esther-Mae-Armbrister-Park",
+   "phone": "305-533-3543",
+   "area": "Other city parks",
+   "note": "Park hours are 7 a.m. to 10 p.m. The courts are about a block east of the field, next to basketball courts"
+  },
+  {
+   "name": "Henderson Park",
+   "lat": 25.776269,
+   "lon": -80.210407,
+   "address": "950 NW 3rd St",
+   "zip": "33128",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Henderson-Park",
+   "phone": "305-960-2914",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 9 p.m. every day"
+  },
+  {
+   "name": "Margaret Pace Park",
+   "lat": 25.792654,
+   "lon": -80.185932,
+   "address": "1745 N Bayshore Dr",
+   "zip": "33132",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Margaret-Pace-Park",
+   "phone": "305-533-3552",
+   "area": "Other city parks",
+   "note": "Park hours are 7 a.m. to 10 p.m. The park is on the bay, and you pay for street parking nearby"
+  },
+  {
+   "name": "Manolo Reyes Park",
+   "lat": 25.768579,
+   "lon": -80.294452,
+   "address": "6030 SW 2nd St",
+   "zip": "33144",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Manolo-Reyes-Park",
+   "phone": "305-960-2980",
+   "area": "Other city parks",
+   "pickleball": 2,
+   "note": "Open 7 a.m. to 9 p.m. every day. There are two separate pickleball courts as well"
+  },
+  {
+   "name": "Robert King High Park",
+   "lat": 25.771485,
+   "lon": -80.308454,
+   "address": "7025 W Flagler St",
+   "zip": "33144",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Robert-King-High-Park",
+   "phone": "305-533-3520",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 10 p.m. every day"
+  },
+  {
+   "name": "Charles Hadley Park",
+   "lat": 25.819636,
+   "lon": -80.219295,
+   "address": "1350 NW 50th St",
+   "zip": "33142",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Charles-Hadley-Park",
+   "phone": "305-960-4630",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 10 p.m. Monday to Friday, and 8 to 7 on weekends"
+  },
+  {
+   "name": "Legion Memorial Park",
+   "lat": 25.836739,
+   "lon": -80.180555,
+   "address": "6447 NE 7th Ave",
+   "zip": "33138",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Legion-Memorial-Park",
+   "phone": "305-533-3548",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 9 p.m. Monday to Friday, and 8 to 6 on weekends"
+  },
+  {
+   "name": "Athalie Range Park",
+   "lat": 25.833574,
+   "lon": -80.20408,
+   "address": "525 NW 62nd St",
+   "zip": "33150",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Athalie-Range-Park",
+   "phone": "305-533-3523",
+   "area": "Other city parks",
+   "pickleball": 1,
+   "note": "Open 7 a.m. to 10 p.m. Monday to Friday, and 8 to 6 on weekends. Pickleball has set hours here, listed above"
+  },
+  {
+   "name": "Gerry Curtis Park",
+   "lat": 25.794129,
+   "lon": -80.234953,
+   "address": "1901 NW 24th Ave",
+   "zip": "33125",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Gerry-Curtis-Park",
+   "phone": "305-634-4961",
+   "area": "Other city parks",
+   "note": "Open 7 a.m. to 9:30 p.m. Monday to Friday, and 8 to 6 on weekends. A new community center is being built near the court"
+  },
+  {
+   "name": "Coral Gate Park",
+   "lat": 25.758723,
+   "lon": -80.245816,
+   "address": "1415 SW 32nd Ave",
+   "zip": "33145",
+   "courts": 1,
+   "lit": 1,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.miami.gov/Parks-Public-Places/Parks-Directory/Coral-Gate-Park",
+   "phone": "305-960-5130",
+   "area": "Other city parks",
+   "pickleball": 1,
+   "note": "Open 7 a.m. to 9 p.m. every day. Pickleball has set hours here, listed above"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Seamans Park": "Two courts painted PORTMIAMI, inside the port",
+  "School field on NE 2nd Ave": "Three worn courts",
+  "Near Grapeland Heights Park": "Two old courts behind a building",
+  "High schools": "No page says when the public can use them",
+  "Apartment and condo courts": "Private, or nothing says they're public"
+ }
+}
