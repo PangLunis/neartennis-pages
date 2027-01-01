@@ -1,0 +1,435 @@
+{
+ "city": "Olney",
+ "state": "MD",
+ "gov": "Montgomery Parks",
+ "runs": "The county",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "indoor_miles": 12.6,
+ "groups": [
+  "Olney and Norbeck",
+  "Derwood and Redland",
+  "Near Gaithersburg",
+  "Brookeville and Laytonsville"
+ ],
+ "locality": {
+  "Olney and Norbeck": "Olney",
+  "Derwood and Redland": "Olney",
+  "Near Gaithersburg": "Olney",
+  "Brookeville and Laytonsville": "Olney"
+ },
+ "indoor_pages": [
+  [
+   "Maryland",
+   "/indoor-tennis/maryland/"
+  ]
+ ],
+ "words": {
+  "title": "Public tennis courts in Olney, Maryland: map, lights, rules",
+  "desc": "{courts} free public tennis courts at {parks} parks in and around Olney, Derwood and Laytonsville, Maryland: where they are, which have lights and practice walls, and how long you can play. Checked {date}.",
+  "lead": "{courts} free public courts at {parks} parks in and around Olney, Maryland. Olney Manor alone has 18, all with lights.",
+  "sub": "You don't need a reservation. Courts are first come, first served, and the ones with lights stay open until 11 p.m.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Wheaton Indoor Tennis and Pauline Betz Addie are the county's own indoor centers. Anyone can book a court there up to 8 days ahead."
+ },
+ "book": {
+  "url": "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/",
+  "text": "Read the county's court rules",
+  "phone": "301-495-2525",
+  "more": [
+   [
+    "Permit prices",
+    "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+   ],
+   [
+    "Courts in Silver Spring",
+    "/tennis-courts/maryland/silver-spring/"
+   ],
+   [
+    "Courts in Germantown",
+    "/tennis-courts/maryland/germantown/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Walk on. The county's outdoor courts are free and first come, first served."
+  ],
+  [
+   "When people are waiting",
+   "Play starts and ends on the hour. If a court is empty and nobody is waiting, you can start right away. Give it up at the end of the next full hour if others want it."
+  ],
+  [
+   "Hours",
+   "Parks are open from sunrise to sunset. Courts with lights stay open until 11 p.m., when the lights shut off."
+  ],
+  [
+   "Lights",
+   "The county lists lights on the tennis courts at Olney Manor, Olney Mill, Blueberry Hill and Sundown Road. We saw light poles around the courts at Johnson's Park on a 2023 aerial photo, but the county's page doesn't say its tennis courts are lit, so we don't count them. Call 301-495-2595 before you plan a night match there."
+  ],
+  [
+   "Biggest place to play",
+   "Olney Manor has 18 tennis courts, more than a third of the courts on this page. If you're meeting a group, start there."
+  ],
+  [
+   "Changes coming",
+   "Greenwood Park is due to be rebuilt with one tennis court, a hitting wall and three pickleball courts. The county expects to start the main work by June 2027, but the date depends on permits and a land transfer."
+  ],
+  [
+   "Permits",
+   "These are for lessons, team practices and tournaments. They cost $10 an hour for Montgomery County residents and $12 for everyone else, and you need to ask at least 10 business days ahead. Call the permits office at 301-495-2525, Monday to Friday, 8:30 a.m. to 5 p.m. Someone with a permit for that hour gets the court."
+  ],
+  [
+   "Courts that stay open",
+   "At local parks, permits can't take more than half of the courts."
+  ],
+  [
+   "Practice walls",
+   "The county lists a tennis wall at every park here except Johnson's and Stewartown."
+  ],
+  [
+   "Pickleball",
+   "Longwood, Mount Zion, Olney Mill and Sundown Road have pickleball lines on both tennis courts, and Stewartown has them on one. At Flower Hill it's one or both: the county's pages don't agree. Bring your own net or use the tennis net. East Norbeck Park, 3131 Norbeck Road, now has six courts just for pickleball, with lights."
+  ],
+  [
+   "Lessons",
+   "Teaching on a county court without a permit is against park rules."
+  ],
+  [
+   "On the court",
+   "No dogs, bikes, skateboards or roller skates. Don't play if there's a sign saying the court is closed or the gate is locked."
+  ],
+  [
+   "What we counted",
+   "Olney isn't a city with its own parks department, so we used county parks inside the Census Bureau's outlines of the Olney district, Redland, Derwood, Flower Hill and Laytonsville. Some have a Gaithersburg or Rockville address."
+  ],
+  [
+   "Not in our count",
+   "We left out courts at clubs, pools and neighborhoods. We also left out the public schools, because we couldn't find a page that says when anyone can walk on."
+  ]
+ ],
+ "sources": [
+  [
+   "Outdoor court rules",
+   "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/"
+  ],
+  [
+   "permit prices and hours",
+   "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+  ],
+  [
+   "pickleball courts",
+   "https://montgomeryparks.org/projects/directory/pickleball-in-montgomery-parks/"
+  ],
+  [
+   "Greenwood Park plans",
+   "https://montgomeryparks.org/projects/directory/greenwood-park-playground-renovation/"
+  ],
+  [
+   "East Norbeck Park",
+   "https://montgomeryparks.org/parks-and-trails/east-norbeck-park-7/"
+  ]
+ ],
+ "source_from": "Montgomery Parks, the county's park agency",
+ "source_note": "Each park's own page is linked in its row. We checked every count on aerial photos from 2023 and 2025.",
+ "labels": [
+  [
+   "Olney",
+   39.148,
+   -77.072
+  ],
+  [
+   "Norbeck",
+   39.119,
+   -77.08
+  ],
+  [
+   "Redland",
+   39.131,
+   -77.14
+  ],
+  [
+   "Brookeville",
+   39.19,
+   -77.072
+  ],
+  [
+   "Sandy Spring",
+   39.148,
+   -77.02
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Olney Manor Recreational Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.1249251,
+   "lon": -77.0708587,
+   "address": "16601 Georgia Ave",
+   "courts": 18,
+   "lit": 18,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/olney-manor-recreational-park/",
+   "lights": true,
+   "backboard": true,
+   "note": "Many of the courts are accessible"
+  },
+  {
+   "name": "Flower Valley Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.10902,
+   "lon": -77.0916,
+   "address": "4510 Hornbeam Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/flower-valley-park-5/",
+   "town": "Rockville",
+   "backboard": true,
+   "note": "Hornbeam Drive and Sunflower Drive"
+  },
+  {
+   "name": "Greenwood Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.16137,
+   "lon": -77.0647,
+   "address": "18700 Georgia Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/greenwood-park/",
+   "backboard": true,
+   "note": "The county plans to rebuild this park, with one tennis court instead of two. Call 301-495-2595 before you go"
+  },
+  {
+   "name": "Longwood Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.174455,
+   "lon": -77.0618535,
+   "address": "19330 Georgia Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/longwood-park/",
+   "backboard": true,
+   "pickleball": 2,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Norbeck Meadows Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.1309348,
+   "lon": -77.0920036,
+   "address": "4630 Valley Forge Dr",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/norbeck-meadows-park/",
+   "town": "Norbeck",
+   "backboard": true
+  },
+  {
+   "name": "Olney Mill Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.1777543,
+   "lon": -77.0761041,
+   "address": "19600 Charline Manor Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/olney-mill-park-4/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Olney Square Park",
+   "area": "Olney and Norbeck",
+   "lat": 39.158762,
+   "lon": -77.0836429,
+   "address": "18501 Bowie Mill Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/olney-square-park/",
+   "backboard": true
+  },
+  {
+   "name": "Blueberry Hill Park",
+   "area": "Derwood and Redland",
+   "lat": 39.1296911,
+   "lon": -77.1569973,
+   "address": "16617 Bethayres Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/blueberry-hill-park/",
+   "town": "Derwood",
+   "lights": true,
+   "backboard": true,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Bowie Mill Park",
+   "area": "Derwood and Redland",
+   "lat": 39.1402391,
+   "lon": -77.1181292,
+   "address": "17311 Bowie Mill Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/bowie-mill-park/",
+   "town": "Derwood",
+   "backboard": true,
+   "note": "Next to Sequoyah Elementary School"
+  },
+  {
+   "name": "Redland Park",
+   "area": "Derwood and Redland",
+   "lat": 39.1388216,
+   "lon": -77.1445168,
+   "address": "17210 Redland Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/redland-park/",
+   "town": "Gaithersburg",
+   "backboard": true
+  },
+  {
+   "name": "Flower Hill Park",
+   "area": "Near Gaithersburg",
+   "lat": 39.159892,
+   "lon": -77.1682418,
+   "address": "8308 Mountain Laurel Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/flower-hill-park/",
+   "town": "Gaithersburg",
+   "backboard": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Johnson's Park",
+   "area": "Near Gaithersburg",
+   "lat": 39.1519633,
+   "lon": -77.1667231,
+   "address": "18000 Washington Grove Ln",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/johnsons-park/",
+   "town": "Gaithersburg",
+   "note": "See the note about lights"
+  },
+  {
+   "name": "Nike Missile Park",
+   "area": "Near Gaithersburg",
+   "lat": 39.1615241,
+   "lon": -77.1750429,
+   "address": "8500 Snouffer School Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/nike-missile-park/",
+   "town": "Gaithersburg",
+   "backboard": true,
+   "note": "It also has a sand court with a net that adjusts for beach tennis"
+  },
+  {
+   "name": "Stewartown Park",
+   "area": "Near Gaithersburg",
+   "lat": 39.1799329,
+   "lon": -77.1898653,
+   "address": "19700 Goshen Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/stewartown-park/",
+   "town": "Gaithersburg",
+   "pickleball": 1
+  },
+  {
+   "name": "Strawberry Knoll Park",
+   "area": "Near Gaithersburg",
+   "lat": 39.1648193,
+   "lon": -77.1828891,
+   "address": "18810 Strawberry Knoll Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/strawberry-knoll-park/",
+   "town": "Gaithersburg",
+   "backboard": true
+  },
+  {
+   "name": "Washington Square Park",
+   "area": "Near Gaithersburg",
+   "lat": 39.1451668,
+   "lon": -77.1704084,
+   "address": "17800 Amity Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/washington-square-park/",
+   "town": "Gaithersburg",
+   "backboard": true
+  },
+  {
+   "name": "Mount Zion Park",
+   "area": "Brookeville and Laytonsville",
+   "lat": 39.1831394,
+   "lon": -77.1035314,
+   "address": "5130 Brookeville Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/mount-zion-park/",
+   "town": "Brookeville",
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Sundown Road Park",
+   "area": "Brookeville and Laytonsville",
+   "lat": 39.2134871,
+   "lon": -77.1264509,
+   "address": "6200 Sundown Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/sundown-road-park/",
+   "town": "Laytonsville",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "East Norbeck Park": "Six pickleball courts now, no tennis court on a February 2025 photo. Named in the rules",
+  "Courts beside the swim club north of Greenwood Park": "Not county land",
+  "Public school courts (Sherwood, Magruder and Blake high schools; Farquhar, Rosa Parks, Redland and Shady Grove middle schools)": "No page we can use says when anyone can walk on",
+  "Clubs, pools, neighborhood associations and apartments": "Private"
+ }
+}
