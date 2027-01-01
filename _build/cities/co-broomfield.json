@@ -1,0 +1,233 @@
+{
+ "city": "Broomfield",
+ "state": "CO",
+ "gov": "the City and County of Broomfield",
+ "checked": "2026-12-31",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Broomfield, Colorado: map, lights and reservations",
+  "desc": "{courts} public tennis courts at {parks} places in Broomfield, Colorado: which have lights, which you can book online, what it costs and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Broomfield, Colorado. Four of them have lights, all at Broomfield Community Park.",
+  "sub": "Courts are first come, first served unless someone has reserved them. Four parks take online bookings.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Broomfield has no indoor courts that we know of. Apex Tennis Center in Arvada, about nine miles away, rents its courts to anyone. The Meadows Club in Boulder takes non-members only as a member's guest."
+ },
+ "indoor_miles": 15,
+ "indoor_pages": [
+  [
+   "Colorado",
+   "/indoor-tennis/colorado/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.broomfield.org/595/Tennis-Courts",
+  "text": "How to reserve a court",
+  "phone": "303-464-5509"
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city says the courts at Brandywine, Community, Northmoor, Wildgrass and Zang Spur parks are first come, first served unless they're reserved."
+  ],
+  [
+   "Reserving",
+   "You can book the courts at Brandywine, Northmoor, Wildgrass and Zang Spur parks online, at least seven days ahead. The city's tennis page has the booking link. For questions about a reservation, call 303-464-5509."
+  ],
+  [
+   "Cost",
+   "The city charges $8 an hour for each court if you live in Broomfield and $20 if you don't. It doesn't list a price for walking on."
+  ],
+  [
+   "Lights",
+   "The lights at Broomfield Community Park run on quarters. It takes four to start, then you add one at a time for more play. They work from 4 p.m. to 11 p.m., and an alarm sounds a minute before they go off."
+  ],
+  [
+   "Hours",
+   "Broomfield's parks are open from 5 a.m. to 11 p.m."
+  ],
+  [
+   "Lessons",
+   "The city runs tennis lessons and team tennis for ages 5 to 15 in June and July, and sign-up opens in April. Adult lessons are on summer evenings."
+  ],
+  [
+   "School courts",
+   "The city lists Westlake Middle School's courts but doesn't say when the public can use them, so go outside school hours. We found nothing about free play at the city's high schools, so they aren't in our count."
+  ],
+  [
+   "Private club",
+   "The six lighted courts beside Community Park belong to the Broomfield Swim & Tennis Club. They aren't in our count, but the club's lessons and drills are open to non-members."
+  ],
+  [
+   "Coming up",
+   "The city is designing up to two tennis courts and up to eight pickleball courts with lights at Anthem Community Park. It expects to build them in 2027."
+  ]
+ ],
+ "sources": [
+  [
+   "City and County of Broomfield: tennis courts",
+   "https://www.broomfield.org/595/Tennis-Courts"
+  ],
+  [
+   "City and County of Broomfield: parks and park hours",
+   "https://www.broomfield.org/593/Parks-and-Park-Shelters"
+  ],
+  [
+   "City and County of Broomfield: Interlocken West Park",
+   "https://www.broomfield.org/Facilities/Facility/Details/46"
+  ],
+  [
+   "City and County of Broomfield: youth lessons",
+   "https://www.broomfield.org/4170/Youth-Athletics"
+  ],
+  [
+   "City and County of Broomfield: adult lessons",
+   "https://www.broomfield.org/4171/Adult-Athletics"
+  ],
+  [
+   "City and County of Broomfield: Anthem Community Park courts plan",
+   "https://www.broomfield.org/4501/Proposed-Anthem-Community-Park-Tennis-an"
+  ],
+  [
+   "Broomfield Swim & Tennis Club",
+   "https://www.broomfieldswimandtennis.com/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos from autumn 2025, and checked six of the seven places on satellite pictures from December 2026. Interlocken West Park was in shade on those.",
+ "labels": [
+  [
+   "W 120th Ave",
+   39.9142,
+   -105.0578
+  ],
+  [
+   "Midway Blvd",
+   39.9253,
+   -105.0515
+  ],
+  [
+   "Baseline Rd",
+   40.0003,
+   -105.0155
+  ],
+  [
+   "Northwest Pkwy",
+   39.9478,
+   -105.1266
+  ],
+  [
+   "Interlocken Loop",
+   39.9166,
+   -105.1189
+  ],
+  [
+   "Lowell Blvd",
+   39.9843,
+   -105.0369
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Broomfield Community Park",
+   "lat": 39.91869,
+   "lon": -105.07089,
+   "address": "Main St & 2nd Ave",
+   "zip": "80020",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/Facilities/Facility/Details/14",
+   "note": "They run on quarters, from 4 to 11 p.m. These courts can't be booked online",
+   "lights": true
+  },
+  {
+   "name": "Brandywine North Park",
+   "lat": 39.92427,
+   "lon": -105.03879,
+   "address": "Fern Ave & Perry St",
+   "zip": "80020",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/Facilities/Facility/Details/7",
+   "note": "Can be booked online. No pickleball lines"
+  },
+  {
+   "name": "Northmoor Park",
+   "lat": 39.93716,
+   "lon": -105.05812,
+   "address": "E 13th Ave & Birch St",
+   "zip": "80020",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/Facilities/Facility/Details/26",
+   "note": "Can be booked online. Has a parking lot"
+  },
+  {
+   "name": "Wildgrass Park",
+   "lat": 39.96921,
+   "lon": -105.04744,
+   "address": "Sheridan Blvd & Buffalo Grass Loop",
+   "zip": "80023",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/Facilities/Facility/Details/48",
+   "note": "Can be booked online. The courts are on the west side. The city says parking is very limited"
+  },
+  {
+   "name": "Zang Spur Park",
+   "lat": 39.93058,
+   "lon": -105.09396,
+   "address": "W 10th Ave & Depot Hill Rd",
+   "zip": "80020",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/Facilities/Facility/Details/3",
+   "note": "Can be booked online. Trees shade one end"
+  },
+  {
+   "name": "Interlocken West Park",
+   "lat": 39.92237,
+   "lon": -105.12541,
+   "address": "Interlocken Pkwy & Interlocken Blvd",
+   "zip": "80021",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/Facilities/Facility/Details/46",
+   "note": "The park's page lists tennis, but the city's tennis page leaves it out. We found no way to book it"
+  },
+  {
+   "name": "Westlake Middle School",
+   "lat": 39.94078,
+   "lon": -105.01905,
+   "address": "2800 W 135th Ave",
+   "zip": "80020",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.broomfield.org/595/Tennis-Courts",
+   "note": "School courts that the city lists. Worn, with patched cracks and basketball lines"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Broomfield Swim & Tennis Club": "6 lit courts, private club",
+  "Greenway Park Golf Course": "3 worn courts, one net seen on the 2025 photo, not on the city's list",
+  "Anthem centers": "Courts at two neighborhood centers that look private (owner not confirmed)",
+  "Broomfield High, Legacy High, Aspen Creek PK-8, Holy Family High": "School courts; no word on free public use",
+  "Olivean Apartments": "Private"
+ }
+}
