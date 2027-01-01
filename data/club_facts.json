@@ -1,6 +1,6 @@
 {
- "version": 2027010104,
- "generated": "2027-01-01T01:46:38",
+ "version": 2027010105,
+ "generated": "2027-01-01T02:17:08",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -11651,9 +11651,9 @@
     "factId": "montgomery-tennisplex-boyds",
     "name": "Montgomery TennisPlex",
     "publicPlay": "yes",
-    "publicPlayNote": "Anyone can reserve indoor courts on CourtReserve, no membership needed. Courts are $34 an hour weekdays 6am-4pm, or $55 weekday evenings and weekends 8am-7pm, plus 8% tax.",
+    "publicPlayNote": "No membership needed. Book online up to 72 hours ahead. Indoor courts are $34 an hour Mon-Fri 6am-4pm, up to $55 evenings and weekends, and $28 after 9pm. Four lit outdoor courts are $20-$28. Add 8%.",
     "accessLabel": null,
-    "nonMemberRate": "$34–$55/hr",
+    "nonMemberRate": "$28–$55/hr",
     "hours": "6:00am to 11:00pm, 7 days a week",
     "seasonal": null,
     "indoor": true,
@@ -11665,7 +11665,7 @@
     "website": "http://www.montgomerytennisplex.com",
     "bookingURL": "https://app.courtreserve.com/Online/Portal/Index/8449",
     "sourceURL": "http://www.montgomerytennisplex.com/2026-2027-spot-tennis-court-rates",
-    "checked": "2026-12-05",
+    "checked": "2027-01-01",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
