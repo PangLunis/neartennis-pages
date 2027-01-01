@@ -1,0 +1,222 @@
+{
+ "city": "Modesto",
+ "state": "CA",
+ "gov": "the City of Modesto",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Modesto, California: map and lights",
+  "desc": "{courts} public tennis courts at {parks} city parks in Modesto, California: where they are, which ones have lights, and when the city's lessons are. Checked {date}.",
+  "lead": "{courts} public courts at {parks} city parks in Modesto, California. Five of the parks have courts with lights.",
+  "sub": "We couldn't find a price for the tennis courts or a way to reserve one on the city's park pages. To ask, call the parks department at 209-577-5344.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts where we didn't see lights"
+ },
+ "book": {
+  "url": "https://www.modestogov.com/535/City-Parks-Trails",
+  "text": "The city's parks list",
+  "phone": "209-577-5344",
+  "more": [
+   [
+    "Activity guide with tennis lessons (PDF)",
+    "https://www.modestogov.com/DocumentCenter/View/27265/Winter-Spring-Activity-Guide"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just show up",
+   "The city's park pages list prices for picnic areas and ball fields, but none for tennis. We found no online booking for the courts either."
+  ],
+  [
+   "Lights",
+   "We saw light poles at Beyer, Davis, Downey, Roosevelt and East La Loma in aerial photos. We couldn't find what time the lights go off, so call 209-577-5344 before you plan a night match."
+  ],
+  [
+   "New lights at three parks",
+   "In January 2026 the city council approved new LED lights for the courts at Downey, East La Loma and Roosevelt. We couldn't find a notice that the work is finished."
+  ],
+  [
+   "Lessons",
+   "The city has group lessons at Roosevelt Park on Saturday mornings, for ages 5 to 9, 10 to 14, and 15 and up. Four weeks cost $50. The next sessions are February 6 to 27 and March 20 to April 10, 2027. Bring your own racquet."
+  ],
+  [
+   "Saturdays at Roosevelt",
+   "On lesson days, classes run from 9 to noon, so some of the four courts may be in use then."
+  ],
+  [
+   "Park hours",
+   "We couldn't find posted hours for these seven parks. Picnic rentals run from 8 a.m. to sunset."
+  ],
+  [
+   "Pickleball",
+   "Graceada Park has 12 pickleball courts, right next to its tennis courts."
+  ],
+  [
+   "School and college courts",
+   "Modesto Junior College and several high schools have courts too. We couldn't find a page that says when the public can use them, so they aren't in our count. At Sutton, the courts farther north are by the high school."
+  ]
+ ],
+ "sources": [
+  [
+   "parks list",
+   "https://www.modestogov.com/535/City-Parks-Trails"
+  ],
+  [
+   "2026 parks master plan",
+   "https://www.modestogov.com/DocumentCenter/View/27192/2026-Parks-and-Recreation-Master-Plan-PDF"
+  ],
+  [
+   "council resolution on court lights",
+   "https://www.modestogov.com/ArchiveCenter/ViewFile/Item/4509"
+  ],
+  [
+   "winter and spring 2027 activity guide",
+   "https://www.modestogov.com/DocumentCenter/View/27265/Winter-Spring-Activity-Guide"
+  ],
+  [
+   "Roosevelt Park",
+   "https://www.modestogov.com/facilities/facility/details/Roosevelt-Park-133"
+  ]
+ ],
+ "source_note": "The city says it has 33 tennis courts, and we counted the same number on aerial photos from September 2025.",
+ "labels": [
+  [
+   "SR 99",
+   37.66442,
+   -121.02881
+  ],
+  [
+   "Briggsmore Ave",
+   37.66746,
+   -120.96798
+  ],
+  [
+   "Sylvan Ave",
+   37.68896,
+   -120.94246
+  ],
+  [
+   "Pelandale Ave",
+   37.7005,
+   -121.03475
+  ],
+  [
+   "Standiford Ave",
+   37.68948,
+   -121.02507
+  ],
+  [
+   "Scenic Dr",
+   37.65466,
+   -120.94163
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Beyer Community Park",
+   "lat": 37.6896103,
+   "lon": -120.9700454,
+   "address": "3700 Beyer Park Dr",
+   "zip": "95355",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.modestogov.com/2773/Beyer-Community-Park",
+   "note": "Two sets of three courts. The park has restrooms, parking and a skate park"
+  },
+  {
+   "name": "Davis Community Park",
+   "lat": 37.6817147,
+   "lon": -121.0075182,
+   "address": "2701 College Ave",
+   "zip": "95350",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.modestogov.com/2805/Davis-Community-Park",
+   "note": "Two sets of three courts beside the parking lot. The park has restrooms and a playground"
+  },
+  {
+   "name": "Downey Community Park",
+   "lat": 37.6587762,
+   "lon": -120.9740851,
+   "address": "1200 Brighton Ave",
+   "zip": "95355",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.modestogov.com/2806/Downey-Community-Park",
+   "note": "Four courts together and two more just north of them. The park has restrooms and two play areas"
+  },
+  {
+   "name": "Roosevelt Park",
+   "lat": 37.66454,
+   "lon": -121.0033171,
+   "address": "801 W Orangeburg Ave",
+   "zip": "95350",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.modestogov.com/facilities/facility/details/Roosevelt-Park-133",
+   "note": "City tennis lessons meet here. The city's page for this park says the courts have no lights, but we saw light poles along both sides of them in aerial photos"
+  },
+  {
+   "name": "East La Loma Park",
+   "lat": 37.6508142,
+   "lon": -120.9611821,
+   "address": "2001 Edgebrook Dr",
+   "zip": "95354",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.modestogov.com/2807/East-La-Loma-Community-Park",
+   "note": "Four courts in a row beside the parking lot. The park has restrooms, disc golf and a basketball court"
+  },
+  {
+   "name": "Sutton Community Park",
+   "lat": 37.64449,
+   "lon": -120.91747,
+   "address": "321 Norseman Dr",
+   "zip": "95357",
+   "courts": 5,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Near Peter Johansen High School. The city's 2026 parks plan rated the tennis courts here below expectations"
+  },
+  {
+   "name": "Graceada Park",
+   "lat": 37.6482029,
+   "lon": -120.9980879,
+   "address": "401 Needham St",
+   "zip": "95354",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.modestogov.com/2809/Graceada-Community-Park",
+   "note": "Just south of the park's 12 pickleball courts. We couldn't tell if the two tennis courts have lights. The park has restrooms and a playground"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Peter Johansen High School": "Courts just north of Sutton's five; the city's map gives Sutton five",
+  "Modesto Junior College; Enochs, Modesto and Central Catholic high schools": "No page says when the public can use them",
+  "Roosevelt Junior High School": "On our app's list with seven; no tennis court in the September 2025 photo",
+  "Modesto Sport, 200 Norwegian Ave": "A club",
+  "Small private and apartment courts": "Nothing says they're public"
+ }
+}
