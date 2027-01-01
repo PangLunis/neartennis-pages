@@ -1,0 +1,243 @@
+{
+ "city": "Livonia",
+ "state": "MI",
+ "gov": "the City of Livonia",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Livonia, Michigan: map, hours and court counts",
+  "desc": "{courts} public tennis courts at {parks} city parks in Livonia, Michigan: where they are, how many courts each has, when they're open and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Livonia, Michigan. Rotary Park has the most with six, then Bicentennial Park with four. The rest have one or two.",
+  "sub": "City parks are open from 6 a.m. to dusk, and none of the tennis courts have lights. Shelden Park isn't counted because it's closed while the city rebuilds it.",
+  "day_head": "City park courts",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Livonia's recreation center runs indoor tennis lessons in the fall, winter and spring, but we found no court rental there. The closest indoor clubs are in Novi, Southfield and Farmington Hills."
+ },
+ "indoor_miles": 12,
+ "indoor_pages": [
+  [
+   "Michigan",
+   "/indoor-tennis/michigan/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.livonia.gov/1591/Tennis",
+  "text": "City tennis page",
+  "phone": "734-466-2900"
+ },
+ "rules": [
+  [
+   "Hours",
+   "Livonia's parks are open from 6 a.m. to dusk."
+  ],
+  [
+   "Lights",
+   "The city says its tennis courts aren't lit."
+  ],
+  [
+   "Shelden Park is closed",
+   "We don't count its eight old tennis courts. The city began rebuilding the park in April 2026, and the plan includes new tennis and pickleball courts. A local radio station said in December 2026 that it should open in summer 2027."
+  ],
+  [
+   "Pickleball lines",
+   "None of these courts had pickleball lines on photos from April 2026. Devon-Aire Woods got its new surface after that, so its lines may have changed. Compton Park has six courts just for pickleball."
+  ],
+  [
+   "Reserving a court",
+   "The city's rental page covers shelters, ball fields and volleyball courts, but not tennis courts. Groups of 20 or more need a permit."
+  ],
+  [
+   "Cost",
+   "We found no price on the city's pages for just walking on to play."
+  ],
+  [
+   "Lessons",
+   "The city has tennis lessons all year. They're at Bicentennial Park in summer and indoors at the Jack E. Kirksey Recreation Center, 15100 Hubbard St, the rest of the year. Call 734-466-2900."
+  ],
+  [
+   "High school courts",
+   "Churchill, Franklin and Stevenson high schools have 29 courts between them. We found nothing official about public play on them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Livonia: tennis",
+   "https://www.livonia.gov/1591/Tennis"
+  ],
+  [
+   "City of Livonia: park rules",
+   "https://www.livonia.gov/1568/Park-Rules"
+  ],
+  [
+   "City of Livonia: pavilions and park amenities",
+   "https://www.livonia.gov/1569/Pavilions"
+  ],
+  [
+   "City of Livonia: facility rentals",
+   "https://www.livonia.gov/1939/Facility-Rentals"
+  ],
+  [
+   "City of Livonia: construction projects",
+   "https://www.livonia.gov/1594/Construction-Projects"
+  ],
+  [
+   "City of Livonia: pickleball",
+   "https://www.livonia.gov/1586/Pickleball"
+  ],
+  [
+   "City of Livonia: inline skating courts",
+   "https://www.livonia.gov/1584/In-Line-Skating"
+  ],
+  [
+   "City of Livonia: Shelden Park plan, April 2026 (PDF)",
+   "https://www.livonia.gov/DocumentCenter/View/11161/2026-4-14-Shelden-Park-Plan-Graphic-PDF"
+  ],
+  [
+   "City of Livonia: 2018 master plan draft with the park list (PDF)",
+   "https://www.livonia.gov/DocumentCenter/View/2103/Systems-Development-Book-3-of-4-PDF"
+  ],
+  [
+   "City of Livonia: newsletter about the Rotary Park courts",
+   "https://www.livonia.gov/CivicSend/ViewMessage/message/259199"
+  ],
+  [
+   "WCSX: parks opening in Metro Detroit in 2027",
+   "https://wcsx.com/2026/12/30/new-and-updated-kid-friendly-spots-set-to-open-in-metro-detroit-in-2027/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos from April 2026. Satellite pictures show Devon-Aire Woods getting its new surface that spring.",
+ "labels": [
+  [
+   "I-96",
+   42.3826,
+   -83.36
+  ],
+  [
+   "Six Mile Rd",
+   42.4115,
+   -83.395
+  ],
+  [
+   "Plymouth Rd",
+   42.3676,
+   -83.407
+  ],
+  [
+   "Middlebelt Rd",
+   42.408,
+   -83.3348
+  ],
+  [
+   "Newburgh Rd",
+   42.38,
+   -83.4117
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Rotary Park",
+   "lat": 42.41344,
+   "lon": -83.36236,
+   "address": "32300 Six Mile Rd",
+   "zip": "48152",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two groups of three courts, resurfaced in May 2025. The park also has restrooms and picnic shelters"
+  },
+  {
+   "name": "Bicentennial Park",
+   "lat": 42.42875,
+   "lon": -83.39265,
+   "address": "35400 Seven Mile Rd",
+   "zip": "48152",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city calls these courts newly renovated, and its summer lessons are here. It lists pickleball at this park too, but we saw no pickleball lines on these four"
+  },
+  {
+   "name": "Devon-Aire Woods Park",
+   "lat": 42.36149,
+   "lon": -83.34643,
+   "address": "9515 Sunset St",
+   "zip": "48150",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to the ice arena. New surface in spring 2026. The city's tennis page says one court, but we counted two from the air"
+  },
+  {
+   "name": "Laurel South Park",
+   "lat": 42.40223,
+   "lon": -83.42233,
+   "address": "Near Hix St and Blue Skies Dr",
+   "zip": "48154",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A city park that isn't on the city's tennis page. We saw two courts with nets up on the April 2026 photo"
+  },
+  {
+   "name": "Nash Park",
+   "lat": 42.39466,
+   "lon": -83.34331,
+   "address": "Henry Ruff St and Nye Rd",
+   "zip": "48154",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "North of Roosevelt Elementary, next to an inline skating rink"
+  },
+  {
+   "name": "Tennis Court Park",
+   "lat": 42.39538,
+   "lon": -83.41679,
+   "address": "Five Mile Rd, west of Newburgh Rd",
+   "zip": "48154",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to an inline skating rink. The city's tennis page says one court, but we counted two from the air"
+  },
+  {
+   "name": "Wilson Acres Park",
+   "lat": 42.35912,
+   "lon": -83.31928,
+   "address": "Floral St, north of Joy Rd",
+   "zip": "48150",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The park also has a playground. Nets were up on both courts on the April 2026 photo"
+  },
+  {
+   "name": "Country Homes Park",
+   "lat": 42.36282,
+   "lon": -83.39193,
+   "address": "35400 Richland St",
+   "zip": "48150",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court by Garfield Elementary, next to an inline skating rink"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Shelden Park": "Closed for a rebuild since April 2026; the eight old courts are gone from the plan",
+  "Compton Park": "Six pickleball courts, no tennis on the April 2026 photo",
+  "Livonia Athletic District, 14255 Stark Rd": "Old tennis courts without nets, replaced by pickleball courts next to them",
+  "Burton Hollow and Fairway Farms swim clubs, On The Pond Condominiums": "Private",
+  "Churchill (9), Franklin (10) and Stevenson (10) high schools": "We found no page that says the public may just walk on"
+ }
+}
