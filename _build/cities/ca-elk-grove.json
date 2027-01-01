@@ -1,0 +1,353 @@
+{
+ "city": "Elk Grove",
+ "state": "CA",
+ "gov": "Cosumnes CSD",
+ "runs": "The park district",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Elk Grove, California: map, lights, hours",
+  "desc": "{courts} public tennis courts at {parks} parks in Elk Grove, California: where they are, which have lights, when parks are open, how to rent a court and youth classes. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Elk Grove, California. Six of them have lights, at Bartholomew Sports Park and Oasis Park.",
+  "sub": "The Cosumnes Community Services District runs these parks, not the city. Parks open at sunrise and close one hour after sunset unless a sign says otherwise.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights"
+ },
+ "book": {
+  "url": "https://www.cosumnescsd.gov/401/Sport-Facilities",
+  "text": "Court rentals",
+  "phone": "916-405-5600",
+  "more": [
+   [
+    "List of parks",
+    "https://www.cosumnescsd.gov/596/Parks-List"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just want to play?",
+   "We found nothing on the park district's pages that says you have to book for a casual game. If someone with a permit for the court shows up, the district's rules say you have to leave it to them."
+  ],
+  [
+   "Renting a court",
+   "The park district rents out outdoor courts. Send in the application 7 to 10 days ahead. The page doesn't give prices, so call 916-405-5600 and ask about the court you want."
+  ],
+  [
+   "Lights",
+   "The park district lists lights on all four tennis courts at Bartholomew Sports Park and both at Oasis Park. We didn't find how late they stay on, so call before you plan a night match."
+  ],
+  [
+   "Closed for repairs",
+   "The two courts at Houde Park are closed for repairs, according to the park's page. It doesn't say when they'll reopen, so they aren't in our count."
+  ],
+  [
+   "Youth classes",
+   "The park district runs tennis classes for ages 6 to 18 at Oasis and Bartholomew. Its winter and spring 2027 guide lists them, and you sign up online."
+  ],
+  [
+   "Pickleball",
+   "Eight of these parks have pickleball courts marked on the tennis courts, so you may be sharing. The rules say the courts are for racquet sports only."
+  ],
+  [
+   "Private clubs",
+   "Laguna Creek Sports Club has 19 outdoor courts with lights for its members and their guests. In-Shape Elk Grove is a membership club too, so ask there about guest passes before you go."
+  ],
+  [
+   "Indoor tennis",
+   "The closest indoor courts we know of are at Spare Time Indoors in Gold River. It has four, for members of the Spare Time clubs and their guests."
+  ],
+  [
+   "School courts",
+   "Several Elk Grove high schools have tennis courts. We found nothing official about public play on them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "Cosumnes CSD: list of parks",
+   "https://www.cosumnescsd.gov/596/Parks-List"
+  ],
+  [
+   "Cosumnes CSD: court and field rentals",
+   "https://www.cosumnescsd.gov/401/Sport-Facilities"
+  ],
+  [
+   "Cosumnes CSD: park rules",
+   "https://www.cosumnescsd.gov/1435/Parks-Recreation-Regulations"
+  ],
+  [
+   "Cosumnes CSD: Ordinance 15 (PDF)",
+   "https://www.cosumnescsd.gov/DocumentCenter/View/1599/Cosumnes-CSD-Parks-and-Recreation-Regulations-Ordinance-15-PDF"
+  ],
+  [
+   "Cosumnes CSD: pickleball courts",
+   "https://www.cosumnescsd.gov/1410/Pickleball"
+  ],
+  [
+   "Cosumnes CSD: youth tennis",
+   "https://www.cosumnescsd.gov/1283/Youth-Tennis"
+  ],
+  [
+   "Cosumnes CSD: Houde Park",
+   "https://www.cosumnescsd.gov/603/Houde-Park"
+  ],
+  [
+   "Laguna Creek Sports Club",
+   "https://www.sparetimesportsclubs.com/clubs/laguna-creek/"
+  ],
+  [
+   "Spare Time Indoors",
+   "https://www.sparetimesportsclubs.com/indoors/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos from February and March 2026.",
+ "labels": [
+  [
+   "Hwy 99",
+   38.402,
+   -121.3835
+  ],
+  [
+   "Laguna Blvd",
+   38.4262,
+   -121.468
+  ],
+  [
+   "Elk Grove Blvd",
+   38.4068,
+   -121.349
+  ],
+  [
+   "Franklin Blvd",
+   38.3998,
+   -121.4315
+  ],
+  [
+   "Sheldon Rd",
+   38.438,
+   -121.325
+  ],
+  [
+   "Bond Rd",
+   38.4236,
+   -121.321
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Bartholomew Sports Park",
+   "lat": 38.391529,
+   "lon": -121.423652,
+   "address": "10150 Franklin High Rd",
+   "zip": "95757",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/584/Bartholomew-Sports-Park",
+   "lights": true,
+   "note": "The district's youth tennis classes are held here and at Oasis Park"
+  },
+  {
+   "name": "Oasis Park",
+   "lat": 38.393839,
+   "lon": -121.407526,
+   "address": "8015 Poppy Ridge Rd",
+   "zip": "95757",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/1219/Oasis-Park",
+   "lights": true,
+   "note": "Six separate pickleball courts with lights as well"
+  },
+  {
+   "name": "Batey Park",
+   "lat": 38.418943,
+   "lon": -121.423779,
+   "address": "6820 Seasons Dr",
+   "zip": "95758",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/588/Batey-Park",
+   "note": "Two pickleball courts are marked on the tennis courts"
+  },
+  {
+   "name": "Backer Park",
+   "lat": 38.38042,
+   "lon": -121.429696,
+   "address": "10400 Stathos Dr",
+   "zip": "95757",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/567/Backer-Park"
+  },
+  {
+   "name": "Fite Park",
+   "lat": 38.430006,
+   "lon": -121.454044,
+   "address": "4312 Careyback Ave",
+   "zip": "95758",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/580/Fite-Park"
+  },
+  {
+   "name": "Foulks Park",
+   "lat": 38.416552,
+   "lon": -121.409491,
+   "address": "9433 Trenholm Dr",
+   "zip": "95758",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/583/Foulks-Park"
+  },
+  {
+   "name": "Horseshoe Park",
+   "lat": 38.4019,
+   "lon": -121.407124,
+   "address": "9800 Denali Cir",
+   "zip": "95757",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/714/Horseshoe-Park",
+   "note": "Two pickleball courts are marked on the tennis courts"
+  },
+  {
+   "name": "Johnson Park",
+   "lat": 38.411991,
+   "lon": -121.465508,
+   "address": "9645 Lakepoint Dr",
+   "zip": "95758",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/637/Johnson-Park"
+  },
+  {
+   "name": "Jones Park",
+   "lat": 38.444517,
+   "lon": -121.381319,
+   "address": "8840 Shasta Lily Dr",
+   "zip": "95624",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/648/Jones-Park"
+  },
+  {
+   "name": "Kammerer Park",
+   "lat": 38.382278,
+   "lon": -121.378175,
+   "address": "8801 Upbeat Way",
+   "zip": "95757",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/877/Kammerer-Park",
+   "note": "Four pickleball courts are marked on the tennis courts, and pickleball players bring their own nets"
+  },
+  {
+   "name": "Miwok Park",
+   "lat": 38.415541,
+   "lon": -121.403333,
+   "address": "9344 Village Tree Dr",
+   "zip": "95758",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/640/Miwok-Park",
+   "note": "The district calls these junior tennis, but they look full size on a 2026 photo"
+  },
+  {
+   "name": "Mix Park",
+   "lat": 38.433553,
+   "lon": -121.377299,
+   "address": "8770 Goldy Glen Way",
+   "zip": "95624",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/650/Mix-Park",
+   "note": "Two pickleball courts are marked on the tennis courts"
+  },
+  {
+   "name": "Simpson Park",
+   "lat": 38.415395,
+   "lon": -121.341146,
+   "address": "9565 Crisswell Dr",
+   "zip": "95624",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/632/Simpson-Park",
+   "note": "Two pickleball courts are marked on the tennis courts"
+  },
+  {
+   "name": "Van Doren Park",
+   "lat": 38.420138,
+   "lon": -121.363147,
+   "address": "9100 Neponset Dr",
+   "zip": "95624",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/652/Van-Doren-Park",
+   "note": "Two pickleball courts are marked on the tennis courts"
+  },
+  {
+   "name": "Wackman Park",
+   "lat": 38.429189,
+   "lon": -121.440864,
+   "address": "5851 Laguna Quail Dr",
+   "zip": "95758",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/654/Wackman-Park",
+   "note": "Four pickleball courts are marked on the tennis courts, and pickleball players bring their own nets"
+  },
+  {
+   "name": "Womack Park",
+   "lat": 38.4146,
+   "lon": -121.452815,
+   "address": "9340 Castleview Dr",
+   "zip": "95758",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.cosumnescsd.gov/657/Womack-Park",
+   "note": "Two pickleball courts are marked on the tennis courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Houde Park": "2 courts, closed for repairs",
+  "Zimbelman Park": "The district's capital plan says its tennis courts were never installed",
+  "Laguna Creek Sports Club, In-Shape Elk Grove": "Membership clubs",
+  "38.4097,-121.4349": "2 lit courts, owner not confirmed",
+  "Monterey Trail, Cosumnes Oaks, Pleasant Grove, Laguna Creek, Franklin and Elk Grove high schools": "School courts; no word on free public use",
+  "Glenbrooke by Del Webb": "Private community"
+ }
+}
