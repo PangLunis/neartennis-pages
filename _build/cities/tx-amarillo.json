@@ -1,0 +1,295 @@
+{
+ "city": "Amarillo",
+ "state": "TX",
+ "gov": "the City of Amarillo",
+ "checked": "2027-01-01",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Amarillo, Texas: map, lights, fees",
+  "desc": "{courts} outdoor tennis courts at {parks} places in Amarillo, Texas: where they are, which have lights, what the tennis center costs, when parks are open and where to play indoors. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} places in Amarillo, Texas. Amarillo National Tennis Center and Rebel Tennis Center have 11 lit courts each, and three parks have lights too.",
+  "sub": "City parks are open from 5 a.m. to midnight. The two tennis centers keep their own hours.",
+  "indoor_head": "Indoor courts nearby",
+  "indoor": "The city's tennis center has three indoor courts that anyone can book."
+ },
+ "book": {
+  "url": "https://secure.rec1.com/TX/amarillo-tx/catalog/index/db023c62b5cc99bf77bf03373ceb557c?filter=c2VhcmNoPUFtYXJpbGxvJTIwTmF0aW9uYWwlMjBUZW5uaXMlMjBDZW50ZXImbG9jYXRpb24lNUI0NDQ1OCU1RD0xJnJlbnRhbCU1QmZyb20lNUQ9JnJlbnRhbCU1QnRvJTVEPSZyZW50YWwlNUJmcm9tVGltZSU1RD0mcmVudGFsJTVCdG9UaW1lJTVEPSZyZW50YWwlNUJkdXJhdGlvbiU1RD0w",
+  "text": "Book at the tennis center",
+  "phone": "806-359-2090",
+  "more": [
+   [
+    "Tennis center page",
+    "https://www.amarillo.gov/parks/tennis-center/"
+   ],
+   [
+    "City park map",
+    "https://storymaps.arcgis.com/stories/64c0d26f5dca452593983596411b854c"
+   ],
+   [
+    "Park rules (PDF)",
+    "https://www.amarillo.gov/wp-content/uploads/2026/12/Park-Rules.pdf"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just want to play?",
+   "Go to one of the eight parks. We found no fee and no way to reserve the tennis courts there, so it's first come, first served."
+  ],
+  [
+   "Amarillo National Tennis Center",
+   "Outdoor courts are $5 per player for 90 minutes and indoor courts are $7. Book online, at the desk or by phone. They give your court to someone else if you're more than 15 minutes late."
+  ],
+  [
+   "Tennis center hours",
+   "From April through October it's open from 8 a.m. to 10 p.m. Monday to Saturday, and from November through March it opens at 9 a.m. on those days. Sunday hours are 1 to 7 p.m. all year."
+  ],
+  [
+   "Membership",
+   "A year at the tennis center is $225 for an adult, $125 for a junior and $53 for each extra family member. It covers every court, indoors too."
+  ],
+  [
+   "Rebel Tennis Center",
+   "The Amarillo Area Tennis Association says these school district courts are open for public play all year. It lists winter hours of 4 to 8 p.m. on weekdays, 11 a.m. to 6 p.m. on Saturdays and 1 to 6 p.m. on Sundays, with longer hours in spring and summer. Call 806-326-3040 before you go."
+  ],
+  [
+   "Lights",
+   "The city's park map lists lights on the courts at Sam Houston, Paramount and Western Plateau. The tennis association says Memorial Park has them too, but the city's map doesn't, so call 806-378-3036 before you plan a night match there."
+  ],
+  [
+   "School parks",
+   "Belmar, Olsen, Ridgecrest and Western Plateau are city parks next to schools. We found nothing about sharing them on school days, so evenings and weekends are the safer bet."
+  ],
+  [
+   "Pickleball and padel",
+   "The tennis center has nine pickleball courts and two padel courts, all lit, for the same $5. Memorial Park has six pickleball courts. Olsen has four and Westover Village Park has two, but bring your own net to those."
+  ],
+  [
+   "Leagues",
+   "The Amarillo Area Tennis Association runs the USTA leagues here from March through October. You have to be 18 or older and a USTA member."
+  ],
+  [
+   "Kids",
+   "The tennis center has classes for ages 4 and up. They start at $35 a month for the youngest group and $60 a month for beginners aged 7 to 11."
+  ],
+  [
+   "Private clubs",
+   "Amarillo Country Club has five indoor courts and Tascosa Golf Club has three. Both are for members."
+  ],
+  [
+   "No tennis court there",
+   "Will Rogers Park is on the city's map for tennis, but it has no nets, and we saw no lines on the 2024 photos. East, Benton and Ellwood parks are set up for other sports now. We don't count them."
+  ],
+  [
+   "High school courts",
+   "Amarillo, Caprock, Palo Duro and Randall high schools have courts, but the tennis association says they aren't necessarily open to the public. We don't count them either."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Amarillo: Amarillo National Tennis Center",
+   "https://www.amarillo.gov/parks/tennis-center/"
+  ],
+  [
+   "City of Amarillo: park map with what each park has",
+   "https://storymaps.arcgis.com/stories/64c0d26f5dca452593983596411b854c"
+  ],
+  [
+   "City of Amarillo: park rules and hours",
+   "https://www.amarillo.gov/wp-content/uploads/2026/12/Park-Rules.pdf"
+  ],
+  [
+   "City of Amarillo: spring 2027 park guide",
+   "https://www.amarillo.gov/wp-content/uploads/2026/12/2027-Spring-Park-Guide.pdf"
+  ],
+  [
+   "City of Amarillo: padel courts open, October 2025",
+   "https://www.amarillo.gov/news/2025/10/16/padelcourtdebut/"
+  ],
+  [
+   "City of Amarillo: park projects, including lights for Memorial Park",
+   "https://www.amarillo.gov/news/2025/07/15/pardon-the-construction-coa-pard-building-for-the-future-across-amarillo/"
+  ],
+  [
+   "Amarillo Area Tennis Association: places to play",
+   "https://www.amarilloareatennis.org/facilities"
+  ],
+  [
+   "Amarillo Area Tennis Association: leagues",
+   "https://www.amarilloareatennis.org/league-information"
+  ],
+  [
+   "Amarillo Country Club",
+   "https://theamarillocountryclub.com/courts"
+  ],
+  [
+   "Tascosa Golf Club",
+   "https://www.tascosagolfclub.com/athletic-lifestyle/tennis"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also looked at every court on aerial photos from January and August 2024. They show five tennis courts at Memorial Park, but the city's newer map says three, so we use three.",
+ "labels": [
+  [
+   "Coulter St",
+   35.1334,
+   -101.92
+  ],
+  [
+   "Georgia St",
+   35.1442,
+   -101.8661
+  ],
+  [
+   "Grand St",
+   35.1827,
+   -101.7954
+  ],
+  [
+   "Amarillo Blvd",
+   35.222,
+   -101.7895
+  ],
+  [
+   "SW 45th Ave",
+   35.1638,
+   -101.8737
+  ],
+  [
+   "Soncy Rd",
+   35.1386,
+   -101.938
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Amarillo National Tennis Center",
+   "lat": 35.15515,
+   "lon": -101.9034,
+   "address": "5000 S Bell St",
+   "zip": "79109",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.amarillo.gov/parks/tennis-center/",
+   "book": "https://secure.rec1.com/TX/amarillo-tx/catalog/index/db023c62b5cc99bf77bf03373ceb557c?filter=c2VhcmNoPUFtYXJpbGxvJTIwTmF0aW9uYWwlMjBUZW5uaXMlMjBDZW50ZXImbG9jYXRpb24lNUI0NDQ1OCU1RD0xJnJlbnRhbCU1QmZyb20lNUQ9JnJlbnRhbCU1QnRvJTVEPSZyZW50YWwlNUJmcm9tVGltZSU1RD0mcmVudGFsJTVCdG9UaW1lJTVEPSZyZW50YWwlNUJkdXJhdGlvbiU1RD0w",
+   "phone": "806-359-2090",
+   "note": "$5 per player for 90 minutes. Three more courts indoors"
+  },
+  {
+   "name": "Rebel Tennis Center",
+   "lat": 35.18644,
+   "lon": -101.86086,
+   "address": "2501 Elmwood Dr",
+   "zip": "79109",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "806-326-3040",
+   "note": "Owned by the school district. Call for today's hours and any fee"
+  },
+  {
+   "name": "Sam Houston Park",
+   "lat": 35.20709,
+   "lon": -101.88175,
+   "address": "4101 Line Ave",
+   "zip": "79106",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The city lists nets here. The lines looked faded on the 2024 photos"
+  },
+  {
+   "name": "Paramount Park",
+   "lat": 35.17777,
+   "lon": -101.87888,
+   "address": "3400 Fleetwood Dr",
+   "zip": "79109",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Western Plateau School Park",
+   "lat": 35.15598,
+   "lon": -101.89231,
+   "address": "4927 Shawnee Trl",
+   "zip": "79109",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One sports court, marked for tennis and basketball"
+  },
+  {
+   "name": "Memorial Park",
+   "lat": 35.1845,
+   "lon": -101.84659,
+   "address": "2501 S Washington St",
+   "zip": "79109",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Six pickleball courts right beside them"
+  },
+  {
+   "name": "Ridgecrest School Park",
+   "lat": 35.17168,
+   "lon": -101.89697,
+   "address": "5306 SW 37th Ave",
+   "zip": "79109",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "backboard": true
+  },
+  {
+   "name": "Belmar School Park",
+   "lat": 35.18346,
+   "lon": -101.91289,
+   "address": "6342 Adirondack Trl",
+   "zip": "79106",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Olsen School Park",
+   "lat": 35.18622,
+   "lon": -101.89257,
+   "address": "2409 Anna St",
+   "zip": "79106",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The court looked worn on the 2024 photos. Four pickleball courts in the same park"
+  },
+  {
+   "name": "John Ward Memorial Park",
+   "lat": 35.20284,
+   "lon": -101.91565,
+   "address": "1100 Wallace Blvd",
+   "zip": "79106",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Used to be called Medi Park. It had a net on the 2024 photos, but mostly pickleball lines"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Will Rogers Park": "On the city's map for tennis and basketball with no nets; bare concrete with no lines on the 2024 photos",
+  "East Park, Benton Park, Ellwood Park": "Our old list had tennis here. The city's map now lists soccer and basketball, basketball, and volleyball",
+  "Amarillo High (8), Randall High (8), Caprock High (6), Palo Duro High (6), West Plains High (8), Bonham Middle (8)": "We found no page that says the public may just walk on",
+  "Amarillo Country Club, Tascosa Golf Club, apartment and neighborhood courts": "Private"
+ }
+}

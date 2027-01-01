@@ -1,6 +1,6 @@
 {
- "version": 2027010101,
- "generated": "2027-01-01T00:11:30",
+ "version": 2027010102,
+ "generated": "2027-01-01T00:43:10",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -69293,6 +69293,122 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": "https://www.bigskyracquetclub.com/membership"
+   }
+  },
+  {
+   "id": "amarillo-national-tennis-center",
+   "name": "Amarillo National Tennis Center",
+   "aliases": [
+    "ANTC",
+    "John Stiff Memorial Park tennis"
+   ],
+   "lat": 35.15515,
+   "lon": -101.9034,
+   "address": "5000 S Bell St, Amarillo, TX 79109",
+   "facts": {
+    "factId": "amarillo-national-tennis-center",
+    "name": "Amarillo National Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center with three indoor courts and 11 lit outdoor courts. Anyone can book: $7 per player for 90 minutes indoors, $5 outdoors.",
+    "accessLabel": null,
+    "nonMemberRate": "$7/90 min",
+    "hours": "Apr-Oct: Mon-Sat 8 AM-10 PM, Sun 1-7 PM. Nov-Mar: Mon-Sat 9 AM-10 PM, Sun 1-7 PM",
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "806-359-2090",
+    "website": "https://www.amarillo.gov/parks/tennis-center/",
+    "bookingURL": "https://secure.rec1.com/TX/amarillo-tx/catalog/index/db023c62b5cc99bf77bf03373ceb557c?filter=c2VhcmNoPUFtYXJpbGxvJTIwTmF0aW9uYWwlMjBUZW5uaXMlMjBDZW50ZXImbG9jYXRpb24lNUI0NDQ1OCU1RD0xJnJlbnRhbCU1QmZyb20lNUQ9JnJlbnRhbCU1QnRvJTVEPSZyZW50YWwlNUJmcm9tVGltZSU1RD0mcmVudGFsJTVCdG9UaW1lJTVEPSZyZW50YWwlNUJkdXJhdGlvbiU1RD0w",
+    "sourceURL": "https://www.amarillo.gov/parks/tennis-center/",
+    "checked": "2027-01-01",
+    "dues": [
+     {
+      "plan": "Adult",
+      "price": "$225",
+      "period": "year"
+     },
+     {
+      "plan": "Junior",
+      "price": "$125",
+      "period": "year"
+     },
+     {
+      "plan": "Extra family member",
+      "price": "$53",
+      "period": "year"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.amarillo.gov/parks/tennis-center/"
+   }
+  },
+  {
+   "id": "amarillo-country-club",
+   "name": "Amarillo Country Club",
+   "aliases": [
+    "The Amarillo Country Club"
+   ],
+   "lat": 35.209,
+   "lon": -101.8876,
+   "address": "4800 Bushland Blvd, Amarillo, TX 79106",
+   "facts": {
+    "factId": "amarillo-country-club",
+    "name": "Amarillo Country Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club with five indoor hard courts and two lit outdoor courts, for members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 5,
+    "surfaces": [
+     "hard"
+    ],
+    "phone": "806-355-5687",
+    "website": "https://theamarillocountryclub.com/courts",
+    "bookingURL": null,
+    "sourceURL": "https://theamarillocountryclub.com/courts",
+    "checked": "2027-01-01",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "tascosa-golf-club-amarillo",
+   "name": "Tascosa Golf Club",
+   "aliases": [
+    "Tascosa Country Club",
+    "Tascosa Athletic Center"
+   ],
+   "lat": 35.23285,
+   "lon": -101.88792,
+   "address": "16 Country Club Dr, Amarillo, TX 79124",
+   "facts": {
+    "factId": "tascosa-golf-club-amarillo",
+    "name": "Tascosa Golf Club",
+    "publicPlay": "members_only",
+    "publicPlayNote": "Private club with three indoor courts and five outdoor courts, for members.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 3,
+    "surfaces": null,
+    "phone": "806-372-1276",
+    "website": "https://www.tascosagolfclub.com/athletic-lifestyle/tennis",
+    "bookingURL": null,
+    "sourceURL": "https://www.tascosagolfclub.com/athletic-lifestyle/tennis",
+    "checked": "2027-01-01",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]
