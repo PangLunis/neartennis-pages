@@ -135,12 +135,33 @@ def city_page(c, land):
         out += f'<section id="indoor"><h2>{mark("indoor")}{esc(say.get("indoor_head", "Indoor clubs nearby"))}</h2><p class="blurb">{esc(who)} Prices and hours are on the {pages}.{near}</p><ul class="outdoor">{rows}</ul></section>\n'
     src = ", ".join(f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' for n, u in c["sources"])
     foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], f'<p>Court facts come from {esc(c.get("source_from", "the city"))}: {src}. {esc(c["source_note"]) + " " if c.get("source_note") else ""}Checked {checked}. {esc(c.get("runs", "The city"))} can close or change a court at any time, so look at its page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", f"affiliated with {'the ' if c.get('gov', '').startswith(('City of ', 'Town of ', 'Village of ')) else ''}{esc(c.get('gov', 'the City of ' + city))} or these clubs")
-    return path, out + "</main>\n" + foot
+    return path, out + "</main>\n" + foot.replace(ALL, CITIES)
+
+ALL = '<a href="/indoor-tennis/">All states</a>'; CITIES = '<a href="/tennis-courts/">All cities</a><a href="/indoor-tennis/">Indoor by state</a>'     # footer links
+assert B.FOOT.count(ALL) == 1
+
+def outdoor_hub(cities):
+    """/tennis-courts/: every city page on one page, by state, in the style of 'Indoor tennis by state'. cities = [(state, city, path, courts)]"""
+    by = {}
+    for st, city, path, n in cities: by.setdefault(st, []).append((city, path, n))
+    sts = sorted(by, key=lambda s: NAMES[s]); ns = len([s for s in sts if s != "DC"]); dc = " and DC" if "DC" in by else ""; total = sum(x[3] for x in cities)
+    title = "Public tennis courts by city: lights, hours and how to reserve"
+    desc = f"{total:,} outdoor public tennis courts in {len(cities)} cities and counties, {ns} states{dc}. How many courts each park has, which have lights and how to reserve one."
+    ld = {"@context": "https://schema.org", "@graph": [B.crumbs(("NearTennis", "/"), ("Outdoor courts by city", "/tennis-courts/"))]}
+    rows = "".join(f'<section class="near" id="{slug(NAMES[s])}"><h2>{esc(NAMES[s])}</h2><p>' + "".join(f'<a href="{u}">{esc(c)} <span>{n}</span></a>' for c, u, n in sorted(by[s])) + "</p></section>\n" for s in sts)
+    foot = B.FOOT.replace(B.FOOT[B.FOOT.index("<p>Every club fact"):B.FOOT.index('<p class="fl">')], '<p>Court facts come from each city or county and other public pages, with the date we checked on every page. Courts can close or change at any time, so look at the park page before you drive over. Something wrong or missing? Email <a href="mailto:support@neartennis.com">support@neartennis.com</a>.</p>\n').replace("affiliated with these clubs", "affiliated with these cities, counties or clubs").replace(ALL, CITIES)
+    return B.head(title, desc, "/tennis-courts/", ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{B.WORDMARK}</a><a class="up" href="/indoor-tennis/">Indoor tennis</a></nav>
+<h1>Outdoor courts by city</h1><p class="lead">{total:,} public courts in {len(cities)} cities and counties. Pick one to see its parks on a map, which courts have lights and how to reserve. The number is how many courts it has.</p></div></header>
+<main class="wrap">{rows}<aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>Your city isn\'t here?</b>The free NearTennis app shows public courts all over the country. No account needed.</p>{B.BADGE}</aside></main>
+''' + foot
 
 def main():
+    cities = []
     for p in sorted((B.ROOT / "_build/cities").glob("*.json")):
         c = json.loads(p.read_text()); land = shape(json.loads(p.with_suffix("").with_suffix(".land.geojson").read_text())["geometry"])
         for r in c["parks"] + c.get("schools", []): assert land.buffer(0.004).covers(Point(r["lon"], r["lat"])), r["name"]
         ids = [rid(r) for r in c["parks"] + c.get("schools", [])]; assert len(ids) == len(set(ids)), "two rows with one name"
         path, page = city_page(c, land); d = B.ROOT / path.strip("/"); d.mkdir(parents=True, exist_ok=True); (d / "index.html").write_text(page); print(path, len(page) // 1024, "KB")
+        cities.append((c["state"], c["city"], path, sum(r["courts"] for r in c["parks"])))
+    (B.ROOT / "tennis-courts/index.html").write_text(outdoor_hub(cities)); print("/tennis-courts/", len(cities), "cities")
 if __name__ == "__main__": main()

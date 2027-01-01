@@ -266,6 +266,10 @@ def city_line(*states):
         return f'<p class="sub">Playing outside? See the <a href="{links[0][0]}" style="color:inherit">public courts in {links[0][1]}</a>.</p>'
     names = [f'<a href="{u}" style="color:inherit">{n}</a>' for u, n in links]
     return f'<p class="sub">Playing outside? See the public courts in {", ".join(names[:-1])} and {names[-1]}.</p>'
+def all_cities(line):
+    """The same line on the All states page, ending with a link to /tennis-courts/ (build_city_pages.py)."""
+    n = len([p for p in (ROOT / "_build/cities").glob("*.json")])
+    return line.replace(".</p>", f', or pick from <a href="/tennis-courts/" style="color:inherit">all {n} cities and counties</a>.</p>')
 def state_page(st):
     name = NAMES[st]; clubs = indoor[st]; by = collections.defaultdict(list)
     for r in clubs: by[facts(r)["publicPlay"]].append(r)
@@ -336,7 +340,7 @@ def hub():
     ld = {"@context": "https://schema.org", "@graph": [crumbs(("NearTennis", "/"), ("Indoor tennis by state", "/indoor-tennis/"))]}
     rows = "".join(f'<li><a href="{path_of(s)}"><b>{esc(NAMES[s])}</b><span>{plural(len(indoor[s]), "club")}</span><span>{rents(s)}</span></a></li>' for s in PAGES)
     return head(title, desc, "/indoor-tennis/", ld) + f'''<header class="hero"><div class="wrap"><nav class="bar" aria-label="Site"><a class="brand" href="/" aria-label="NearTennis home">{WORDMARK}</a><a class="up" href="/">Club map</a></nav>
-<h1>Indoor tennis by state</h1><p class="lead">{total} indoor clubs, and at {ty} of them anyone can book a court without joining. Pick a state for prices, hours and guest rules.</p>{city_line(*(s for s in NAMES if s not in PAGES))}</div></header>
+<h1>Indoor tennis by state</h1><p class="lead">{total} indoor clubs, and at {ty} of them anyone can book a court without joining. Pick a state for prices, hours and guest rules.</p>{all_cities(city_line(*(s for s in NAMES if s not in PAGES)))}</div></header>
 <main class="wrap"><ul class="states">{rows}</ul>
 <aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which club is closest to you</b>The free NearTennis app sorts indoor clubs by drive time. No account needed.</p>{BADGE}</aside></main>
 ''' + FOOT
