@@ -1,0 +1,342 @@
+{
+ "city": "Potomac",
+ "state": "MD",
+ "gov": "Montgomery Parks",
+ "runs": "The county",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "indoor_miles": 9.8,
+ "groups": [
+  "Potomac",
+  "North Potomac and Travilah"
+ ],
+ "locality": {
+  "Potomac": "Potomac",
+  "North Potomac and Travilah": "Potomac"
+ },
+ "indoor_pages": [
+  [
+   "Maryland",
+   "/indoor-tennis/maryland/"
+  ],
+  [
+   "Virginia",
+   "/indoor-tennis/virginia/"
+  ]
+ ],
+ "words": {
+  "title": "Public tennis courts in Potomac, Maryland: map, lights, rules",
+  "desc": "{courts} free public tennis courts at {parks} parks in Potomac, North Potomac and Travilah, Maryland: where they are, which have lights and practice walls, and how long you can play. Checked {date}.",
+  "lead": "{courts} free public courts at {parks} parks in and around Potomac, Maryland. Five of the parks have lights for night play.",
+  "sub": "You don't need a reservation. Courts are first come, first served, and the ones with lights stay open until 11 p.m.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Pauline Betz Addie is the county's own indoor center, at Cabin John Regional Park. Anyone can book a court there up to 8 days ahead, for up to two hours a day. Renaissance Tennis Club is across the river in Virginia."
+ },
+ "book": {
+  "url": "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/",
+  "text": "Read the county's court rules",
+  "phone": "301-495-2525",
+  "more": [
+   [
+    "Permit prices",
+    "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+   ],
+   [
+    "Pauline Betz Addie indoor courts",
+    "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/indoor-tennis-center/"
+   ],
+   [
+    "Courts in Bethesda",
+    "/tennis-courts/maryland/bethesda/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Walk on. The county's outdoor courts are free and first come, first served."
+  ],
+  [
+   "When people are waiting",
+   "Play starts and ends on the hour. If a court is empty and nobody is waiting, you can start right away. Give it up at the end of the next full hour if others want it."
+  ],
+  [
+   "Hours",
+   "Parks are open from sunrise to sunset. Courts with lights stay open until 11 p.m., when the lights shut off."
+  ],
+  [
+   "Lights",
+   "The county lists lights on the tennis courts at Beverly Farms, Buck Branch, Glen Hills, Potomac Community and Tobytown. We saw light poles at Quince Orchard Knolls on a 2023 aerial photo, but the county's page doesn't mention them, so we don't count it as lit. Call 301-495-2595 before you plan a night match there."
+  ],
+  [
+   "Close by",
+   "Cabin John Regional Park, 7400 Tuckerman Lane, has nine courts with lights. It has a Bethesda address, so those are on our Bethesda page. Tilden Woods Park, 6800 Tilden Lane in North Bethesda, has two more with lights."
+  ],
+  [
+   "Permits",
+   "These are for lessons, team practices and tournaments. They cost $10 an hour for Montgomery County residents and $12 for everyone else, and you need to ask at least 10 business days ahead. Call the permits office at 301-495-2525, Monday to Friday, 8:30 a.m. to 5 p.m. Someone with a permit for that hour gets the court."
+  ],
+  [
+   "Courts that stay open",
+   "At local parks, permits can't take more than half of the courts."
+  ],
+  [
+   "Practice walls",
+   "The county lists a tennis wall at every park here except Glen Hills and Quince Orchard Knolls."
+  ],
+  [
+   "Pickleball",
+   "Buck Branch, DuFief and Quince Orchard Knolls have pickleball lines on one tennis court. Glen Hills has them on both. Bring your own net or use the tennis net. You can't reserve pickleball courts."
+  ],
+  [
+   "Lessons",
+   "Teaching on a county court without a permit is against park rules."
+  ],
+  [
+   "On the court",
+   "No dogs, bikes, skateboards or roller skates. Don't play if there's a sign saying the court is closed or the gate is locked."
+  ],
+  [
+   "What we counted",
+   "Potomac isn't a city with its own parks department, so we used the Census Bureau's outlines of Potomac, North Potomac and Travilah."
+  ],
+  [
+   "Not in our count",
+   "We left out courts at clubs, neighborhoods and private schools. We also left out the public schools, because we couldn't find a page that says when anyone can walk on."
+  ]
+ ],
+ "sources": [
+  [
+   "Outdoor court rules",
+   "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/"
+  ],
+  [
+   "permit prices and hours",
+   "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+  ],
+  [
+   "pickleball courts",
+   "https://montgomeryparks.org/projects/directory/pickleball-in-montgomery-parks/"
+  ],
+  [
+   "Cabin John Regional Park",
+   "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/"
+  ],
+  [
+   "Tilden Woods Park",
+   "https://montgomeryparks.org/parks-and-trails/tilden-woods-park/"
+  ],
+  [
+   "Pauline Betz Addie Tennis Center",
+   "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/indoor-tennis-center/"
+  ]
+ ],
+ "source_from": "Montgomery Parks, the county's park agency",
+ "source_note": "Each park's own page is linked in its row. We checked every count on aerial photos from 2023 and 2025.",
+ "labels": [
+  [
+   "Potomac",
+   39.0235,
+   -77.213
+  ],
+  [
+   "North Potomac",
+   39.093,
+   -77.216
+  ],
+  [
+   "Travilah",
+   39.07,
+   -77.25
+  ],
+  [
+   "Avenel",
+   38.993,
+   -77.184
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Avenel Park",
+   "area": "Potomac",
+   "lat": 38.9998199,
+   "lon": -77.197192,
+   "address": "10051 Oaklyn Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/avenel-park/",
+   "backboard": true
+  },
+  {
+   "name": "Beverly Farms Park",
+   "area": "Potomac",
+   "lat": 39.0527797,
+   "lon": -77.1747561,
+   "address": "8505 Post Oak Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/beverly-farms-park/",
+   "lights": true,
+   "backboard": true,
+   "note": "Behind Beverly Farms Elementary School"
+  },
+  {
+   "name": "Buck Branch Park",
+   "area": "Potomac",
+   "lat": 39.0313204,
+   "lon": -77.1781584,
+   "address": "8704 Bells Mills Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/buck-branch-park/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Fox Hills West Park",
+   "area": "Potomac",
+   "lat": 39.0651868,
+   "lon": -77.1839835,
+   "address": "12710 North Commons Way",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/fox-hills-west-park/",
+   "backboard": true,
+   "note": "The lines looked faint on a 2023 aerial photo"
+  },
+  {
+   "name": "Glen Hills Park",
+   "area": "Potomac",
+   "lat": 39.06576,
+   "lon": -77.20916,
+   "address": "12511 Circle Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/glen-hills-park/",
+   "lights": true,
+   "pickleball": 2,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Heritage Farm Park",
+   "area": "Potomac",
+   "lat": 39.0114362,
+   "lon": -77.2126545,
+   "address": "9520 Hall Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/heritage-farm-park/",
+   "backboard": true,
+   "note": "Near River Road and Falls Road"
+  },
+  {
+   "name": "Potomac Community Park",
+   "area": "Potomac",
+   "lat": 39.0399701,
+   "lon": -77.1919009,
+   "address": "11301 Falls Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/potomac-community-park/",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Aberdeen Park",
+   "area": "North Potomac and Travilah",
+   "lat": 39.0984851,
+   "lon": -77.2590609,
+   "address": "12231 Triple Crown Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/aberdeen-park/",
+   "town": "North Potomac",
+   "backboard": true
+  },
+  {
+   "name": "Big Pines Park",
+   "area": "North Potomac and Travilah",
+   "lat": 39.0843079,
+   "lon": -77.2292911,
+   "address": "13900 Travilah Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/big-pines-park/",
+   "town": "Travilah",
+   "backboard": true,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "DuFief Park",
+   "area": "North Potomac and Travilah",
+   "lat": 39.1007719,
+   "lon": -77.2364244,
+   "address": "14997 DuFief Dr",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/dufief-park/",
+   "town": "North Potomac",
+   "backboard": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Quince Orchard Knolls Park",
+   "area": "North Potomac and Travilah",
+   "lat": 39.1089556,
+   "lon": -77.2483056,
+   "address": "11900 Quince Mill Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/quince-orchard-knolls-park/",
+   "town": "Darnestown",
+   "pickleball": 1,
+   "note": "See the note about lights"
+  },
+  {
+   "name": "Tobytown Park",
+   "area": "North Potomac and Travilah",
+   "lat": 39.0619714,
+   "lon": -77.2870726,
+   "address": "12552 Pennyfield Lock Rd",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/tobytown-park/",
+   "town": "Tobytown",
+   "lights": true,
+   "backboard": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Cabin John Regional Park, Pauline Betz Addie Tennis Center": "Bethesda address, counted on the Bethesda page",
+  "Tilden Woods Park": "2 lit courts in North Bethesda. Named in the rules",
+  "Quince Orchard Valley Park": "In Gaithersburg. The county's page lists a tennis court, but a 2023 photo shows only basketball lines",
+  "Public school courts": "No page we can use says when anyone can walk on",
+  "Clubs, pools, neighborhood associations, apartments and private schools": "Private"
+ }
+}
