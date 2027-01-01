@@ -1,0 +1,194 @@
+{
+ "city": "Chapel Hill",
+ "state": "NC",
+ "gov": "the Town of Chapel Hill",
+ "checked": "2027-01-01",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Chapel Hill, North Carolina: map, lights and hours",
+  "desc": "{courts} public tennis courts at {parks} places in Chapel Hill, North Carolina: which have lights, when they're open, and how to rent one. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Chapel Hill, North Carolina: four town parks and a middle school. 17 of the courts have lights.",
+  "sub": "You can walk on to any court that isn't reserved. The six courts at Cedar Falls Park are open again after being rebuilt.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights",
+  "indoor_head": "Indoor tennis near Chapel Hill",
+  "indoor": "We didn't find a public indoor tennis center in Chapel Hill. This private club in Carrboro, the next town over, lets non-members book an indoor court."
+ },
+ "indoor_pages": [
+  [
+   "North Carolina",
+   "/indoor-tennis/north-carolina/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.chapelhillnc.gov/Events-and-Activities/Recreation/Recreation-Facilities/Tennis-Pickleball",
+  "text": "The town's tennis and pickleball page",
+  "phone": "919-968-2784",
+  "more": [
+   [
+    "Rent a court",
+    "https://www.chapelhillnc.gov/Events-and-Activities/Recreation/Recreation-Facilities/Rent-a-Facility"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Courts are first come, first served when nobody has reserved them. We found no charge for walking on. A reserved time always comes first."
+  ],
+  [
+   "Check the schedule",
+   "The town's tennis page links to a schedule for each of the four parks. Leagues and lessons have some evenings and weekend hours."
+  ],
+  [
+   "Renting a court",
+   "An hour costs $10 for Chapel Hill residents and $16 for everyone else, plus $5 for lights. Ask at least two weeks ahead on the town's rental page, or call 919-968-2734. There is also a $100 deposit."
+  ],
+  [
+   "Orange County residents",
+   "If you live in the county but outside Chapel Hill, you pay the $16 price starting April 1, 2027."
+  ],
+  [
+   "Hours",
+   "Parks open at dawn. Oakwood closes at dusk, Hargraves at 10 p.m. and Cedar Falls at 11 p.m. The town's pages give two closing times for Ephesus, 10 and 11 p.m."
+  ],
+  [
+   "Pickleball at Ephesus Park",
+   "Courts 3 and 4 have lines for both sports, and tennis goes first there. But from December 21 to 31 the schedule gave pickleball priority on the tennis courts for part of every day. Look at the schedule before you go. There are also six courts just for pickleball."
+  ],
+  [
+   "Phillips Middle School",
+   "These four courts can't be reserved. They're open to the public outside school hours. The town doesn't give any hours for Friday."
+  ],
+  [
+   "Other courts",
+   "East Chapel Hill High School and the university have courts too. We couldn't confirm that the public can use them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "Town of Chapel Hill: tennis and pickleball",
+   "https://www.chapelhillnc.gov/Events-and-Activities/Recreation/Recreation-Facilities/Tennis-Pickleball"
+  ],
+  [
+   "Town of Chapel Hill: Cedar Falls Park",
+   "https://www.chapelhillnc.gov/Events-and-Activities/Find-a-Park-or-Greenway/Parks/Cedar-Falls-Park"
+  ],
+  [
+   "Town of Chapel Hill: parks fees",
+   "https://www.chapelhillnc.gov/Town-Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Fee-Schedule"
+  ],
+  [
+   "Town of Chapel Hill: renting a court",
+   "https://www.chapelhillnc.gov/Events-and-Activities/Recreation/Recreation-Facilities/Rent-a-Facility"
+  ],
+  [
+   "Town of Chapel Hill: non-resident fee changes",
+   "https://www.chapelhillnc.gov/News/Parks-and-Recreation-Non-Resident-Fee-Changes"
+  ]
+ ],
+ "source_from": "the town's public pages",
+ "source_note": "We also counted the courts on aerial photos from February 2025. Cedar Falls was still being rebuilt then, so its six courts are the town's count.",
+ "labels": [
+  [
+   "Weaver Dairy Rd",
+   35.96411,
+   -79.04504
+  ],
+  [
+   "E Franklin St",
+   35.91533,
+   -79.04992
+  ],
+  [
+   "Estes Dr",
+   35.92764,
+   -79.03014
+  ],
+  [
+   "Mason Farm Rd",
+   35.89908,
+   -79.05031
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Cedar Falls Park",
+   "lat": 35.9579862,
+   "lon": -79.0327253,
+   "address": "501 Weaver Dairy Rd",
+   "zip": "27514",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.chapelhillnc.gov/Events-and-Activities/Find-a-Park-or-Greenway/Parks/Cedar-Falls-Park",
+   "note": "Six new courts, open dawn to 11 p.m. On December 22 the town said the new lights weren't working as they should, so check before a night game"
+  },
+  {
+   "name": "Ephesus Park",
+   "lat": 35.9343497,
+   "lon": -79.014478,
+   "address": "1501 Ephesus Church Rd",
+   "zip": "27517",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.chapelhillnc.gov/Events-and-Activities/Find-a-Park-or-Greenway/Parks/Ephesus-Park",
+   "pickleball": 2,
+   "note": "Next to Ephesus Elementary School. Tennis goes first on the two shared courts, but some hours on the schedule are set aside for pickleball"
+  },
+  {
+   "name": "Phillips Middle School",
+   "lat": 35.935781,
+   "lon": -79.048419,
+   "address": "606 N Estes Dr",
+   "zip": "27514",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Open to the public 4 to 11 p.m. Monday to Thursday and dawn to 11 p.m. on weekends. Push a button to turn on the lights"
+  },
+  {
+   "name": "Hargraves Community Park",
+   "lat": 35.9121188,
+   "lon": -79.063791,
+   "address": "216 N Roberson St",
+   "zip": "27516",
+   "courts": 3,
+   "lit": 3,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.chapelhillnc.gov/Events-and-Activities/Find-a-Park-or-Greenway/Parks/Hargraves-Community-Park",
+   "note": "Open dawn to 10 p.m. The courts also have shorter lines for kids"
+  },
+  {
+   "name": "Oakwood Park",
+   "lat": 35.910876,
+   "lon": -79.021448,
+   "address": "20 Oakwood Dr",
+   "zip": "27517",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.chapelhillnc.gov/Events-and-Activities/Find-a-Park-or-Greenway/Parks/Oakwood-Park",
+   "note": "The court is across the street from the playground"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Southern Community Park": "Pickleball lines only",
+  "East Chapel Hill High School": "6 courts, public use not confirmed",
+  "University of North Carolina": "Campus courts and Cone-Kenfield Tennis Center, public use not confirmed",
+  "Chapel Hill High School": "Outside the town line, public use not confirmed",
+  "Chapel Hill Country Club, apartments and neighborhoods": "Private"
+ }
+}

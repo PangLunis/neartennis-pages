@@ -1,6 +1,6 @@
 {
- "version": 2027010107,
- "generated": "2027-01-01T06:17:49",
+ "version": 2027010108,
+ "generated": "2027-01-01T06:37:05",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -41239,15 +41239,15 @@
     "hours": "Mon-Thu 7am-7pm, Fri 7am-6pm, Sat-Sun 7:30am-5:30pm (pro shop hours)",
     "seasonal": "Indoor season begins in October",
     "indoor": true,
-    "indoorCourts": null,
+    "indoorCourts": 4,
     "surfaces": [
      "hard"
     ],
     "phone": "+1 (919) 929-5248",
-    "website": "http://www.chapelhilltennisclub.com",
+    "website": "https://www.chapelhilltennisclub.com/",
     "bookingURL": "https://www.chapelhilltennisclub.com/indoor-courts",
     "sourceURL": "https://www.chapelhilltennisclub.com/indoor-courts",
-    "checked": "2026-12-16",
+    "checked": "2027-01-01",
     "dues": [
      {
       "plan": "Year-Round Individual",
