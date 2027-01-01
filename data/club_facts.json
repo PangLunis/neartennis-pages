@@ -1,6 +1,6 @@
 {
- "version": 2026123119,
- "generated": "2026-12-31T22:19:38",
+ "version": 2026123120,
+ "generated": "2026-12-31T23:24:20",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -20595,7 +20595,7 @@
     "factId": "tri-city-fitness-tricity-tennis-latham",
     "name": "Tri-City Fitness (TriCity Tennis)",
     "publicPlay": "limited",
-    "publicPlayNote": "Non-members can join 1.5-hour drop-in skills clinics for $30 and book private lessons for $120 an hour. Court contracts and open-play leagues are members only.",
+    "publicPlayNote": "Drop-in skills clinics are $30 for 1.5 hours, between the club's 10-week series. Non-members can join the ladder league and book private lessons for $120 an hour, or $150 from 4:30 to 8:30 p.m. on weekdays. Weekly court contracts are members only.",
     "accessLabel": "Drop-in clinics",
     "nonMemberRate": "$30 a class",
     "hours": null,
@@ -20604,10 +20604,10 @@
     "indoorCourts": 12,
     "surfaces": null,
     "phone": "+1 (518) 785-4311",
-    "website": "http://tricitytennis.com",
+    "website": "https://www.tricityfitness.com/",
     "bookingURL": null,
-    "sourceURL": "http://tricitytennis.com/adult-tennis",
-    "checked": "2026-12-10",
+    "sourceURL": "https://www.tricityfitness.com/adult-tennis",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,

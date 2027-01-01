@@ -1,0 +1,271 @@
+{
+ "city": "Albany",
+ "state": "NY",
+ "gov": "the City of Albany",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Albany, New York: map, hours and court counts",
+  "desc": "{courts} tennis courts at {parks} city parks in Albany, New York: where they are, how many courts each has, when they're open, which ones cost money and where to play indoors. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} city parks in Albany, New York. Twenty-two are regular park courts, and Washington Park has the most of those with six. The other eight are clay courts in Ridgefield Park, where guests of Albany Tennis Club pay $20 a visit.",
+  "sub": "City parks open at sunrise. They close at 11 p.m. from May to October and at 10 p.m. the rest of the year.",
+  "day_head": "City park courts",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "The closest indoor club is in Latham, just north of Albany. SPORTIME in Schenectady has six indoor courts, and non-members can play there with a free account."
+ },
+ "indoor_miles": 8,
+ "indoor_pages": [
+  [
+   "New York",
+   "/indoor-tennis/new-york/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.albanyny.gov/878/Parks",
+  "text": "City parks page",
+  "phone": "518-434-5699"
+ },
+ "rules": [
+  [
+   "Hours",
+   "Every city park opens at sunrise. Closing time is 11 p.m. from May to October and 10 p.m. from November to April."
+  ],
+  [
+   "Clay courts at Ridgefield Park",
+   "Albany Tennis Club runs these eight courts and says the public can book one. Guests pay $20 a visit and need shoes made for clay. The courts close from 1 to 3 p.m. every day for watering. Call 518-438-8846 to hear if they're open that day."
+  ],
+  [
+   "Lights",
+   "Photos from spring 2024 show floodlight poles at Washington Park, and what look like light poles at Lincoln Park. The city's pages don't say if the lights work, so plan on daylight."
+  ],
+  [
+   "Reserving a court",
+   "We found no way to reserve a regular tennis court on the city's pages, and no price for walking on to play. To ask, call the city's recreation department at 518-434-5699."
+  ],
+  [
+   "Pickleball lines",
+   "The city said in 2021 that it had put pickleball lines on tennis courts at Arbor Hill, Hoffman, Mater Christi, Washington and Westland Hills parks. Capital Hills Golf Course has four courts just for pickleball."
+  ],
+  [
+   "Lessons",
+   "15-LOVE, a local nonprofit, gives free tennis lessons to kids ages 4 to 18. They're outdoors in Albany and nearby cities from June to August, with classes for adults in summer too."
+  ],
+  [
+   "Black Lives Matter Park",
+   "The city's park list shows tennis here, but we saw only a basketball court on a photo from spring 2024. We don't count it."
+  ],
+  [
+   "School courts",
+   "Albany High School and Myers Middle School have eight courts each. We found nothing official about public play on them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Albany: parks and what each one has",
+   "https://www.albanyny.gov/878/Parks"
+  ],
+  [
+   "City of Albany: park hours",
+   "https://www.albanyny.gov/1894/Parks-Beautification"
+  ],
+  [
+   "City of Albany: recreation",
+   "https://www.albanyny.gov/867/Recreation"
+  ],
+  [
+   "City of Albany: facility reservations",
+   "https://www.albanyny.gov/880/Facility-Reservations"
+  ],
+  [
+   "City of Albany: community centers",
+   "https://www.albanyny.gov/879/REC-Centers"
+  ],
+  [
+   "City of Albany: Lincoln Park master plan",
+   "https://www.albanyny.gov/797/Lincoln-Park-Master-Plan"
+  ],
+  [
+   "City of Albany: summer 2021 recreation newsletter (PDF)",
+   "https://www.albanyny.gov/DocumentCenter/View/6238/REC-Summer-2021-Newsletter-Final?bidId="
+  ],
+  [
+   "Albany Tennis Club: membership and guests",
+   "https://www.albanytennisclub.com/membership"
+  ],
+  [
+   "Albany Tennis Club: hours and rules",
+   "https://www.albanytennisclub.com/about"
+  ],
+  [
+   "15-LOVE: tennis program",
+   "https://www.15love.org/programs/tennis/"
+  ],
+  [
+   "Pickleball518: Westland Hills Park courts, April 2026",
+   "https://pickleball518.kit.com/posts/518-covered-courts-open-in-east-greenbush-and-more-local-pickleball-news"
+  ],
+  [
+   "WAMC: pickleball courts at Capital Hills",
+   "https://www.wamc.org/news/2023-07-02/albany-announces-first-dedicated-pickleball-facility"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos from spring 2024, the newest clear ones we could find.",
+ "labels": [
+  [
+   "I-90",
+   42.7025,
+   -73.8486
+  ],
+  [
+   "I-87",
+   42.6539,
+   -73.819
+  ],
+  [
+   "Western Ave",
+   42.6708,
+   -73.8055
+  ],
+  [
+   "Central Ave",
+   42.67,
+   -73.7785
+  ],
+  [
+   "Delaware Ave",
+   42.6378,
+   -73.7902
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Ridgefield Park",
+   "lat": 42.65965,
+   "lon": -73.7875,
+   "address": "316 Partridge St",
+   "zip": "12208",
+   "courts": 8,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Red clay courts run by Albany Tennis Club. Guests pay $20 a visit. The season is mid-May to mid-October"
+  },
+  {
+   "name": "Washington Park",
+   "lat": 42.65768,
+   "lon": -73.7757,
+   "address": "Near Madison Ave and New Scotland Ave",
+   "zip": "12203",
+   "courts": 6,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Five courts in a row and one just northeast of them. The two courts with walls next to them are for handball"
+  },
+  {
+   "name": "Westland Hills Park",
+   "lat": 42.68045,
+   "lon": -73.7969,
+   "address": "Between Colvin Ave and Brevator St",
+   "zip": "12206",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Two pairs of courts. A local newsletter said in April 2026 that they'd been resurfaced, with lines for tennis and pickleball"
+  },
+  {
+   "name": "Arbor Hill Park",
+   "lat": 42.66425,
+   "lon": -73.75315,
+   "address": "47 Lark St",
+   "zip": "12210",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to the Arbor Hill Community Center"
+  },
+  {
+   "name": "Lincoln Park",
+   "lat": 42.64596,
+   "lon": -73.77045,
+   "address": "Near Delaware Ave and Morton Ave",
+   "zip": "12202",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Three courts in a line. The narrow one with a wall beside them is for handball"
+  },
+  {
+   "name": "Hoffman Park",
+   "lat": 42.6377,
+   "lon": -73.77667,
+   "address": "7 Hoffman Ave",
+   "zip": "12209",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Next to a community center that's being rebuilt. The courts still showed on satellite pictures from 2026, but check before a special trip"
+  },
+  {
+   "name": "Hackett Park",
+   "lat": 42.6719,
+   "lon": -73.74134,
+   "address": "Near N Pearl St and N 1st St",
+   "zip": "12204",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court next to basketball"
+  },
+  {
+   "name": "Krank Park",
+   "lat": 42.63572,
+   "lon": -73.76515,
+   "address": "1st Ave, near Elmendorf St",
+   "zip": "12202",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court next to basketball"
+  },
+  {
+   "name": "Mater Christi Park",
+   "lat": 42.64784,
+   "lon": -73.8411,
+   "address": "New Scotland Ave, by the Mater Christi Pool",
+   "zip": "12208",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "A blue court between the playground and basketball"
+  },
+  {
+   "name": "Rosemont Park",
+   "lat": 42.67587,
+   "lon": -73.80171,
+   "address": "Brevator St, near Rosemont St",
+   "zip": "12203",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "One court next to basketball"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Black Lives Matter Park, 484 Livingston Ave": "Ticked for tennis on the city's list, but only a basketball court on the spring 2024 photo",
+  "Albany High School (8) and Myers Middle School (8)": "We found no page that says the public may just walk on",
+  "The Albany Academy and Academy of the Holy Names": "Private schools",
+  "University at Albany": "About nine courts on the map; we found no page about public use",
+  "Capital Hills Golf Course": "Four pickleball courts, no tennis"
+ }
+}
