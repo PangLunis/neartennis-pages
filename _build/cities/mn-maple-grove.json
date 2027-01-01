@@ -1,0 +1,407 @@
+{
+ "city": "Maple Grove",
+ "state": "MN",
+ "gov": "the City of Maple Grove",
+ "checked": "2026-12-31",
+ "parks_word": "parks and schools",
+ "groups": [
+  "Tennis only",
+  "Some or all courts have pickleball lines too"
+ ],
+ "locality": {
+  "Tennis only": "Maple Grove",
+  "Some or all courts have pickleball lines too": "Maple Grove"
+ },
+ "words": {
+  "title": "Public tennis courts in Maple Grove, Minnesota: map and pickleball lines",
+  "desc": "{courts} public tennis courts at {parks} parks and schools in Maple Grove, Minnesota: which are for tennis only, which share pickleball lines, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks and schools in Maple Grove, Minnesota. 24 of them have tennis lines only, and 19 have pickleball lines too.",
+  "sub": "We found no city page for reserving a tennis court and no court fee, so plan to walk on when a court is free. Parks are open from 6 a.m. to 11 p.m.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "We don't know of an indoor tennis club in Maple Grove itself. These are in nearby cities, and some have rules for guests."
+ },
+ "indoor_pages": [
+  [
+   "Minnesota",
+   "/indoor-tennis/minnesota/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.maplegrovemn.gov/373/Pickleball",
+  "text": "The city's list of courts",
+  "phone": "763-494-6500"
+ },
+ "rules": [
+  [
+   "Walking on",
+   "The city's pages don't show a way to reserve a tennis court or a fee for one. To ask, call Parks and Recreation at 763-494-6500."
+  ],
+  [
+   "Hours",
+   "City parks are open from 6 a.m. to 11 p.m."
+  ],
+  [
+   "Lights",
+   "The city doesn't say whether any tennis court has lights, and we couldn't confirm any. Plan to play in daylight."
+  ],
+  [
+   "Courts at schools",
+   "Five of these places are at schools: Maple Grove Senior High, Maple Grove Middle School, and Cedar Island, Elm Creek and Rush Creek elementary schools. The city lists their courts with its own but doesn't say when teams or classes use them, so have another park in mind on school days."
+  ],
+  [
+   "Tennis only near homes",
+   "The city turned the shared courts at Fish Lake Woods, Donahue North, Kerber, Forestview Ponds, Hemlock Ponds and Scott/Jonquil Meadows back to tennis only because they're close to homes. You may still see faint pickleball lines on some of them."
+  ],
+  [
+   "Just for pickleball",
+   "If you want pickleball, the city has courts just for it: 18 at Lakeview Knolls, four at Central Park, two at Gleason Fields and two at Elm Creek Elementary."
+  ],
+  [
+   "Lessons",
+   "Nobody may use the courts to make money. That includes paid private and group lessons."
+  ],
+  [
+   "New courts",
+   "On December 31, 2026 the city's page still said the courts at Teal Lake Park and Elm Creek Elementary were under construction. Both looked finished in a photo from April 2026."
+  ],
+  [
+   "Osseo Senior High",
+   "This school is inside Maple Grove and has eight courts. They were on the city's 2019 park map but aren't on its current list, so we left them out."
+  ]
+ ],
+ "sources": [
+  [
+   "pickleball and tennis courts",
+   "https://www.maplegrovemn.gov/373/Pickleball"
+  ],
+  [
+   "court table (PDF, 2024)",
+   "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/6635?fileID=23036"
+  ],
+  [
+   "park hours and rules",
+   "https://www.maplegrovemn.gov/547/Park-regulations-and-safety-tips"
+  ],
+  [
+   "Maple Grove Senior High",
+   "https://www.maplegrovemn.gov/Facilities/Facility/Details/Maple-Grove-Senior-High-99"
+  ],
+  [
+   "Weaver Lake Park (upper)",
+   "https://www.maplegrovemn.gov/Facilities/Facility/Details/Weaver-Lake-Park-Upper-51"
+  ]
+ ],
+ "source_from": "the City of Maple Grove",
+ "source_note": "We also counted every court on aerial photos from April 2026.",
+ "sources_differ": [
+  "Teal Lake Park: the city's page lists three courts, two of them shared with pickleball; the April 2026 photo shows two tennis courts, one with pickleball lines, and the city's 2024 table also says two.",
+  "Woodcrest Park: the city's page gives ZIP code 55311, but the court is in 55369."
+ ],
+ "labels": [
+  [
+   "Bass Lake Rd",
+   45.0838,
+   -93.49
+  ],
+  [
+   "Weaver Lake Rd",
+   45.1027,
+   -93.48
+  ],
+  [
+   "Co Rd 81",
+   45.144,
+   -93.47
+  ],
+  [
+   "Hemlock Ln N",
+   45.1002,
+   -93.424
+  ],
+  [
+   "93rd Ave N",
+   45.1234,
+   -93.483
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Maple Grove Senior High",
+   "area": "Tennis only",
+   "lat": 45.1345284,
+   "lon": -93.4614615,
+   "address": "9800 Fernbrook Ln N",
+   "zip": "55369",
+   "courts": 8,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Maple-Grove-Senior-High-99",
+   "note": "The most courts in one place"
+  },
+  {
+   "name": "Donahue North Park",
+   "area": "Tennis only",
+   "lat": 45.0769144,
+   "lon": -93.4568484,
+   "address": "6632 Annapolis Ln N",
+   "zip": "55311",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Donahue-North-Park-77",
+   "note": "Restrooms"
+  },
+  {
+   "name": "Fish Lake Woods Park",
+   "area": "Tennis only",
+   "lat": 45.0909324,
+   "lon": -93.4553452,
+   "address": "7510 Berkshire Way",
+   "zip": "55311",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Fish-Lake-Woods-Park-83"
+  },
+  {
+   "name": "Forestview Ponds Park",
+   "area": "Tennis only",
+   "lat": 45.1327032,
+   "lon": -93.4322421,
+   "address": "9742 Hemlock Ln N",
+   "zip": "55369",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Forestview-Ponds-Park-84"
+  },
+  {
+   "name": "Kerber Park",
+   "area": "Tennis only",
+   "lat": 45.118704,
+   "lon": -93.4516275,
+   "address": "9095 Elm Creek Blvd N",
+   "zip": "55369",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Kerber-Park-92",
+   "note": "Restrooms"
+  },
+  {
+   "name": "Scott/Jonquil Meadows Park",
+   "area": "Tennis only",
+   "lat": 45.1177606,
+   "lon": -93.4317468,
+   "address": "12010 90th Ave N",
+   "zip": "55369",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/ScottJonquil-Meadows-Park-43"
+  },
+  {
+   "name": "Elm Creek Elementary",
+   "area": "Tennis only",
+   "lat": 45.131163,
+   "lon": -93.4091459,
+   "address": "9820 Revere Ln N",
+   "zip": "55369",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Elm-Creek-Elementary-81",
+   "note": "Two pickleball courts next to it. Restrooms"
+  },
+  {
+   "name": "Hemlock Ponds Park",
+   "area": "Tennis only",
+   "lat": 45.0856117,
+   "lon": -93.4343114,
+   "address": "7224 Willow Rd N",
+   "zip": "55369",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Hemlock-Ponds-Park-88"
+  },
+  {
+   "name": "Maple Grove Middle School",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.0817703,
+   "lon": -93.4257881,
+   "address": "7000 Hemlock Ln N",
+   "zip": "55369",
+   "courts": 5,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Maple-Grove-Middle-School-98",
+   "pickleball": 5,
+   "note": "Restrooms"
+  },
+  {
+   "name": "Weaver Lake Park (upper)",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.104072,
+   "lon": -93.5003884,
+   "address": "17270 82nd Ave N",
+   "zip": "55311",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Weaver-Lake-Park-Upper-51",
+   "pickleball": 4,
+   "note": "Up on 82nd Avenue, not down at the beach"
+  },
+  {
+   "name": "Basswood Park",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.0735765,
+   "lon": -93.4750137,
+   "address": "15234 Bass Lake Rd",
+   "zip": "55311",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Basswood-Park-70",
+   "pickleball": 2
+  },
+  {
+   "name": "Boundary Creek Park",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.1468874,
+   "lon": -93.4133257,
+   "address": "10122 104th Ave N",
+   "zip": "55369",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Boundary-Creek-Park-72",
+   "pickleball": 1,
+   "note": "Restrooms"
+  },
+  {
+   "name": "Cedar Island Elementary",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.0774287,
+   "lon": -93.4330915,
+   "address": "6777 Hemlock Ln N",
+   "zip": "55369",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Cedar-Island-Elementary-42",
+   "pickleball": 2,
+   "note": "Restrooms"
+  },
+  {
+   "name": "Gleason Fields",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.0748812,
+   "lon": -93.5195513,
+   "address": "18815 67th Ave N",
+   "zip": "55311",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Gleason-Fields-45",
+   "pickleball": 1,
+   "note": "Two more courts here are just for pickleball. Restrooms"
+  },
+  {
+   "name": "Rush Creek Elementary",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.1137267,
+   "lon": -93.5157732,
+   "address": "8801 County Road 101",
+   "zip": "55311",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Rush-Creek-Elementary-50",
+   "pickleball": 1
+  },
+  {
+   "name": "Teal Lake Park",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.1281618,
+   "lon": -93.4418026,
+   "address": "9598 Rosewood Ln N",
+   "zip": "55369",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Teal-Lake-Park-48",
+   "pickleball": 1,
+   "note": "New surface in the April 2026 photo"
+  },
+  {
+   "name": "Goldenrod Marsh Park",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.0962688,
+   "lon": -93.4695294,
+   "address": "7777 W Fish Lake Rd",
+   "zip": "55311",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Goldenrod-Marsh-Park-86",
+   "pickleball": 1
+  },
+  {
+   "name": "Woodcrest Park",
+   "area": "Some or all courts have pickleball lines too",
+   "lat": 45.0784889,
+   "lon": -93.404926,
+   "address": "6800 Magda Dr",
+   "zip": "55369",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.maplegrovemn.gov/Facilities/Facility/Details/Woodcrest-Park-74",
+   "pickleball": 1
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Osseo Senior High School": "8 courts, on the city's 2019 park map but not on its current court list; no word on public hours",
+  "Court beside a townhouse pool near Hemlock Ln and 65th Ave N": "1 court, looks private",
+  "Lakeview Knolls and Central Park": "Pickleball only"
+ }
+}
