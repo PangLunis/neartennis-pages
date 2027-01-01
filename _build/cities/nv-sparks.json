@@ -1,0 +1,211 @@
+{
+ "city": "Sparks",
+ "state": "NV",
+ "gov": "the City of Sparks",
+ "checked": "2026-12-31",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Sparks, Nevada: map, lights and pickleball lines",
+  "desc": "{courts} public tennis courts at {parks} parks in Sparks, Nevada: which have lights, which share pickleball lines, when the parks close and how walking on works. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Sparks, Nevada. Ten of them have lights, two each at Oppio, Burgess, Shelly, Longford and Aimone parks.",
+  "sub": "The city doesn't rent out its tennis courts. They're first come, first served.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights"
+ },
+ "book": {
+  "url": "https://www.sparksnv.gov/recreation/parks_facilities/park_facility_rentals.php",
+  "text": "The city's park rental rules",
+  "phone": "775-353-2376"
+ },
+ "rules": [
+  [
+   "Walking on",
+   "Sparks only rents out Sparks Marina Park and its sports fields. Everything else in the city's parks is first come, first served, and we didn't find a fee for the tennis courts."
+  ],
+  [
+   "Hours",
+   "City code closes these parks from 10 p.m. to 6 a.m. every day. We didn't find out when the court lights go off."
+  ],
+  [
+   "Pickleball",
+   "Oppio Park and Burgess Park each have four courts just for pickleball, next to the tennis courts. At Longford Park and Aimone Park the city says the tennis courts are marked for pickleball too."
+  ],
+  [
+   "Handball, not tennis",
+   "Some maps show a tennis court at Poulakidas Park and Willowcreek Park. Those are handball courts."
+  ],
+  [
+   "School courts",
+   "Reed High School and Hug High School have tennis courts, but we found nothing official about public play on them, so they aren't on this page."
+  ],
+  [
+   "Indoor tennis",
+   "We haven't found any indoor tennis courts in Sparks or Reno."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Sparks: find a park or facility",
+   "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php"
+  ],
+  [
+   "City of Sparks: park and facility rentals",
+   "https://www.sparksnv.gov/recreation/parks_facilities/park_facility_rentals.php"
+  ],
+  [
+   "City of Sparks park projects, April 2023, on Washoe County's site (PDF)",
+   "https://www.washoecounty.gov/parks/board_committees/2023/files/Parks%20Commission%20Project%20Briefing%204.25.2023_Sparks.pdf"
+  ],
+  [
+   "2 News: new courts at Oppio Park, August 2023",
+   "https://www.2news.com/news/new-pickleball-and-tennis-courts-in-sparks/video_96c311f4-dd01-5779-97d5-c9b131cc14b2.html"
+  ],
+  [
+   "City Rule Lookup: the Sparks city code on park hours",
+   "https://cityrulelookup.com/cities/sparks-nv/curfew"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos from May 2026.",
+ "sources_differ": [
+  "Oppio Park and Burgess Park: the city's park list says three tennis courts at each; the May 2026 photos show two for tennis and four for pickleball."
+ ],
+ "labels": [
+  [
+   "Prater Way",
+   39.5408,
+   -119.75
+  ],
+  [
+   "Greg St",
+   39.5229,
+   -119.7573
+  ],
+  [
+   "Los Altos Pkwy",
+   39.5736,
+   -119.7034
+  ],
+  [
+   "Sparks Blvd",
+   39.5897,
+   -119.7283
+  ],
+  [
+   "Vista Blvd",
+   39.607,
+   -119.6947
+  ],
+  [
+   "Wingfield Springs",
+   39.6208,
+   -119.6898
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Oppio Park",
+   "lat": 39.5525,
+   "lon": -119.7709,
+   "address": "2355 18th St",
+   "zip": "89431",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": "Resurfaced in 2023, with four pickleball courts alongside. The courts are on the Sullivan Lane side. You can park in the Sparks Middle School lot",
+   "lights": true
+  },
+  {
+   "name": "Burgess Park",
+   "lat": 39.5489,
+   "lon": -119.7533,
+   "address": "1605 Pyramid Way",
+   "zip": "89431",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": "Four pickleball courts alongside. Restrooms",
+   "lights": true
+  },
+  {
+   "name": "Shelly Park",
+   "lat": 39.55527,
+   "lon": -119.73425,
+   "address": "2901 N Truckee Ln",
+   "zip": "89434",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": "Restrooms",
+   "lights": true
+  },
+  {
+   "name": "Longford Park",
+   "lat": 39.54757,
+   "lon": -119.73828,
+   "address": "250 E Greenbrae Dr",
+   "zip": "89431",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": "",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Aimone Park",
+   "lat": 39.56125,
+   "lon": -119.74345,
+   "address": "55 Queen Way",
+   "zip": "89431",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": "",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Pah Rah Mountain Park",
+   "lat": 39.56436,
+   "lon": -119.7098,
+   "address": "1750 Shadow Ln",
+   "zip": "89434",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": "Restrooms"
+  },
+  {
+   "name": "Woodtrail Park",
+   "lat": 39.5469,
+   "lon": -119.70934,
+   "address": "1730 Golden Spike Dr",
+   "zip": "89434",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 1,
+   "url": "https://www.sparksnv.gov/recreation/parks_facilities/find_a_park_or_facility.php",
+   "note": ""
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Poulakidas Park and Willowcreek Park": "Handball courts",
+  "Edward C. Reed High School and Procter R. Hug High School": "No word on public use",
+  "Springland Village and three unnamed courts": "Private housing or not a public park"
+ }
+}
