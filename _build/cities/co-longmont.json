@@ -1,0 +1,211 @@
+{
+ "city": "Longmont",
+ "state": "CO",
+ "gov": "the City of Longmont",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Longmont, Colorado: map, lights and lessons",
+  "desc": "{courts} public tennis courts at {parks} parks in Longmont, Colorado: where they are, how late the lights stay on, lessons and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Longmont, Colorado. All six parks have lights, and ten of the courts are at Quail Campus.",
+  "sub": "We found no online booking for tennis, so walk on to an open court. Two of the parks may have courts booked in the afternoon.",
+  "lit_head": "Courts with lights",
+  "indoor_head": "Indoor tennis",
+  "indoor": "Longmont Athletic Club has four indoor courts and rents them to non-members. You pay ahead and call on the day you want to play."
+ },
+ "indoor_miles": 11,
+ "indoor_pages": [
+  [
+   "Colorado",
+   "/indoor-tennis/colorado/"
+  ]
+ ],
+ "book": {
+  "url": "https://longmontcolorado.gov/parks-and-natural-resources/pickleball-courts/",
+  "text": "The city's page on booking courts",
+  "phone": "303-774-4800"
+ },
+ "rules": [
+  [
+   "Lights and hours",
+   "The city says lighted tennis courts in its neighborhood parks stay open until 10 p.m. every day. Without lights, those parks close an hour after sunset. Quail Campus is open from 5 a.m. to 11 p.m. every day."
+  ],
+  [
+   "Booked courts",
+   "At Carr and Collyer parks the city takes reservations from noon to 5 p.m. every day, starting at 1 p.m. on Wednesdays, for $11 an hour. That's on its pickleball page, which doesn't say if tennis players can book the same way. Call 303-774-4800 to ask."
+  ],
+  [
+   "Groups",
+   "The ten courts at Quail Campus can be rented for tournaments and other group events. Call the city's sports office at 303-774-3527."
+  ],
+  [
+   "Lessons",
+   "The city teaches kids from age 5, teens and adults at Quail Campus. In summer 2026, four weeks of kids' lessons cost $66 to $88 if you live in Longmont and $82.50 to $110 if you don't. Adults paid $157.25 or $196.50. Look for 2027 prices in the city's next activity guide."
+  ],
+  [
+   "Pickleball instead",
+   "Clark Centennial Park and Hover Acres Park used to have tennis courts. They have pickleball courts now, so they aren't in our count."
+  ],
+  [
+   "School courts",
+   "We found nothing about free play at Longmont High or Skyline High, so their courts aren't in our count."
+  ],
+  [
+   "Private courts",
+   "Longmont Athletic Club's outdoor courts are for its members, and Fox Hill Club is private."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Longmont: Quail Campus Community Park",
+   "https://longmontcolorado.gov/facilities/quail-campus-community-park/"
+  ],
+  [
+   "City of Longmont: courts, reservations and fees",
+   "https://longmontcolorado.gov/parks-and-natural-resources/pickleball-courts/"
+  ],
+  [
+   "City of Longmont: park hours and lights",
+   "https://longmontcolorado.gov/news/city-council-approves-neighborhood-park-hours-changes-effective-june-4/"
+  ],
+  [
+   "City of Longmont: park rules",
+   "https://longmontcolorado.gov/parks-and-natural-resources/rules-and-regulations/"
+  ],
+  [
+   "City of Longmont: renting the Quail Campus courts",
+   "https://longmontcolorado.gov/recreation-services/locations/athletic-facility-rentals/"
+  ],
+  [
+   "City of Longmont: summer 2026 sports guide (PDF)",
+   "https://longmontcolorado.gov/wp-content/uploads/2026/04/smr26_sports.pdf"
+  ],
+  [
+   "Longmont Athletic Club: tennis",
+   "https://www.longmontathleticclub.com/adult-tennis"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We read the city's page for every park, and counted every court on aerial photos from November 2025. We saw the lights on those photos too, but haven't checked that they all work.",
+ "labels": [
+  [
+   "Hover St",
+   40.1769,
+   -105.1308
+  ],
+  [
+   "Main St",
+   40.1777,
+   -105.1024
+  ],
+  [
+   "Ken Pratt Blvd",
+   40.1525,
+   -105.1104
+  ],
+  [
+   "17th Ave",
+   40.1886,
+   -105.1258
+  ],
+  [
+   "9th Ave",
+   40.1741,
+   -105.1238
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Quail Campus Community Park",
+   "lat": 40.14756,
+   "lon": -105.0979,
+   "address": "310 Quail Rd",
+   "zip": "80501",
+   "courts": 10,
+   "lit": 10,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://longmontcolorado.gov/facilities/quail-campus-community-park/",
+   "note": "Next to the Longmont Recreation Center. The city's tennis lessons are here, and groups can rent the courts"
+  },
+  {
+   "name": "Affolter Park",
+   "lat": 40.14493,
+   "lon": -105.11615,
+   "address": "1400 Holly Ave",
+   "zip": "80501",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://longmontcolorado.gov/facilities/affolter-neighborhood-park/",
+   "note": "The practice wall has its own half court beside the other four",
+   "backboard": true
+  },
+  {
+   "name": "Carr Park",
+   "lat": 40.19532,
+   "lon": -105.1119,
+   "address": "1301 21st Ave",
+   "zip": "80501",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://longmontcolorado.gov/facilities/carr-neighborhood-park/",
+   "note": "The city lists these courts for pickleball too"
+  },
+  {
+   "name": "Pratt Park",
+   "lat": 40.18544,
+   "lon": -105.15089,
+   "address": "1540 Ithaca Ct",
+   "zip": "80503",
+   "courts": 4,
+   "lit": 4,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://longmontcolorado.gov/facilities/pratt-neighborhood-park/",
+   "note": "Kept for tennis, with no pickleball lines. Next to Longmont Estates Elementary School"
+  },
+  {
+   "name": "Collyer Park",
+   "lat": 40.16984,
+   "lon": -105.09701,
+   "address": "600 Collyer St",
+   "zip": "80501",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://longmontcolorado.gov/facilities/collyer-neighborhood-park/",
+   "note": "The city lists these courts for pickleball too. Tall trees shade them"
+  },
+  {
+   "name": "Dawson Park",
+   "lat": 40.19118,
+   "lon": -105.13872,
+   "address": "1757 Harvard St",
+   "zip": "80503",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://longmontcolorado.gov/facilities/dawson-neighborhood-park/",
+   "note": "By McIntosh Lake"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Clark Centennial Park, Hover Acres Park": "Tennis courts in the city's 2014 plan, pickleball only now",
+  "Longmont High, Skyline High": "6 and 4 courts; no word on free public use",
+  "Fox Hill Club": "2 courts, private club",
+  "40.1988,-105.1454": "2 courts that look like a homeowners' park (owner not confirmed)"
+ }
+}
