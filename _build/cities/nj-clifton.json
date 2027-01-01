@@ -1,0 +1,276 @@
+{
+ "city": "Clifton",
+ "state": "NJ",
+ "gov": "the City of Clifton",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Clifton, New Jersey: map, hours and pickleball lines",
+  "desc": "{courts} public tennis courts at {parks} city parks in Clifton, New Jersey: where they are, which share pickleball lines, when they're open and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Clifton, New Jersey. Albion Memorial, Holster, Ravine and Stefan Tatarenko parks have three each, and the other eight have two.",
+  "sub": "Almost all of them double as pickleball courts. The city says the shared courts are open from dawn to dusk, and you don't need a pickleball badge to use them.",
+  "day_head": "City park courts",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Clifton has no indoor courts that we know of. Maywood, Bogota and West Orange are the closest, all about six or seven miles away. You can rent a court at each of these without joining."
+ },
+ "indoor_miles": 10,
+ "indoor_pages": [
+  [
+   "New Jersey",
+   "/indoor-tennis/new-jersey/"
+  ]
+ ],
+ "book": {
+  "url": "https://cliftonnj.myrec.com/info/facilities/default.aspx",
+  "text": "City list of parks and courts",
+  "phone": "973-470-5956"
+ },
+ "rules": [
+  [
+   "Hours",
+   "The city says courts shared by tennis and pickleball are open every day from dawn to dusk, except when the Recreation Department has a program on them."
+  ],
+  [
+   "Sharing with pickleball",
+   "The city's 2025 plan says every tennis court except Ravine Park's can be used for pickleball too. Ravine's will match once that park is renovated."
+  ],
+  [
+   "Badges",
+   "You need a Clifton Pickleball Program Badge only on the pickleball-only courts, at Richardson Scale Park, Anzaldi Park and the Pickleball Arena. The shared courts don't need one."
+  ],
+  [
+   "Groups and teams",
+   "Organized play on the tennis courts needs a city permit. The form is on the recreation site, or call 973-470-5956."
+  ],
+  [
+   "Cost",
+   "We found no price on the city's pages for just walking on to play."
+  ],
+  [
+   "Lights",
+   "We couldn't confirm lights at any of the tennis courts, so plan on daylight."
+  ],
+  [
+   "Coming up",
+   "In 2025 Clifton's member of Congress asked for federal money for Holster Park. The plan includes new surfaces on the tennis courts. We didn't find a start date."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Clifton: Recreation Department",
+   "https://www.cliftonnj.org/220/Recreation"
+  ],
+  [
+   "Clifton Recreation: parks and courts",
+   "https://cliftonnj.myrec.com/info/facilities/default.aspx"
+  ],
+  [
+   "Clifton Recreation: 2026 court rules (PDF)",
+   "https://cliftonnj.myrec.com/forms/7009_clifton_court_rules_2026.pdf"
+  ],
+  [
+   "Clifton Recreation: park permit form (PDF)",
+   "https://cliftonnj.myrec.com/forms/5951_fillable__park_permit_request_packet.pdf"
+  ],
+  [
+   "City of Clifton: Open Space and Recreation Plan, December 2025 draft (PDF)",
+   "https://www.cliftonnj.org/DocumentCenter/View/28760/City-of-Clifton-Open-Space--Recreation-Plan-December-2025-Draft"
+  ],
+  [
+   "U.S. House: Holster Park funding request (PDF)",
+   "https://pou.house.gov/sites/evo-subsites/pou.house.gov/files/evo-media-document/city-of-clifton-holster-park-rehabilitation.pdf"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos from May 2025, and the total matches the 28 in the city's plan. Satellite pictures from December 2026 show courts at all twelve parks.",
+ "labels": [
+  [
+   "Route 3",
+   40.8404,
+   -74.161
+  ],
+  [
+   "Route 46",
+   40.8836,
+   -74.1421
+  ],
+  [
+   "Valley Rd",
+   40.8818,
+   -74.181
+  ],
+  [
+   "Van Houten Ave",
+   40.8659,
+   -74.1637
+  ],
+  [
+   "Clifton Ave",
+   40.8747,
+   -74.1433
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Albion Memorial Park",
+   "lat": 40.88916,
+   "lon": -74.17313,
+   "address": "201 Maplewood Ave",
+   "zip": "07013",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14731&AreaID=14747",
+   "note": "Pickleball lines on all three"
+  },
+  {
+   "name": "Holster Park",
+   "lat": 40.85917,
+   "lon": -74.18548,
+   "address": "699 Grove St",
+   "zip": "07013",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14861&AreaID=14864",
+   "note": "Pickleball lines on all three. The courts sit well back from Grove St. The city wants to resurface them, so call before a special trip"
+  },
+  {
+   "name": "Ravine Park",
+   "lat": 40.8784,
+   "lon": -74.17211,
+   "address": "101 Rutgers Pl",
+   "zip": "07013",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14740&AreaID=14741",
+   "note": "The only courts without pickleball lines. They have an older red and green surface. The recreation site says two courts, but we counted three from the air"
+  },
+  {
+   "name": "Stefan Tatarenko Memorial Park",
+   "lat": 40.86807,
+   "lon": -74.17437,
+   "address": "55 Broadale Ave",
+   "zip": "07013",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14717&AreaID=14739",
+   "note": "Used to be called Robin Hood Park. The recreation site takes requests for these courts once you log in"
+  },
+  {
+   "name": "Chelsea Memorial Park",
+   "lat": 40.84716,
+   "lon": -74.16043,
+   "address": "51 Brighton Rd",
+   "zip": "07012",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14839&AreaID=14952",
+   "note": "Pickleball lines on both"
+  },
+  {
+   "name": "Dudiak Park",
+   "lat": 40.87625,
+   "lon": -74.18132,
+   "address": "25 Stony Hill Rd",
+   "zip": "07013",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14735&AreaID=14781",
+   "note": "Pickleball lines on both"
+  },
+  {
+   "name": "Dunney Park",
+   "lat": 40.83481,
+   "lon": -74.13567,
+   "address": "82 Cherry St",
+   "zip": "07014",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14834&AreaID=14836",
+   "note": "Rebuilt since spring 2025, when the old courts had been stripped"
+  },
+  {
+   "name": "Latteri Park",
+   "lat": 40.8455,
+   "lon": -74.14935,
+   "address": "81 Allwood Pl",
+   "zip": "07012",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14874&AreaID=14876",
+   "note": "Pickleball lines on both"
+  },
+  {
+   "name": "Main Memorial Park",
+   "lat": 40.88167,
+   "lon": -74.1476,
+   "address": "1395 Main Ave",
+   "zip": "07011",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14723&AreaID=14786",
+   "note": "Pickleball lines on both"
+  },
+  {
+   "name": "Oak Ridge Park",
+   "lat": 40.86092,
+   "lon": -74.16462,
+   "address": "1061 Clifton Ave",
+   "zip": "07013",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14737&AreaID=14738",
+   "note": "New in 2023, when the city rebuilt the park"
+  },
+  {
+   "name": "Sperling Park",
+   "lat": 40.8606,
+   "lon": -74.15566,
+   "address": "295 Speer Ave",
+   "zip": "07013",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/details.aspx?FacilityID=14820",
+   "note": "The recreation site leaves these out, but they're in the city's 2025 plan and we can see them from the air"
+  },
+  {
+   "name": "Surgent Park",
+   "lat": 40.86817,
+   "lon": -74.18997,
+   "address": "963 Valley Rd",
+   "zip": "07013",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://cliftonnj.myrec.com/info/facilities/area_info.aspx?FacilityID=14918&AreaID=14922",
+   "note": "Pickleball lines on both. The courts are behind the parking lot"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Richardson Scale Park, Anzaldi Park, Pickleball Arena": "Pickleball only",
+  "Old courts by the railroad off Van Houten Ave (56a49051 in our list)": "Overgrown and abandoned on the 2025 photo"
+ }
+}
