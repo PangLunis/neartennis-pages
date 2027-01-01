@@ -1,0 +1,223 @@
+{
+ "city": "Columbia",
+ "state": "MO",
+ "gov": "the City of Columbia",
+ "checked": "2027-01-01",
+ "parks_word": "places",
+ "words": {
+  "title": "Public tennis courts in Columbia, Missouri: map, lights and booking",
+  "desc": "{courts} public tennis courts at {parks} places in Columbia, Missouri: which have lights, which you can reserve, what it costs and where the city's lessons are. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} places in Columbia, Missouri. Twenty-six of them have lights, at three places.",
+  "sub": "You can reserve a court at Cosmo, Cosmo-Bethel and Fairview for $15 an hour. At the other city parks, it's first come, first served.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights"
+ },
+ "book": {
+  "url": "https://www.como.gov/parks-and-recreation/reservable-tennis-courts/",
+  "text": "Courts you can reserve, and prices",
+  "phone": "573-874-7706",
+  "more": [
+   [
+    "Courts in St. Louis",
+    "/tennis-courts/missouri/st-louis/"
+   ],
+   [
+    "Courts in Kansas City",
+    "/tennis-courts/missouri/kansas-city/"
+   ],
+   [
+    "Courts in Springfield",
+    "/tennis-courts/missouri/springfield/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Reserving a court",
+   "Call 573-874-7706 to reserve courts 5 to 12 at Cosmo-Bethel, any of the eight at Cosmo Park or the four at Fairview. Courts 1 to 4 at Cosmo-Bethel are reserved through Rock Bridge High School."
+  ],
+  [
+   "What it costs",
+   "$15 an hour for a court, $60 for a court all day, or $99 for four courts all day."
+  ],
+  [
+   "If it rains",
+   "The rainout line is 573-874-7663. If rain cancels your reservation, call 573-874-7706 the next business day to move it. Otherwise you don't get your money back."
+  ],
+  [
+   "Hours",
+   "Cosmo Park is open from 6 a.m. to midnight. The other city parks here are open from 6 a.m. to 11 p.m. We found no posted times for the court lights."
+  ],
+  [
+   "Work at Cosmo-Bethel",
+   "The city plans to resurface all 12 courts and put new lights on courts 1 to 4. It asked for bids in spring 2026. We found no start or finish date, so check before you drive over."
+  ],
+  [
+   "Albert-Oakland Park",
+   "The city's page for this park still mentions a tennis court, but it's gone. The area was rebuilt for pickleball in 2025 and 2026."
+  ],
+  [
+   "Lessons",
+   "The city's group lessons are at Shepard Boulevard Park, for kids 6 and up and adults. The fall 2026 sessions cost $60. We haven't seen the 2027 dates yet."
+  ],
+  [
+   "Indoor tennis",
+   "We didn't find an indoor court in Columbia that says it's open to the public. The University of Missouri has an indoor tennis center, so ask the university before you go."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Columbia: parks with tennis courts",
+   "https://www.como.gov/park-feature/tennis-courts/"
+  ],
+  [
+   "City of Columbia: reservations and prices",
+   "https://www.como.gov/parks-and-recreation/reservable-tennis-courts/"
+  ],
+  [
+   "City of Columbia: Cosmo-Bethel courts",
+   "https://www.como.gov/contacts/cosmo-bethel-tennis-courts/"
+  ],
+  [
+   "City of Columbia: Cosmo-Bethel resurfacing plan",
+   "https://beheard.como.gov/cosmo-bethel-park-tennis-court-improvements"
+  ],
+  [
+   "City of Columbia: Albert-Oakland Park",
+   "https://www.como.gov/parks/albert-oakland-park/"
+  ],
+  [
+   "City of Columbia: fall 2026 programs and lessons",
+   "https://www.como.gov/parks-and-recreation/leisure-times-fall-2026/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We counted every court on aerial photos from February 2026. The city's price list says courts 9 to 12 at Cosmo-Bethel have no lights, but its page about the courts says all 12 do, and we saw light poles around all of them. At Hickman we saw the lights on the photo, but haven't checked that the public can use them at night.",
+ "labels": [
+  [
+   "Downtown",
+   38.95163,
+   -92.3296
+  ],
+  [
+   "University of Missouri",
+   38.938,
+   -92.3288
+  ],
+  [
+   "Columbia Mall",
+   38.9639,
+   -92.375
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Cosmo-Bethel Park",
+   "lat": 38.90356,
+   "lon": -92.34219,
+   "address": "4500 Bethel St",
+   "zip": "65203",
+   "courts": 12,
+   "lit": 12,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/cosmo-bethel-park/",
+   "note": "Three sets of four courts around a small shelter. Resurfacing is planned for all 12 and we found no dates, so call 573-874-7706 before you go"
+  },
+  {
+   "name": "Rapp Tennis Courts at Cosmo Park",
+   "lat": 38.970997,
+   "lon": -92.368284,
+   "address": "1615 Business Loop 70 W",
+   "zip": "65202",
+   "courts": 8,
+   "lit": 8,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/columbia-cosmopolitan-recreation-area/",
+   "note": "Right by the parking lot on Business Loop 70. Lined for kids 10 and under too"
+  },
+  {
+   "name": "Hickman High School",
+   "lat": 38.962008,
+   "lon": -92.329858,
+   "address": "1104 N Providence Rd",
+   "zip": "65203",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/hickman-high-school/",
+   "note": "Open to the public after school hours, when the school isn't using them"
+  },
+  {
+   "name": "Fairview Park",
+   "lat": 38.942021,
+   "lon": -92.382043,
+   "address": "1001 Fairview Rd",
+   "zip": "65203",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/fairview-park-school/",
+   "note": "In the woods beside Fairview Elementary School. Resurfaced in spring 2025. Two courts have shorter lines for kids",
+   "backboard": true
+  },
+  {
+   "name": "Philips Park",
+   "lat": 38.901954,
+   "lon": -92.291074,
+   "address": "4251 Philips Farm Rd",
+   "zip": "65201",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/philips-park/",
+   "note": "Across the road from the Columbia Sports Fieldhouse, which is the address here. Four pickleball courts are next to them"
+  },
+  {
+   "name": "Rock Quarry Park",
+   "lat": 38.911017,
+   "lon": -92.311217,
+   "address": "2002 Grindstone Pkwy",
+   "zip": "65201",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/rock-quarry-park/",
+   "note": "The courts looked worn, with cracks, on a February 2026 photo",
+   "pickleball": 2
+  },
+  {
+   "name": "Shepard Boulevard Park",
+   "lat": 38.936903,
+   "lon": -92.295628,
+   "address": "2717 Shepard Blvd",
+   "zip": "65201",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.como.gov/parks/shepard-boulevard-park-school/",
+   "note": "Shared with Shepard Boulevard Elementary School. City tennis lessons are held here",
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Albert-Oakland Park": "Tennis court removed for pickleball, 2025-26",
+  "Battle High School": "8 courts, no public-use statement found",
+  "University of Missouri and Stephens College": "College courts",
+  "Country Club of Missouri, swim clubs, neighborhoods": "Private"
+ }
+}
