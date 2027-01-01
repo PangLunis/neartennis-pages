@@ -1,6 +1,6 @@
 {
- "version": 2027010108,
- "generated": "2027-01-01T06:37:05",
+ "version": 2027010109,
+ "generated": "2027-01-01T08:56:14",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -12144,7 +12144,7 @@
     "publicPlayNote": "Non-members can join drop-in drills ($39), round robins ($20-$22) and Friday mixers ($25). You need a membership to rent a court. The site also mentions a daily membership fee, so ask.",
     "accessLabel": "Drills and round robins",
     "nonMemberRate": null,
-    "hours": "Mon-Wed 9am-9pm, Thu 6:30am-9pm, Fri 9am-10pm, Sat 9am-8pm, Sun 9am-4pm",
+    "hours": "Mon-Wed 9am-9pm, Thu 6:30am-9pm, Fri 9am-10pm, Sat 9am-8pm, Sun 9am-8pm",
     "seasonal": "34-week indoor season",
     "indoor": true,
     "indoorCourts": 4,
@@ -12152,10 +12152,10 @@
      "VersaTurf hard"
     ],
     "phone": null,
-    "website": "http://tuscaroratennis.com",
+    "website": "https://www.tennisfrederick.com/",
     "bookingURL": null,
-    "sourceURL": "http://tuscaroratennis.com/services",
-    "checked": "2026-12-10",
+    "sourceURL": "https://www.tennisfrederick.com/services",
+    "checked": "2027-01-01",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -46002,7 +46002,7 @@
     "publicPlay": "yes",
     "publicPlayNote": "City courts can be reserved by phone or in person for $9 per hour (residents) or $12 per hour (non-residents).",
     "accessLabel": null,
-    "nonMemberRate": "$12/hr",
+    "nonMemberRate": null,
     "hours": null,
     "seasonal": null,
     "indoor": false,
@@ -50608,9 +50608,53 @@
    }
   },
   {
-   "id": "jack-coleman-tennis-center-garland",
-   "name": "Jack Coleman Tennis Center",
+   "id": "bob-day-tennis-center-garland",
+   "name": "Bob Day Tennis Center",
    "aliases": [
+    "Tuckerville Park"
+   ],
+   "lat": 32.91414,
+   "lon": -96.60579,
+   "address": "1801 TX-66, Garland, TX 75040",
+   "facts": {
+    "factId": "bob-day-tennis-center-garland",
+    "name": "Bob Day Tennis Center",
+    "publicPlay": "yes",
+    "publicPlayNote": "City tennis center, 12 outdoor courts, opened in March 2026. Anyone can make an account and book up to 3 days ahead (today counts as one) for up to 90 minutes. Not a member? Ask for the price when you book.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Mon-Fri 7:30AM-10PM · Sat-Sun 7:30AM-9PM",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "(972) 205-2977",
+    "website": "https://www.impactactivities.com/bobday",
+    "bookingURL": null,
+    "sourceURL": "https://www.impactactivities.com/bobday",
+    "checked": "2027-01-01",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$25",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$54",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "Individual $69.99, Family $99.99",
+    "duesNote": "Good at all Impact Activities centers in Texas: a free outdoor court for 90 minutes a day, booked up to 8 days ahead. New memberships are on sale again from January 4, 2027.",
+    "duesURL": "https://www.impactactivities.com/bobday/membership"
+   }
+  },
+  {
+   "id": "jack-coleman-tennis-center-garland",
+   "name": "Jack Coleman Pickleball & Tennis Center",
+   "aliases": [
+    "Jack Coleman Tennis Center",
     "Garland Tennis Center"
    ],
    "lat": 32.890212,
@@ -50618,25 +50662,36 @@
    "address": "845 Briarwood Dr, Garland, TX 75041",
    "facts": {
     "factId": "jack-coleman-tennis-center-garland",
-    "name": "Jack Coleman Tennis Center",
+    "name": "Jack Coleman Pickleball & Tennis Center",
     "publicPlay": "yes",
-    "publicPlayNote": "6 tennis courts open for reservations and drop-in play; courts are reserved by the hour through the Impact Activities app or front desk.",
+    "publicPlayNote": "6 outdoor tennis courts. $3 a person for 30, 60 or 90 minutes, paid at the front desk. Pick a time on its website, up to 3 days ahead (today counts as one).",
     "accessLabel": null,
     "nonMemberRate": null,
-    "hours": "Mon-Fri 7am-12pm & 4:30pm-10pm, Sat-Sun 7am-9pm",
+    "hours": "Mon-Fri 7AM-12PM & 4:30PM-10PM · Sat-Sun 7AM-9PM",
     "seasonal": null,
     "indoor": false,
     "indoorCourts": null,
     "surfaces": null,
-    "phone": "972-205-2778",
+    "phone": "(972) 205-2778",
     "website": "https://www.impactactivities.com/jackcoleman",
-    "bookingURL": null,
-    "sourceURL": "https://www.impactactivities.com/jackcoleman",
-    "checked": "2026-12-16",
-    "dues": null,
-    "initiationFee": null,
-    "duesNote": null,
-    "duesURL": null
+    "bookingURL": "https://www.impactactivities.com/jackcoleman/reserve",
+    "sourceURL": "https://www.impactactivities.com/jackcoleman/reserve",
+    "checked": "2027-01-01",
+    "dues": [
+     {
+      "plan": "Individual",
+      "price": "$25",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$54",
+      "period": "month"
+     }
+    ],
+    "initiationFee": "Individual $69.99, Family $99.99",
+    "duesNote": "Good at all Impact Activities centers in Texas: a free outdoor court for 90 minutes a day, booked up to 8 days ahead. New memberships are on sale again from January 4, 2027.",
+    "duesURL": "https://www.impactactivities.com/jackcoleman/membership"
    }
   },
   {

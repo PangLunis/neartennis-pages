@@ -1,0 +1,237 @@
+{
+ "city": "Garland",
+ "state": "TX",
+ "gov": "the City of Garland",
+ "checked": "2027-01-01",
+ "parks_word": "places",
+ "groups": [
+  "City tennis centers",
+  "Free city parks"
+ ],
+ "words": {
+  "title": "Public tennis courts in Garland, Texas: map, lights, prices",
+  "desc": "{courts} public tennis courts at {parks} places in Garland, Texas: the new Bob Day Tennis Center, Jack Coleman and four free city parks, with lights, prices and how to book. Checked {date}.",
+  "lead": "{courts} public courts at {parks} places in Garland, Texas. Bob Day Tennis Center, which opened in March 2026, has 12 of them.",
+  "sub": "You pay to play at the two city tennis centers. Courts at the four parks are free and first come, first served.",
+  "indoor_head": "Closest indoor courts",
+  "indoor": "We don't know of an indoor club in Garland. This is the closest one we found that takes players who aren't members."
+ },
+ "indoor_miles": 19,
+ "indoor_pages": [
+  [
+   "Texas",
+   "/indoor-tennis/texas/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.garlandtx.gov/1942/Tennis-Pickleball",
+  "text": "The city's tennis page",
+  "phone": "972-205-2750",
+  "more": [
+   [
+    "Bob Day Tennis Center",
+    "https://www.impactactivities.com/bobday"
+   ],
+   [
+    "Reserve at Jack Coleman",
+    "https://www.impactactivities.com/jackcoleman/reserve"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Free park courts",
+   "Walk on. The city says these courts are first come, first served, from 6 a.m. to 10 p.m. every day."
+  ],
+  [
+   "Bob Day Tennis Center",
+   "Reserve a court or drop in. It's open 7:30 a.m. to 10 p.m. on weekdays and 7:30 a.m. to 9 p.m. on weekends. You pay to play, but we couldn't find the price online, so ask at 972-205-2977."
+  ],
+  [
+   "Jack Coleman",
+   "$3 a person, for 30, 60 or 90 minutes. Pick a time on its website and pay at the front desk. It's open 7 a.m. to noon and 4:30 to 10 p.m. on weekdays, and 7 a.m. to 9 p.m. on weekends."
+  ],
+  [
+   "Booking at the two centers",
+   "Without a membership you can book up to 3 days ahead, counting today. Members get 8 days. A booking lasts up to 90 minutes, and each person can have one per day. Every player needs an online account and a signed waiver."
+  ],
+  [
+   "A new booking system",
+   "Both centers move to a system called CourtReserve on January 4, 2027. If you aren't a member, you'll need to make a new account there. Each booking will need at least two players, each with their own account."
+  ],
+  [
+   "If you can't make it",
+   "Cancel at least 24 hours ahead. Without a membership, you're charged if you cancel late or don't show up. Check in within 15 minutes of your start time, or the center can give the court away."
+  ],
+  [
+   "Membership",
+   "$25 a month for one person or $54 for a family, plus a fee to join of $69.99 or $99.99. It includes a free outdoor court for 90 minutes a day at every Impact Activities center in Texas. Sales start again on January 4, 2027."
+  ],
+  [
+   "Central Park",
+   "The four courts here are closed for renovations, so they aren't in our count."
+  ],
+  [
+   "More park work is coming",
+   "The city plans to resurface the courts at Central, Bradfield, Cullom and Groves parks, add pickleball lines and improve the lights. It was still in design when we checked, so a park could close for a while."
+  ],
+  [
+   "Pickleball",
+   "Jack Coleman has 18 pickleball courts. Holford Park has three outdoor ones, and they're free."
+  ],
+  [
+   "School courts",
+   "Some Garland schools have courts too. We couldn't find a page that says when the public can use them, so they aren't in our count."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis and pickleball courts",
+   "https://www.garlandtx.gov/1942/Tennis-Pickleball"
+  ],
+  [
+   "parks news",
+   "https://www.garlandtx.gov/4063/Parks-Recreation"
+  ],
+  [
+   "Bob Day Tennis Center",
+   "https://www.impactactivities.com/bobday"
+  ],
+  [
+   "Jack Coleman courts and price",
+   "https://www.impactactivities.com/jackcoleman/reserve"
+  ]
+ ],
+ "source_from": "the City of Garland and Impact Activities, which runs both tennis centers",
+ "source_note": "We counted the courts on aerial photos from October 2025, except at Jack Coleman. The city's page still lists 13 tennis courts there. It reopened in October 2026 with six for tennis and 18 for pickleball, so we use six.",
+ "labels": [
+  [
+   "TX-66",
+   32.90884,
+   -96.62683
+  ],
+  [
+   "Bush Turnpike",
+   32.97064,
+   -96.65051
+  ],
+  [
+   "Broadway Blvd",
+   32.86696,
+   -96.60768
+  ],
+  [
+   "I-30",
+   32.84912,
+   -96.57281
+  ],
+  [
+   "Northwest Hwy",
+   32.86108,
+   -96.64246
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Bob Day Tennis Center",
+   "lat": 32.91414,
+   "lon": -96.60579,
+   "address": "1801 State Highway 66",
+   "zip": "75040",
+   "courts": 12,
+   "lit": 12,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.impactactivities.com/bobday",
+   "area": "City tennis centers",
+   "phone": "972-205-2977",
+   "note": "Opened in March 2026 at Tuckerville Park. Two of the courts have terraced seating. There's a pro shop with restrooms and showers"
+  },
+  {
+   "name": "Jack Coleman Pickleball & Tennis Center",
+   "lat": 32.89042,
+   "lon": -96.6417,
+   "address": "845 Briarwood Dr",
+   "zip": "75041",
+   "courts": 6,
+   "lit": 6,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.impactactivities.com/jackcoleman",
+   "area": "City tennis centers",
+   "phone": "972-205-2778",
+   "book": "https://www.impactactivities.com/jackcoleman/reserve",
+   "note": "$3 a person for 30, 60 or 90 minutes, paid at the front desk. In Rick Oden Park, with 18 pickleball courts. Closed from noon to 4:30 on weekdays"
+  },
+  {
+   "name": "Bradfield Park",
+   "lat": 32.92106,
+   "lon": -96.62118,
+   "address": "1220 Castle Dr",
+   "zip": "75040",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.garlandtx.gov/Facilities/Facility/Details/Bradfield-Park-21",
+   "area": "Free city parks",
+   "note": "The park's recreation center closed in September 2026, but the city still lists these courts"
+  },
+  {
+   "name": "Cullom Park",
+   "lat": 32.92396,
+   "lon": -96.64607,
+   "address": "1310 Travis St",
+   "zip": "75040",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.garlandtx.gov/Facilities/Facility/Details/Cullom-Park-27",
+   "area": "Free city parks",
+   "note": "The paint looked badly worn in an October 2025 photo"
+  },
+  {
+   "name": "Winters Park",
+   "lat": 32.9524,
+   "lon": -96.6523,
+   "address": "1330 Spring Creek Dr",
+   "zip": "75040",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.garlandtx.gov/Facilities/Facility/Details/Winters-Park-72",
+   "area": "Free city parks",
+   "note": "About 1,000 feet west of the softball fields. The city's tennis page says these have lights, and the photo shows the poles, but the city's park map says they don't. Look before you plan a night game"
+  },
+  {
+   "name": "Groves Park",
+   "lat": 32.92625,
+   "lon": -96.67655,
+   "address": "1510 Bobbie Ln",
+   "zip": "75042",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 2,
+   "url": "https://www.garlandtx.gov/Facilities/Facility/Details/Groves-Park-39",
+   "area": "Free city parks",
+   "note": "By the baseball fields, with a parking lot next to the courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Central Park": "4 courts, closed for renovations",
+  "Lou Huff Park": "1 court in the October 2025 photo; the park is being rebuilt and the court becomes a futsal court",
+  "Holford Park": "Three pickleball courts, no tennis",
+  "O'Banion Middle School, South Garland, North Garland and Lakeview Centennial high schools and others": "No page says when the public can use them",
+  "SpringPark and other neighborhood or apartment courts": "Private"
+ }
+}
