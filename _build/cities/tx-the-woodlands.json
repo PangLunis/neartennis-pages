@@ -1,0 +1,506 @@
+{
+ "city": "The Woodlands",
+ "state": "TX",
+ "gov": "The Woodlands Township",
+ "runs": "The township",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "groups": [
+  "Grogan's Mill",
+  "Cochran's Crossing",
+  "Panther Creek",
+  "Alden Bridge",
+  "Indian Springs",
+  "Sterling Ridge",
+  "Creekside Park",
+  "College Park"
+ ],
+ "locality": {
+  "Grogan's Mill": "The Woodlands",
+  "Cochran's Crossing": "The Woodlands",
+  "Panther Creek": "The Woodlands",
+  "Alden Bridge": "The Woodlands",
+  "Indian Springs": "The Woodlands",
+  "Sterling Ridge": "The Woodlands",
+  "Creekside Park": "The Woodlands",
+  "College Park": "The Woodlands"
+ },
+ "words": {
+  "title": "Public tennis courts in The Woodlands, Texas: map, lights and fees",
+  "desc": "{courts} public tennis courts at {parks} parks in The Woodlands, Texas. Which have lights, which have pickleball lines, how to reserve and what it costs. Checked {date}.",
+  "lead": "{courts} public courts at {parks} parks in The Woodlands. All have lights except the two at Mystic Forest.",
+  "sub": "Walk on when a court is open, or reserve one. It's $10 or $12 an hour for residents and $24 for everyone else."
+ },
+ "book": {
+  "url": "https://www.thewoodlandsparks.com/Recreation/Tennis",
+  "text": "See the township's tennis page",
+  "phone": "281-210-3950",
+  "more": [
+   [
+    "Court guide (PDF)",
+    "https://www.thewoodlandsparks.com/files/sharedassets/parks/v/1/documents/recreation/the-woodlands-township-court-numbers-2026.pdf"
+   ],
+   [
+    "Courts in Houston",
+    "/tennis-courts/texas/houston/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Open courts are first come, first served, and we found no charge for walking on. You have to give up the court if someone has reserved it, or if a township lesson or league needs it."
+  ],
+  [
+   "How to reserve",
+   "Call 281-210-3950 or 281-516-7348. You can also reserve online, up to 24 hours before you play. By phone you can book further ahead. September to December opens on the second Monday in August, January to May on the second Monday in December, and June to August on the second Monday in April."
+  ],
+  [
+   "What it costs",
+   "To reserve, residents pay $10 an hour. It's $12 on weekdays from 8 a.m. to 1 p.m. and from 5 to 8 in the evening. People who live outside The Woodlands pay $24 an hour at any time."
+  ],
+  [
+   "If you cancel",
+   "Cancel at least 24 hours ahead and you get a credit for next time. With 10 days' notice you get your money back, minus $5."
+  ],
+  [
+   "Hours and lights",
+   "Courts open at 7 a.m. and the lighted ones close at 11 at night. Mystic Forest has no lights, and its park closes at dusk."
+  ],
+  [
+   "Parking and restrooms",
+   "Some neighborhood parks have no parking, and the township asks people not to park on the grass. Its pages don't list parking at Avalon, Copper Sage or Pepperdale. Capstone, Copper Sage, Mystic Forest and Pepperdale have no restrooms."
+  ],
+  [
+   "Addresses",
+   "The township gives two different addresses for Creekwood, Lakeside and Timarron. Our map pins are on the courts, so use the Directions links."
+  ],
+  [
+   "Pickleball",
+   "17 of the tennis courts, at seven parks, also have pickleball lines, and so do some at Alden Bridge. Bring your own net. Creekwood, Falconwing and Windvale have 19 courts just for pickleball, with nets. Those aren't in our count."
+  ],
+  [
+   "Not in our count",
+   "This page covers the township's own parks. Courts at schools, clubs, hotels and apartments aren't here."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis page",
+   "https://www.thewoodlandsparks.com/Recreation/Tennis"
+  ],
+  [
+   "June 2026 court guide",
+   "https://www.thewoodlandsparks.com/files/sharedassets/parks/v/1/documents/recreation/the-woodlands-township-court-numbers-2026.pdf"
+  ],
+  [
+   "court fees",
+   "https://www.thewoodlandsparks.com/files/sharedassets/parks/v/2/documents/parks-amp-pathways/township-order-020-09-5212026.pdf"
+  ]
+ ],
+ "source_from": "The Woodlands Township",
+ "source_note": "Court counts and lights come from the township's tennis page and its court guide. We checked every park on aerial photos from November 2025 and January 2026.",
+ "labels": [
+  [
+   "Grogan's Mill",
+   30.144,
+   -95.472
+  ],
+  [
+   "Alden Bridge",
+   30.2165,
+   -95.529
+  ],
+  [
+   "Sterling Ridge",
+   30.188,
+   -95.56
+  ],
+  [
+   "Creekside Park",
+   30.144,
+   -95.543
+  ],
+  [
+   "College Park",
+   30.2095,
+   -95.476
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Sawmill Park",
+   "area": "Grogan's Mill",
+   "lat": 30.1348098,
+   "lon": -95.4668021,
+   "address": "2200 Millpark Dr",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Grogans-Mill-Parks/Sawmill-Park",
+   "lights": true
+  },
+  {
+   "name": "Grogan's Point Park",
+   "area": "Grogan's Mill",
+   "lat": 30.116102,
+   "lon": -95.479561,
+   "address": "180 Grogan's Point Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Grogans-Mill-Parks/Grogans-Point-Park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Tamarac Park",
+   "area": "Grogan's Mill",
+   "lat": 30.1532778,
+   "lon": -95.4573507,
+   "address": "1300 N. Millbend Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Grogans-Mill-Parks/Tamarac-Park",
+   "lights": true
+  },
+  {
+   "name": "Bear Branch Park",
+   "area": "Cochran's Crossing",
+   "lat": 30.1938904,
+   "lon": -95.4898167,
+   "address": "5200 Research Forest Dr",
+   "courts": 11,
+   "lit": 11,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Cochrans-Crossing-Parks/Bear-Branch-Park",
+   "lights": true,
+   "note": "The most courts in the township"
+  },
+  {
+   "name": "Shadowbend Park",
+   "area": "Cochran's Crossing",
+   "lat": 30.1793414,
+   "lon": -95.5059,
+   "address": "4995 Lake Woodlands Dr",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Cochrans-Crossing-Parks/Shadowbend-Park",
+   "lights": true,
+   "pickleball": 5
+  },
+  {
+   "name": "Capstone Park",
+   "area": "Cochran's Crossing",
+   "lat": 30.1947689,
+   "lon": -95.5139318,
+   "address": "155 Capstone Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Cochrans-Crossing-Parks/Capstone-Park",
+   "lights": true,
+   "note": "No restrooms"
+  },
+  {
+   "name": "Cattail Park",
+   "area": "Cochran's Crossing",
+   "lat": 30.1937933,
+   "lon": -95.5265912,
+   "address": "9323 Cochran's Crossing Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Cochrans-Crossing-Parks/Cattail-Park",
+   "lights": true
+  },
+  {
+   "name": "Copper Sage Park",
+   "area": "Cochran's Crossing",
+   "lat": 30.181291,
+   "lon": -95.529514,
+   "address": "75 S. Golden Arrow Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Cochrans-Crossing-Parks/Copper-Sage-Park",
+   "lights": true,
+   "note": "No restrooms, and no parking listed"
+  },
+  {
+   "name": "Mystic Forest Park",
+   "area": "Cochran's Crossing",
+   "lat": 30.203271,
+   "lon": -95.507525,
+   "address": "10 E. Amberglow Cir",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Cochrans-Crossing-Parks/Mystic-Forest-Park",
+   "note": "No lights and no restrooms"
+  },
+  {
+   "name": "Ridgewood Park",
+   "area": "Panther Creek",
+   "lat": 30.1663156,
+   "lon": -95.4974436,
+   "address": "4192 Interfaith Way",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Panther-Creek-Parks/Ridgewood-Park",
+   "lights": true
+  },
+  {
+   "name": "Creekwood Park",
+   "area": "Panther Creek",
+   "lat": 30.153526,
+   "lon": -95.496999,
+   "address": "3883 S. Panther Creek Dr",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Panther-Creek-Parks/Creekwood-Park",
+   "lights": true,
+   "note": "Also has five courts just for pickleball"
+  },
+  {
+   "name": "Meadowlake Park",
+   "area": "Panther Creek",
+   "lat": 30.1687807,
+   "lon": -95.4853339,
+   "address": "9501 N. Panther Creek Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Panther-Creek-Parks/Meadowlake-Park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Alden Bridge Park",
+   "area": "Alden Bridge",
+   "lat": 30.2110039,
+   "lon": -95.5154659,
+   "address": "7725 Alden Bridge Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Alden-Bridge-Parks/Alden-Bridge-Park",
+   "lights": true,
+   "note": "Some of the tennis courts have pickleball lines"
+  },
+  {
+   "name": "Lakeside Park",
+   "area": "Alden Bridge",
+   "lat": 30.2031048,
+   "lon": -95.5423086,
+   "address": "5001 S. Alden Bridge Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Alden-Bridge-Parks/Lakeside-Park",
+   "lights": true
+  },
+  {
+   "name": "Sundance Park",
+   "area": "Alden Bridge",
+   "lat": 30.2107088,
+   "lon": -95.5531817,
+   "address": "3700 W. Alden Bridge Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Alden-Bridge-Parks/Sundance-Park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Windvale Park",
+   "area": "Alden Bridge",
+   "lat": 30.221709,
+   "lon": -95.505172,
+   "address": "7600 E. Windvale Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Alden-Bridge-Parks/Windvale-Park",
+   "lights": true,
+   "note": "Also has six courts just for pickleball"
+  },
+  {
+   "name": "Falconwing Park",
+   "area": "Indian Springs",
+   "lat": 30.1737777,
+   "lon": -95.5182398,
+   "address": "5610 Rush Haven Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Indian-Springs-Parks/Falconwing-Park",
+   "lights": true,
+   "note": "Also has eight courts just for pickleball"
+  },
+  {
+   "name": "Forestgate Park",
+   "area": "Indian Springs",
+   "lat": 30.1783992,
+   "lon": -95.5440189,
+   "address": "7505 S. Forestgate Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Indian-Springs-Parks/Forestgate-Park",
+   "lights": true
+  },
+  {
+   "name": "Cranebrook Park",
+   "area": "Sterling Ridge",
+   "lat": 30.1843031,
+   "lon": -95.571834,
+   "address": "11800 Cranebrook Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Sterling-Ridge-Parks/Cranebrook-Park",
+   "lights": true
+  },
+  {
+   "name": "May Valley Park",
+   "area": "Sterling Ridge",
+   "lat": 30.176132,
+   "lon": -95.590001,
+   "address": "11598 May Valley Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Sterling-Ridge-Parks/May-Valley-Park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Pepperdale Park",
+   "area": "Sterling Ridge",
+   "lat": 30.1894723,
+   "lon": -95.5779713,
+   "address": "17 N. Pentenwell Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Sterling-Ridge-Parks/Pepperdale-Park",
+   "lights": true,
+   "note": "No restrooms, and no parking listed"
+  },
+  {
+   "name": "Terramont Park",
+   "area": "Sterling Ridge",
+   "lat": 30.2019661,
+   "lon": -95.5572284,
+   "address": "8500 Terramont Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Sterling-Ridge-Parks/Terramont-Park",
+   "lights": true
+  },
+  {
+   "name": "Wendtwoods Park",
+   "area": "Creekside Park",
+   "lat": 30.140423,
+   "lon": -95.557991,
+   "address": "8950 Creekside Green Dr",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Creekside-Park-Parks/Wendtwoods-Park",
+   "lights": true
+  },
+  {
+   "name": "Timarron Park",
+   "area": "Creekside Park",
+   "lat": 30.154345,
+   "lon": -95.55222,
+   "address": "550 N. Green Print Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Creekside-Park-Parks/Timarron-Park",
+   "lights": true
+  },
+  {
+   "name": "Tupelo Park",
+   "area": "Creekside Park",
+   "lat": 30.148604,
+   "lon": -95.529909,
+   "address": "240 W. Tupelo Green Cir",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/Creekside-Park-Parks/Tupelo-Park",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Avalon Park",
+   "area": "College Park",
+   "lat": 30.1817404,
+   "lon": -95.4679928,
+   "address": "8585 Grogan's Mill Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/College-Park-Parks/Avalon-Park",
+   "lights": true,
+   "note": "No parking listed"
+  },
+  {
+   "name": "Harper's Landing Park",
+   "area": "College Park",
+   "lat": 30.2162032,
+   "lon": -95.4479002,
+   "address": "2 Blair Bridge Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.thewoodlandsparks.com/Parks/Community-Parks/Parks-Directory/College-Park-Parks/Harpers-Landing-Park",
+   "lights": true,
+   "pickleball": 2
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Schools": "Not on the township's tennis page, and no page found that says when anyone can walk on",
+  "The Woodlands Country Club, The Woodlands Resort, apartments and homeowner associations": "Not township courts",
+  "Shenandoah Park": "In the city of Shenandoah, outside the township",
+  "Lone Star College": "A college's courts, not the township's"
+ }
+}

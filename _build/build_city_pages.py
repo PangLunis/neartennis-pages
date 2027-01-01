@@ -72,7 +72,7 @@ def court_row(r):
     for k in ("winter", "note"):
         if r.get(k): bits.append(r[k].rstrip("."))
     links = f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={r["lat"]},{r["lon"]}" rel="noopener" aria-label="Directions to {esc(r["name"])}">Directions</a>'
-    if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="{"Park Service" if "nps.gov" in r["url"] else "City"} page for {esc(r["name"])}">Park page</a>'
+    if r.get("url"): links += f'<a href="{esc(r["url"])}" rel="noopener" aria-label="{"Park Service" if "nps.gov" in r["url"] else "Township" if "thewoodlandsparks" in r["url"] else "City"} page for {esc(r["name"])}">Park page</a>'
     if r.get("book"): links += f'<a href="{esc(r["book"])}" rel="noopener" aria-label="Reserve at {esc(r["name"])}">Reserve</a>'
     if r.get("phone"): links += f'<a href="tel:{B.phone(r["phone"])[1]}" aria-label="Call {esc(r["name"])}">{esc(r["phone"])}</a>'
     return (f'<li id="{rid(r)}"><h3>{mark(kind_of(r)) if kind_of(r) != "day" else ""}{esc(r["name"])}</h3><b class="n">{plural(r["courts"], "court")}</b>' + (f'<p class="where">{esc(", ".join(x for x in (r["address"], r.get("town")) if x))}</p>' if r.get("address") else "")
