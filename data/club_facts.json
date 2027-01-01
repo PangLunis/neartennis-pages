@@ -1,6 +1,6 @@
 {
- "version": 2027010105,
- "generated": "2027-01-01T02:17:08",
+ "version": 2027010106,
+ "generated": "2027-01-01T05:55:55",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -9203,9 +9203,9 @@
     "factId": "dodds-tennis-center-champaign-park-district-cham",
     "name": "Dodds Tennis Center (Champaign Park District)",
     "publicPlay": "yes",
-    "publicPlayNote": "A public park district center with online court reservations, drop-in workouts and leagues. We couldn't find the hourly court price.",
+    "publicPlayNote": "A public park district center, no membership needed. In the 2025-26 season courts were $28 an hour, or $30 on weekday evenings. Book online up to a week ahead. Drop-in workouts and leagues too.",
     "accessLabel": "Court rental, drop-in, leagues",
-    "nonMemberRate": null,
+    "nonMemberRate": "$28–$30/hr",
     "hours": "Mon/Wed/Fri 7:15am-10pm, Tue/Thu 7:15am-11:30am and 3:15pm-10pm, Sat-Sun 8:45am-5:30pm (facility hours)",
     "seasonal": "September to May",
     "indoor": true,
@@ -9213,9 +9213,9 @@
     "surfaces": null,
     "phone": "217-352-6044",
     "website": "https://champaignparks.org/places/dodds-tennis-center/",
-    "bookingURL": null,
+    "bookingURL": "https://app.amilia.com/store/en/champaignparks/shop/facilitybookings",
     "sourceURL": "https://champaignparks.org/places/dodds-tennis-center/",
-    "checked": "2026-12-16",
+    "checked": "2027-01-01",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
