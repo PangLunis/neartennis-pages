@@ -1,6 +1,6 @@
 {
- "version": 2026123121,
- "generated": "2026-12-31T23:46:52",
+ "version": 2027010101,
+ "generated": "2027-01-01T00:11:30",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -69239,6 +69239,60 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": null
+   }
+  },
+  {
+   "id": "big-sky-pickleball-tennis-club-billings",
+   "name": "Big Sky Pickleball & Tennis Club",
+   "aliases": [
+    "Big Sky Racquet Club",
+    "Big Sky Pickleball and Tennis Center"
+   ],
+   "lat": 45.78061,
+   "lon": -108.53936,
+   "address": "934 Lewis Ave, Billings, MT 59101",
+   "facts": {
+    "factId": "big-sky-pickleball-tennis-club-billings",
+    "name": "Big Sky Pickleball & Tennis Club",
+    "publicPlay": "unknown",
+    "publicPlayNote": "Members club with two indoor tennis courts and eight indoor pickleball courts. Its site says non-members can join pickleball open play for a guest fee, but doesn't say so for tennis. Call first.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": null,
+    "seasonal": null,
+    "indoor": true,
+    "indoorCourts": 2,
+    "surfaces": null,
+    "phone": "406-839-2896",
+    "website": "https://www.bigskyracquetclub.com/",
+    "bookingURL": null,
+    "sourceURL": "https://www.bigskyracquetclub.com/",
+    "checked": "2027-01-01",
+    "dues": [
+     {
+      "plan": "Single",
+      "price": "$95",
+      "period": "month"
+     },
+     {
+      "plan": "Couple",
+      "price": "$136",
+      "period": "month"
+     },
+     {
+      "plan": "Family",
+      "price": "$160",
+      "period": "month"
+     },
+     {
+      "plan": "Junior (12-18)",
+      "price": "$65",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": "https://www.bigskyracquetclub.com/membership"
    }
   }
  ]

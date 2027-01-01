@@ -155,7 +155,7 @@ def dues_text(f):
     if f.get("duesNote"): t += " " + f["duesNote"].rstrip(".") + "."
     return money_words(t)
 
-def club_row(r):
+def club_row(r, year=False):
     f = facts(r); k = f["publicPlay"]; o = []
     bits = []
     if f.get("indoorCourts"): bits.append(plural(f["indoorCourts"], "indoor court"))
@@ -186,7 +186,7 @@ def club_row(r):
     ph = phone(f.get("phone"))
     if ph: links += f'<a href="tel:{ph[1]}">{esc(ph[0])}</a>' if ph[1] else f'<span>{esc(ph[0])}</span>'
     links += f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={r["lat"]},{r["lon"]}" rel="noopener">Directions</a>'
-    src = f'Checked {nice_date(f["checked"])}'
+    src = f'Checked {nice_date(f["checked"], year)}'
     if f.get("sourceURL"): src = f'<a href="{esc(f["sourceURL"])}" rel="noopener">{src}</a>'
     return (f'<li class="club" id="{esc(r["id"])}"><div class="top"><div><h3>{esc(r["name"])}</h3><p class="where">{where}</p></div>{price_side}</div>'
             + '<div class="facts">' + (f'<p class="note">{esc(money_words(note))}</p>' if note else "")
@@ -293,7 +293,8 @@ def state_page(st):
         lo, hi = min(p[0] for p in prices), max(p[1] for p in prices)
         s2 = f'Where the court price is all a non-member pays, it runs from ${lo:g} to ${hi:g} an hour. Clubs that add a guest fee show it with their price below.'
     dates = sorted(facts(r)["checked"] for r in clubs)
-    span = nice_date(dates[0]) + (" to " + nice_date(dates[-1]) if dates[0] != dates[-1] else "") + f", {dates[-1][:4]}"
+    two = dates[0][:4] != dates[-1][:4]  # checked across New Year: say the year on both dates and on every club
+    span = nice_date(dates[0], two) + (" to " + nice_date(dates[-1]) if dates[0] != dates[-1] else "") + f", {dates[-1][:4]}"
     title = f"Indoor tennis in {name}: {plural(n, "club")} and who can book"
     desc = f"{plural(n, 'indoor tennis club')} in {name}" + (f", {ny} where anyone can book a court without joining" if ny else "") + ". Prices, hours, phone numbers and guest rules, with the date we checked."
     items = []
@@ -318,7 +319,7 @@ def state_page(st):
     first = True
     for k, a, h, blurb in GROUPS:
         if not by[k]: continue
-        out += f'<section id="{a}" class="g-{k}"><h2>{mark(k)}{h}</h2><p class="blurb">{esc(blurb)}</p><ul class="clubs">{"".join(club_row(r) for r in by[k])}</ul></section>\n'
+        out += f'<section id="{a}" class="g-{k}"><h2>{mark(k)}{h}</h2><p class="blurb">{esc(blurb)}</p><ul class="clubs">{"".join(club_row(r, two) for r in by[k])}</ul></section>\n'
         if first:
             out += f'<aside class="app"><img src="/assets/app-icon-100.png" alt="" width="56" height="56" loading="lazy"><p><b>See which of these is closest to you</b>The free NearTennis app sorts indoor clubs by drive time. No account needed.</p>{BADGE}</aside>\n'
             first = False

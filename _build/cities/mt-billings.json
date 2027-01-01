@@ -1,0 +1,203 @@
+{
+ "city": "Billings",
+ "state": "MT",
+ "gov": "the City of Billings",
+ "checked": "2027-01-01",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Billings, Montana: map, lights, hours",
+  "desc": "{courts} tennis courts at {parks} city parks in Billings, Montana: where they are, how many courts each has, which have lights, when parks are open and where to play indoors. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} city parks in Billings, Montana. Pioneer Park has the most, with nine. Six courts have lights: three at Pioneer and three at Central Park.",
+  "sub": "City parks are open from 5 a.m. to 10 p.m. every day."
+ },
+ "book": {
+  "url": "https://www.billingsparks.org/feature/tennis-courts/",
+  "text": "City tennis page",
+  "phone": "406-657-8371",
+  "more": [
+   [
+    "Park rules and hours",
+    "https://www.billingsparks.org/resources/policies-permits/park-rules-regulations/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours",
+   "City parks are open from 5 a.m. to 10 p.m. every day, according to the city's park rules."
+  ],
+  [
+   "Lights",
+   "The city says Central Park has lights. At Pioneer Park we saw light poles around the three north courts on the August 2025 photos, but none around the six south courts. We found nothing about how late they stay on, so call 406-657-8371 before you plan a night match."
+  ],
+  [
+   "Just want to play?",
+   "Courts are first come, first served unless someone has reserved them, according to Central Park's page. The only ones we saw for rent there were the pickleball courts, at $10 an hour."
+  ],
+  [
+   "Court rules",
+   "The city's rules say the tennis courts are for tennis, not skateboarding or in-line skating. Alcohol in a park needs a permit."
+  ],
+  [
+   "Pickleball",
+   "Lillis Park has six pickleball courts, and Central and North parks have four each. Some of the tennis courts have pickleball lines too, so you may be sharing."
+  ],
+  [
+   "Indoor tennis",
+   "Big Sky Pickleball & Tennis Club at 934 Lewis Ave has two indoor tennis courts. Membership is $95 a month for one person, $136 for a couple or $160 for a family. Its site doesn't say whether non-members can play tennis, so call 406-839-2896 first."
+  ],
+  [
+   "More indoor courts?",
+   "The Billings Tennis Association is raising money for a center at Amend Park, with six indoor and four outdoor courts. There was no building date yet when KTVQ reported on it in February 2026."
+  ],
+  [
+   "Kids",
+   "The city and USTA Montana run Tennis Is Elementary, an after-school program held in elementary schools around Billings."
+  ],
+  [
+   "No tennis court there",
+   "The city's site still lists tennis at North and Lillis parks, but the August 2025 photos show only pickleball courts. We don't count them."
+  ],
+  [
+   "School and college courts",
+   "West High has six courts, and Skyview High and Montana State University Billings have four each. We found nothing official about public play on them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Billings: parks with tennis courts",
+   "https://www.billingsparks.org/feature/tennis-courts/"
+  ],
+  [
+   "City of Billings: park rules and hours",
+   "https://www.billingsparks.org/resources/policies-permits/park-rules-regulations/"
+  ],
+  [
+   "City of Billings: pickleball boot camps (lights at Central Park)",
+   "https://www.billingsparks.org/program/adult-pickleball-bootcamps/"
+  ],
+  [
+   "City of Billings: Tennis Is Elementary",
+   "https://www.billingsparks.org/program/tennis-is-elementary/"
+  ],
+  [
+   "Big Sky Pickleball & Tennis Club",
+   "https://www.bigskyracquetclub.com/"
+  ],
+  [
+   "KTVQ: new courts at Pioneer Park, June 2024",
+   "https://www.ktvq.com/news/local-news/tennis-courts-in-pioneer-park-in-billings-undergoing-summer-resurfacing"
+  ],
+  [
+   "KTVQ: indoor tennis plan for Amend Park, February 2026",
+   "https://www.ktvq.com/news/local-news/billings-tennis-association-planning-indoor-facility-at-amend-park"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on aerial photos taken between August 2025 and March 2026.",
+ "labels": [
+  [
+   "Rimrock Rd",
+   45.7987,
+   -108.5679
+  ],
+  [
+   "Grand Ave",
+   45.7841,
+   -108.6001
+  ],
+  [
+   "Central Ave",
+   45.7697,
+   -108.5853
+  ],
+  [
+   "King Ave W",
+   45.7551,
+   -108.6005
+  ],
+  [
+   "Main St",
+   45.8066,
+   -108.4747
+  ],
+  [
+   "Shiloh Rd",
+   45.7901,
+   -108.6176
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Pioneer Park",
+   "lat": 45.78755,
+   "lon": -108.5236,
+   "address": "3rd St W and Parkhill Dr",
+   "zip": "59102",
+   "courts": 9,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.billingsparks.org/location/pioneer/",
+   "note": "Six courts rebuilt in 2024, plus three older ones just north of them. Only the north three have lights"
+  },
+  {
+   "name": "Central Park",
+   "lat": 45.77128,
+   "lon": -108.53898,
+   "address": "8th St W and Central Ave",
+   "zip": "59101",
+   "courts": 3,
+   "lit": 3,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.billingsparks.org/location/central/",
+   "note": "Four pickleball courts right beside them"
+  },
+  {
+   "name": "Castle Rock Park",
+   "lat": 45.8257,
+   "lon": -108.5013,
+   "address": "W Wicks Ln and Nutter Blvd",
+   "zip": "59105",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.billingsparks.org/location/castle-rock/",
+   "note": "The largest community park in the Billings Heights"
+  },
+  {
+   "name": "Rose Park",
+   "lat": 45.7859,
+   "lon": -108.57129,
+   "address": "21st St W and Ave C",
+   "zip": "59102",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.billingsparks.org/location/rose/",
+   "note": "All four showed cracks on the August 2025 photo"
+  },
+  {
+   "name": "South Park",
+   "lat": 45.77397,
+   "lon": -108.50097,
+   "address": "6th Ave S and S 30th St",
+   "zip": "59101",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.billingsparks.org/location/south/",
+   "note": "Shares its pavement with the basketball courts"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "North Park and Lillis Park": "Tagged for tennis on the city's site; the August 2025 photos show only pickleball courts (four and six)",
+  "West High School (6), Skyview High School (4), Montana State University Billings (4)": "We found no page that says the public may just walk on",
+  "Big Sky Pickleball & Tennis Club, Yellowstone Country Club": "Private clubs"
+ }
+}
