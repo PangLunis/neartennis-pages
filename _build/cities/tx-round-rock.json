@@ -1,0 +1,213 @@
+{
+ "city": "Round Rock",
+ "state": "TX",
+ "gov": "the City of Round Rock",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Round Rock, Texas: map and lights",
+  "desc": "{courts} public tennis courts at {parks} parks in Round Rock, Texas: the new 17-court complex at Old Settlers Park and four neighborhood parks, with lights and busy times. Checked {date}.",
+  "lead": "{courts} public courts at {parks} parks in Round Rock, Texas. The new complex at Old Settlers Park, which opened in spring 2026, has 17 of them.",
+  "sub": "Any court at the complex that isn't reserved is first come, first served. Leagues and classes hold some of them at set times, which we list below.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without lights"
+ },
+ "book": {
+  "url": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/tennis-and-pickleball-complex/",
+  "text": "Court schedule at the complex",
+  "phone": "512-218-5540",
+  "more": [
+   [
+    "The city's tennis parks",
+    "https://www.roundrocktexas.gov/park-amenities/tennis/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just show up",
+   "At the complex, a court that isn't reserved is open to anyone. The city's page doesn't show a way to book one online or a price for tennis. We didn't find a charge at the other four parks either."
+  ],
+  [
+   "Busiest times at the complex",
+   "Tuesday to Thursday from 6:30 to 8:30 p.m., when a local tennis association and city classes have 12 of the 17 courts. Courts A1 to A3, B5 and B6 aren't on the schedule then. On Mondays at that hour the association has seven courts, B6 and C1 to C6."
+  ],
+  [
+   "Weekday mornings",
+   "Women's team tennis has courts B1 to B5 on Monday, Tuesday and Friday from 9:30 to 11:30. USTA leagues have C1 to C5 on Wednesday and Thursday from 9 to noon. City classes have A4 and A5 on Tuesday and Wednesday from 11:30 to 12:30."
+  ],
+  [
+   "Weekends",
+   "USTA leagues have courts C1 to C5 from noon to 5 on Saturday, and from 9 to 2 and 4 to 6 on Sunday. The other 12 courts aren't on the weekend schedule."
+  ],
+  [
+   "Check the schedule first",
+   "These times are from the city's page on January 1, 2027, and they can change with the season. Call 512-218-5540 on weekdays from 8 to 5 to ask."
+  ],
+  [
+   "Lights",
+   "All 17 courts at the complex have them. We saw light poles at Round Rock West and Frontier in aerial photos, but the city's pages don't mention them. We couldn't find what time the lights go off at any of the parks."
+  ],
+  [
+   "Lessons",
+   "City tennis classes meet at Old Settlers Park, for children and adults. In summer 2026 most cost $49 to $100 for a month of weekly classes."
+  ],
+  [
+   "Pickleball",
+   "The complex has nine pickleball courts. Five of them are only for members from 7 a.m. to noon and from 5 to 10 p.m. every day. Membership is sold at the Clay Madsen and Baca centers."
+  ],
+  [
+   "Clay Madsen Park",
+   "The city still lists tennis here. But a shade roof now covers the old courts, and the recreation center calls them a covered sport court. We couldn't tell if you can play tennis there, so it isn't in our count. Call 512-218-3220 to ask."
+  ],
+  [
+   "The old Old Settlers courts",
+   "The park used to have 12 courts farther west. The city has moved tennis to the new complex, so use the Aten Loop address."
+  ],
+  [
+   "School courts",
+   "Round Rock's high schools have courts too. We couldn't find a page that says when the public can use them, so they aren't in our count."
+  ]
+ ],
+ "sources": [
+  [
+   "Tennis and Pickleball Complex",
+   "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/tennis-and-pickleball-complex/"
+  ],
+  [
+   "parks with tennis",
+   "https://www.roundrocktexas.gov/park-amenities/tennis/"
+  ],
+  [
+   "the new complex",
+   "https://www.roundrocktexas.gov/bondprojects/tennis-and-pickleball-courts/"
+  ],
+  [
+   "Old Settlers Park expansion",
+   "https://www.roundrocktexas.gov/bondprojects/old-settlers-park-expansion-overall/"
+  ],
+  [
+   "Clay Madsen Recreation Center",
+   "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/clay-madsen-recreation-center-2/"
+  ],
+  [
+   "summer 2026 recreation guide",
+   "https://cdnc.heyzine.com/flip-book/pdf/aff16cb0efbbefdb6e9d198b384a142f3fa39bc8-5.pdf"
+  ]
+ ],
+ "source_note": "We counted the courts at the four neighborhood parks on aerial photos from November 2025. The complex was still being built then, so its 17 is the city's number. The city's tennis list also has University Village Park, but we saw no tennis court there in the photos.",
+ "labels": [
+  [
+   "I-35",
+   30.54718,
+   -97.69225
+  ],
+  [
+   "US-79",
+   30.51746,
+   -97.66294
+  ],
+  [
+   "SH 45",
+   30.48325,
+   -97.65877
+  ],
+  [
+   "Gattis School Rd",
+   30.49631,
+   -97.64559
+  ],
+  [
+   "Red Bud Ln",
+   30.51349,
+   -97.6136
+  ],
+  [
+   "Sam Bass Rd",
+   30.51742,
+   -97.69948
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Tennis and Pickleball Complex, Old Settlers Park",
+   "lat": 30.5409,
+   "lon": -97.6154,
+   "address": "3443 Aten Loop",
+   "zip": "78665",
+   "courts": 17,
+   "lit": 17,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/tennis-and-pickleball-complex/",
+   "phone": "512-218-5540",
+   "pickleball": 2,
+   "note": "New in spring 2026, on the east side of the park near Red Bud Lane. It has shade, seating areas, a hitting wall and nine separate pickleball courts"
+  },
+  {
+   "name": "Round Rock West Park",
+   "lat": 30.5029562,
+   "lon": -97.6923848,
+   "address": "500 Round Rock West Dr",
+   "zip": "78681",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roundrocktexas.gov/park/round-rock-west-park/",
+   "note": "There's parking and a restroom"
+  },
+  {
+   "name": "Frontier Park",
+   "lat": 30.4922648,
+   "lon": -97.6871733,
+   "address": "Frontier Trail",
+   "zip": "78681",
+   "courts": 2,
+   "lit": 2,
+   "lights": true,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roundrocktexas.gov/park/frontier-park/",
+   "pickleball": 2
+  },
+  {
+   "name": "Stark Park",
+   "lat": 30.5230801,
+   "lon": -97.6642724,
+   "address": "Provident Ln",
+   "zip": "78664",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roundrocktexas.gov/park/stark-park/",
+   "note": "Between Provident Lane and Mills Meadow Drive. The surface looked worn in a November 2025 photo"
+  },
+  {
+   "name": "Stella Park",
+   "lat": 30.5238885,
+   "lon": -97.673482,
+   "address": "Nancy Dr",
+   "zip": "78664",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roundrocktexas.gov/park/stella-park/",
+   "note": "The city says this court is ADA accessible"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Clay Madsen Park": "Two tennis courts in the 2016 photo; one shade roof over the whole slab since 2024, now called a covered sport court",
+  "University Village Park": "On the city's tennis list; no tennis court in the November 2025 photo",
+  "Old Settlers Park, old complex": "12 courts, replaced by the new complex",
+  "Round Rock, Cedar Ridge and Stony Point high schools": "8 courts each. No page says when the public can use them",
+  "Forest Creek, Lake Forest, The Creek and other neighborhood or apartment courts": "Private, or nothing says they're public"
+ }
+}
