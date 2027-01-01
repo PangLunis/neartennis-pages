@@ -1,0 +1,420 @@
+{
+ "city": "Howard County",
+ "state": "MD",
+ "gov": "Howard County",
+ "runs": "The county",
+ "checked": "2027-01-01",
+ "parks_word": "places",
+ "indoor_inside": true,
+ "groups": [
+  "Columbia",
+  "Ellicott City",
+  "Elkridge and Jessup",
+  "Laurel and Savage",
+  "Western Howard County"
+ ],
+ "locality": {
+  "Columbia": "Howard County",
+  "Ellicott City": "Howard County",
+  "Elkridge and Jessup": "Howard County",
+  "Laurel and Savage": "Howard County",
+  "Western Howard County": "Howard County"
+ },
+ "words": {
+  "title": "Public tennis courts in Howard County, Maryland: map and lights",
+  "desc": "{courts} public tennis courts at {parks} places in Howard County, Maryland, including Columbia, Ellicott City, Elkridge and Laurel. Which have lights, and the rules. Checked {date}.",
+  "lead": "{courts} public courts at {parks} places in Howard County parks. Blandair, Centennial West, Savage and Western Regional have lights.",
+  "sub": "You don't need a reservation. Courts are first come, first served unless a lesson or tournament is on.",
+  "indoor_head": "Indoor tennis in the county",
+  "indoor": "These aren't in county parks, but you can pay to play at all three without being a member."
+ },
+ "book": {
+  "url": "https://www.howardcountymd.gov/parks-playgrounds-trails",
+  "text": "See the county's parks page",
+  "phone": "410-313-4700",
+  "more": [
+   [
+    "Rentals",
+    "https://www.howardcountymd.gov/recreation-parks/rentals"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Walk on. The county says its tennis courts are first come, first served, except during scheduled lessons or tournaments. We found no fee for playing."
+  ],
+  [
+   "Hours",
+   "Parks are open from sunrise to sunset, unless a permit allows something later."
+  ],
+  [
+   "Lights",
+   "Four places have lights on every court: Blandair's East Area, Centennial's West Area, Savage and Western Regional. We couldn't find what time the lights go off, so call 410-313-4700 before you plan a late match. The office is open Monday to Friday, 8 to 5."
+  ],
+  [
+   "Centennial Park",
+   "The courts are in three parts of the park, and each has its own entrance. The lighted ones are in the West Area, off Centennial Lane, and photos show light poles around all five. The South Area, off Clarksville Pike, has the boat dock but no tennis courts."
+  ],
+  [
+   "Pickleball",
+   "19 of the tennis courts, at seven parks, also have pickleball lines. Blandair, Rockburn Branch, Western Regional, Alpha Ridge and Atholton have courts just for pickleball too. Those aren't in our count."
+  ],
+  [
+   "In the parks",
+   "No smoking in any county park. Keep dogs on a leash."
+  ],
+  [
+   "Not in our count",
+   "This page covers the county's own parks. The Columbia Association has its own courts in Columbia, but we couldn't open its pages about them, so they aren't here. Courts at schools, clubs and apartments aren't here either."
+  ]
+ ],
+ "sources": [
+  [
+   "Parks, Playgrounds & Trails",
+   "https://www.howardcountymd.gov/parks-playgrounds-trails"
+  ],
+  [
+   "park rentals",
+   "https://www.howardcountymd.gov/recreation-parks/rentals"
+  ]
+ ],
+ "source_from": "Howard County Recreation & Parks",
+ "source_note": "Court counts and lights come from the county's parks page. We checked every place on aerial photos from 2023 and 2025.",
+ "labels": [
+  [
+   "Columbia",
+   39.208,
+   -76.862
+  ],
+  [
+   "Ellicott City",
+   39.268,
+   -76.83
+  ],
+  [
+   "Elkridge",
+   39.201,
+   -76.742
+  ],
+  [
+   "Savage",
+   39.139,
+   -76.809
+  ],
+  [
+   "Highland",
+   39.183,
+   -76.97
+  ],
+  [
+   "Glenwood",
+   39.29,
+   -77.05
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Blandair Regional Park, East Area",
+   "area": "Columbia",
+   "lat": 39.2104607,
+   "lon": -76.831635,
+   "address": "5749 Oakland Mills Rd",
+   "town": "Columbia",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "Six lighted pickleball courts are in the West Area"
+  },
+  {
+   "name": "Cedar Lane Park, East",
+   "area": "Columbia",
+   "lat": 39.2320869,
+   "lon": -76.8839631,
+   "address": "10745 Route 108",
+   "town": "Columbia",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Atholton Park",
+   "area": "Columbia",
+   "lat": 39.1856259,
+   "lon": -76.8661724,
+   "address": "6875 Greenleigh Dr",
+   "town": "Columbia",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2,
+   "note": "Also has two courts just for pickleball"
+  },
+  {
+   "name": "Holiday Hills Park",
+   "area": "Columbia",
+   "lat": 39.1810804,
+   "lon": -76.8781354,
+   "address": "10524 Vista Rd",
+   "town": "Columbia",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Centennial Park, West Area",
+   "area": "Ellicott City",
+   "lat": 39.2419,
+   "lon": -76.86665,
+   "address": "4651 Centennial Ln",
+   "town": "Ellicott City",
+   "courts": 5,
+   "lit": 5,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "note": "One is a tournament court with bleachers"
+  },
+  {
+   "name": "Centennial Park, North Area",
+   "area": "Ellicott City",
+   "lat": 39.2494212,
+   "lon": -76.8521102,
+   "address": "9801 Old Annapolis Rd",
+   "town": "Ellicott City",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Centennial Park, East Area",
+   "area": "Ellicott City",
+   "lat": 39.2401373,
+   "lon": -76.8503358,
+   "address": "4800 Woodland Rd",
+   "town": "Ellicott City",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cypressmede Park",
+   "area": "Ellicott City",
+   "lat": 39.2848931,
+   "lon": -76.8528505,
+   "address": "3100 Fawnwood Dr",
+   "town": "Ellicott City",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Meadowbrook Park",
+   "area": "Ellicott City",
+   "lat": 39.2465016,
+   "lon": -76.8205989,
+   "address": "5001 Meadowbrook Ln",
+   "town": "Ellicott City",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Rockburn Branch Park, West",
+   "area": "Elkridge and Jessup",
+   "lat": 39.2185,
+   "lon": -76.7651,
+   "address": "6105 Rockburn Branch Park Rd",
+   "town": "Elkridge",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The county doesn't list lights for these courts, but we saw light poles beside them on a 2023 photo. Six lighted pickleball courts are nearby"
+  },
+  {
+   "name": "Waterloo Park",
+   "area": "Elkridge and Jessup",
+   "lat": 39.1817856,
+   "lon": -76.7863939,
+   "address": "6951 Old Waterloo Rd",
+   "town": "Elkridge",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The playground is closed until spring 2027"
+  },
+  {
+   "name": "Guilford Park",
+   "area": "Elkridge and Jessup",
+   "lat": 39.1549806,
+   "lon": -76.8221296,
+   "address": "9900 Guilford Rd",
+   "town": "Jessup",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Cedar Villa Heights Park",
+   "area": "Elkridge and Jessup",
+   "lat": 39.1717071,
+   "lon": -76.7943659,
+   "address": "8361 Lincoln Dr",
+   "town": "Jessup",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Savage Park",
+   "area": "Laurel and Savage",
+   "lat": 39.1385903,
+   "lon": -76.8292218,
+   "address": "8400 Fair St",
+   "town": "Savage",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true
+  },
+  {
+   "name": "Hammond Park",
+   "area": "Laurel and Savage",
+   "lat": 39.1465573,
+   "lon": -76.881931,
+   "address": "10700 Glen Hannah Dr",
+   "town": "Laurel",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 4
+  },
+  {
+   "name": "High Ridge Park",
+   "area": "Laurel and Savage",
+   "lat": 39.1139544,
+   "lon": -76.8632578,
+   "address": "10100 Superior Ave",
+   "town": "Laurel",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 1
+  },
+  {
+   "name": "North Laurel Park",
+   "area": "Laurel and Savage",
+   "lat": 39.1178493,
+   "lon": -76.83662,
+   "address": "9411 Whiskey Bottom Rd",
+   "town": "Laurel",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "The county's page doesn't say how many courts there are. We counted one on a 2025 photo"
+  },
+  {
+   "name": "Western Regional Park",
+   "area": "Western Howard County",
+   "lat": 39.3061891,
+   "lon": -77.0239163,
+   "address": "14800 Carrs Mill Rd",
+   "town": "Woodbine",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "lights": true,
+   "pickleball": 4,
+   "note": "Also has eight lighted courts just for pickleball"
+  },
+  {
+   "name": "Schooley Mill Park",
+   "area": "Western Howard County",
+   "lat": 39.1662623,
+   "lon": -76.9575286,
+   "address": "12975 Hall Shop Rd",
+   "town": "Highland",
+   "courts": 4,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 4
+  },
+  {
+   "name": "Alpha Ridge Park",
+   "area": "Western Howard County",
+   "lat": 39.3195201,
+   "lon": -76.9178856,
+   "address": "11685 Old Frederick Rd",
+   "town": "Marriottsville",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Also has six courts just for pickleball"
+  },
+  {
+   "name": "Dayton Oaks Park",
+   "area": "Western Howard County",
+   "lat": 39.2422992,
+   "lon": -76.984004,
+   "address": "4691 Ten Oaks Rd",
+   "town": "Dayton",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  },
+  {
+   "name": "Lisbon Park",
+   "area": "Western Howard County",
+   "lat": 39.3348343,
+   "lon": -77.0679673,
+   "address": "15901 Frederick Rd",
+   "town": "Woodbine",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Warfield's Pond Park",
+   "area": "Western Howard County",
+   "lat": 39.2765626,
+   "lon": -77.0219953,
+   "address": "14523 MacClintock Dr",
+   "town": "Glenwood",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Columbia Association courts": "Its pages about them refused our reader. Named in the rules",
+  "High schools and middle schools": "Not on the county's parks page, and no page found that says when anyone can walk on",
+  "Clubs, apartments and homeowner associations": "Not county courts",
+  "Troy Park, Huntington Park, Martin Road Park and the other county parks": "No tennis courts on the county's page"
+ }
+}
