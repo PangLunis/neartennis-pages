@@ -1,0 +1,243 @@
+{
+ "city": "Appleton",
+ "state": "WI",
+ "gov": "the City of Appleton",
+ "checked": "2026-12-31",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Appleton, Wisconsin: map, lights and pickleball lines",
+  "desc": "{courts} public tennis courts at {parks} parks in Appleton, Wisconsin: which have lights, which share pickleball lines, what renting one costs and where to play indoors. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} parks in Appleton, Wisconsin. Five of them have lights: all four at Erb Park and the one at Linwood Park.",
+  "sub": "The seven courts at Erb Park and Pierce Park have tennis lines only. The other eight have pickleball lines too.",
+  "lit_head": "Courts with lights",
+  "day_head": "Courts without confirmed lights",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Fox Cities Racquet Club is in Appleton. If you aren't a member you can play there up to three times a year. The Oshkosh YMCA's tennis center is about 14 miles southwest and rents courts to non-members."
+ },
+ "indoor_miles": 16,
+ "indoor_pages": [
+  [
+   "Wisconsin",
+   "/indoor-tennis/wisconsin/"
+  ]
+ ],
+ "book": {
+  "url": "https://parks.appletonwi.gov/parks_trails/rentals/athletic_fields_courts.php",
+  "text": "How to rent a court",
+  "phone": "920-832-5905"
+ },
+ "rules": [
+  [
+   "Renting a court",
+   "You can rent a court up to 12 months ahead, by email or in person at 1819 Witzke Blvd. The city's 2023 price list says $10 an hour for each court, or $5 for non-profit groups. For questions call 920-832-5905."
+  ],
+  [
+   "Walking on",
+   "We didn't find a fee for playing on a court nobody has rented."
+  ],
+  [
+   "Hours",
+   "City parks are open every day from 5 a.m. to 11 p.m. Park restrooms are open from May 1 to October 1. We didn't find out when the court lights go off."
+  ],
+  [
+   "Tennis and pickleball only",
+   "The city doesn't allow anything else on its tennis courts, such as skateboarding, biking or soccer."
+  ],
+  [
+   "Just for pickleball",
+   "Telulah Park has eight pickleball courts and Lundgaard Park has two with lights. Neither park has tennis."
+  ],
+  [
+   "Plamann Park",
+   "The old tennis courts at this county park are gone. A new court was built there in 2026, but the county only calls it pickleball and basketball, so we haven't counted it."
+  ],
+  [
+   "School and college courts",
+   "We found nothing official about public play on the courts at Appleton's high schools or Lawrence University, so they aren't on this page."
+  ],
+  [
+   "Members only",
+   "The Valley Tennis Center at the Ogden YMCA in Neenah has indoor courts too, but you need its tennis membership or add-on to use them."
+  ]
+ ],
+ "sources": [
+  [
+   "how to rent a court",
+   "https://parks.appletonwi.gov/parks_trails/rentals/athletic_fields_courts.php"
+  ],
+  [
+   "rental rules, court list and prices (PDF, 2023)",
+   "https://parks.appletonwi.gov/Documents/Parks%20and%20Trails/Rentals/Athletic%20Fields%20and%20Courts/2023-Athletic-Facilities-Policy-FINAL.pdf"
+  ],
+  [
+   "park hours and rules (PDF)",
+   "https://parks.appletonwi.gov/Documents/Parks%20and%20Trails/Park%20Rules/Park%20Rules%20Updated%2010.17.pdf"
+  ],
+  [
+   "Erb Park",
+   "https://parks.appletonwi.gov/business_detail_T12_R9.php"
+  ],
+  [
+   "Linwood Park",
+   "https://parks.appletonwi.gov/business_detail_T12_R16.php"
+  ],
+  [
+   "Outagamie County: Plamann Park news, June 2026",
+   "https://www.outagamie.gov/News-articles/ParksMosquito-Hill/Summer-Adventures-Await-at-Outagamie-County-Parks"
+  ]
+ ],
+ "source_from": "the City of Appleton and Outagamie County",
+ "source_note": "We also counted every court on aerial photos from November 2025.",
+ "sources_differ": [
+  "Colony Oaks Park: the city doesn't mention pickleball lines; the November 2025 photo shows them.",
+  "Plamann Park: the building plans for the new court ask for tennis lines and a tennis net; the county's news only mentions pickleball and basketball."
+ ],
+ "labels": [
+  [
+   "College Ave",
+   44.2618,
+   -88.406
+  ],
+  [
+   "Wisconsin Ave",
+   44.273,
+   -88.385
+  ],
+  [
+   "Northland Ave",
+   44.2873,
+   -88.3804
+  ],
+  [
+   "Calumet St",
+   44.2441,
+   -88.38
+  ],
+  [
+   "Edgewood Dr",
+   44.3163,
+   -88.37
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Erb Park",
+   "lat": 44.2788987,
+   "lon": -88.4040461,
+   "address": "1800 N Morrison St",
+   "zip": "54911",
+   "courts": 4,
+   "lit": 4,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R9.php",
+   "note": "The most courts in one place. Restrooms",
+   "lights": true
+  },
+  {
+   "name": "Linwood Park",
+   "lat": 44.2643142,
+   "lon": -88.4315614,
+   "address": "401 N Douglas St",
+   "zip": "54914",
+   "courts": 1,
+   "lit": 1,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R16.php",
+   "note": "Restrooms",
+   "lights": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Pierce Park",
+   "lat": 44.2540616,
+   "lon": -88.4212711,
+   "address": "1035 W Prospect Ave",
+   "zip": "54914",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R22.php",
+   "note": "Restrooms"
+  },
+  {
+   "name": "Einstein Park",
+   "lat": 44.2933225,
+   "lon": -88.400916,
+   "address": "3200 N Durkee St",
+   "zip": "54911",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R8.php",
+   "note": "Between three schools, so it can be busy on school days. Restrooms",
+   "pickleball": 2
+  },
+  {
+   "name": "Summit Park",
+   "lat": 44.2838075,
+   "lon": -88.423096,
+   "address": "2423 N Summit St",
+   "zip": "54914",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R26.php",
+   "note": "Portable toilet from May through September",
+   "pickleball": 2
+  },
+  {
+   "name": "Colony Oaks Park",
+   "lat": 44.2686315,
+   "lon": -88.3608215,
+   "address": "801 N Briarcliff Dr",
+   "zip": "54915",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R5.php",
+   "note": "Restrooms",
+   "pickleball": 1
+  },
+  {
+   "name": "Green Meadows Park",
+   "lat": 44.2321668,
+   "lon": -88.3898452,
+   "address": "65 Pheasant Ct",
+   "zip": "54915",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R10.php",
+   "note": "Court updated in 2022. Restrooms",
+   "pickleball": 1
+  },
+  {
+   "name": "Highview Park",
+   "lat": 44.3055018,
+   "lon": -88.4057121,
+   "address": "110 E Wayfarer Ln",
+   "zip": "54913",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://parks.appletonwi.gov/business_detail_T12_R11.php",
+   "note": "Restrooms",
+   "pickleball": 1
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Plamann Park": "County park inside the city; old courts gone, the new court isn't called a tennis court by the county",
+  "Appleton North, East and West high schools, Fox Valley Lutheran, Xavier": "No word on public use",
+  "Lawrence University": "6 courts, the college teams' home; no word on public use",
+  "Telulah Park and Lundgaard Park": "Pickleball only"
+ }
+}
