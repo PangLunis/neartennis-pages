@@ -1,0 +1,265 @@
+{
+ "city": "Springfield",
+ "state": "MA",
+ "gov": "the City of Springfield",
+ "checked": "2027-01-01",
+ "parks_word": "city parks",
+ "groups": [
+  "Forest Park",
+  "Other city parks"
+ ],
+ "locality": {
+  "Forest Park": "Springfield",
+  "Other city parks": "Springfield"
+ },
+ "words": {
+  "title": "Public tennis courts in Springfield, Massachusetts: map and clay courts",
+  "desc": "{courts} public tennis courts at {parks} city parks in Springfield, Massachusetts: where the red clay courts are, what parking costs at Forest Park, and indoor clubs nearby. Checked {date}.",
+  "lead": "{courts} public outdoor courts at {parks} city parks in Springfield, Massachusetts. Forest Park has 23 of them, and eight of those are red clay, which is rare in New England.",
+  "sub": "We found no fee to play. Courts are open from dawn to dusk. Driving into Forest Park costs $3 a day with Massachusetts plates.",
+  "indoor_head": "Indoor clubs nearby",
+  "indoor": "One club in Ludlow where anyone can rent a court, and one in Enfield, Connecticut that takes non-members as guests."
+ },
+ "indoor_pages": [
+  [
+   "Massachusetts",
+   "/indoor-tennis/massachusetts/"
+  ],
+  [
+   "Connecticut",
+   "/indoor-tennis/connecticut/"
+  ]
+ ],
+ "book": {
+  "url": "https://www.springfield-ma.gov/park/facilities/pickleball",
+  "text": "See the city's tennis page",
+  "phone": "413-787-6435",
+  "more": [
+   [
+    "Springfield Tennis Club (clay courts)",
+    "https://www.forestparktennis.com/"
+   ],
+   [
+    "Courts in Worcester",
+    "/tennis-courts/massachusetts/worcester/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "We found no fee and no booking page for a casual game. For questions, call the city's recreation office at 413-787-6435."
+  ],
+  [
+   "Hours and lights",
+   "Courts are open every day from dawn to dusk. The city doesn't list lights at any of them, so plan to play in daylight."
+  ],
+  [
+   "Driving into Forest Park",
+   "It's $3 a day with Massachusetts plates and $5 with plates from another state, cash only. A pass for the calendar year is $13 for Springfield residents, $7 for residents 60 and over, $23 for people from other Massachusetts towns and $28 for everyone else. Buy it with cash or a check at the Information Center by the Sumner Avenue entrance, and bring your car registration."
+  ],
+  [
+   "The clay courts",
+   "Eight red clay courts that go back to the 1920s. They're public, and you don't have to join the club to play. Springfield Tennis Club membership helps pay for their upkeep. It's $60 a season, or $80 for a family, and it includes a yearly parking pass for the park."
+  ],
+  [
+   "Finding a game",
+   "The Springfield Tennis Club's website lists a free Saturday morning mixer, open to everyone, from May to October. That notice is from 2024, so check with the club for this year's dates."
+  ],
+  [
+   "Newer courts",
+   "Hubbard Park's courts were rebuilt in 2024. Greenleaf Park's new courts opened in September 2025."
+  ],
+  [
+   "Work coming up",
+   "The city took bids from designers in September 2026 to rebuild the courts at Nathan Bill Park. We found no date for the work, so call before you go."
+  ],
+  [
+   "Pickleball",
+   "Greenleaf has six courts just for pickleball and Hubbard has two. All four tennis courts at Nathan Bill have pickleball lines too, and so do two at Blunt."
+  ],
+  [
+   "Nahorniak Park",
+   "This park at 112 Seymour Avenue has two badly cracked tennis courts, so we didn't count them. The city took bids from designers in December 2026 to rebuild them."
+  ],
+  [
+   "Schools and colleges",
+   "Several schools and colleges here have courts. We found no public hours for them, so they aren't counted."
+  ],
+  [
+   "Indoor courts",
+   "Ludlow Tennis Club has eight indoor courts. Anyone can play, for $36 an hour plus a $15 guest fee. Enfield Tennis Club, just over the Connecticut line, has five. Non-members can play there as a guest up to six times a season, and the guest fee is $10."
+  ]
+ ],
+ "sources": [
+  [
+   "tennis and pickleball courts",
+   "https://www.springfield-ma.gov/park/facilities/pickleball"
+  ],
+  [
+   "park addresses",
+   "https://www.springfield-ma.gov/park/park-facilities"
+  ],
+  [
+   "Forest Park car fees and hours",
+   "https://www.springfield-ma.gov/park/park-fees"
+  ],
+  [
+   "bids for court work",
+   "https://www.springfield-ma.gov/finance/procurement-bids/closed_bids.php"
+  ],
+  [
+   "Springfield Tennis Club membership",
+   "https://www.forestparktennis.com/membership"
+  ],
+  [
+   "the clay courts, from NEPM",
+   "https://www.nepm.org/regional-news/2024-09-06/springfield-tennis-star-tim-mayotte-returns-home-to-help-fix-up-forest-park-clay-courts"
+  ],
+  [
+   "Hubbard Park's new courts, from The Reminder",
+   "https://thereminder.com/local-news/hampden-county/springfield/springfield-announces-conclusion-of-three-neighborhood-projects/"
+  ]
+ ],
+ "source_from": "the City of Springfield and the Springfield Tennis Club",
+ "source_note": "We counted the courts on aerial photos from March 2025. Greenleaf Park was rebuilt after that, so its count comes from the city's page. The city's page lists fewer courts at Blunt and Hubbard than we saw.",
+ "sources_differ": [
+  "Blunt Park: the city's page lists only the two courts with pickleball lines; the photos show six tennis courts.",
+  "Hubbard Park: the city's page says one tennis court; a November 2024 news story and the photos show two."
+ ],
+ "labels": [
+  [
+   "Downtown",
+   42.104,
+   -72.582
+  ],
+  [
+   "Page Blvd",
+   42.139,
+   -72.5617
+  ],
+  [
+   "Boston Rd",
+   42.133,
+   -72.5258
+  ],
+  [
+   "Indian Orchard",
+   42.1575,
+   -72.504
+  ],
+  [
+   "Wilbraham Rd",
+   42.1163,
+   -72.5228
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Forest Park, hard courts",
+   "area": "Forest Park",
+   "lat": 42.08378,
+   "lon": -72.5636,
+   "address": "299 Sumner Ave",
+   "zip": "01108",
+   "courts": 15,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Five rows of three. There's a fee to drive into the park"
+  },
+  {
+   "name": "Forest Park, clay courts",
+   "area": "Forest Park",
+   "lat": 42.08355,
+   "lon": -72.566,
+   "address": "309 Sumner Ave",
+   "zip": "01108",
+   "courts": 8,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Red clay, across the park road from the hard courts. Public, and the Springfield Tennis Club looks after them"
+  },
+  {
+   "name": "Blunt Park",
+   "area": "Other city parks",
+   "lat": 42.12645,
+   "lon": -72.5479,
+   "address": "1800 Roosevelt Ave",
+   "zip": "01109",
+   "courts": 6,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 2
+  },
+  {
+   "name": "Nathan Bill Park",
+   "area": "Other city parks",
+   "lat": 42.0947943,
+   "lon": -72.5407429,
+   "address": "149 Plumtree Rd",
+   "zip": "01118",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "pickleball": 4,
+   "note": "The city is planning to rebuild these courts"
+  },
+  {
+   "name": "Van Horn Park",
+   "area": "Other city parks",
+   "lat": 42.1244,
+   "lon": -72.59095,
+   "address": "625 Armory St",
+   "zip": "01104",
+   "courts": 4,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Plain asphalt courts"
+  },
+  {
+   "name": "Hubbard Park",
+   "area": "Other city parks",
+   "lat": 42.15064,
+   "lon": -72.4921,
+   "address": "201 Parker St",
+   "zip": "01151",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2024. Two more courts here are just for pickleball"
+  },
+  {
+   "name": "Greenleaf Park",
+   "area": "Other city parks",
+   "lat": 42.1171169,
+   "lon": -72.496996,
+   "address": "1187 Parker St",
+   "zip": "01129",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "note": "Rebuilt in 2025. Six more courts here are just for pickleball"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Nahorniak Park": "Two badly cracked courts that the city's tennis page doesn't list; the city took design bids in December 2026 to rebuild them",
+  "Springfield Central High and Kiley Middle School": "No word on public hours",
+  "Springfield College, Western New England University, American International College": "College courts, no word on public hours",
+  "Pope Francis Prep and Pioneer Valley Christian Academy": "Private schools"
+ }
+}
