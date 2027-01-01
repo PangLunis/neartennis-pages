@@ -1,0 +1,264 @@
+{
+ "city": "Missoula",
+ "state": "MT",
+ "gov": "the City of Missoula",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "words": {
+  "title": "Public tennis courts in Missoula, Montana: map, hours and indoor tennis",
+  "desc": "{courts} public tennis courts at {parks} city parks in Missoula, Montana: how many each park has, when schools use them, what closes in winter, and where to play indoors. Checked {date}.",
+  "lead": "{courts} public courts at {parks} city parks in Missoula, Montana. Playfair Park has 12 and Fort Missoula Regional Park has eight.",
+  "sub": "Fort Missoula's nets are down for the winter. For indoor tennis, PEAK Racquet Club sells a day pass to non-members.",
+  "day_head": "City park courts",
+  "indoor_head": "Indoor tennis in Missoula",
+  "indoor": "PEAK Racquet Club has five indoor courts. Its tennis memberships are full, with a waitlist, but anyone can buy a day pass."
+ },
+ "book": {
+  "url": "https://www.missoula.gov/1154/Tennis",
+  "text": "The city's tennis page",
+  "phone": "406-721-7275",
+  "more": [
+   [
+    "Park rules and hours",
+    "https://www.missoula.gov/289/Park-Rules-Alcohol-in-Parks"
+   ],
+   [
+    "Court rental prices",
+    "https://www.missoula.gov/227/Sports-Facility-Reservations-Fees"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Just show up",
+   "You can't reserve a court for ordinary play at Playfair, Kiwanis, Pineview or Bonner. The city says Playfair, Pineview and Bonner are first come, first served. We found no charge for ordinary play at any of the seven parks."
+  ],
+  [
+   "Spring afternoons",
+   "Schools often reserve Playfair and Kiwanis from 3 to 7 p.m., Monday to Friday, in March, April and May. Try Pineview, Bonner or Gregory then, because the city doesn't rent those courts out."
+  ],
+  [
+   "Winter",
+   "At Fort Missoula the city takes the tennis nets down on November 15. Its page for the pickleball courts there says they'll be back in spring 2027. We couldn't find anything about winter at the other parks, so call 406-721-7275 first."
+  ],
+  [
+   "Hours",
+   "City parks are open from 6 a.m. to 11 p.m. daily, unless a sign says something else. Fort Missoula Regional Park is open from dawn to 11 p.m. daily."
+  ],
+  [
+   "Lights",
+   "We didn't see lights around these courts in aerial photos from fall 2025, and the city's pages don't mention any. Kiwanis Park has one pole beside its courts, and we couldn't tell if it's a light."
+  ],
+  [
+   "Lessons and groups",
+   "Renting a court at Fort Missoula, Playfair or Kiwanis costs $8.25 an hour in 2027, or $13.75 for a business. To ask, call 406-552-6793."
+  ],
+  [
+   "Classes",
+   "The city has no tennis classes right now. It says to check back in February for its spring guide."
+  ],
+  [
+   "Social tennis",
+   "In 2026 USTA Montana ran social tennis for adults at Playfair Park on Thursday evenings, from June into the fall. It cost $6 each time. We haven't seen dates for 2027."
+  ],
+  [
+   "Pickleball",
+   "All eight tennis courts at Fort Missoula and two at Playfair also have pickleball lines. Fort Missoula has six more courts just for pickleball."
+  ],
+  [
+   "Skyview Park",
+   "The city's park list has a tennis court here too, but the October 2025 photos show a basketball court with no tennis lines. We don't count it."
+  ],
+  [
+   "University of Montana",
+   "The university has one tennis court at its Memorial Row Outdoor Courts, for students and visitors. It isn't a city court, so we don't count it."
+  ]
+ ],
+ "sources": [
+  [
+   "tennis page",
+   "https://www.missoula.gov/1154/Tennis"
+  ],
+  [
+   "park inventory (PDF)",
+   "https://www.missoula.gov/DocumentCenter/View/76001/Appendix-A---Park-Inventory-Web"
+  ],
+  [
+   "park rules and hours",
+   "https://www.missoula.gov/289/Park-Rules-Alcohol-in-Parks"
+  ],
+  [
+   "Fort Missoula Regional Park",
+   "https://www.missoula.gov/179/Fort-Missoula-Regional-Park"
+  ],
+  [
+   "court rentals",
+   "https://www.missoula.gov/227/Sports-Facility-Reservations-Fees"
+  ],
+  [
+   "2027 fee list (PDF)",
+   "https://www.missoula.gov/DocumentCenter/View/82636/Master-Fees-Summary-Memo_Fees-Only-2027"
+  ],
+  [
+   "pickleball page",
+   "https://www.missoula.gov/1239/Pickleball"
+  ],
+  [
+   "PEAK Racquet Club: tennis",
+   "https://peakmissoula.com/racquet-club/tennis/"
+  ],
+  [
+   "USTA Montana: social tennis at Playfair",
+   "https://playtennis.usta.com/ustamontana0/Coaching/Summary/ce0b8e1d-61d5-4c0d-8ee1-82bd6f22b16e"
+  ],
+  [
+   "University of Montana: outdoor courts",
+   "https://www.umt.edu/crec/roc/"
+  ]
+ ],
+ "source_from": "the City of Missoula, PEAK Racquet Club, USTA Montana and the University of Montana",
+ "source_note": "The city's park inventory lists 31 tennis courts. We counted them on aerial photos from October 2025 and found 30, because Skyview Park's court is for basketball.",
+ "labels": [
+  [
+   "I-90",
+   46.87934,
+   -113.99182
+  ],
+  [
+   "US 93",
+   46.89062,
+   -114.03921
+  ],
+  [
+   "Russell St",
+   46.8598,
+   -114.01864
+  ],
+  [
+   "Rattlesnake Dr",
+   46.89973,
+   -113.96171
+  ],
+  [
+   "South Ave",
+   46.84882,
+   -114.02872
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Playfair Park",
+   "lat": 46.8437684,
+   "lon": -114.0090875,
+   "address": "3001 Bancroft St",
+   "zip": "59801",
+   "courts": 12,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-721-7275",
+   "url": "https://www.missoula.gov/Facilities/Facility/Details/Playfair-38",
+   "note": "Three rows of four, rebuilt in 2023. Schools often have the courts on weekdays from 3 to 7 p.m. in March, April and May",
+   "pickleball": 2
+  },
+  {
+   "name": "Fort Missoula Regional Park",
+   "lat": 46.844917,
+   "lon": -114.051974,
+   "address": "3219 Fort Missoula Rd",
+   "zip": "59804",
+   "courts": 8,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-552-6684",
+   "url": "https://www.missoula.gov/179/Fort-Missoula-Regional-Park",
+   "note": "Closed for the winter. The city takes the nets down on November 15",
+   "pickleball": 8
+  },
+  {
+   "name": "Pineview Park",
+   "lat": 46.8922274,
+   "lon": -113.9704205,
+   "address": "1010 Pineview Dr",
+   "zip": "59802",
+   "courts": 3,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-721-7275",
+   "url": "https://www.missoula.gov/Facilities/Facility/Details/Pineview-37",
+   "note": "Beside Rattlesnake Elementary School. Always first come, first served"
+  },
+  {
+   "name": "Bonner Park",
+   "lat": 46.8556561,
+   "lon": -113.9936804,
+   "address": "1600 Ronald Ave",
+   "zip": "59801",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-721-7275",
+   "url": "https://www.missoula.gov/Facilities/Facility/Details/4",
+   "note": "In the University District, behind Paxson Elementary School. Always first come, first served"
+  },
+  {
+   "name": "Kiwanis Park",
+   "lat": 46.8676015,
+   "lon": -113.9912915,
+   "address": "350 Kiwanis St",
+   "zip": "59802",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-721-7275",
+   "url": "https://www.missoula.gov/Facilities/Facility/Details/Kiwanis-24",
+   "note": "Just north of the river. Schools often have the courts on weekdays from 3 to 7 p.m. in March, April and May"
+  },
+  {
+   "name": "Gregory Park",
+   "lat": 46.8713645,
+   "lon": -113.9810215,
+   "address": "707 Van Buren St",
+   "zip": "59802",
+   "courts": 2,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-721-7275",
+   "url": "https://www.missoula.gov/Facilities/Facility/Details/Fort-Missoula-Regional-Park-15",
+   "note": "The park also has a basketball court and a playground"
+  },
+  {
+   "name": "Marilyn Park",
+   "lat": 46.8161711,
+   "lon": -114.0611159,
+   "address": "6000 Linda Vista Blvd",
+   "zip": "59803",
+   "courts": 1,
+   "lit": 0,
+   "lights": false,
+   "reserve": 0,
+   "walkon": 0,
+   "phone": "406-721-7275",
+   "url": "https://www.missoula.gov/Facilities/Facility/Details/Marilyn-50",
+   "note": "One court with basketball hoops at both ends, so you may be sharing it"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Skyview Park, 5550 Skyview Dr": "On the city's inventory with one tennis court; basketball and pickleball-size lines only on the October 2025 photo",
+  "University of Montana, Memorial Row Outdoor Courts": "One tennis court on campus",
+  "Missoula Country Club": "Members, just outside the city",
+  "Private house courts": "Private"
+ }
+}
