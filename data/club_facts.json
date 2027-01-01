@@ -1,6 +1,6 @@
 {
- "version": 2027010106,
- "generated": "2027-01-01T05:55:55",
+ "version": 2027010107,
+ "generated": "2027-01-01T06:17:49",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -41330,13 +41330,13 @@
     "hours": null,
     "seasonal": null,
     "indoor": true,
-    "indoorCourts": 8,
+    "indoorCourts": null,
     "surfaces": null,
     "phone": "828-458-9278",
     "website": "https://creeksidesportsclub.com/",
     "bookingURL": null,
     "sourceURL": "https://creeksidesportsclub.com/",
-    "checked": "2026-12-13",
+    "checked": "2027-01-01",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
