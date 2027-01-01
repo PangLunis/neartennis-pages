@@ -1,0 +1,783 @@
+{
+ "city": "Silver Spring",
+ "state": "MD",
+ "gov": "Montgomery Parks",
+ "runs": "The county",
+ "checked": "2027-01-01",
+ "parks_word": "parks",
+ "indoor_miles": 8.5,
+ "groups": [
+  "Near downtown Silver Spring",
+  "Forest Glen and Four Corners",
+  "Wheaton and Kemp Mill",
+  "Glenmont and Layhill",
+  "Colesville, White Oak and Fairland",
+  "Cloverly, Spencerville and Ednor"
+ ],
+ "locality": {
+  "Near downtown Silver Spring": "Silver Spring",
+  "Forest Glen and Four Corners": "Silver Spring",
+  "Wheaton and Kemp Mill": "Silver Spring",
+  "Glenmont and Layhill": "Silver Spring",
+  "Colesville, White Oak and Fairland": "Silver Spring",
+  "Cloverly, Spencerville and Ednor": "Silver Spring"
+ },
+ "indoor_pages": [
+  [
+   "Maryland",
+   "/indoor-tennis/maryland/"
+  ]
+ ],
+ "words": {
+  "title": "Public tennis courts in Silver Spring, Maryland: map, lights, rules",
+  "desc": "{courts} free public tennis courts at {parks} parks in Silver Spring and Wheaton, Maryland: where they are, which have lights and practice walls, and how long you can play. Checked {date}.",
+  "lead": "{courts} free public courts at {parks} county parks in and around Silver Spring, Maryland. The county says the tennis courts at 16 of them have lights.",
+  "sub": "You don't need a reservation. Courts are first come, first served, and most of the ones with lights stay open until 11 p.m.",
+  "indoor_head": "Indoor tennis nearby",
+  "indoor": "Wheaton Indoor Tennis is the county's own center, next to the outdoor courts at Wheaton Regional Park. Anyone can book a court there up to 8 days ahead, for up to two hours a day."
+ },
+ "book": {
+  "url": "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/",
+  "text": "Read the county's court rules",
+  "phone": "301-495-2525",
+  "more": [
+   [
+    "Permit prices",
+    "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+   ],
+   [
+    "Wheaton indoor courts",
+    "https://montgomeryparks.org/parks-and-trails/wheaton-regional-park/indoor-tennis-facility/"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Getting a court",
+   "Walk on. The county's outdoor courts are free and first come, first served."
+  ],
+  [
+   "When people are waiting",
+   "Play starts and ends on the hour. If a court is empty and nobody is waiting, you can start right away. Give it up at the end of the next full hour if others want it."
+  ],
+  [
+   "Closing soon",
+   "The six courts at Wheaton Regional Park are due to close this winter for a rebuild. The county expects to finish in spring 2028, with four tennis courts and six pickleball courts. We didn't see a closing notice on the park's page on January 1."
+  ],
+  [
+   "Closed now",
+   "Meadowbrook Park, 7901 Meadowbrook Lane in Chevy Chase, is closed for tennis until March 2027. Two of its four courts are being turned into pickleball courts. We'll add it when it opens again."
+  ],
+  [
+   "Hours",
+   "Parks are open from sunrise to sunset. Courts with lights stay open until 11 p.m., when the lights shut off. Four park pages list lights but give sunset as the closing time: Kemp Mill Estates, Meadowood, Spencerville and West Fairland. Call 301-495-2595 before you plan a night match there."
+  ],
+  [
+   "Lights",
+   "The pages for Argyle, McKenney Hills and Woodside say lit courts are open until 11 p.m., but not which courts. Aerial photos show light poles at the tennis courts at McKenney Hills and Woodside. We couldn't see any at Argyle."
+  ],
+  [
+   "Permits",
+   "These are for lessons, team practices and tournaments. They cost $10 an hour for Montgomery County residents and $12 for everyone else, and you need to ask at least 10 business days ahead. Call the permits office at 301-495-2525, Monday to Friday, 8:30 a.m. to 5 p.m. Someone with a permit for that hour gets the court."
+  ],
+  [
+   "Courts that stay open",
+   "Permits can't take more than half of the courts at a local park, or more than three at Wheaton Regional Park."
+  ],
+  [
+   "Practice walls",
+   "The county lists a tennis wall at 31 of these parks. Look for it in each park's row."
+  ],
+  [
+   "Pickleball",
+   "15 parks have pickleball lines on a tennis court. Bring your own net or use the tennis net. You can't reserve pickleball courts."
+  ],
+  [
+   "Lessons",
+   "Teaching on a county court without a permit is against park rules."
+  ],
+  [
+   "On the court",
+   "No dogs, bikes, skateboards or roller skates. Don't play if there's a sign saying the court is closed or the gate is locked."
+  ],
+  [
+   "What we counted",
+   "Silver Spring isn't a city with its own parks department, so we used the Census Bureau's outline and the ZIP codes 20901 to 20906 and 20910. That takes in Wheaton, Colesville and Cloverly. Just outside it, Silver Spring Intermediate Park at 7801 Chicago Avenue in Takoma Park has one court with a practice wall."
+  ],
+  [
+   "Not in our count",
+   "The county's page for Brookview Park lists two tennis courts, but aerial photos show only basketball courts there. We also left out courts at school buildings. We couldn't find a current page that says when anyone can walk on."
+  ]
+ ],
+ "sources": [
+  [
+   "Outdoor court rules",
+   "https://montgomeryparks.org/services/permits-rentals/rules-policies/outdoor-tennis-court-use-permit-policy/"
+  ],
+  [
+   "permit prices and hours",
+   "https://montgomeryparks.org/services/permits-rentals/sports-courts/"
+  ],
+  [
+   "pickleball courts",
+   "https://montgomeryparks.org/projects/directory/pickleball-in-montgomery-parks/"
+  ],
+  [
+   "Wheaton court rebuild",
+   "https://montgomeryparks.org/projects/directory/wheaton-regional-park-courts-and-parking-improvements-at-rubini-athletic-complex/"
+  ],
+  [
+   "Wheaton Forest project",
+   "https://montgomeryparks.org/projects/directory/wheaton-forest-park-renovation-project/"
+  ],
+  [
+   "Long Branch project",
+   "https://montgomeryparks.org/projects/directory/long-branch-local-park-park-improvements/"
+  ],
+  [
+   "Meadowbrook Park",
+   "https://montgomeryparks.org/parks-and-trails/meadowbrook-park/"
+  ],
+  [
+   "Silver Spring Intermediate Park",
+   "https://montgomeryparks.org/parks-and-trails/silver-spring-intermediate-park/"
+  ],
+  [
+   "Brookview Park",
+   "https://montgomeryparks.org/parks-and-trails/brookview-park/"
+  ],
+  [
+   "Wheaton Indoor Tennis",
+   "https://montgomeryparks.org/parks-and-trails/wheaton-regional-park/indoor-tennis-facility/"
+  ]
+ ],
+ "source_from": "Montgomery Parks, the county's park agency",
+ "source_note": "Each park's own page is linked in its row. We checked every count on aerial photos from 2020 to 2025. Where a page gives no number, we counted the courts on the photo.",
+ "labels": [
+  [
+   "Downtown",
+   38.9945,
+   -77.0275
+  ],
+  [
+   "Wheaton",
+   39.0405,
+   -77.052
+  ],
+  [
+   "Kemp Mill",
+   39.0385,
+   -77.019
+  ],
+  [
+   "White Oak",
+   39.043,
+   -76.988
+  ],
+  [
+   "Colesville",
+   39.076,
+   -77.0
+  ],
+  [
+   "Cloverly",
+   39.1085,
+   -77.008
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Bullis Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 38.9955262,
+   "lon": -77.0199117,
+   "address": "8501 Houston St",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/bullis-park/",
+   "backboard": true
+  },
+  {
+   "name": "Dale Drive Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 38.9956873,
+   "lon": -77.0078361,
+   "address": "125 Dale Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/dale-drive-park/",
+   "lights": true,
+   "note": "The courts are by Sligo Creek, near Piney Branch Road"
+  },
+  {
+   "name": "Ellsworth Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 39.0013035,
+   "lon": -77.0243747,
+   "address": "621 Ellsworth Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/ellsworth-park/",
+   "note": "There's a dog park here too"
+  },
+  {
+   "name": "Jesup Blair Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 38.9836439,
+   "lon": -77.0228642,
+   "address": "900 Jesup Blair Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/jesup-blair-park-2/",
+   "lights": true,
+   "note": "Off Georgia Avenue at the D.C. line"
+  },
+  {
+   "name": "Long Branch-Arliss Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 39.0015531,
+   "lon": -76.999983,
+   "address": "8810 Garland Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/long-branch-arliss-park/",
+   "pickleball": 1,
+   "note": "The pickleball lines are tape"
+  },
+  {
+   "name": "Long Branch Local Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 39.0022847,
+   "lon": -76.9976649,
+   "address": "700 Langley Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/long-branch-local-park/",
+   "note": "The county plans to start rebuilding this park in summer 2027"
+  },
+  {
+   "name": "Montgomery Hills Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 39.0103292,
+   "lon": -77.0441434,
+   "address": "2103 Seminary Rd",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/montgomery-hills-park/",
+   "backboard": true
+  },
+  {
+   "name": "Rosemary Hills-Lyttonsville Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 38.9996119,
+   "lon": -77.0502089,
+   "address": "2450 Lyttonsville Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/rosemary-hills-lyttonsville-park/",
+   "backboard": true,
+   "note": "Listed as accessible. The soccer field is closed through spring 2027. The county's notice doesn't mention the tennis courts"
+  },
+  {
+   "name": "Sligo Avenue Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 38.9907347,
+   "lon": -77.0113063,
+   "address": "500 Sligo Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/sligo-avenue-neighborhood-park/",
+   "backboard": true
+  },
+  {
+   "name": "Sligo-Bennington Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 39.0060961,
+   "lon": -77.0173542,
+   "address": "599 Bennington Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/sligo-bennington-park/",
+   "backboard": true
+  },
+  {
+   "name": "Woodside Park",
+   "area": "Near downtown Silver Spring",
+   "lat": 38.9994774,
+   "lon": -77.033575,
+   "address": "8800 Georgia Ave",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/woodside-park/",
+   "note": "The county plans to start work in this park in 2027 and keep the tennis court. See the note about lights"
+  },
+  {
+   "name": "Argyle Park",
+   "area": "Forest Glen and Four Corners",
+   "lat": 39.0180194,
+   "lon": -77.0275658,
+   "address": "1030 Forest Glen Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/argyle-park/",
+   "pickleball": 2,
+   "note": "Listed as accessible. See the note about lights"
+  },
+  {
+   "name": "General Getty Park",
+   "area": "Forest Glen and Four Corners",
+   "lat": 39.0200493,
+   "lon": -77.0435446,
+   "address": "10000 Woodland Ave",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/general-getty-park/",
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Indian Spring Terrace Park",
+   "area": "Forest Glen and Four Corners",
+   "lat": 39.0157447,
+   "lon": -77.0093709,
+   "address": "9717 Lawndale Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/indian-spring-terrace-park/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 2,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "McKenney Hills Park",
+   "area": "Forest Glen and Four Corners",
+   "lat": 39.0200196,
+   "lon": -77.0546724,
+   "address": "2515 Hayden Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/mckenney-hills-park/",
+   "backboard": true,
+   "note": "See the note about lights"
+  },
+  {
+   "name": "North Four Corners Park",
+   "area": "Forest Glen and Four Corners",
+   "lat": 39.026231,
+   "lon": -77.016304,
+   "address": "315 University Blvd W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/north-four-corners-park/",
+   "backboard": true
+  },
+  {
+   "name": "Pinecrest Park",
+   "area": "Forest Glen and Four Corners",
+   "lat": 39.021739,
+   "lon": -77.003479,
+   "address": "301 St. Lawrence Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/pinecrest-park/",
+   "backboard": true
+  },
+  {
+   "name": "Wheaton Regional Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.0488286,
+   "lon": -77.0351294,
+   "address": "11715 Orebaugh Ave",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/wheaton-regional-park/orebaugh-area/",
+   "lights": true,
+   "pickleball": 2,
+   "note": "At the F. Frank Rubini Athletic Complex. These courts are due to close for a rebuild, so call 301-495-2595 before you go"
+  },
+  {
+   "name": "Capitol View-Homewood Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.024824,
+   "lon": -77.0595524,
+   "address": "2929 Edgewood Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/capitol-view-homewood-park/",
+   "backboard": true,
+   "pickleball": 2,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Evans Parkway Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.027825,
+   "lon": -77.0436514,
+   "address": "2001 Evans Pkwy",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/evans-parkway-park/",
+   "backboard": true
+  },
+  {
+   "name": "Kemp Mill Estates Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.044587,
+   "lon": -77.0104405,
+   "address": "120 Claybrook Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/kemp-mill-estates-park/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Sligo-Dennis Avenue Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.0268238,
+   "lon": -77.0291945,
+   "address": "10200 Sligo Creek Pkwy",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/sligo-dennis-avenue-park/",
+   "lights": true,
+   "backboard": true,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Stoneybrook Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.0633369,
+   "lon": -77.0831461,
+   "address": "4105 Havard St",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/stoneybrook-park/",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Wheaton Forest Park",
+   "area": "Wheaton and Kemp Mill",
+   "lat": 39.0366938,
+   "lon": -77.0421782,
+   "address": "1700 University Blvd W",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/wheaton-forest-park/",
+   "backboard": true,
+   "note": "The county plans to rebuild this park in 2027"
+  },
+  {
+   "name": "Georgian Forest Park",
+   "area": "Glenmont and Layhill",
+   "lat": 39.0740703,
+   "lon": -77.0594868,
+   "address": "2720 Silverdale Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/georgian-forest-park/",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Glenfield Park",
+   "area": "Glenmont and Layhill",
+   "lat": 39.0668988,
+   "lon": -77.0477125,
+   "address": "12800 Layhill Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/glenfield-park/",
+   "backboard": true
+  },
+  {
+   "name": "Layhill Village Park",
+   "area": "Glenmont and Layhill",
+   "lat": 39.0860879,
+   "lon": -77.0416951,
+   "address": "1920 Queensguard Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/layhill-village-park/",
+   "backboard": true,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Martin Luther King, Jr. Recreational Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0547336,
+   "lon": -76.9832403,
+   "address": "1120 Jackson Rd",
+   "courts": 3,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/martin-luther-king-jr-recreational-park/",
+   "backboard": true,
+   "note": "A child care center is being built here until spring 2027. Follow the detour signs"
+  },
+  {
+   "name": "Calverton-Galway Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.06564,
+   "lon": -76.94521,
+   "address": "3039 Fairland Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/calverton-galway-park/",
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Cannon Road Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0683687,
+   "lon": -76.9926443,
+   "address": "921 Cannon Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/cannon-road-park/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Colesville Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0852797,
+   "lon": -76.998643,
+   "address": "610 Hobbs Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/colesville-park/",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Countryside Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0873782,
+   "lon": -76.9647597,
+   "address": "2150 Countryside Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/countryside-park/"
+  },
+  {
+   "name": "Hillandale Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0302448,
+   "lon": -76.9820817,
+   "address": "10615 New Hampshire Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/hillandale-park/",
+   "lights": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Meadowood Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0638775,
+   "lon": -77.0021843,
+   "address": "12810 New Hampshire Ave",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/meadowood-park/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Pilgrim Hills Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.063175,
+   "lon": -76.980124,
+   "address": "1615 E Randolph Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/pilgrim-hills-park/",
+   "backboard": true
+  },
+  {
+   "name": "West Fairland Park",
+   "area": "Colesville, White Oak and Fairland",
+   "lat": 39.0766287,
+   "lon": -76.9655702,
+   "address": "2201 Fairland Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/west-fairland-park/",
+   "lights": true,
+   "backboard": true,
+   "note": "Listed as accessible"
+  },
+  {
+   "name": "Cloverly Park",
+   "area": "Cloverly, Spencerville and Ednor",
+   "lat": 39.10793,
+   "lon": -76.99217,
+   "address": "900 Briggs Chaney Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/cloverly-park-13/",
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Ednor Park",
+   "area": "Cloverly, Spencerville and Ednor",
+   "lat": 39.13608,
+   "lon": -76.98698,
+   "address": "17030 Clear Creek Dr",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/ednor-park/",
+   "lights": true,
+   "backboard": true,
+   "pickleball": 2
+  },
+  {
+   "name": "Good Hope Park",
+   "area": "Cloverly, Spencerville and Ednor",
+   "lat": 39.0967609,
+   "lon": -76.9848012,
+   "address": "14715 Good Hope Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/good-hope-park/",
+   "lights": true,
+   "pickleball": 2,
+   "note": "Listed as accessible. The softball fields are closed until March 15, 2027"
+  },
+  {
+   "name": "Peachwood Park",
+   "area": "Cloverly, Spencerville and Ednor",
+   "lat": 39.097189,
+   "lon": -76.9981671,
+   "address": "611 Piping Rock Dr",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/peachwood-park/",
+   "backboard": true,
+   "pickleball": 1
+  },
+  {
+   "name": "Spencerville Park",
+   "area": "Cloverly, Spencerville and Ednor",
+   "lat": 39.1120242,
+   "lon": -76.9773832,
+   "address": "15701 Good Hope Rd",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/spencerville-park/",
+   "lights": true,
+   "backboard": true
+  },
+  {
+   "name": "Stonegate Park",
+   "area": "Cloverly, Spencerville and Ednor",
+   "lat": 39.1023798,
+   "lon": -77.0173646,
+   "address": "14920 Notley Rd",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://montgomeryparks.org/parks-and-trails/stonegate-park/",
+   "backboard": true
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Meadowbrook Park": "Closed until March 2027. Named in the rules",
+  "Brookview Park": "The county's page lists 2 tennis courts, but aerial photos show only basketball courts. Named in the rules",
+  "Silver Spring Intermediate Park": "A Takoma Park address just outside the area. Named in the rules",
+  "Strathmore Park, East Norbeck Park": "Now a small soccer court and pickleball courts",
+  "Public school courts": "No current official page says when anyone can walk on",
+  "Clubs, pools, condos, apartments and private schools": "Private"
+ }
+}

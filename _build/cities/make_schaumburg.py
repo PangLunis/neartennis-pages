@@ -45,7 +45,7 @@ for n, lat, lon, a, z, c, lit, note, url in ROWS:
     parks.append(p)
 
 city = {
-  "city": "Schaumburg", "state": "IL", "gov": "the Schaumburg Park District", "checked": "2026-12-31",
+  "city": "Schaumburg", "state": "IL", "gov": "the Schaumburg Park District", "runs": "The park district", "checked": "2026-12-31",
   "parks_word": "parks",
   "words": {
     "title": "Public tennis courts in Schaumburg, Illinois: map, lights and indoor courts",

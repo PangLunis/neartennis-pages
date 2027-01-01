@@ -1,6 +1,6 @@
 {
- "version": 2027010103,
- "generated": "2027-01-01T01:16:19",
+ "version": 2027010104,
+ "generated": "2027-01-01T01:46:38",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -11930,9 +11930,9 @@
     "factId": "wheaton-indoor-tennis-wheaton",
     "name": "Wheaton Indoor Tennis",
     "publicPlay": "yes",
-    "publicPlayNote": "Public Montgomery Parks facility. Anyone can book online through Active Montgomery. Fall to spring, courts are $20 an hour Mon-Fri 9-10am, $27 10am-2pm and $37 5-11pm. Sat-Sun 9am-9pm is $37.",
+    "publicPlayNote": "Public Montgomery Parks facility. Anyone can book a court online up to 8 days ahead. Fall to spring, courts are $27 an hour Mon-Fri 9am-5pm and $37 5-11pm. Sat-Sun 9am-9pm is $37.",
     "accessLabel": null,
-    "nonMemberRate": "$20–$37/hr",
+    "nonMemberRate": "$27–$37/hr",
     "hours": "Mon-Thu 9 am to 11 pm; Fri-Sun 9 am to 9 pm",
     "seasonal": "Open year-round",
     "indoor": true,
@@ -11941,8 +11941,8 @@
     "phone": "301-905-3030",
     "website": "https://montgomeryparks.org/parks-and-trails/wheaton-regional-park/indoor-tennis-facility/",
     "bookingURL": null,
-    "sourceURL": "https://montgomeryparks.org/parks-and-trails/wheaton-regional-park/indoor-tennis-facility/rentals-and-services/",
-    "checked": "2026-12-05",
+    "sourceURL": "https://montgomeryparks.org/parks-and-trails/wheaton-regional-park/indoor-tennis-facility/",
+    "checked": "2027-01-01",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,

@@ -38,7 +38,7 @@ for g, rows in ROWS.items():
         parks.append(p)
 
 city = {
-  "city": "Fargo", "state": "ND", "gov": "the Fargo Park District", "checked": "2026-12-30",
+  "city": "Fargo", "state": "ND", "gov": "the Fargo Park District", "runs": "The park district", "checked": "2026-12-30",
   "parks_word": "parks",
   "groups": list(ROWS), "locality": {g: "Fargo" for g in ROWS},
   "words": {

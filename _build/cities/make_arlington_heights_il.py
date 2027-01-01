@@ -48,7 +48,7 @@ for area, rows in ROWS.items():
         if note: r["note"] = note
         parks.append(r | more)
 
-city = {"city": "Arlington Heights", "state": "IL", "gov": "the Arlington Heights Park District", "checked": "2026-12-31", "parks_word": "places",
+city = {"city": "Arlington Heights", "state": "IL", "gov": "the Arlington Heights Park District", "runs": "The park district", "checked": "2026-12-31", "parks_word": "places",
   "groups": list(ROWS), "locality": {a: "Arlington Heights" for a in ROWS},
   "words": {"title": "Public tennis courts in Arlington Heights, Illinois: map, lights and indoor courts",
     "desc": "{courts} public tennis courts at {parks} places in Arlington Heights, Illinois: which have lights, when they're open, and what an indoor court costs. Checked {date}.",

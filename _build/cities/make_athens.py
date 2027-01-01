@@ -33,7 +33,7 @@ for name, lat, lon, address, courts, lit, note, page, phone in ROWS:
     parks.append({"name": name, "lat": lat, "lon": lon, "address": address, "courts": courts, "lit": lit, "reserve": 0, "walkon": 0, "note": note, "url": page, "phone": phone})
 
 city = {
-  "city": "Athens", "state": "GA", "gov": "Athens-Clarke County", "checked": "2026-12-30", "parks_word": "parks",
+  "city": "Athens", "state": "GA", "gov": "Athens-Clarke County", "runs": "The county", "checked": "2026-12-30", "parks_word": "parks",
   "words": {
     "title": "Public tennis courts in Athens, Georgia: map, lights and hours",
     "desc": "{courts} public tennis courts at {parks} parks in Athens, Georgia: where they are, which have lights, and hours at the county tennis center. Checked {date}.",

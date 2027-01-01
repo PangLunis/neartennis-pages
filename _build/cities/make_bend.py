@@ -28,7 +28,7 @@ parks = [
 ]
 
 city = {
-  "city": "Bend", "state": "OR", "gov": "the Bend Park and Recreation District", "checked": "2026-12-30",
+  "city": "Bend", "state": "OR", "gov": "the Bend Park and Recreation District", "runs": "The park district", "checked": "2026-12-30",
   "parks_word": "places",
   "groups": [FREE, PASS], "locality": {FREE: "Bend", PASS: "Bend"},
   "words": {

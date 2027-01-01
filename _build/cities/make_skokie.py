@@ -41,7 +41,7 @@ for n, lat, lon, a, z, c, lit, note, page in ROWS:
     parks.append(p)
 
 city = {
-  "city": "Skokie", "state": "IL", "gov": "the Skokie Park District", "checked": "2026-12-31",
+  "city": "Skokie", "state": "IL", "gov": "the Skokie Park District", "runs": "The park district", "checked": "2026-12-31",
   "parks_word": "parks",
   "words": {
     "title": "Public tennis courts in Skokie, Illinois: map, lights and indoor courts",

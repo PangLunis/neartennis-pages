@@ -55,7 +55,7 @@ for area, rows in ROWS.items():
         if note: r["note"] = note
         parks.append(r | more)
 
-city = {"city": "Bethesda", "state": "MD", "gov": "Montgomery Parks", "checked": "2026-12-31", "parks_word": "parks", "indoor_miles": 7.9,
+city = {"city": "Bethesda", "state": "MD", "gov": "Montgomery Parks", "runs": "The county", "checked": "2026-12-31", "parks_word": "parks", "indoor_miles": 7.9,
   "groups": list(ROWS), "locality": {a: "Bethesda" for a in ROWS},
   "indoor_pages": [["Maryland", "/indoor-tennis/maryland/"], ["Virginia", "/indoor-tennis/virginia/"]],
   "words": {"title": "Public tennis courts in Bethesda, Maryland: map, lights, rules",

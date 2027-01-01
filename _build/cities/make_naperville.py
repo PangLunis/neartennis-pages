@@ -37,7 +37,7 @@ for g, rows in ROWS.items():
         parks.append(p)
 
 city = {
-  "city": "Naperville", "state": "IL", "gov": "the Naperville Park District", "checked": "2026-12-30",
+  "city": "Naperville", "state": "IL", "gov": "the Naperville Park District", "runs": "The park district", "checked": "2026-12-30",
   "parks_word": "parks",
   "groups": list(ROWS), "locality": {g: "Naperville" for g in ROWS},
   "words": {

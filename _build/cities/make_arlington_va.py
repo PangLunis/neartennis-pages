@@ -56,7 +56,7 @@ for area, rows in ROWS.items():
         if note: r["note"] = note
         parks.append(r | more)
 
-city = {"city": "Arlington", "state": "VA", "gov": "Arlington County", "checked": "2026-12-31", "parks_word": "places", "indoor_miles": 9,
+city = {"city": "Arlington", "state": "VA", "gov": "Arlington County", "runs": "The county", "checked": "2026-12-31", "parks_word": "places", "indoor_miles": 9,
   "groups": list(ROWS), "locality": {a: "Arlington" for a in ROWS},
   "indoor_pages": [["Virginia", "/indoor-tennis/virginia/"], ["Washington, DC", "/indoor-tennis/washington-dc/"]],
   "words": {"title": "Public tennis courts in Arlington, Virginia: map, lights, prices",
