@@ -1,6 +1,6 @@
 {
- "version": 2026123120,
- "generated": "2026-12-31T23:24:20",
+ "version": 2026123121,
+ "generated": "2026-12-31T23:46:52",
  "records": [
   {
    "id": "acton-indoor-tennis-acton",
@@ -61612,8 +61612,8 @@
    "facts": {
     "factId": "laguna-creek-sports-club-elk-grove",
     "name": "Laguna Creek Sports Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members club with 19 lighted outdoor tennis courts. A member can bring a guest for a daily fee.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Mon-Fri 5am-9:30pm, Sat 7am-9pm, Sun 7am-8pm",
@@ -61624,8 +61624,8 @@
     "phone": "+1 (916) 684-8855",
     "website": "https://www.sparetimesportsclubs.com/clubs/laguna-creek/",
     "bookingURL": null,
-    "sourceURL": "https://www.sparetimesportsclubs.com/clubs/laguna-creek/",
-    "checked": "2026-12-26",
+    "sourceURL": "https://www.sparetimesportsclubs.com/clubs/laguna-creek/visit/",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -61645,8 +61645,8 @@
    "facts": {
     "factId": "gold-river-sports-club-gold-river",
     "name": "Gold River Sports Club",
-    "publicPlay": "unknown",
-    "publicPlayNote": null,
+    "publicPlay": "members_only",
+    "publicPlayNote": "Members club with 22 outdoor tennis courts. A member can bring a guest for a daily fee.",
     "accessLabel": null,
     "nonMemberRate": null,
     "hours": "Mon-Fri 5am-10pm, Sat-Sun 7am-9pm",
@@ -61657,8 +61657,8 @@
     "phone": "+1 (916) 638-7001",
     "website": "https://www.sparetimesportsclubs.com/clubs/gold-river/",
     "bookingURL": null,
-    "sourceURL": "https://www.sparetimesportsclubs.com/clubs/gold-river/",
-    "checked": "2026-12-26",
+    "sourceURL": "https://www.sparetimesportsclubs.com/clubs/gold-river/visit/",
+    "checked": "2026-12-31",
     "dues": null,
     "initiationFee": null,
     "duesNote": null,
@@ -69165,6 +69165,80 @@
     "initiationFee": null,
     "duesNote": null,
     "duesURL": "https://www.stcloudstate.edu/campusrec/memberships/default.aspx"
+   }
+  },
+  {
+   "id": "johnson-ranch-sports-club-roseville",
+   "name": "Johnson Ranch Sports Club",
+   "aliases": [
+    "Johnson Ranch Sports Club North",
+    "Johnson Ranch Racquet Club",
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.738224,
+   "lon": -121.233693,
+   "address": "2501 Eureka Road, Roseville, CA 95661",
+   "facts": {
+    "factId": "johnson-ranch-sports-club-roseville",
+    "name": "Johnson Ranch Sports Club",
+    "publicPlay": "limited",
+    "publicPlayNote": "Members club with 25 outdoor tennis courts. Non-members can join the 90-minute pro drop-in drills for $37.50. A member can bring a guest for a daily fee.",
+    "accessLabel": null,
+    "nonMemberRate": "$37.50 a drill",
+    "hours": "Mon-Fri 5am-10pm, Sat-Sun 7am-8pm",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "916-782-2300",
+    "website": "https://www.sparetimesportsclubs.com/clubs/johnson-ranch/",
+    "bookingURL": null,
+    "sourceURL": "https://www.sparetimesportsclubs.com/clubs/johnson-ranch/tennis/",
+    "checked": "2026-12-31",
+    "dues": null,
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
+   }
+  },
+  {
+   "id": "life-time-roseville-roseville",
+   "name": "Life Time Roseville",
+   "aliases": [
+    "Tennis Court",
+    "Tennis Courts"
+   ],
+   "lat": 38.762354,
+   "lon": -121.245444,
+   "address": "1435 E Roseville Pkwy, Roseville, CA 95661",
+   "facts": {
+    "factId": "life-time-roseville-roseville",
+    "name": "Life Time Roseville",
+    "publicPlay": "limited",
+    "publicPlayNote": "Membership club with outdoor tennis courts. Non-members may get access with a day or guest pass.",
+    "accessLabel": null,
+    "nonMemberRate": null,
+    "hours": "Daily 4am-12am (club hours)",
+    "seasonal": null,
+    "indoor": false,
+    "indoorCourts": null,
+    "surfaces": null,
+    "phone": "916-472-2030",
+    "website": "https://www.lifetime.life/locations/ca/roseville.html",
+    "bookingURL": null,
+    "sourceURL": "https://www.lifetime.life/locations/ca/roseville/sports/tennis.html",
+    "checked": "2026-12-31",
+    "dues": [
+     {
+      "plan": "Membership",
+      "price": "from $279",
+      "period": "month"
+     }
+    ],
+    "initiationFee": null,
+    "duesNote": null,
+    "duesURL": null
    }
   }
  ]

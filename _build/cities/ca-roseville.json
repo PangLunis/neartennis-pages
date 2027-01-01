@@ -1,0 +1,246 @@
+{
+ "city": "Roseville",
+ "state": "CA",
+ "gov": "the City of Roseville",
+ "checked": "2026-12-31",
+ "parks_word": "city parks",
+ "words": {
+  "title": "Public tennis courts in Roseville, California: map, lights, hours",
+  "desc": "{courts} tennis courts at {parks} city parks in Roseville, California: where they are, how many courts each has, which have lights, when parks are open and how to rent a court. Checked {date}.",
+  "lead": "{courts} outdoor courts at {parks} city parks in Roseville, California, and 16 of them have lights. Mahany Park has the most, with six.",
+  "sub": "City parks open at sunrise and close one hour after sunset."
+ },
+ "book": {
+  "url": "https://www.roseville.ca.gov/prl/parks_recreation/reserve/sports_field_rentals.php",
+  "text": "Court rentals",
+  "phone": "916-772-7529",
+  "more": [
+   [
+    "City parks page",
+    "https://www.roseville.ca.gov/prl/parks_recreation/parks_places/index.php"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "Hours",
+   "Each of these parks opens at sunrise and closes one hour after sunset, according to its page on the city's site."
+  ],
+  [
+   "Lights",
+   "The city lists lights for the tennis courts at Central, Hughes, Mahan, Mahany, Royer and Woodbridge parks. Its pages don't say how late they stay on, so call 916-772-7529 before you plan a night match."
+  ],
+  [
+   "Renting a court",
+   "The city rents out tennis courts at eight of these nine parks, all but Crabb. Organized groups need a permit. The application form was being updated when we looked, and the page doesn't give prices, so call 916-772-7529."
+  ],
+  [
+   "Just want to play?",
+   "We found nothing on the city's pages that says you have to book for a casual game. Courts can be rented, though, so a group may have one booked."
+  ],
+  [
+   "Pickleball",
+   "Woodbridge Park's two courts are shared with pickleball. For pickleball only, The Courts at Gibson Park has nine, and Crabb, Wallace, Roccucci and Campus Oaks parks have two each."
+  ],
+  [
+   "Private clubs",
+   "Johnson Ranch Sports Club has 25 outdoor courts, 20 of them with lights. It's for members, but non-members can join its 90-minute pro drop-in drills for $37.50. Life Time Roseville is a membership club too. Its site says you can also get in with a day or guest pass."
+  ],
+  [
+   "Indoor tennis",
+   "The closest indoor courts we know of are at Spare Time Indoors in Gold River, south of Roseville. It has four, for members of the Spare Time clubs and their guests."
+  ],
+  [
+   "No tennis court there",
+   "The city's site lists tennis at Roccucci, Sierra Crossing and Sullivan parks, but we saw no tennis court at any of them on the 2026 photos. We don't count them."
+  ],
+  [
+   "School courts",
+   "Oakmont High School and West Park High School have six courts each. We found nothing official about public play on them, so they aren't counted here."
+  ]
+ ],
+ "sources": [
+  [
+   "City of Roseville: parks and places",
+   "https://www.roseville.ca.gov/prl/parks_recreation/parks_places/index.php"
+  ],
+  [
+   "City of Roseville: field and court rentals",
+   "https://www.roseville.ca.gov/prl/parks_recreation/reserve/sports_field_rentals.php"
+  ],
+  [
+   "City of Roseville: pickleball courts",
+   "https://www.roseville.ca.gov/catalogue/Pickleball-Courts-553.php"
+  ],
+  [
+   "Johnson Ranch Sports Club: tennis",
+   "https://www.sparetimesportsclubs.com/clubs/johnson-ranch/tennis/"
+  ],
+  [
+   "Life Time Roseville: tennis",
+   "https://www.lifetime.life/locations/ca/roseville/sports/tennis.html"
+  ],
+  [
+   "Spare Time Indoors",
+   "https://www.sparetimesportsclubs.com/indoors/"
+  ]
+ ],
+ "source_from": "these public pages",
+ "source_note": "We also counted every court on the city's own aerial photos from 2026.",
+ "labels": [
+  [
+   "I-80",
+   38.73,
+   -121.2846
+  ],
+  [
+   "Hwy 65",
+   38.7748,
+   -121.2606
+  ],
+  [
+   "Douglas Blvd",
+   38.7442,
+   -121.2511
+  ],
+  [
+   "Foothills Blvd",
+   38.7847,
+   -121.3138
+  ],
+  [
+   "Blue Oaks Blvd",
+   38.7917,
+   -121.3519
+  ],
+  [
+   "Pleasant Grove Blvd",
+   38.7725,
+   -121.3131
+  ]
+ ],
+ "parks": [
+  {
+   "name": "Mahany Park",
+   "lat": 38.76409,
+   "lon": -121.3334,
+   "address": "1545 Pleasant Grove Blvd",
+   "zip": "95747",
+   "courts": 6,
+   "lit": 6,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Mahany-Park-407.php",
+   "note": "A group of four and a pair, on the same grounds as the city's fitness center, library and aquatics center"
+  },
+  {
+   "name": "Central Park",
+   "lat": 38.78995,
+   "lon": -121.27523,
+   "address": "Pleasant Grove Blvd and Fairway Dr",
+   "zip": "95678",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Central-Park-352.php",
+   "note": "Next to the Mike Shellito Indoor Pool"
+  },
+  {
+   "name": "Hughes Park",
+   "lat": 38.79885,
+   "lon": -121.33601,
+   "address": "Blue Oaks Blvd and Diamond Creek Blvd",
+   "zip": "95747",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Hughes-Park-449.php",
+   "note": "The city's rental page calls it Hughes Park South"
+  },
+  {
+   "name": "Mahan Park",
+   "lat": 38.76968,
+   "lon": -121.37087,
+   "address": "Nettleton Dr and Amington Dr",
+   "zip": "95747",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Mahan-Park-468.php"
+  },
+  {
+   "name": "Royer Park",
+   "lat": 38.74619,
+   "lon": -121.28299,
+   "address": "Douglas Blvd and Park Dr",
+   "zip": "95678",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Royer-Park-573.php"
+  },
+  {
+   "name": "Woodbridge Park",
+   "lat": 38.75776,
+   "lon": -121.28017,
+   "address": "Sierra Blvd, near Mariposa St",
+   "zip": "95678",
+   "courts": 2,
+   "lit": 2,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Woodbridge-Park-624.php",
+   "pickleball": 2,
+   "note": "The city calls them tennis/pickleball courts, so you may be sharing"
+  },
+  {
+   "name": "Crabb Park",
+   "lat": 38.76714,
+   "lon": -121.236,
+   "address": "Secret Ravine Pkwy and Scarborough Dr",
+   "zip": "95661",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Crabb-Park-357.php",
+   "note": "The park's page says one tennis court, but we count two on the 2026 photo. Two pickleball courts as well"
+  },
+  {
+   "name": "Goto Park",
+   "lat": 38.76163,
+   "lon": -121.23325,
+   "address": "Alexandra Dr and Oak Crest Dr",
+   "zip": "95661",
+   "courts": 2,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Goto-Park-435.php"
+  },
+  {
+   "name": "Wallace Park at Cresthaven",
+   "lat": 38.72589,
+   "lon": -121.29788,
+   "address": "Dartmouth Ave and Community Dr",
+   "zip": "95678",
+   "courts": 1,
+   "lit": 0,
+   "reserve": 0,
+   "walkon": 0,
+   "url": "https://www.roseville.ca.gov/catalogue/Wallace-Park-at-Cresthaven-614.php",
+   "note": "Two pickleball courts as well"
+  }
+ ],
+ "schools": [],
+ "left_off": {
+  "Roccucci Park": "Tagged for tennis on the city's site; the 2026 photo shows two pickleball courts and no tennis",
+  "Sierra Crossing Park and Sullivan Park": "Tagged for tennis on the city's site; no court on the 2026 photos",
+  "Oakmont High School (6) and West Park High School (6)": "We found no page that says the public may just walk on",
+  "Johnson Ranch Sports Club, Life Time Roseville, Sierra View Country Club": "Private clubs"
+ }
+}
